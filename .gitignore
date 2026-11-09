@@ -17,3 +17,7 @@ slides/
 
 # nanobot stores session databases next to the config file
 config/sessions/
+
+# personal notes and the Claude handoff prompt: kept local, not shared
+HANDOFF.md
+private/

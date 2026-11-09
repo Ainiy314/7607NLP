@@ -3,7 +3,6 @@
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
 - 任务和进度：`TASKS.md`（末尾有"已发现的问题和风险"）
-- 交接说明（给 Claude 和新加入的人）：`HANDOFF.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
 - nanobot 记忆模块笔记：`notes/T1_nanobot_memory.md`
 - 数据格式：`data/FORMAT.md`；样例用户：`data/samples/`
