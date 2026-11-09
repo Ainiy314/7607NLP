@@ -1,81 +1,59 @@
 # 交接 Prompt（新会话开头直接粘贴或让 Claude 读此文件）
 
-> 请先完整阅读本文件，再读 `TASKS.md`、`notes/T1_nanobot_memory.md` 和 `proposal.txt`，然后用三五句话复述当前进度和下一步，等我确认后再动手。
+> 请先完整阅读本文件，再读 `TASKS.md`（尤其是"已发现的问题和风险"一节）、`notes/T1_nanobot_memory.md`（第 7–9 节是最新的运行结果）和 `proposal.txt`，然后用三五句话复述当前进度和下一步，等我确认后再动手。
+
+最后更新：2026-11-10
 
 ## 1. 背景
 
-- 我是港大 COMP7607A（NLP，黄超老师，HKUDS 实验室）的学生，三人小组做期末项目。
-- 课程只要求和 Agent 相关，评分看 work 是否有效和新颖。我们**不追求高分，要好做、风险低**。
-- 我用中文交流；proposal 用英文写，粘贴到 Overleaf 给组员协作，语气要自然、学术，不要口语化，不要满篇加粗和短句列表。
-- 截止日期**未知**。课件里出现的 "27 Nov" 是 RAG 那一讲的虚构示例，不能当真。
+- 港大 COMP7607A（NLP，黄超老师，HKUDS 实验室）期末项目，三人小组：Ruixin Gu、Zihan Miao、Jinyan Shen。用户是**第 1 棒、成员三（评测与成本）**；谁对应哪个名字还没确认。
+- 课程只要求和 Agent 相关，评分看 work 是否有效和新颖。**不追求高分，要好做、风险低。**
+- 用户用中文交流；proposal 用英文写，粘贴到 Overleaf，语气自然、学术，不要口语化，不要满篇加粗和短句列表。
+- 截止日期**未知**。课件里的 "27 Nov" 是虚构示例。
+- 所有关于 nanobot 的说法都要有出处（`文件:行号`、commit 或 issue），没验证过的标"未验证"。以前犯过转述不准确的错误，转述前先核对原文。
 
-## 1.5 2026-11-09 更新（优先于下文的旧描述）
+## 2. 选题（以 `proposal.txt` 为准）
 
-- 队友重写了 proposal：题目改为 *Efficient Agent Memory Curation: Selecting, Compressing, and Updating Long-Term Memory in nanobot*；方法改名为 **CurateMem**，原 ReviseMerge 作为它的核心模块保留。新版还会改 Consolidator（选择候选），加旁路事实索引和到期检查。对照组增加了 prompt-only 和通用摘要。
-- 我已核实新版中的事实性说法，全部无误（nanobot 提示词描述、Issue #4212、PR #5630、6 篇论文的 arXiv 信息），并修改了写作问题：去掉"original"之类修改记录式的措辞，恢复 PR #5630 引用，统一摘要中的对照组，把隐含更新的例句改回去。已加入成员姓名和 UID。
-- nanobot 固定 commit 改为 **`5c72ced`**：本地已 checkout，160 个单测通过；记忆模块与 `44d567e` 相同。
-- `TASKS.md` 已按接力分工重写，并适度精简：8 个系统，10 开发 + 30 测试用户 × 2 次重复，2 个消融。精简后的内容**还没同步到 proposal**，要等队友同意。
-- 用户（第 1 棒，成员三：评测与成本）先做 T1–T5，下一步仍然是选模型。
-- 精简后的内容已同步进 proposal（2026-11-09）。T2 已开始：`data/FORMAT.md`（v0.1）、`data/samples/dev_sample_01.json`、`tools/validate_user.py`。模拟时钟读代码判断可行，见 T1 笔记第 7 节。
+- **题目**：*Efficient Agent Memory Curation: Selecting, Compressing, and Updating Long-Term Memory in nanobot*
+- **研究对象**：nanobot 的两阶段记忆。Consolidator 用 `consolidator_archive.md` 把对话压成带标签的事实，写入 `history.jsonl`；Dream 是一次带 4 个文件工具的 Agent 运行，按 `dream.md` 的规则编辑 `USER.md` 和 `MEMORY.md`。Dream 没有专门的合并或更新代码，全靠提示词，详见 T1 笔记。
+- **方法 CurateMem**：以 ReviseMerge 为核心（检索相关旧条目 + 六类关系分类 + 按关系修改），再加上三部分：压缩阶段输出可解析的候选、旁路事实索引（记录来源和有效期）、到期时由程序清理、改写后检查。
+- **测试集 MemUpkeep**：程序生成，9 类条目，标签在生成时确定。
+- **8 个系统**：全量上下文、只追加、nanobot 原版、prompt-only、通用摘要、截断、ReviseMerge、CurateMem。
+- **规模**：10 开发 + 30 测试用户 × 2 次重复；2 个消融。其余内容是拓展项。
+- **prompt-only 基线不能砍**：它回答"把 `dream.md` 写好是不是就够了"。
 
-## 2. 已定选题（2026-11-08 定稿，当天按组员意见扩展过一次；已被 1.5 节部分取代）
+## 3. 当前进度（详见 `TASKS.md`）
 
-**题目**：Keeping Agent Memory Accurate and Compact: Revising Stale Facts and Merging Redundant Entries in a Personal Agent
+- ✅ **T1**：完整流程已跑通。
+- ✅ **T2**：数据格式 v0.1 和两个样例。
+- ✅ **T3**：harness。
+- ✅ **T6**：proposal 定稿。
+- **下一步：T4 简单基线**（只追加、全量上下文、截断、通用摘要），然后做 **T5 判分与成本**。截断和通用摘要可以复用原版运行的记忆文件，只需另外提问。
+- **待全组讨论**：TASKS.md 末尾的"已发现的问题和风险"。要点是：强模型下原版准确率已接近满分，改进空间主要在精简；数据要做得更长、更难；记忆只占每题提示词的约 1/4。
 
-- **研究对象**：老师组的开源个人 Agent nanobot 的记忆维护。它分两个阶段：Consolidator 把对话压成带标签的事实，写入 `history.jsonl`；Dream 再去编辑 `USER.md`、`MEMORY.md`、`SOUL.md`。
-- **三个维度**：
-  - 该记什么（提取）：**只测，不改**，沿用 nanobot 的 SNIP 标准。
-  - 怎么精简地记（去重）：**改**。
-  - 何时更新（过期与冲突）：**改**，这是核心。
-- **测试集 MemUpkeep**：程序生成，标签在生成时确定，不需要人工标注。内容共 9 类：
-  - 关键事实、噪声（带独特标记，可用字符串匹配检测）、重复、互补；
-  - 5 类变化：显式、隐含、部分、临时、干扰。
-  - 另外用 LongMemEval 的 knowledge-update 子集做外部验证。
-- **方法 ReviseMerge**：在 Dream 修改记忆之前加一步。先检索相关的旧记忆，再做六类关系分类，最后按关系修改。六类是 duplicate、complement、supersede、refine、scope、unrelated。用同一个机制同时处理去重和过期。
-- **对照组**：全量上下文、只追加、向量检索、nanobot 默认、截断（参照 PR #5630 的 8000 字符上限）、ReviseMerge。
-- **指标**：准确率、旧事实率、关键事实保留率、误删率、噪声率、冗余率、互补条件保留率、文件大小、token 成本。核心结果是一张"准确率–记忆大小"权衡图。
-- **为什么不三个模块都改**：nanobot 对三者都已有提示词规则，而 Mem0 本身就是"抽取 + 增删改"的设计。三个都改会显得在重做 Mem0，新颖性反而下降。
-- **被否决的方案**：组员最初的"合同审查反证 Agent"（`first_draft.txt`）。否决理由是 NDA 合同很短，整份放进上下文的基线大概率最强，而且新意不足。今年已有同学做 LoopGuard（Agent 循环检测，github.com/jay-waves/comp7607a），这个方向避开。
+## 4. 环境和关键事实
 
-## 3. 已核实的事实（基于 nanobot commit `44d567e`，2026-11-08）
+- **仓库**：https://github.com/Ainiy314/7607NLP （私有），main 分支。提交作者是本仓库内设置的 `Ainiy314`。提交信息末尾要加 Co-Authored-By 行。
+- **nanobot**：克隆在 `nanobot/`，固定在 `5c72ced`（不提交）。`.venv/` 用 Python 3.14。Windows 智能应用控制会拦截 jiter 0.19.0，**必须用 jiter==0.17.0**。
+- **模型**：DeepSeek 官方 API，`deepseek-flash`（V4.1-Flash），reasoningEffort=low。key 在 `config/nanobot.local.json`（被忽略，不提交）。官方已经没有 `deepseek-chat`。
+  - 港大网关的 key 也能用（`https://api.hku.hk/foundry/student/models`，key 放在 `api-key` 请求头，模型 `DeepSeek-V3.2`），但限流严重，只适合做"较弱模型"的小规模对比。
+- **harness 用法**：
+  - `python -m harness.run_batch --users "data/samples/*.json" --systems nanobot_default --replays 1 --workers 2`
+  - 结果在 `runs/<系统>/<用户>/r<重复>/`
+  - 新系统写在 `harness/systems.py` 里，继承 `System` 并注册到 `SYSTEMS`。
+- **harness 依赖的关键事实**：
+  - 模拟时钟：替换 `nanobot.agent.memory.datetime`，再用 `bot.runtime.add_context_provider` 注入当前日期。
+  - token 记账：包装 `LLMProvider._observe_llm_call`。
+  - 会话数据库在"config 所在目录/sessions"，所以每次运行都复制一份 config 到运行目录。
+  - 提问时传入空的 `ToolRegistry()`，防止模型翻看原始对话。
+  - Dream 是照着 `cmd_dream`（`command/builtin.py:386`）写的。
+  - 以上都要求每个 (用户, 系统, 重复) 单独一个进程。
+- **本机限制**：没有 LaTeX，没有 gh（GitHub 查询用 curl + node）。`python` 命令是 Windows Store 的占位程序，要用 `.venv/Scripts/python`。
+- **测试命令**：在 `nanobot/` 目录下运行 `../.venv/Scripts/python -m pytest tests/agent/test_dream.py tests/agent/test_consolidator.py tests/agent/test_memory_store.py -q -p no:cacheprovider`，结果是 160 个全部通过。
 
-所有关于 nanobot 的说法都必须有出处（`文件:行号`、commit 或 issue 编号）。详见 `notes/T1_nanobot_memory.md`。
+## 5. 待用户决定
 
-- **插件机制**：有工具插件（entry point `nanobot.tools`）、Agent Plugins、ChannelPlugin、AgentHook，但**都接不进记忆流程**。原因是 Dream 运行时传入自己的工具集，替换掉主 Agent 的工具（`agent/loop.py:1267`）。唯一能用的是工作区 `prompts/dream.md`，它可以覆盖 Dream 的提示词。所以方法以 **fork 小 patch** 的形式交付，不叫插件。
-- **批量实验驱动**：
-  - `bot.sessions.ingest()` 导入对话，不调模型；
-  - `bot.runtime.compact_session()` 跑压缩阶段；
-  - Dream 没有 SDK 接口，要照 `command/builtin.py:386` 的 `cmd_dream` 自己写；
-  - `build_dream_prompt()` 每批最多处理 20 条 history。
-- **动机证据**：
-  - Issue #4212（open）：Agent 推断的事实即使被用户纠正，也不能可靠删除。
-  - PR #5630（open，未合并）：记忆文件没有大小上限，每轮都注入提示词。我已确认 `agent/context.py` 里没有截断逻辑。
-- **我犯过的错误**：曾把 `docs/memory.md` 里一句关于手动编辑记忆文件的提示，误转述成"文档提醒用户检查旧冲突"，后来已更正。以后转述前先核对原文。
-
-## 4. 本地环境
-
-- 项目目录：`D:\7607NLP`
-  - `proposal.txt`：Overleaf LaTeX 源码，pdfLaTeX 编译
-  - `TASKS.md`：任务列表，**每次推进后都要更新状态**
-  - `notes/T1_nanobot_memory.md`：nanobot 记忆模块说明
-  - `nanobot/`：git 克隆，固定在 `44d567e`
-  - `.venv/`：Python 3.14，nanobot 已用 `pip install -e` 安装，另装了 pytest 和 pytest-asyncio
-  - 课件 PDF 和 `first_draft.txt`
-- 测试命令：在 `nanobot/` 目录下运行 `../.venv/Scripts/python -m pytest tests/agent/test_dream.py tests/agent/test_consolidator.py tests/agent/test_memory_store.py -q -p no:cacheprovider`。2026-11-08 结果：160 个全部通过。
-- 本机**没有 LaTeX**，无法编译 proposal；**没有 gh**，GitHub 查询用 `curl` 调 api.github.com，JSON 用 `node` 解析。`python` 命令是 Windows Store 的占位程序，不能用，要用 `py` 或 `.venv` 里的 python。
-- 我的记忆目录：`C:\Users\ainiy\.claude\projects\D--7607NLP\memory\`，里面有项目现状、用户背景和"严格核实"这条反馈。
-
-## 5. 当前进度和下一步
-
-- ✅ 课件通读，选题确定，proposal 第二版（扩展方案）完成
-- ✅ T1 源码阅读、插件机制核实、本地单测通过
-- 🟡 **T1 剩余**：用户选定模型和 API、配好 `~/.nanobot/config.json` 之后，我来写约十几行的驱动脚本，跑通一次"导入对话 → 压缩 → Dream → 提问"，并估算单个模拟用户的 token 消耗。`nanobot onboard` 是交互式的，需要用户自己用 `! nanobot onboard` 运行，或者告诉我 provider 和模型名，我帮忙写 config，key 由用户自己填。
-- 🟡 T3：proposal 里的 `\todo` 待补：姓名、模型、LongMemEval 子集的题数和许可、参考文献逐条核对（作者和 arXiv 编号是我凭记忆写的，**未核实**）
-- ⬜ 之后按 `TASKS.md` 推进：T2 LongMemEval；T4–T5 生成器；T7 harness 等
-
-## 6. 待用户决定
-
-- 用哪个模型和 API，谁出 key（我倾向 DeepSeek 或 Qwen 这类便宜的模型）
-- MemUpkeep / ReviseMerge 这两个名字是否保留
-- 拓展项 E1（结构化事实库）、E3、E4、E5 做不做
-- 截止日期（请用户去 Moodle 确认）
+- 截止日期（请查 Moodle）。
+- 三个角色分别对应谁。
+- "已发现的问题和风险"第 4 条的建议是否采纳：数据做得更难、加较弱模型的对比、成本分开报告。
+- `data/FORMAT.md` 请队友过目。

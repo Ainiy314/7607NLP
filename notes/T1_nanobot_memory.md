@@ -133,3 +133,24 @@ Dream 占了约 72% 的输入 token。提问阶段不带工具，每题约 1.3k 
 **限流是主要瓶颈**：121 次请求中有 43 次返回 429（"rate limit is exceeded"），每个会话约 2–3 分钟，一个用户总共约 20 分钟，大部分时间花在等待重试上。
 
 **harness 待修（T3）**：①工作区没有 git，`dream_content_diff()` 总是为空，所以日志里的 "no changes" 不可信，要改成自己对比文件；②账本要单独标出 429 失败的调用（目前只在事后分析时剔除）。
+
+## 9. 换成 DeepSeek 官方 deepseek-flash 后重跑（2026-11-10）
+
+配置：DeepSeek 官方 API，`deepseek-flash`（V4.1-Flash），reasoningEffort=low。结果在 `runs/t1_try2_flash/` 和 `runs/t1_try2_flash_s2/`。
+
+| | HKU 网关 V3.2（第 8 节） | deepseek-flash 样例 1 | deepseek-flash 样例 2 |
+|---|---|---|---|
+| 选择题 | 7/8 | 8/8 | 全对（c2 6/6） |
+| 每个用户耗时 | 约 20 分钟（43 次 429） | 约 1.7 分钟，没有报错 | 约 2 分钟 |
+| 输入 / 输出 token | 31.3 万 / 1.0 万 | 18.3 万 / 0.8 万 | 16.8 万 / 0.9 万 |
+
+**记忆质量**：
+- 样例 1 的记忆很干净：隐含换工作已更新，上课日是周三，没有噪声，没有跨文件重复，MEMORY.md 基本是空的。
+- 样例 2 回答全对，但**记忆不够精简**：
+  - MEMORY.md 里有大量工作状态细节（"Current Sprint"、"Next action"）；
+  - 旧值还留着，比如 "moved from November 30"、"Superseded Daniel Wong"，违反了 `must_not_contain`；
+  - 请假已到期（检查点时间是 10-20），记忆里仍写着 "On leave until October 12"。这是因为请假之后没有新对话，Dream 不会再运行。答题时模型根据注入的日期自己推理出请假已结束，这也说明时钟注入确实生效了。
+
+**结论**：换成更强的模型后，nanobot 原版在简单样例上的准确率接近满分。仍有改进空间的地方主要在精简：过期内容的残留、到期没清理、工作细节的堆积。
+
+**其他**：退出时出现 `async generator already executing` 的警告，是程序关闭时异步流的清理问题，不影响结果，T3 时再看。

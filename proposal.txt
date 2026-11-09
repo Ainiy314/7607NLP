@@ -354,9 +354,10 @@ same compaction boundaries and maintenance opportunities. Probes run in
 fresh sessions without recent-turn leakage or cross-system state.
 
 \paragraph{Model and runs.}
-A single hosted model, DeepSeek-V3.2 accessed through the university's
-student API gateway, will serve extraction, curation, and answering for
-every system, with temperature set to zero. The model identifier and
+A single hosted model, DeepSeek-V4.1-Flash (\texttt{deepseek-flash})
+accessed through the official DeepSeek API with the lowest reasoning
+effort, will serve extraction, curation, and answering for every
+system, with temperature set to zero where the API honours it. The model identifier and
 all request settings are recorded with each run. Two independent
 replays measure residual variability; confidence intervals are computed
 by resampling users rather than treating correlated probes as independent.

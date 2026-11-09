@@ -29,9 +29,17 @@ cp config/nanobot.example.json config/nanobot.local.json
 ## 常用命令
 
 ```bash
-.venv/Scripts/python scripts/smoke_test.py                                  # 测一次模型调用
-.venv/Scripts/python tools/validate_user.py data/samples/*.json             # 校验数据文件
-.venv/Scripts/python scripts/pipeline_once.py data/samples/dev_sample_01.json   # 用 nanobot 原版跑一个用户
+.venv/Scripts/python scripts/smoke_test.py                          # 测一次模型调用
+.venv/Scripts/python tools/validate_user.py data/samples/*.json     # 校验数据文件
+
+# 实验 harness（T3）：并行跑多个（用户, 系统, 重复）；已完成的会跳过，中断后可以接着跑
+.venv/Scripts/python -m harness.run_batch --users "data/samples/*.json" --systems nanobot_default --replays 1 --workers 2
+# 只跑一个
+.venv/Scripts/python -m harness.run_user --user data/samples/dev_sample_01.json --system nanobot_default --overwrite
 ```
 
-运行结果写在 `runs/`，不提交。
+结果写在 `runs/<系统>/<用户>/r<重复>/`（不提交）：`result.json` 是答案、记忆大小和 token；`ledger.jsonl` 记录每次模型调用；`memory_<检查点>.json` 是记忆快照。
+
+新增系统：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint`、`answer`），然后注册到 `SYSTEMS`。
+
+`scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。

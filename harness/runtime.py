@@ -1,0 +1,101 @@
+"""Process-wide instrumentation for one harness run: simulated clock and token ledger.
+
+Both patch nanobot globals, so each (user, system, replay) run must live in its own
+process. run_batch.py takes care of that.
+"""
+from __future__ import annotations
+
+import contextvars
+from datetime import datetime as _real_datetime
+
+import nanobot.agent.memory as nb_memory
+from nanobot.providers.base import LLMProvider
+from nanobot.runtime_context import RuntimeContextBlock, wrap_runtime_context_lines
+
+# ------------------------------------------------------------------ simulated clock
+_SIM_NOW: _real_datetime = _real_datetime(2026, 1, 1, 9, 0)
+
+
+class _SimDatetime(_real_datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return _SIM_NOW if tz is None else _SIM_NOW.replace(tzinfo=tz)
+
+
+def install_clock() -> None:
+    """history.jsonl timestamps come from datetime.now() in nanobot.agent.memory (memory.py:300)."""
+    nb_memory.datetime = _SimDatetime
+
+
+def set_clock(date_str: str, hhmm: str = "23:00") -> None:
+    global _SIM_NOW
+    _SIM_NOW = _real_datetime.strptime(f"{date_str} {hhmm}", "%Y-%m-%d %H:%M")
+
+
+def sim_now() -> _real_datetime:
+    return _SIM_NOW
+
+
+async def clock_context_provider(_ctx) -> RuntimeContextBlock:
+    """nanobot does not put the date in prompts by default; inject the simulated one."""
+    line = f"Current date and time: {_SIM_NOW:%Y-%m-%d %H:%M} (Asia/Hong_Kong)"
+    return RuntimeContextBlock(source="sim_clock", content=wrap_runtime_context_lines([line]))
+
+
+# ------------------------------------------------------------------ token ledger
+STAGE: contextvars.ContextVar[str] = contextvars.ContextVar("stage", default="other")
+TAG: contextvars.ContextVar[str] = contextvars.ContextVar("tag", default="")
+LEDGER: list[dict] = []
+_orig_observe = LLMProvider._observe_llm_call
+
+
+def _observe(self, response, kwargs, **kw):
+    u = response.usage
+    LEDGER.append({
+        "stage": STAGE.get(),
+        "tag": TAG.get(),
+        "model": kwargs.get("model"),
+        "ok": response.finish_reason not in {"error", "cancelled"},
+        "finish": response.finish_reason,
+        "error_status": response.error_status_code,
+        "input": getattr(u, "input_tokens", 0) or 0,
+        "output": getattr(u, "output_tokens", 0) or 0,
+        "cache_read": getattr(u, "cache_read_tokens", 0) or 0,
+    })
+    return _orig_observe(self, response, kwargs, **kw)
+
+
+def install_ledger() -> None:
+    """Every provider call passes through LLMProvider._observe_llm_call (providers/base.py:524)."""
+    LLMProvider._observe_llm_call = _observe
+
+
+class stage:
+    """with stage("dream", tag="s03"): ... labels all model calls inside the block."""
+
+    def __init__(self, name: str, tag: str = ""):
+        self.name, self.tag = name, tag
+
+    def __enter__(self):
+        self._t1 = STAGE.set(self.name)
+        self._t2 = TAG.set(self.tag)
+
+    def __exit__(self, *exc):
+        STAGE.reset(self._t1)
+        TAG.reset(self._t2)
+
+
+def summarize_ledger() -> dict:
+    out: dict = {}
+    for r in LEDGER:
+        key = r["stage"]
+        t = out.setdefault(key, {"calls": 0, "failed_calls": 0, "input": 0,
+                                 "output": 0, "cache_read": 0})
+        if r["ok"]:
+            t["calls"] += 1
+        else:
+            t["failed_calls"] += 1
+        t["input"] += r["input"]
+        t["output"] += r["output"]
+        t["cache_read"] += r["cache_read"]
+    return out
