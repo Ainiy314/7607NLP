@@ -1,0 +1,15 @@
+{
+  "_source": "https://api-docs.deepseek.com/quick_start/pricing, fetched 2026-11-10. The page shows '$' without naming the currency. Per-model mapping inferred from the table's column order (first column deepseek-flash, second deepseek-v4-pro); the page text does not label the values. Off-peak rates are half of peak; peak = 01:00-04:00 and 06:00-10:00 UTC, Mon-Fri. Prices are USD per 1M tokens.",
+  "_billing": "input_tokens is the API prompt_tokens (includes cache hits) and cache_read_tokens is DeepSeek's prompt_cache_hit_tokens (nanobot/providers/openai_compat_provider.py:1312,1328 at 5c72ced). Cost = (input - cache_read) * miss + cache_read * hit + output * output.",
+  "default_tier": "peak",
+  "models": {
+    "deepseek-flash": {
+      "peak":     {"input_cache_hit": 0.006, "input_cache_miss": 0.30, "output": 1.20},
+      "off_peak": {"input_cache_hit": 0.003, "input_cache_miss": 0.15, "output": 0.60}
+    },
+    "deepseek-v4-pro": {
+      "peak":     {"input_cache_hit": 0.044, "input_cache_miss": 1.32, "output": 3.96},
+      "off_peak": {"input_cache_hit": 0.022, "input_cache_miss": 0.66, "output": 1.98}
+    }
+  }
+}

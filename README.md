@@ -2,7 +2,7 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- 任务和进度：`TASKS.md`
+- 任务和进度：`TASKS.md`（末尾有"已发现的问题和风险"）
 - 交接说明（给 Claude 和新加入的人）：`HANDOFF.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
 - nanobot 记忆模块笔记：`notes/T1_nanobot_memory.md`
@@ -33,15 +33,19 @@ cp config/nanobot.example.json config/nanobot.local.json
 .venv/Scripts/python tools/validate_user.py data/samples/*.json     # 校验数据文件
 
 # 实验 harness（T3）：并行跑多个（用户, 系统, 重复）；已完成的会跳过，中断后可以接着跑
-.venv/Scripts/python -m harness.run_batch --users "data/samples/*.json" --systems nanobot_default --replays 1 --workers 2
+.venv/Scripts/python -m harness.run_batch --users "data/samples/*.json" \
+    --systems nanobot_default append_only full_context truncation:chars=8000 truncation:ratio=0.5 summarization:ratio=0.5 \
+    --replays 1 --workers 4
 # 只跑一个
 .venv/Scripts/python -m harness.run_user --user data/samples/dev_sample_01.json --system nanobot_default --overwrite
+
+# 汇总评测（T5）：写到 runs/_eval/report.md、summary.json、per_category.csv
+.venv/Scripts/python -m harness.evaluate
 ```
 
-结果写在 `runs/<系统>/<用户>/r<重复>/`（不提交）：`result.json` 是答案、记忆大小和 token；`ledger.jsonl` 记录每次模型调用；`memory_<检查点>.json` 是记忆快照。
-
-已有系统：`nanobot_default`、`append_only`、`full_context`、`truncation:chars=8000`（或 `tokens=N`、`ratio=0.5`）、`summarization:ratio=0.5`。截断和摘要会读取原版的记忆快照，所以要先跑 `nanobot_default`；`run_batch` 会自动先跑它。
-
-新增系统：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint`、`answer`），然后注册到 `SYSTEMS`。
+- **结果目录**：`runs/<系统>/<用户>/r<重复>/`（不提交）。`result.json` 是答案、记忆大小和 token；`ledger.jsonl` 记录每次模型调用；`memory_<检查点>.json` 是记忆快照。
+- **已有系统**：`nanobot_default`、`append_only`、`full_context`、`truncation:chars=N|tokens=N|ratio=R`、`summarization:ratio=R|tokens=N`。截断和摘要读取原版的记忆快照，`run_batch` 会自动先跑原版。
+- **费用**：价格在 `config/prices.json`。比较系统时按无缓存价格计算，因为是否命中缓存取决于跑的先后顺序；实际花费另列一栏。
+- **新增系统**：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint` 和 `answer`），然后注册到 `SYSTEMS`。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
