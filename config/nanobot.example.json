@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "D:/7607NLP/runs/scratch_workspace",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "reasoningEffort": "low",
+      "temperature": 0.0,
+      "timezone": "Asia/Hong_Kong"
+    }
+  },
+  "providers": {
+    "deepseek": {
+      "apiKey": "sk-PASTE_YOUR_DEEPSEEK_KEY_HERE"
+    }
+  }
+}

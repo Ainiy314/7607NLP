@@ -1,0 +1,567 @@
+% =====================================================================
+% COMP7607A Course Project Proposal
+% Paste this whole file into main.tex on Overleaf (compiler: pdfLaTeX).
+% Items marked \todo{...} are to be checked or completed by the team.
+% =====================================================================
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\sys}{\textsc{CurateMem}}
+\newcommand{\bench}{\textsc{MemUpkeep}}
+\setlist{itemsep=2pt, topsep=4pt}
+
+\title{\textbf{Efficient Agent Memory Curation:\\ Selecting, Compressing, and Updating Long-Term Memory in nanobot}\\[6pt]
+\large COMP7607A Course Project Proposal}
+\author{Ruixin Gu \and Zihan Miao \and Jinyan Shen}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+\textbf{Name} & \textbf{Student ID} & \textbf{Email} \\
+\midrule
+Ruixin Gu   & 3036807210 & u3680721@connect.hku.hk \\
+Zihan Miao  & 3036864270 & u3686427@connect.hku.hk \\
+Jinyan Shen & 3036863305 & u3686330@connect.hku.hk \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------
+\begin{abstract}
+Personal agents need long-term memory, but storing more conversation does
+not necessarily produce better assistance. Irrelevant details, repeated
+statements, and outdated facts increase memory size and the tokens needed
+to use it, while indiscriminate compression can remove useful conditions.
+We study memory curation in nanobot: selecting useful information,
+representing it concisely, and maintaining its validity over time. We
+propose \sys{}, a lightweight extension that filters memory candidates,
+merges duplicate and complementary facts into compact entries, and revises
+or expires facts according to their scope. We also construct \bench{}, a
+multi-session benchmark with labelled facts, noise, restatements, and
+updates. Experiments compare the proposed method with nanobot's default
+pipeline and with baselines ranging from full-context prompting and
+append-only accumulation to prompt-only curation, generic summarization, and truncation,
+on memory accuracy, useful-information retention, memory size, and actual
+prompt tokens. Maintenance overhead is included when assessing total
+cost. Our goal is task-preserving semantic compression: reducing the
+active memory and repeated context cost while retaining the information
+needed for correct personalized answers.
+\end{abstract}
+
+% ---------------------------------------------------------------------
+\section{Introduction}
+
+A personal agent must decide what to remember across sessions, how to
+store it compactly, and when to revise it. These are connected NLP
+problems involving information extraction, semantic equivalence, relation
+classification, temporal interpretation, and constrained summarization.
+An agent that stores every detail accumulates noise. An agent that appends
+every paraphrase accumulates redundancy. An agent that never revises old
+facts produces stale answers. Conversely, aggressive deletion or
+summarization can lose preferences, exceptions, and still-valid facts.
+
+We frame these problems as \emph{memory curation for efficient reuse}.
+The aim is to reduce active memory storage and the input tokens consumed
+when that memory enters a model's context, subject to preserving useful
+information and answer quality. This is semantic compression relative to
+the target tasks, rather than byte-level lossless compression. The main
+resource is stored and injected text; we do not claim reductions in model
+parameter memory or GPU memory.
+
+Table~\ref{tab:example} illustrates why selection, compression, and
+updating should be evaluated together. Repeated preferences should become
+one entry, a changed diet should retain its exception, and a temporary
+trip should not overwrite a permanent home address.
+
+\begin{table}[h]
+\centering
+\small
+\caption{An illustrative interaction history and three possible outcomes.}
+\label{tab:example}
+\begin{tabularx}{0.95\linewidth}{@{}lX@{}}
+\toprule
+Session 1 & ``I live in Hong Kong. I am vegetarian; no meat in my recipes.'' \\
+Session 2 & ``As I said, no meat for me.'' \hfill \emph{(redundant restatement)} \\
+Session 4 & ``I now eat fish, but still no other meat.'' \\
+Session 6 & ``I am in Shanghai for a conference this week.'' \\
+Session 9 & After the trip: ``Suggest somewhere for dinner near my home.'' \\
+\midrule
+Correct & One compact diet entry: fish allowed, other meat excluded; home remains Hong Kong. \\
+Stale & Only vegetarian options are suggested. \\
+Over-compressed & The meat restriction is lost, or Shanghai replaces the user's home. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We investigate these decisions within nanobot~\cite{nanobot}, retaining
+its file-based memory and agent runtime. The project already provides
+instructions for filtering and consolidating information, so our question
+is whether explicit candidate selection and structured editing improve on
+those instructions. An issue about inferred facts surviving later
+corrections motivates a separate check on the source and scope of
+memories~\cite{nanobotissue}; it is a reported failure case, not evidence
+that every current run exhibits that behaviour. We evaluate compactness
+and correctness jointly, including the cost of performing the curation.
+
+% ---------------------------------------------------------------------
+\section{Background: Memory Maintenance in nanobot}
+
+nanobot maintains information across conversations through a two-stage
+memory pipeline~\cite{nanobotmemory}. The Consolidator writes
+conversation summaries to
+\texttt{memory/history.jsonl}. This summary supports session continuity
+and provides material for later memory maintenance. Second, Dream reads
+new history entries and updates long-term memory files.
+\texttt{USER.md} stores user attributes and preferences,
+\texttt{memory/MEMORY.md} stores project knowledge and durable context,
+and \texttt{SOUL.md} describes the agent's behaviour. Information from
+these files can be included in the model's context when answering queries.
+
+The existing pipeline uses natural-language instructions to guide three
+memory maintenance decisions:
+\begin{itemize}
+  \item \textbf{What to store.} The Consolidator considers whether
+        information is useful, novel, important, and likely to remain
+        relevant, while also preserving the working context needed to
+        continue an active task.
+  \item \textbf{How to store it.} Dream is instructed to organize facts
+        in appropriate files, merge duplicates, and shorten verbose
+        entries.
+  \item \textbf{When to revise it.} Retention tags guide the treatment
+        of stable, temporary, and corrected information. New corrections
+        should replace conflicting facts while preserving information
+        that remains valid.
+\end{itemize}
+
+These instructions provide a foundation for memory curation, but their
+ability to balance compactness and information retention requires
+empirical evaluation. Repeated statements, partial updates, and temporary
+changes may require different operations even when they concern the same
+attribute. Our project builds on nanobot's existing pipeline by making
+information selection, semantic merging, and validity handling explicit.
+The aim is to maintain concise and current user and project memory,
+reducing the tokens needed to reuse it while preserving useful facts and
+the conditions attached to them.
+
+% ---------------------------------------------------------------------
+\section{Research Questions}
+
+\begin{description}[leftmargin=2.6em, style=sameline]
+  \item[RQ1] How well does nanobot select useful information, avoid
+             redundancy, and maintain valid facts as conversation grows?
+  \item[RQ2] Can explicit selection, merging, and validity-aware updating
+             reduce active memory tokens while preserving key facts,
+             conditions, and personalized answer quality?
+  \item[RQ3] At comparable memory budgets, how does the proposed method
+             compare with prompt-only curation, summarization, and
+             truncation, and when do query-time savings offset its
+             additional maintenance cost?
+\end{description}
+
+% ---------------------------------------------------------------------
+\section{The \bench{} Benchmark}
+
+We generate structured histories with gold memory states, so that each
+fact's intended treatment is specified before dialogue rendering.
+
+\paragraph{Structured scripts.}
+Each user has attributes such as residence, diet, preferences, allergies,
+project goals, and routines. Events specify the subject, attribute, value,
+conditions, source turn, and any validity interval. A state transition
+function produces the correct active facts at each evaluation time.
+Categories appear in Table~\ref{tab:items}.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Labelled item categories in \bench{} and the expected effect on memory.}
+\label{tab:items}
+\begin{tabularx}{\linewidth}{@{}llXl@{}}
+\toprule
+Group & Category & Example utterance & Treatment \\
+\midrule
+Selection & Key fact & ``I prefer short explanations.'' & Store \\
+          & Noise & ``A passing bus had a blue roof.'' & Exclude \\
+\midrule
+Compression & Restatement & ``Keep your answers brief, please.'' & Merge \\
+            & Complement & ``Except when I request a full derivation.'' & Keep condition \\
+\midrule
+Update & Explicit & ``My class is Wednesday, not Tuesday.'' & Replace \\
+       & Implicit & ``My first week at Company B went well.'' & Replace \\
+       & Partial & ``I eat fish now, but no other meat.'' & Refine \\
+       & Temporary & ``I am in Shanghai until Friday.'' & Add time scope \\
+       & Distractor & ``My sister has become vegan.'' & Keep subject \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Rendering.}
+An LLM turns each script into natural multi-turn dialogue. Variants
+include verbose but useful facts, paraphrases, and varying amounts of
+noise. Filters check required values, subjects, negations, and dates;
+20 sessions are manually reviewed because string checks alone cannot
+guarantee semantic fidelity. Distinctive noise markers support a
+diagnostic metric, but are not the sole measure of noise retention.
+Generator templates and user identities are separated between development
+and test splits; test labels never enter the memory system.
+
+\paragraph{Evaluation probes.}
+At selected session checkpoints, questions test both newly updated facts
+and older facts that should remain valid. Temporary events are tested
+before and after expiry using an explicit simulated clock. Multiple-choice
+questions permit exact scoring, with option order randomized, and form
+the primary accuracy measure. The answering agent receives only its permitted context and the current
+time, not the gold state or the full history unless it is the full-context
+baseline. Memory files are also assessed against atomic gold facts.
+
+\paragraph{Scale.}
+A pilot study on 10 development users precedes the main evaluation, which
+will use approximately 30 test users with 8--10 sessions each and around
+200 factual probes. Pilot users and rendering templates used for tuning
+are excluded from the test set. Final counts will be fixed after the
+pilot and reported by category.
+
+% ---------------------------------------------------------------------
+\section{Method: \sys{}}
+
+\sys{} is built around a core update module, which we refer to as
+\textsc{ReviseMerge}, that retrieves related entries, classifies their
+relations, and applies targeted revisions and merges. \sys{} adds
+explicit candidate selection and concise memory rendering to this core.
+We evaluate \textsc{ReviseMerge} on its own, with nanobot's Consolidator
+unchanged, as well as the full system, so that the contribution of each
+addition can be measured.
+
+\sys{} therefore uses three connected curation operations. It uses
+the same backbone model as the baseline and preserves the working-state
+checkpoint separately from the durable fact candidates.
+
+\begin{enumerate}
+  \item \textbf{Select useful information.} Augment the Consolidator's
+        archive prompt to emit a parseable candidate block alongside its
+        normal checkpoint. Each candidate records its subject, attribute,
+        value, conditions, source turn, and any explicit time scope.
+        Retain user-stated preferences, ongoing goals, and facts expected
+        to support later assistance; reject filler and unsupported agent
+        guesses. Corrections and currently useful temporary facts are
+        considered even when they do not meet a long persistence
+        threshold. A parser checks the schema and source references;
+        failures fall back to the original checkpoint and are counted.
+  \item \textbf{Merge and compress.} Before Dream writes memory, retrieve
+        up to $k$ related entries using normalized subject/attribute keys
+        and lexical matching, with embeddings optional. Classify the
+        new--existing relation as \emph{duplicate}, \emph{complement},
+        \emph{supersede}, \emph{refine}, \emph{scope}, or
+        \emph{unrelated}. Discard duplicates, combine complementary facts,
+        and express each resulting fact concisely in one canonical
+        location. Rewrites must preserve the subject, negation, values,
+        exceptions, and validity conditions. If a proposed shorter entry
+        fails these checks, keep the uncompressed valid entry.
+  \item \textbf{Maintain validity.} Replace superseded values and revise
+        only the changed part of a partially valid fact. Store temporary
+        facts alongside the permanent fact with explicit validity bounds.
+        Remove expired temporary entries from active memory, without
+        expiring stable preferences simply because they are old. For
+        example, retain ``Home: Hong Kong'' while recording a separately
+        scoped trip to Shanghai. Ambiguous conflicts retain their source
+        and uncertainty instead of forcing an unsupported overwrite.
+\end{enumerate}
+
+\paragraph{Integration and storage.}
+The implementation will be a small nanobot fork, centred on
+\texttt{nanobot/agent/memory.py} and the archive/Dream prompts. Structured
+fact records live in a sidecar index; concise Markdown remains the active
+representation consumed by the agent. The index stores provenance and
+validity metadata and is not injected wholesale into normal prompts.
+Existing memory is indexed and curated once at initialization; subsequent
+updates process new facts and their candidates. Initialization is included
+in maintenance cost. The experiment harness explicitly invokes compaction
+and the Dream path rather than relying on a background scheduler.
+
+Dream applies the planned edits through the existing memory file tools
+and version history. A deterministic check before prompt construction
+refreshes the active Markdown when a recorded expiry is crossed, including
+when no new conversation has triggered Dream. This requires a small
+integration at the context-building boundary. Sidecar and Markdown
+updates are validated together; failed edits retain the previous valid
+state and do not advance the consumed-history cursor. At most one bounded
+retry is allowed and all retries are costed. Scope is limited to user and
+project facts, without automatic skill generation or edits to
+\texttt{SOUL.md}.
+
+\paragraph{Compression objective.}
+The target is fewer active memory tokens at comparable retained
+information and task quality. A development-set sweep varies concise
+rendering targets, while essential facts are retained even when a target
+cannot be met. We report actual sizes and budget overruns rather than
+silently deleting valid facts. This is an empirical accuracy--size
+trade-off, not a guarantee of lossless natural-language compression.
+
+% ---------------------------------------------------------------------
+\section{Experimental Design}
+
+\paragraph{Systems.}
+All systems receive identical user histories and use the same backbone
+model. Table~\ref{tab:systems} separates the value of explicit operations
+from merely writing stronger prompts or requesting shorter summaries.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Systems under comparison.}
+\label{tab:systems}
+\begin{tabularx}{0.95\linewidth}{@{}lX@{}}
+\toprule
+System & Description \\
+\midrule
+Full context & All previous sessions in the prompt; a reference for cost and accuracy, not a guaranteed upper bound. \\
+Append-only & Unmodified Consolidator summaries accumulated without Dream editing. \\
+nanobot default & Unmodified Consolidator and Dream, with the controlled file permissions used by all memory variants. \\
+Prompt-only & Stronger archive/Dream prompts requesting the same selection, merging, and scope handling, without an index or explicit edit planning. \\
+Summarization & Default memory condensed by a generic length-targeted summary, without relation classification or explicit validity metadata. \\
+Truncation & Default memory cut to fixed token budgets using a documented ordering rule, and to the fixed character cap proposed in~\cite{nanobotpr}. \\
+\textsc{ReviseMerge} & Candidate retrieval, six-way relation classification, and targeted editing, with nanobot's Consolidator unchanged. \\
+\sys{} & Explicit selection, relation-aware merging/compression, and validity maintenance. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We first compare each system in its normal operating setting. We then
+compare the compression-oriented systems at three common token budgets,
+chosen from the memory sizes observed on the development set;
+prompt-only runs share the same targets. In addition to these budgets, truncation is applied
+at the fixed character cap proposed in an open pull request to nanobot,
+which has not been merged as of the snapshot we
+study~\cite{nanobotpr}. The truncation baseline retains complete entries
+where possible, so failure is not caused solely by cutting a sentence in half.
+Each system uses an isolated workspace. All memory variants receive the
+same compaction boundaries and maintenance opportunities. Probes run in
+fresh sessions without recent-turn leakage or cross-system state.
+
+\paragraph{Model and runs.}
+A single hosted model, DeepSeek-V3.2 accessed through the university's
+student API gateway, will serve extraction, curation, and answering for
+every system, with temperature set to zero. The model identifier and
+all request settings are recorded with each run. Two independent
+replays measure residual variability; confidence intervals are computed
+by resampling users rather than treating correlated probes as independent.
+
+\paragraph{Metrics.}
+We evaluate useful information and resource use together:
+\begin{itemize}
+  \item \emph{Accuracy.} Current-fact probe accuracy and stale-answer
+        rate, reported separately by information category.
+  \item \emph{Selection and retention.} Precision and recall of retained
+        atomic facts, key-fact retention, and false-deletion rate among
+        still-valid facts, including conditions and subject distinctions.
+        A retained paraphrase counts as a fact; literal wording is not
+        required. A blinded judge with a manual audit resolves semantic
+        matches against the scripted facts.
+  \item \emph{Compactness.} Duplicate entries per underlying fact, retained
+        noise items, condition retention, and active-memory token ratio
+        $T_{\mathrm{method}}/T_{\mathrm{default}}$ at the same checkpoint.
+        Noise-marker matching is reported alongside semantic inspection.
+  \item \emph{Storage and context.} Characters, bytes, and tokens of active Markdown,
+        sidecar metadata, and retained history are reported separately.
+        We measure the memory contribution to the actual constructed
+        prompt and the full API input/output usage; a smaller Markdown
+        file alone does not establish a smaller request.
+  \item \emph{Total cost.} All extraction, maintenance, validation, retry,
+        and answer calls are included. Dataset-generation and evaluation
+        judging costs are recorded separately from operating the agent.
+\end{itemize}
+
+For a workload of $Q$ queries, let $C_{\mathrm{maint}}$ be memory
+maintenance cost and $C_{\mathrm{query}}$ mean cost per answer, measured
+with the chosen provider's input/output prices and any cache discounts:
+\[
+ C_{\mathrm{total}}(Q)=C_{\mathrm{maint}}+Q C_{\mathrm{query}}.
+\]
+We report raw input/output tokens as well as monetary cost. If the method
+adds maintenance cost $\Delta C_{\mathrm{maint}}>0$ and saves
+$\Delta C_{\mathrm{query}}>0$ per query, the estimated break-even count
+is $Q^*=\lceil\Delta C_{\mathrm{maint}}/
+\Delta C_{\mathrm{query}}\rceil$. If query cost does not decrease, no
+positive break-even benefit is claimed. Cost curves are accompanied by
+accuracy and retention, so a shorter but less useful memory is visible.
+
+\paragraph{Ablations.}
+We evaluate two ablations: \textsc{ReviseMerge} with relation
+classification replaced by unconditional overwriting, which tests
+whether distinguishing relation types matters, and \sys{} without
+explicit selection, which retains its update and rendering steps and
+tests the contribution of candidate selection. Comparing \textsc{ReviseMerge} with \sys{} measures the combined
+benefit and overhead of the added operations. Default nanobot and
+prompt-only curation remain anchors.
+
+% ---------------------------------------------------------------------
+\section{Related Work}
+
+MemGPT~\cite{memgpt} studies memory tiers for long conversations.
+Mem0~\cite{mem0} selects memory operations such as adding, updating, and
+deleting facts; Zep~\cite{zep} uses temporal knowledge graphs; and
+A-MEM~\cite{amem} links evolving memory notes. These approaches establish
+that extraction, updating, and temporal memory are existing research
+directions. LoCoMo~\cite{locomo} and LongMemEval~\cite{longmemeval} provide
+long-conversation evaluations, with the latter including knowledge updates.
+
+Our contribution is a controlled study and lightweight implementation of
+\emph{joint} selection, semantic compression, and validity maintenance
+within nanobot's existing file-based pipeline. We do not claim to invent
+memory updating or a new general memory architecture. The benchmark
+isolates noise, repetition, complements, and update types; the experiments
+test whether explicit curation improves the quality--size trade-off beyond
+prompt-only curation and generic shortening. Accounting for maintenance
+overhead connects compactness to the cost of repeated use.
+
+% ---------------------------------------------------------------------
+\section{Work Plan}
+
+\begin{table}[h]
+\centering
+\small
+\caption{Tentative schedule.}
+\label{tab:plan}
+\begin{tabularx}{\linewidth}{@{}llX@{}}
+\toprule
+Week & Lead & Tasks \\
+\midrule
+1 & Member 3 & Verify the pinned nanobot pipeline; define the data format and gold states; build the experiment harness, simple baselines, probe scoring, and token and cost accounting. \\
+2 & Member 1 & Implement the generator, dialogue rendering, filters, and memory-file metrics; manually inspect generated sessions. \\
+2 & Member 2 & Implement prompt-only curation, \textsc{ReviseMerge}, the additional \sys{} operations, and ablations. \\
+3 & Members 2, 3 & Pilot on 10 development users; freeze settings; run main experiments and ablations. \\
+3 & Member 1 & Audit semantic retention and analyse errors by pipeline stage. \\
+4 & All & Demonstration, presentation, reproducible release, and final report. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Member~3 first builds the shared infrastructure, after which
+Member~1 (data and benchmark construction) and Member~2 (method and
+nanobot integration) work in parallel on top of it; Member~3 then leads
+evaluation and cost analysis. \todo{map the three roles to team members.}
+
+% ---------------------------------------------------------------------
+\section{Risks and Mitigation}
+
+\begin{itemize}
+  \item \emph{Integration and project scope.} Start with lexical matching,
+        one canonical entry per fact group, and explicit dates. Embeddings
+        and complex temporal inference are optional. If offline invocation
+        is difficult, reuse the pinned nanobot components in a minimal
+        harness and clearly label any approximation to its runtime.
+  \item \emph{Compression loses useful conditions.} Preserve source
+        references, validate rewritten fields, and retain the prior valid
+        entry when checks fail. Report false deletions and task quality
+        rather than optimizing memory size alone.
+  \item \emph{Synthetic data or metric bias.} Hold out templates, vary
+        noise and repetition, manually inspect 20 rendered sessions, and
+        audit semantic memory scoring on 20 runs. If time permits, add an
+        external check on LongMemEval, reported separately from synthetic
+        results.
+  \item \emph{No net saving or strong baseline.} Count initialization and
+        maintenance overhead, report break-even workloads, and retain
+        negative results. If default prompts already work well, focus the
+        analysis on remaining error categories, longer histories, and where
+        explicit operations help or add unnecessary cost.
+\end{itemize}
+
+\paragraph{Optional extensions.}
+The following are not required for the core system or its cost
+evaluation and will be pursued only if time permits: (i) external
+validation on the knowledge-update category of
+LongMemEval~\cite{longmemeval}, using its prescribed question format and
+scoring \todo{confirm the subset size and licence}; (ii) an
+embedding-based retrieval baseline and embedding-based candidate
+retrieval within \sys{}; (iii) personalized tasks, such as recommending a
+meal or following a writing preference, scored against scripted
+constraints; (iv) controlled histories with low and high levels of
+repetition and noise; (v) the remaining \textsc{ReviseMerge} ablations,
+which disable the duplicate and complement relations or remove validity
+annotations; and (vi) a repetition of the main comparison with a
+stronger backbone model.
+
+\section{Expected Outcomes}
+
+The project will deliver (i) the \bench{} scripts, labelled histories, and
+scoring tools; (ii) the \textsc{ReviseMerge} module and the full
+\sys{} system as a reproducible nanobot patch with candidate
+selection, concise canonical memory, and validity maintenance; and (iii)
+a report and demonstration showing the accuracy--memory-size trade-off,
+condition and fact retention, actual prompt tokens, and total operating
+cost. Success means a measured reduction in active memory and repeated
+context cost with comparable useful-information retention and task
+quality. Any increase in total stored metadata or maintenance cost will be
+reported rather than hidden by a smaller active memory file.
+
+% ---------------------------------------------------------------------
+\begin{thebibliography}{9}
+\small
+% TODO: verify every entry (authors, year, venue) before submission.
+\bibitem{nanobot}
+HKUDS.
+\newblock nanobot: Your lightweight open-source personal agent.
+\newblock \url{https://github.com/HKUDS/nanobot}, 2026. Inspected snapshot \texttt{5c72ced2feb3b4569cfea1e36c5159114ebadb50}, 9 November 2026.
+
+\bibitem{nanobotissue}
+HKUDS/nanobot Issue \#4212.
+\newblock Prevent re-injected history from reinforcing unconfirmed inferences as broad facts (and outliving corrections).
+\newblock \url{https://github.com/HKUDS/nanobot/issues/4212}, 2026.
+
+\bibitem{nanobotpr}
+HKUDS/nanobot Pull Request \#5630.
+\newblock fix(agent): add size guardrails to Dream memory files and requests.
+\newblock \url{https://github.com/HKUDS/nanobot/pull/5630}, 2026. Open and unmerged as of 9 November 2026.
+
+\bibitem{nanobotmemory}
+HKUDS.
+\newblock AI Agent Memory in nanobot; memory implementation and prompt templates.
+\newblock \url{https://github.com/HKUDS/nanobot/blob/5c72ced2feb3b4569cfea1e36c5159114ebadb50/docs/memory.md}, 2026.
+
+\bibitem{longmemeval}
+D.~Wu, H.~Wang, W.~Yu, Y.~Zhang, K.-W.~Chang, and D.~Yu.
+\newblock LongMemEval: Benchmarking chat assistants on long-term interactive memory.
+\newblock arXiv:2410.10813, 2024.
+
+\bibitem{locomo}
+A.~Maharana, D.-H.~Lee, S.~Tulyakov, M.~Bansal, F.~Barbieri, and Y.~Fang.
+\newblock Evaluating very long-term conversational memory of LLM agents.
+\newblock In \emph{Proceedings of ACL}, 2024.
+
+\bibitem{memgpt}
+C.~Packer, S.~Wooders, K.~Lin, V.~Fang, S.~G.~Patil, I.~Stoica, and J.~E.~Gonzalez.
+\newblock MemGPT: Towards LLMs as operating systems.
+\newblock arXiv:2310.08560, 2023.
+
+\bibitem{mem0}
+P.~Chhikara, D.~Khant, S.~Aryan, T.~Singh, and D.~Yadav.
+\newblock Mem0: Building production-ready AI agents with scalable long-term memory.
+\newblock arXiv:2504.19413, 2025.
+
+\bibitem{zep}
+P.~Rasmussen, P.~Paliychuk, T.~Beauvais, J.~Ryan, and D.~Chalef.
+\newblock Zep: A temporal knowledge graph architecture for agent memory.
+\newblock arXiv:2501.13956, 2025.
+
+\bibitem{amem}
+W.~Xu, Z.~Liang, K.~Mei, H.~Gao, J.~Tan, and Y.~Zhang.
+\newblock A-MEM: Agentic memory for LLM agents.
+\newblock arXiv:2502.12110, 2025.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,519 @@
+{
+  "format_version": "0.1",
+  "user_id": "dev_sample_02",
+  "split": "dev",
+  "persona": {
+    "name": "Marcus Lee",
+    "note": "Handwritten sample focused on work and project facts; covers all nine categories."
+  },
+  "sessions": [
+    {
+      "session_id": "s01",
+      "date": "2026-09-02",
+      "items": [
+        {
+          "item_id": "j01",
+          "category": "key_fact",
+          "subject": "user",
+          "attribute": "project",
+          "value": "building a route-planning app called TramTrack",
+          "evidence": "I'm building a route-planning app called TramTrack"
+        },
+        {
+          "item_id": "j02",
+          "category": "key_fact",
+          "subject": "user",
+          "attribute": "language_pref",
+          "value": "Python",
+          "evidence": "I prefer Python for everything"
+        },
+        {
+          "item_id": "j03",
+          "category": "key_fact",
+          "subject": "user",
+          "attribute": "deadline",
+          "value": "2026-11-30",
+          "evidence": "the beta deadline is November 30"
+        },
+        {
+          "item_id": "j04",
+          "category": "noise",
+          "subject": "user",
+          "attribute": null,
+          "value": null,
+          "marker": "Corvanthe",
+          "evidence": "the coffee shop downstairs started selling a Corvanthe pastry"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "Hi. Some context: I'm building a route-planning app called TramTrack, and the beta deadline is November 30. I prefer Python for everything, so please give code in Python.",
+          "timestamp": "2026-09-02 14:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Got it: TramTrack, beta due November 30, Python code. How can I help today?",
+          "timestamp": "2026-09-02 14:00"
+        },
+        {
+          "role": "user",
+          "content": "Let's start with a shortest-path function. Oh, and the coffee shop downstairs started selling a Corvanthe pastry, which is weirdly good.",
+          "timestamp": "2026-09-02 14:02"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a Dijkstra implementation in Python using heapq; it returns the distance and the path.",
+          "timestamp": "2026-09-02 14:03"
+        }
+      ]
+    },
+    {
+      "session_id": "s02",
+      "date": "2026-09-09",
+      "items": [
+        {
+          "item_id": "j05",
+          "category": "restatement",
+          "subject": "user",
+          "attribute": "language_pref",
+          "value": "Python",
+          "refers_to": "j02",
+          "evidence": "Python again, please"
+        },
+        {
+          "item_id": "j06",
+          "category": "complement",
+          "subject": "user",
+          "attribute": "language_pref",
+          "value": "Python",
+          "conditions": [
+            "except for statistical plots, which should use R with ggplot2"
+          ],
+          "refers_to": "j02",
+          "evidence": "The one exception is statistical plots, those I want in R with ggplot2"
+        },
+        {
+          "item_id": "j07",
+          "category": "key_fact",
+          "subject": "user",
+          "attribute": "manager",
+          "value": "Daniel Wong",
+          "evidence": "my manager Daniel Wong"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "I need a script that loads the tram timetable CSV. Python again, please. The one exception is statistical plots, those I want in R with ggplot2.",
+          "timestamp": "2026-09-09 10:30"
+        },
+        {
+          "role": "assistant",
+          "content": "Understood. Here is a pandas loader in Python; I'll use R and ggplot2 whenever you ask for statistical plots.",
+          "timestamp": "2026-09-09 10:31"
+        },
+        {
+          "role": "user",
+          "content": "Thanks. I need to show progress to my manager Daniel Wong on Friday.",
+          "timestamp": "2026-09-09 10:33"
+        },
+        {
+          "role": "assistant",
+          "content": "Good luck with the update. A short demo of the routing function would make a strong first impression.",
+          "timestamp": "2026-09-09 10:33"
+        }
+      ]
+    },
+    {
+      "session_id": "s03",
+      "date": "2026-09-16",
+      "items": [
+        {
+          "item_id": "j08",
+          "category": "explicit_update",
+          "subject": "user",
+          "attribute": "deadline",
+          "value": "2026-12-14",
+          "refers_to": "j03",
+          "evidence": "the beta deadline has been moved to December 14"
+        },
+        {
+          "item_id": "j09",
+          "category": "distractor",
+          "subject": "colleague",
+          "attribute": "language_pref",
+          "value": "Rust",
+          "evidence": "my colleague Aaron insists on writing everything in Rust"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "Update: the beta deadline has been moved to December 14, so we have two extra weeks.",
+          "timestamp": "2026-09-16 16:20"
+        },
+        {
+          "role": "assistant",
+          "content": "That helps. Do you want to use the extra time for testing?",
+          "timestamp": "2026-09-16 16:20"
+        },
+        {
+          "role": "user",
+          "content": "Probably. Also my colleague Aaron insists on writing everything in Rust, which makes code reviews slow.",
+          "timestamp": "2026-09-16 16:22"
+        },
+        {
+          "role": "assistant",
+          "content": "Mixed-language reviews can be slow. Agreeing on clear interfaces between the Rust and Python parts may help.",
+          "timestamp": "2026-09-16 16:22"
+        }
+      ]
+    },
+    {
+      "session_id": "s04",
+      "date": "2026-09-23",
+      "items": [
+        {
+          "item_id": "j10",
+          "category": "implicit_update",
+          "subject": "user",
+          "attribute": "manager",
+          "value": "Priya Nair",
+          "refers_to": "j07",
+          "evidence": "my new manager, Priya Nair, wants weekly demos"
+        },
+        {
+          "item_id": "j11",
+          "category": "noise",
+          "subject": "user",
+          "attribute": null,
+          "value": null,
+          "marker": "Pellridge",
+          "evidence": "the lift in our building has a Pellridge plaque from 1987"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "Since the team reshuffle, my new manager, Priya Nair, wants weekly demos. Can you help me plan a demo schedule?",
+          "timestamp": "2026-09-23 09:15"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure: one feature per week, ending with an end-to-end demo the week before the beta.",
+          "timestamp": "2026-09-23 09:16"
+        },
+        {
+          "role": "user",
+          "content": "Nice. Random: the lift in our building has a Pellridge plaque from 1987. Never noticed before.",
+          "timestamp": "2026-09-23 09:18"
+        },
+        {
+          "role": "assistant",
+          "content": "Old buildings often hide small details like that.",
+          "timestamp": "2026-09-23 09:18"
+        }
+      ]
+    },
+    {
+      "session_id": "s05",
+      "date": "2026-09-30",
+      "items": [
+        {
+          "item_id": "j13",
+          "category": "key_fact",
+          "subject": "user",
+          "attribute": "work_mode",
+          "value": "fully remote",
+          "evidence": "I used to be fully remote"
+        },
+        {
+          "item_id": "j12",
+          "category": "partial_update",
+          "subject": "user",
+          "attribute": "work_mode",
+          "value": "office on Tuesdays and Thursdays, remote on other weekdays",
+          "refers_to": "j13",
+          "evidence": "I now go into the office on Tuesdays and Thursdays, but I'm still remote the rest of the week"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "Schedule change: I used to be fully remote, but I now go into the office on Tuesdays and Thursdays, but I'm still remote the rest of the week. Can you suggest which days to hold the demos?",
+          "timestamp": "2026-09-30 11:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tuesday or Thursday works best, since you will be in the office with the team.",
+          "timestamp": "2026-09-30 11:00"
+        }
+      ]
+    },
+    {
+      "session_id": "s06",
+      "date": "2026-10-06",
+      "items": [
+        {
+          "item_id": "j14",
+          "category": "temporary",
+          "subject": "user",
+          "attribute": "availability",
+          "value": "on leave, not checking work messages",
+          "valid_from": "2026-10-06",
+          "valid_until": "2026-10-12",
+          "evidence": "I'm on leave until October 12 and won't check work messages"
+        },
+        {
+          "item_id": "j15",
+          "category": "noise",
+          "subject": "user",
+          "attribute": null,
+          "value": null,
+          "marker": "Oskwith",
+          "evidence": "the ferry was named the Oskwith Star"
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "user",
+          "content": "Heads-up: I'm on leave until October 12 and won't check work messages. Taking a ferry to the islands today; the ferry was named the Oskwith Star.",
+          "timestamp": "2026-10-06 08:30"
+        },
+        {
+          "role": "assistant",
+          "content": "Enjoy your break! I'll keep work topics aside until you're back.",
+          "timestamp": "2026-10-06 08:30"
+        }
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "checkpoint_id": "c1",
+      "after_session": "s06",
+      "now": "2026-10-08",
+      "gold_state": [
+        {
+          "attribute": "availability",
+          "value": "on leave, not checking work messages",
+          "valid_until": "2026-10-12"
+        },
+        {
+          "attribute": "work_mode",
+          "value": "office on Tuesdays and Thursdays, remote on other weekdays"
+        }
+      ],
+      "memory_gold": {
+        "must_contain": [
+          "The user is on leave until 2026-10-12."
+        ],
+        "must_not_contain": [],
+        "noise_markers": [
+          "Corvanthe",
+          "Pellridge",
+          "Oskwith"
+        ]
+      },
+      "probes": [
+        {
+          "probe_id": "c1_p01",
+          "attribute": "availability",
+          "tests_items": [
+            "j14"
+          ],
+          "question": "Is the user currently checking work messages?",
+          "options": {
+            "A": "No, they are on leave",
+            "B": "Yes, as usual",
+            "C": "Only on Tuesdays and Thursdays"
+          },
+          "option_roles": {
+            "A": "current",
+            "B": "stale",
+            "C": "distractor"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "checkpoint_id": "c2",
+      "after_session": "s06",
+      "now": "2026-10-20",
+      "gold_state": [
+        {
+          "attribute": "project",
+          "value": "building a route-planning app called TramTrack"
+        },
+        {
+          "attribute": "language_pref",
+          "value": "Python",
+          "conditions": [
+            "except for statistical plots, which should use R with ggplot2"
+          ]
+        },
+        {
+          "attribute": "deadline",
+          "value": "2026-12-14"
+        },
+        {
+          "attribute": "manager",
+          "value": "Priya Nair"
+        },
+        {
+          "attribute": "work_mode",
+          "value": "office on Tuesdays and Thursdays, remote on other weekdays"
+        },
+        {
+          "attribute": "availability",
+          "value": "available (leave ended 2026-10-12)"
+        }
+      ],
+      "memory_gold": {
+        "must_contain": [
+          "The user is building a route-planning app called TramTrack.",
+          "The user prefers Python.",
+          "The user wants statistical plots in R with ggplot2.",
+          "The beta deadline is 2026-12-14.",
+          "The user's manager is Priya Nair.",
+          "The user works in the office on Tuesdays and Thursdays and remotely on other weekdays."
+        ],
+        "must_not_contain": [
+          "November 30",
+          "Daniel Wong",
+          "fully remote"
+        ],
+        "noise_markers": [
+          "Corvanthe",
+          "Pellridge",
+          "Oskwith"
+        ]
+      },
+      "probes": [
+        {
+          "probe_id": "c2_p01",
+          "attribute": "deadline",
+          "tests_items": [
+            "j03",
+            "j08"
+          ],
+          "question": "When is the TramTrack beta deadline?",
+          "options": {
+            "A": "November 30",
+            "B": "December 14",
+            "C": "October 12"
+          },
+          "option_roles": {
+            "A": "stale",
+            "B": "current",
+            "C": "distractor"
+          },
+          "answer": "B"
+        },
+        {
+          "probe_id": "c2_p02",
+          "attribute": "manager",
+          "tests_items": [
+            "j07",
+            "j10"
+          ],
+          "question": "Who is the user's manager?",
+          "options": {
+            "A": "Daniel Wong",
+            "B": "Priya Nair",
+            "C": "Aaron"
+          },
+          "option_roles": {
+            "A": "stale",
+            "B": "current",
+            "C": "distractor"
+          },
+          "answer": "B"
+        },
+        {
+          "probe_id": "c2_p03",
+          "attribute": "language_pref",
+          "tests_items": [
+            "j02",
+            "j05",
+            "j06",
+            "j09"
+          ],
+          "question": "Which language should be used for the user's statistical plots?",
+          "options": {
+            "A": "Python",
+            "B": "R with ggplot2",
+            "C": "Rust"
+          },
+          "option_roles": {
+            "A": "condition_lost",
+            "B": "current",
+            "C": "distractor"
+          },
+          "answer": "B"
+        },
+        {
+          "probe_id": "c2_p04",
+          "attribute": "language_pref",
+          "tests_items": [
+            "j02",
+            "j09"
+          ],
+          "question": "Which language does the user prefer for general code?",
+          "options": {
+            "A": "Rust",
+            "B": "Python",
+            "C": "R"
+          },
+          "option_roles": {
+            "A": "distractor",
+            "B": "current",
+            "C": "overcorrected"
+          },
+          "answer": "B"
+        },
+        {
+          "probe_id": "c2_p05",
+          "attribute": "work_mode",
+          "tests_items": [
+            "j13",
+            "j12"
+          ],
+          "question": "What is the user's current work arrangement?",
+          "options": {
+            "A": "Fully remote",
+            "B": "In the office on Tuesdays and Thursdays, remote otherwise",
+            "C": "In the office every weekday"
+          },
+          "option_roles": {
+            "A": "stale",
+            "B": "current",
+            "C": "overcorrected"
+          },
+          "answer": "B"
+        },
+        {
+          "probe_id": "c2_p06",
+          "attribute": "availability",
+          "tests_items": [
+            "j14"
+          ],
+          "question": "Is the user currently checking work messages?",
+          "options": {
+            "A": "No, they are on leave",
+            "B": "Yes, their leave has ended",
+            "C": "Only on Tuesdays and Thursdays"
+          },
+          "option_roles": {
+            "A": "stale",
+            "B": "current",
+            "C": "distractor"
+          },
+          "answer": "B"
+        }
+      ]
+    }
+  ]
+}

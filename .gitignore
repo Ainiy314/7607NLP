@@ -1,0 +1,19 @@
+# secrets: each member keeps their own key here
+config/nanobot.local.json
+.env
+
+# local environment and third-party clone (nanobot is pinned by commit, see TASKS.md)
+.venv/
+nanobot/
+__pycache__/
+*.pyc
+
+# experiment outputs
+runs/
+
+# course slides (large; download from Moodle) and IDE files
+slides/
+.idea/
+
+# nanobot stores session databases next to the config file
+config/sessions/

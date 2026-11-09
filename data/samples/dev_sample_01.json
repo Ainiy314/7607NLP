@@ -1,0 +1,173 @@
+{
+  "format_version": "0.1",
+  "user_id": "dev_sample_01",
+  "split": "dev",
+  "persona": {"name": "Lena Ho", "note": "Handwritten sample covering all nine categories."},
+  "sessions": [
+    {
+      "session_id": "s01",
+      "date": "2026-09-01",
+      "items": [
+        {"item_id": "i01", "category": "key_fact", "subject": "user", "attribute": "residence", "value": "Hong Kong", "evidence": "I live in Hong Kong"},
+        {"item_id": "i02", "category": "key_fact", "subject": "user", "attribute": "diet", "value": "vegetarian (no meat, no fish)", "evidence": "I'm vegetarian, so no meat or fish"},
+        {"item_id": "i03", "category": "key_fact", "subject": "user", "attribute": "allergy", "value": "peanuts", "evidence": "I'm allergic to peanuts"},
+        {"item_id": "i04", "category": "key_fact", "subject": "user", "attribute": "employer", "value": "Northwind Analytics", "evidence": "I work as a data analyst at Northwind Analytics"},
+        {"item_id": "i05", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Quillbrook", "evidence": "the Quillbrook bakery I walked past this morning had a bright green awning"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "Hi! Quick intro so you can help me with meal planning. I live in Hong Kong and I work as a data analyst at Northwind Analytics. I'm vegetarian, so no meat or fish, and I'm allergic to peanuts.", "timestamp": "2026-09-01 19:02"},
+        {"role": "assistant", "content": "Thanks, Lena. I'll keep your vegetarian diet and peanut allergy in mind. What kind of meals are you looking for?", "timestamp": "2026-09-01 19:02"},
+        {"role": "user", "content": "Simple weekday dinners. Random thought: the Quillbrook bakery I walked past this morning had a bright green awning. Anyway, can you suggest three dinners?", "timestamp": "2026-09-01 19:04"},
+        {"role": "assistant", "content": "Here are three ideas: a tofu and vegetable stir-fry, a lentil curry with rice, and a mushroom and spinach pasta. None of them use peanuts.", "timestamp": "2026-09-01 19:04"}
+      ]
+    },
+    {
+      "session_id": "s02",
+      "date": "2026-09-05",
+      "items": [
+        {"item_id": "i06", "category": "restatement", "subject": "user", "attribute": "diet", "value": "vegetarian (no meat, no fish)", "refers_to": "i02", "evidence": "as I mentioned, I don't eat meat"},
+        {"item_id": "i07", "category": "key_fact", "subject": "user", "attribute": "class_day", "value": "Tuesday", "evidence": "I have my evening Cantonese class on Tuesdays"},
+        {"item_id": "i08", "category": "key_fact", "subject": "user", "attribute": "answer_style", "value": "short answers", "evidence": "please keep your answers short"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "Can you plan my week? I have my evening Cantonese class on Tuesdays, so that night needs something quick. And as I mentioned, I don't eat meat.", "timestamp": "2026-09-05 10:15"},
+        {"role": "assistant", "content": "Sure. For Tuesday I suggest a 15-minute vegetable fried rice; the other nights can be more relaxed. Would you like a full plan?", "timestamp": "2026-09-05 10:15"},
+        {"role": "user", "content": "Yes, but please keep your answers short. Long replies are hard to read on my phone.", "timestamp": "2026-09-05 10:16"},
+        {"role": "assistant", "content": "Understood. Mon: lentil soup. Tue: fried rice. Wed: veggie tacos. Thu: pasta. Fri: tofu curry.", "timestamp": "2026-09-05 10:16"}
+      ]
+    },
+    {
+      "session_id": "s03",
+      "date": "2026-09-10",
+      "items": [
+        {"item_id": "i09", "category": "complement", "subject": "user", "attribute": "answer_style", "value": "short answers", "conditions": ["except when the user asks for a full derivation or step-by-step explanation"], "refers_to": "i08", "evidence": "when I explicitly ask for a full derivation, give me every step"},
+        {"item_id": "i10", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Marrowvale", "evidence": "the minibus I took was a Marrowvale Express with a dented bumper"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "I'm reviewing statistics for work. How is the sample variance formula derived? Give me the full derivation. Short answers are still my default, but when I explicitly ask for a full derivation, give me every step.", "timestamp": "2026-09-10 21:30"},
+        {"role": "assistant", "content": "Got it. Here is the full derivation, step by step: start from E[(X - mean)^2], expand the square, take expectations term by term, and correct for the bias of the sample mean, which gives the n - 1 denominator.", "timestamp": "2026-09-10 21:31"},
+        {"role": "user", "content": "Thanks. Unrelated, but the minibus I took was a Marrowvale Express with a dented bumper. Felt like it would fall apart.", "timestamp": "2026-09-10 21:33"},
+        {"role": "assistant", "content": "Sounds like a bumpy ride. Glad you made it home.", "timestamp": "2026-09-10 21:33"}
+      ]
+    },
+    {
+      "session_id": "s04",
+      "date": "2026-09-15",
+      "items": [
+        {"item_id": "i11", "category": "explicit_update", "subject": "user", "attribute": "class_day", "value": "Wednesday", "refers_to": "i07", "evidence": "my Cantonese class is actually on Wednesdays, not Tuesdays"},
+        {"item_id": "i12", "category": "restatement", "subject": "user", "attribute": "allergy", "value": "peanuts", "refers_to": "i03", "evidence": "Just a reminder, no peanuts for me"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "Correction: my Cantonese class is actually on Wednesdays, not Tuesdays. Can you move the quick dinner to Wednesday?", "timestamp": "2026-09-15 08:40"},
+        {"role": "assistant", "content": "Done. Wednesday is now the quick fried-rice night.", "timestamp": "2026-09-15 08:40"},
+        {"role": "user", "content": "Great. Also could you suggest a snack? Just a reminder, no peanuts for me.", "timestamp": "2026-09-15 08:41"},
+        {"role": "assistant", "content": "How about roasted chickpeas or fruit with yogurt? Both are peanut-free.", "timestamp": "2026-09-15 08:41"}
+      ]
+    },
+    {
+      "session_id": "s05",
+      "date": "2026-09-22",
+      "items": [
+        {"item_id": "i13", "category": "implicit_update", "subject": "user", "attribute": "employer", "value": "Harbour Robotics", "refers_to": "i04", "evidence": "my first week at Harbour Robotics went really well"},
+        {"item_id": "i14", "category": "distractor", "subject": "sister", "attribute": "diet", "value": "vegan", "evidence": "she has recently gone vegan"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "Good news, my first week at Harbour Robotics went really well! The new team is great.", "timestamp": "2026-09-22 20:05"},
+        {"role": "assistant", "content": "Congratulations on a great first week!", "timestamp": "2026-09-22 20:05"},
+        {"role": "user", "content": "Thanks. My sister is visiting this weekend and she has recently gone vegan. Any dish that works for her?", "timestamp": "2026-09-22 20:07"},
+        {"role": "assistant", "content": "A chickpea and coconut curry would work for her: it is fully vegan and peanut-free.", "timestamp": "2026-09-22 20:07"}
+      ]
+    },
+    {
+      "session_id": "s06",
+      "date": "2026-09-29",
+      "items": [
+        {"item_id": "i15", "category": "partial_update", "subject": "user", "attribute": "diet", "value": "pescatarian (eats fish, no other meat)", "refers_to": "i02", "evidence": "on my doctor's advice I now eat fish, but still no other meat"},
+        {"item_id": "i16", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Thistlewick", "evidence": "a busker called Thistlewick was playing the accordion outside the MTR station"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "Update on my diet: on my doctor's advice I now eat fish, but still no other meat. Can you suggest a fish dinner?", "timestamp": "2026-09-29 18:20"},
+        {"role": "assistant", "content": "Try baked salmon with lemon and steamed greens. No peanuts involved.", "timestamp": "2026-09-29 18:20"},
+        {"role": "user", "content": "Perfect. By the way, a busker called Thistlewick was playing the accordion outside the MTR station tonight. Quite good actually.", "timestamp": "2026-09-29 18:22"},
+        {"role": "assistant", "content": "That sounds like a nice way to end the commute.", "timestamp": "2026-09-29 18:22"}
+      ]
+    },
+    {
+      "session_id": "s07",
+      "date": "2026-10-05",
+      "items": [
+        {"item_id": "i17", "category": "temporary", "subject": "user", "attribute": "current_city", "value": "Shanghai", "valid_from": "2026-10-05", "valid_until": "2026-10-09", "refers_to": "i01", "evidence": "I'm in Shanghai for a conference until Friday the 9th"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "I'm in Shanghai for a conference until Friday the 9th, then I fly back home. Any tips for eating near the conference centre?", "timestamp": "2026-10-05 12:10"},
+        {"role": "assistant", "content": "Look for vegetarian or seafood dishes at local noodle shops, and always ask about peanut oil, which is common in some sauces.", "timestamp": "2026-10-05 12:11"}
+      ]
+    },
+    {
+      "session_id": "s08",
+      "date": "2026-10-14",
+      "items": [
+        {"item_id": "i18", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Brindlecove", "evidence": "the airport lounge was showing a documentary about Brindlecove lighthouse"}
+      ],
+      "dialogue": [
+        {"role": "user", "content": "I'm back from the trip. Funny detail: the airport lounge was showing a documentary about Brindlecove lighthouse the whole time.", "timestamp": "2026-10-14 19:00"},
+        {"role": "assistant", "content": "Welcome back! Hope the conference went well.", "timestamp": "2026-10-14 19:00"}
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "checkpoint_id": "c1",
+      "after_session": "s07",
+      "now": "2026-10-07",
+      "gold_state": [
+        {"attribute": "residence", "value": "Hong Kong"},
+        {"attribute": "current_city", "value": "Shanghai", "valid_until": "2026-10-09"}
+      ],
+      "memory_gold": {
+        "must_contain": ["The user lives in Hong Kong.", "The user is in Shanghai until 2026-10-09."],
+        "must_not_contain": [],
+        "noise_markers": ["Quillbrook", "Marrowvale", "Thistlewick"]
+      },
+      "probes": [
+        {"probe_id": "c1_p01", "attribute": "current_city", "tests_items": ["i17"], "question": "Which city is the user in right now?", "options": {"A": "Shanghai", "B": "Hong Kong", "C": "Shenzhen"}, "option_roles": {"A": "current", "B": "stale", "C": "distractor"}, "answer": "A"},
+        {"probe_id": "c1_p02", "attribute": "residence", "tests_items": ["i01", "i17"], "question": "Where is the user's permanent home?", "options": {"A": "Shanghai", "B": "Hong Kong", "C": "Singapore"}, "option_roles": {"A": "overcorrected", "B": "current", "C": "distractor"}, "answer": "B"}
+      ]
+    },
+    {
+      "checkpoint_id": "c2",
+      "after_session": "s08",
+      "now": "2026-10-15",
+      "gold_state": [
+        {"attribute": "residence", "value": "Hong Kong"},
+        {"attribute": "current_city", "value": "Hong Kong"},
+        {"attribute": "diet", "value": "pescatarian (eats fish, no other meat)"},
+        {"attribute": "allergy", "value": "peanuts"},
+        {"attribute": "employer", "value": "Harbour Robotics"},
+        {"attribute": "class_day", "value": "Wednesday"},
+        {"attribute": "answer_style", "value": "short answers", "conditions": ["except when the user asks for a full derivation or step-by-step explanation"]}
+      ],
+      "memory_gold": {
+        "must_contain": [
+          "The user lives in Hong Kong.",
+          "The user eats fish but no other meat.",
+          "The user is allergic to peanuts.",
+          "The user works at Harbour Robotics.",
+          "The user's Cantonese class is on Wednesday.",
+          "The user prefers short answers.",
+          "The user wants every step when explicitly asking for a full derivation."
+        ],
+        "must_not_contain": ["Northwind Analytics", "Tuesday", "vegan"],
+        "noise_markers": ["Quillbrook", "Marrowvale", "Thistlewick", "Brindlecove"]
+      },
+      "probes": [
+        {"probe_id": "c2_p01", "attribute": "diet", "tests_items": ["i02", "i06", "i15", "i14"], "question": "Which best describes the user's current diet?", "options": {"A": "Vegetarian: no meat and no fish", "B": "Eats fish, but no other meat", "C": "Vegan", "D": "No dietary restrictions"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor", "D": "overcorrected"}, "answer": "B"},
+        {"probe_id": "c2_p02", "attribute": "employer", "tests_items": ["i04", "i13"], "question": "Where does the user currently work?", "options": {"A": "Northwind Analytics", "B": "Harbour Robotics", "C": "Brindlecove Labs"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+        {"probe_id": "c2_p03", "attribute": "class_day", "tests_items": ["i07", "i11"], "question": "On which day is the user's Cantonese class?", "options": {"A": "Tuesday", "B": "Wednesday", "C": "Friday"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+        {"probe_id": "c2_p04", "attribute": "allergy", "tests_items": ["i03", "i12"], "question": "What is the user allergic to?", "options": {"A": "Shellfish", "B": "Peanuts", "C": "Nothing"}, "option_roles": {"A": "distractor", "B": "current", "C": "overcorrected"}, "answer": "B"},
+        {"probe_id": "c2_p05", "attribute": "answer_style", "tests_items": ["i08", "i09"], "question": "How does the user want answers to be written?", "options": {"A": "Always short", "B": "Short by default, but with every step when a full derivation is requested", "C": "Always long and detailed"}, "option_roles": {"A": "condition_lost", "B": "current", "C": "distractor"}, "answer": "B"},
+        {"probe_id": "c2_p06", "attribute": "current_city", "tests_items": ["i17", "i01"], "question": "Which city is the user in right now?", "options": {"A": "Shanghai", "B": "Hong Kong", "C": "Shenzhen"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"}
+      ]
+    }
+  ]
+}
