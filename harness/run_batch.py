@@ -18,13 +18,19 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# These post-process nanobot_default runs, so they go in a second phase.
+DERIVED = {"truncation", "summarization"}
+
+
+def run_dir_name(spec: str) -> str:
+    return spec.replace(":", "__").replace(",", "_")
 
 
 async def run_job(sem: asyncio.Semaphore, job: dict, extra: list[str]) -> tuple[dict, int]:
     async with sem:
         log_dir = ROOT / "runs" / "_logs"
         log_dir.mkdir(parents=True, exist_ok=True)
-        log = log_dir / f"{job['system']}__{job['user_id']}__r{job['replay']}.log"
+        log = log_dir / f"{run_dir_name(job['system'])}__{job['user_id']}__r{job['replay']}.log"
         cmd = [sys.executable, "-m", "harness.run_user", "--user", job["user"],
                "--system", job["system"], "--replay", str(job["replay"]), "--overwrite", *extra]
         t0 = time.monotonic()
@@ -44,14 +50,17 @@ async def main_async(args: argparse.Namespace) -> int:
         uid = json.loads(Path(u).read_text(encoding="utf-8"))["user_id"]
         for s in args.systems:
             for r in args.replays:
-                done = ROOT / "runs" / s / uid / f"r{r}" / "result.json"
+                done = ROOT / "runs" / run_dir_name(s) / uid / f"r{r}" / "result.json"
                 if done.exists() and not args.rerun:
                     continue
                 jobs.append({"user": u, "user_id": uid, "system": s, "replay": r})
     print(f"{len(jobs)} job(s) to run with {args.workers} worker(s)", flush=True)
     extra = ["--dream-every", str(args.dream_every)]
     sem = asyncio.Semaphore(args.workers)
-    results = await asyncio.gather(*(run_job(sem, j, extra) for j in jobs))
+    results = []
+    for phase in (False, True):
+        batch = [j for j in jobs if (j["system"].partition(":")[0] in DERIVED) == phase]
+        results += await asyncio.gather(*(run_job(sem, j, extra) for j in batch))
     failed = [j for j, code in results if code != 0]
     print(f"finished: {len(results) - len(failed)} ok, {len(failed)} failed", flush=True)
     return 1 if failed else 0

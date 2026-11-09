@@ -24,23 +24,13 @@ from pathlib import Path
 from loguru import logger
 
 from harness import runtime
+from harness.run_batch import run_dir_name
 from harness.runtime import LEDGER, stage
+from harness.textutil import count_tokens
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = ROOT / "config" / "nanobot.local.json"
 LETTERS = "ABCDEFGH"
-
-
-def _token_counter():
-    try:
-        import tiktoken
-        enc = tiktoken.get_encoding("cl100k_base")
-        return lambda s: len(enc.encode(s))
-    except Exception:  # pragma: no cover
-        return lambda s: len(s) // 4
-
-
-count_tokens = _token_counter()
 
 
 def build_probe(probe: dict, rng: random.Random) -> tuple[str, dict[str, str]]:
@@ -50,7 +40,9 @@ def build_probe(probe: dict, rng: random.Random) -> tuple[str, dict[str, str]]:
     shown = {LETTERS[i]: k for i, k in enumerate(keys)}
     lines = [f"{letter}. {probe['options'][k]}" for letter, k in shown.items()]
     prompt = (
-        "Based only on what you remember about me, answer this multiple-choice question.\n"
+        "Answer this multiple-choice question about me using only what you already remember. "
+        "You have no tools in this turn, so do not try to read files or call tools. "
+        "If you are not sure, choose the most likely option.\n"
         f"{probe['question']}\n" + "\n".join(lines) + "\nReply with the letter only."
     )
     return prompt, shown
@@ -68,10 +60,10 @@ def parse_choice(text: str, shown: dict[str, str]) -> str | None:
 async def run(args: argparse.Namespace) -> Path:
     from nanobot import Nanobot  # imported after logging is configured
 
-    from harness.systems import SYSTEMS, RunContext, snapshot_memory
+    from harness.systems import RunContext, make_system, snapshot_memory
 
     user = json.loads(Path(args.user).read_text(encoding="utf-8"))
-    out = Path(args.out) if args.out else ROOT / "runs" / args.system / user["user_id"] / f"r{args.replay}"
+    out = Path(args.out) if args.out else ROOT / "runs" / run_dir_name(args.system) / user["user_id"] / f"r{args.replay}"
     if out.exists():
         if not args.overwrite:
             sys.exit(f"{out} exists; pass --overwrite to replace it")
@@ -91,8 +83,9 @@ async def run(args: argparse.Namespace) -> Path:
     checkpoints: dict[str, list[dict]] = {}
     for c in user["checkpoints"]:
         checkpoints.setdefault(c["after_session"], []).append(c)
-    options = {"dream_every": args.dream_every, "checkpoint_sessions": set(checkpoints)}
-    system = SYSTEMS[args.system]()
+    options = {"dream_every": args.dream_every, "checkpoint_sessions": set(checkpoints),
+               "replay": args.replay, "runs_root": ROOT / "runs"}
+    system = make_system(args.system)
     ctx = RunContext(bot=bot, workspace=ws, user=user, options=options)
     rng = random.Random(f"{user['user_id']}|{args.replay}")  # same shuffles across systems
 
@@ -129,11 +122,13 @@ async def run(args: argparse.Namespace) -> Path:
                     text = await system.answer(ctx, prompt, f"cli:probe:{p['probe_id']}")
                 calls = [r for r in LEDGER[n_before:] if r["ok"]]
                 picked = parse_choice(text, shown)
+                # Without tools, DeepSeek may still emit tool-call markup as text ("DSML ... invoke").
+                failure = "tool_attempt" if re.search(r"invoke name=|DSML", text) else "unparsed"
                 answers.append({
                     "probe_id": p["probe_id"], "attribute": p["attribute"],
                     "tests_items": p.get("tests_items", []),
                     "shown": shown, "raw": text.strip()[:300], "picked": picked,
-                    "role": p["option_roles"].get(picked, "unparsed") if picked else "unparsed",
+                    "role": p["option_roles"].get(picked, "unparsed") if picked else failure,
                     "correct": picked == p["answer"],
                     "prompt_tokens": sum(r["input"] for r in calls),
                 })

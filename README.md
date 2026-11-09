@@ -40,6 +40,8 @@ cp config/nanobot.example.json config/nanobot.local.json
 
 结果写在 `runs/<系统>/<用户>/r<重复>/`（不提交）：`result.json` 是答案、记忆大小和 token；`ledger.jsonl` 记录每次模型调用；`memory_<检查点>.json` 是记忆快照。
 
+已有系统：`nanobot_default`、`append_only`、`full_context`、`truncation:chars=8000`（或 `tokens=N`、`ratio=0.5`）、`summarization:ratio=0.5`。截断和摘要会读取原版的记忆快照，所以要先跑 `nanobot_default`；`run_batch` 会自动先跑它。
+
 新增系统：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint`、`answer`），然后注册到 `SYSTEMS`。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
