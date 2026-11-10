@@ -2,10 +2,12 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- 任务和进度：`TASKS.md`（末尾有"已发现的问题和风险"）
+- **新组员先看**：`docs/HANDOVER.md`（交接说明）
+- 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
+- 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
 - nanobot 记忆模块笔记：`notes/T1_nanobot_memory.md`
-- 数据格式：`data/FORMAT.md`；样例用户：`data/samples/`
+- 数据格式：`data/FORMAT.md`；样例用户：`data/samples/`；正式数据：`data/dev/`（10 人）、`data/test/`（30 人），生成器在 `gen/`
 
 ## 环境搭建（Windows）
 
@@ -46,5 +48,8 @@ cp config/nanobot.example.json config/nanobot.local.json
 - **已有系统**：`nanobot_default`、`append_only`、`full_context`、`truncation:chars=N|tokens=N|ratio=R`、`summarization:ratio=R|tokens=N`。截断和摘要读取原版的记忆快照，`run_batch` 会自动先跑原版。
 - **费用**：价格在 `config/prices.json`。比较系统时按无缓存价格计算，因为是否命中缓存取决于跑的先后顺序；实际花费另列一栏。
 - **新增系统**：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint` 和 `answer`），然后注册到 `SYSTEMS`。
+
+数据生成（T7/T8，需要 API，30 个用户约 $3）：`.venv/Scripts/python -m gen.generate --split dev --n 10`；已有的剧本和渲染缓存会复用。
+分析：`scripts/pilot_growth.py`（逐会话看记忆变化）、`scripts/error_analysis.py`（错题归因）。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
