@@ -158,6 +158,21 @@ The aim is to maintain concise and current user and project memory,
 reducing the tokens needed to reuse it while preserving useful facts and
 the conditions attached to them.
 
+\paragraph{Pilot observations.}
+We ran the pinned pipeline on two hand-written development users, with six
+and eight sessions, using DeepSeek-V4.1-Flash. The default pipeline answered all
+probes correctly, but its memory files still contained superseded values,
+retained a leave period after it had expired because no later conversation
+triggered Dream, and stored some user preferences in \texttt{SOUL.md}.
+Placing the complete history of 600--860 tokens directly in the prompt was
+equally accurate and required no maintenance calls, whereas the default
+pipeline spent roughly $1.4\times10^5$ input tokens per user on
+maintenance. These observations suggest that, with a capable model and
+short histories, the main open questions concern memory compactness and
+cost rather than answer accuracy, and that curation is only worth
+evaluating on considerably longer histories. They shape the benchmark
+scale, the metrics, and the extensions described below.
+
 % ---------------------------------------------------------------------
 \section{Research Questions}
 
@@ -231,9 +246,11 @@ baseline. Memory files are also assessed against atomic gold facts.
 
 \paragraph{Scale.}
 A pilot study on 10 development users precedes the main evaluation, which
-will use approximately 30 test users with 8--10 sessions each and around
-200 factual probes. Pilot users and rendering templates used for tuning
-are excluded from the test set. Final counts will be fixed after the
+will use approximately 30 test users with 15--20 sessions each and around
+200 factual probes. Histories are made long enough that the same attribute
+changes several times and memory can accumulate, since short histories
+favour placing the full conversation in the prompt. Pilot users and
+rendering templates used for tuning are excluded from the test set. Final counts will be fixed after the
 pilot and reported by category.
 
 % ---------------------------------------------------------------------
@@ -302,7 +319,10 @@ updates are validated together; failed edits retain the previous valid
 state and do not advance the consumed-history cursor. At most one bounded
 retry is allowed and all retries are costed. Scope is limited to user and
 project facts, without automatic skill generation or edits to
-\texttt{SOUL.md}.
+\texttt{SOUL.md}; user preferences are kept in \texttt{USER.md}. Because
+the default Dream may also write preferences to \texttt{SOUL.md}, active
+memory is measured over \texttt{SOUL.md}, \texttt{USER.md}, and
+\texttt{MEMORY.md} together for every system.
 
 \paragraph{Compression objective.}
 The target is fewer active memory tokens at comparable retained
@@ -331,7 +351,7 @@ System & Description \\
 \midrule
 Full context & All previous sessions in the prompt; a reference for cost and accuracy, not a guaranteed upper bound. \\
 Append-only & Unmodified Consolidator summaries accumulated without Dream editing. \\
-nanobot default & Unmodified Consolidator and Dream, with the controlled file permissions used by all memory variants. \\
+nanobot default & Unmodified Consolidator and Dream, with nanobot's own file permissions. \\
 Prompt-only & Stronger archive/Dream prompts requesting the same selection, merging, and scope handling, without an index or explicit edit planning. \\
 Summarization & Default memory condensed by a generic length-targeted summary, without relation classification or explicit validity metadata. \\
 Truncation & Default memory cut to fixed token budgets using a documented ordering rule, and to the fixed character cap proposed in~\cite{nanobotpr}. \\
@@ -366,7 +386,11 @@ by resampling users rather than treating correlated probes as independent.
 We evaluate useful information and resource use together:
 \begin{itemize}
   \item \emph{Accuracy.} Current-fact probe accuracy and stale-answer
-        rate, reported separately by information category.
+        rate, reported separately by information category. Since the
+        default pipeline may already answer most probes correctly,
+        accuracy is treated mainly as a constraint: a non-inferiority
+        margin relative to the default is fixed on the development set
+        before the test runs.
   \item \emph{Selection and retention.} Precision and recall of retained
         atomic facts, key-fact retention, and false-deletion rate among
         still-valid facts, including conditions and subject distinctions.
@@ -377,11 +401,12 @@ We evaluate useful information and resource use together:
         noise items, condition retention, and active-memory token ratio
         $T_{\mathrm{method}}/T_{\mathrm{default}}$ at the same checkpoint.
         Noise-marker matching is reported alongside semantic inspection.
-  \item \emph{Storage and context.} Characters, bytes, and tokens of active Markdown,
+  \item \emph{Storage and context.} Characters and tokens of active Markdown,
         sidecar metadata, and retained history are reported separately.
         We measure the memory contribution to the actual constructed
-        prompt and the full API input/output usage; a smaller Markdown
-        file alone does not establish a smaller request.
+        prompt and the full API input/output usage, and report memory
+        tokens separately from the fixed system-prompt overhead; a smaller
+        Markdown file alone does not establish a smaller request.
   \item \emph{Total cost.} All extraction, maintenance, validation, retry,
         and answer calls are included. Dataset-generation and evaluation
         judging costs are recorded separately from operating the agent.
@@ -389,7 +414,10 @@ We evaluate useful information and resource use together:
 
 For a workload of $Q$ queries, let $C_{\mathrm{maint}}$ be memory
 maintenance cost and $C_{\mathrm{query}}$ mean cost per answer, measured
-with the chosen provider's input/output prices and any cache discounts:
+with the chosen provider's input/output prices. Because provider-side
+prompt caching depends on the order in which runs are executed,
+comparisons price all input at the uncached rate and systems are run in
+interleaved order; the amount actually billed is reported separately:
 \[
  C_{\mathrm{total}}(Q)=C_{\mathrm{maint}}+Q C_{\mathrm{query}}.
 \]
@@ -442,20 +470,22 @@ overhead connects compactness to the cost of repeated use.
 \toprule
 Week & Lead & Tasks \\
 \midrule
-1 & Member 3 & Verify the pinned nanobot pipeline; define the data format and gold states; build the experiment harness, simple baselines, probe scoring, and token and cost accounting. \\
-2 & Member 1 & Implement the generator, dialogue rendering, filters, and memory-file metrics; manually inspect generated sessions. \\
-2 & Member 2 & Implement prompt-only curation, \textsc{ReviseMerge}, the additional \sys{} operations, and ablations. \\
-3 & Members 2, 3 & Pilot on 10 development users; freeze settings; run main experiments and ablations. \\
-3 & Member 1 & Audit semantic retention and analyse errors by pipeline stage. \\
+1 & R.~Gu & Verify the pinned nanobot pipeline; define the data format and gold states; build the experiment harness, simple baselines, probe scoring, and token and cost accounting. \\
+2 & R.~Gu & Implement the generator, dialogue rendering, and filters; generate the splits; manually inspect generated sessions. \\
+2 & Z.~Miao & Implement \textsc{ReviseMerge}, the additional \sys{} operations, and ablations. \\
+2 & J.~Shen & Implement memory-file metrics and the prompt-only baseline. \\
+3 & J.~Shen, Z.~Miao & Pilot on 10 development users; freeze settings; run main experiments and ablations. \\
+3 & R.~Gu & Analyse errors by pipeline stage. \\
 4 & All & Demonstration, presentation, reproducible release, and final report. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-\noindent Member~3 first builds the shared infrastructure, after which
-Member~1 (data and benchmark construction) and Member~2 (method and
-nanobot integration) work in parallel on top of it; Member~3 then leads
-evaluation and cost analysis. \todo{map the three roles to team members.}
+\noindent Ruixin Gu builds the shared infrastructure and then leads data
+and benchmark construction. Zihan Miao leads the method and its nanobot
+integration. Jinyan Shen leads evaluation and cost analysis, including the
+prompt-only baseline, which is implemented separately from the proposed
+method so that it is not tuned by the method's author.
 
 % ---------------------------------------------------------------------
 \section{Risks and Mitigation}
@@ -475,11 +505,14 @@ evaluation and cost analysis. \todo{map the three roles to team members.}
         audit semantic memory scoring on 20 runs. If time permits, add an
         external check on LongMemEval, reported separately from synthetic
         results.
-  \item \emph{No net saving or strong baseline.} Count initialization and
-        maintenance overhead, report break-even workloads, and retain
-        negative results. If default prompts already work well, focus the
-        analysis on remaining error categories, longer histories, and where
-        explicit operations help or add unnecessary cost.
+  \item \emph{No net saving or strong baseline.} The pilot already shows
+        that the default pipeline answers short histories accurately. We
+        therefore use longer histories, treat accuracy as a
+        non-inferiority constraint, and evaluate primarily on memory size,
+        stale and expired content, retention, and total cost. Initialization
+        and maintenance overhead are counted, break-even workloads are
+        reported, and negative results are retained, including the case
+        in which full context or the default pipeline remains cheapest.
 \end{itemize}
 
 \paragraph{Optional extensions.}
@@ -487,15 +520,16 @@ The following are not required for the core system or its cost
 evaluation and will be pursued only if time permits: (i) external
 validation on the knowledge-update category of
 LongMemEval~\cite{longmemeval}, using its prescribed question format and
-scoring \todo{confirm the subset size and licence}; (ii) an
+scoring, subject to the dataset's licence; (ii) an
 embedding-based retrieval baseline and embedding-based candidate
 retrieval within \sys{}; (iii) personalized tasks, such as recommending a
 meal or following a writing preference, scored against scripted
 constraints; (iv) controlled histories with low and high levels of
 repetition and noise; (v) the remaining \textsc{ReviseMerge} ablations,
 which disable the duplicate and complement relations or remove validity
-annotations; and (vi) a repetition of the main comparison with a
-stronger backbone model.
+annotations; and (vi) a smaller repetition of the main comparison with a
+weaker backbone model, to test whether explicit operations matter more
+when the model's own curation is less reliable.
 
 \section{Expected Outcomes}
 
@@ -513,7 +547,7 @@ reported rather than hidden by a smaller active memory file.
 % ---------------------------------------------------------------------
 \begin{thebibliography}{9}
 \small
-% TODO: verify every entry (authors, year, venue) before submission.
+% All entries checked against arXiv, ACL Anthology, or GitHub (9-10 November 2026).
 \bibitem{nanobot}
 HKUDS.
 \newblock nanobot: Your lightweight open-source personal agent.
@@ -542,7 +576,7 @@ D.~Wu, H.~Wang, W.~Yu, Y.~Zhang, K.-W.~Chang, and D.~Yu.
 \bibitem{locomo}
 A.~Maharana, D.-H.~Lee, S.~Tulyakov, M.~Bansal, F.~Barbieri, and Y.~Fang.
 \newblock Evaluating very long-term conversational memory of LLM agents.
-\newblock In \emph{Proceedings of ACL}, 2024.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 13851--13870, 2024.
 
 \bibitem{memgpt}
 C.~Packer, S.~Wooders, K.~Lin, V.~Fang, S.~G.~Patil, I.~Stoica, and J.~E.~Gonzalez.
