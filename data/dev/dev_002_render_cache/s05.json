@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, could you design a four-week 10k training plan for me? I want something structured but not overwhelming, and I’m happy to adjust it to fit real life.",
+   "timestamp": "2026-09-22 13:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely, Quinn. A safe four-week build works best with four runs per week: two easy runs, one quality session, and one longer run. Start with roughly 18–22 km in week 1, increase the long run gradually, and keep the quality session controlled—for example 6 × 2 minutes at a comfortably hard effort with 90 seconds easy between. Include at least two rest days and one optional mobility day. The plan should feel sustainable rather than maximal; if a session leaves you very sore, reduce the next run by 10–15 minutes. I can lay out each week in detail next.",
+   "timestamp": "2026-09-22 13:51"
+  },
+  {
+   "role": "user",
+   "content": "That approach works. Could you lay it out week by week as a table I can paste into a spreadsheet? I do most of my work in Excel.",
+   "timestamp": "2026-09-22 13:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—here’s a compact four-week table. Week 1: Tue easy 5 km; Thu 6 × 2 min hard/90 sec easy; Fri easy 4 km; Sun long 7 km. Week 2: Tue easy 5 km; Thu 5 × 3 min hard/2 min easy; Fri easy 5 km; Sun long 8 km. Week 3: Tue easy 6 km; Thu 4 × 5 min hard/2 min easy; Fri easy 5 km; Sun long 9 km. Week 4: Tue easy 4 km; Thu 3 × 3 min brisk/2 min easy; Fri easy 3 km; Sun 10 km relaxed. Keep all easy runs conversational.",
+   "timestamp": "2026-09-22 13:56"
+  },
+  {
+   "role": "user",
+   "content": "One scheduling constraint: I run on Friday mornings, so keep Friday as an easy run rather than a workout. Can you adjust the table around that?",
+   "timestamp": "2026-09-22 13:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—Friday stays easy. Revised structure: Tuesday easy run, Thursday quality session, Friday easy morning run, Sunday long run. Week 1: Tue 5 km easy, Thu 6 × 2 min, Fri 4 km easy, Sun 7 km long. Week 2: Tue 5 km easy, Thu 5 × 3 min, Fri 5 km easy, Sun 8 km long. Week 3: Tue 6 km easy, Thu 4 × 5 min, Fri 5 km easy, Sun 9 km long. Week 4: Tue 4 km easy, Thu 3 × 3 min brisk, Fri 3 km easy, Sun 10 km relaxed. Put the quality session on Thursday so Friday remains comfortable.",
+   "timestamp": "2026-09-22 13:58"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. Unrelated, the Corstead printer on our floor jammed twice this morning, so I’m behind.",
+   "timestamp": "2026-09-22 13:59"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating—hopefully it’s sorted now. Back to the plan: keep the easy days genuinely easy, around a pace where you can speak in full sentences. For the quality sessions, warm up for 10 minutes, run the reps at “comfortably hard” rather than sprinting, then cool down 5–10 minutes. If you miss a run, don’t stack sessions on consecutive days; just skip it or shorten the next easy run. Week 4 is a slight taper, so resist adding extra distance—the 10 km should feel controlled, not all-out.",
+   "timestamp": "2026-09-22 14:02"
+  },
+  {
+   "role": "user",
+   "content": "Great. Could you give me a short checklist for pacing and race-day pacing for the final 10 km?",
+   "timestamp": "2026-09-22 14:04"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this checklist: (1) Start the 10 km 10–15 seconds per km slower than your goal pace. (2) Settle into even effort by 2 km; check breathing, not just watch pace. (3) At 5 km, assess—if relaxed, hold pace; if strained, back off slightly. (4) From 7 km, increase effort only if form is still good. (5) Finish the last 1 km strong but not sprinting from too far out. In the final week, keep runs short and easy, prioritise sleep, and avoid new shoes or unfamiliar food. Aim to arrive warmed up but not tired.",
+   "timestamp": "2026-09-22 14:07"
+  }
+ ],
+ "warnings": []
+}

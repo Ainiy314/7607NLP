@@ -40,7 +40,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--data", default=str(ROOT / "data"))
     ap.add_argument("--scripts-only", action="store_true", help="write scripts without calling the model")
-    ap.add_argument("--tries", type=int, default=3)
+    ap.add_argument("--tries", type=int, default=4)
     args = ap.parse_args(argv)
 
     base = Path(args.data) / args.split

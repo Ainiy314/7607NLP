@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, can you help me plan a week of simple meal-prep lunches? I like answers as short bullet points so I can scan them quickly.",
+   "timestamp": "2026-09-07 14:02"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. A simple lunch-prep formula: 1) pick a protein, 2) add a grain or starchy base, 3) pack in vegetables, 4) add sauce or dressing separately. For five weekday lunches, choose two base recipes and alternate them so prep stays short. Example structure: grain bowl, soup with bread, and a bean salad. Before I map out the week, tell me any dietary limits and whether you want hot or cold lunches.",
+   "timestamp": "2026-09-07 14:04"
+  },
+  {
+   "role": "user",
+   "content": "I'm vegetarian, so no meat or fish. Please keep it lunch-only and make-ahead friendly.",
+   "timestamp": "2026-09-07 14:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a five-lunch plan using two prep sessions: • Chickpea-quinoa bowls: cook quinoa, roast peppers and zucchini, add chickpeas, lemon-tahini dressing. • Lentil soup: make a big pot with carrots, celery, tomatoes; portion and freeze half. • White bean salad: white beans, cucumber, tomato, feta, olives, oregano vinaigrette. • Egg and potato frittata: bake in a tray, slice into portions. • Pasta salad: rotini, peas, spinach, pesto, white beans. Prep once, then mix-and-match components.",
+   "timestamp": "2026-09-07 14:09"
+  },
+  {
+   "role": "user",
+   "content": "Side note: the cafe downstairs, Marrow, repainted its sign again. Anyway, could you turn that into a compact shopping list by category?",
+   "timestamp": "2026-09-07 14:11"
+  },
+  {
+   "role": "assistant",
+   "content": "That sign repaint sounds like one of those small local updates. For a compact shopping list, group by aisle: • Produce: peppers, zucchini, cucumber, tomatoes, spinach, carrots, celery, lemons, garlic, onions. • Pantry: quinoa, lentils, white beans, chickpeas, pasta, olives, tahini, pesto, olive oil, vinegar. • Dairy/chilled: feta, eggs, potatoes. • Spices: oregano, cumin, salt, pepper. Check what you already have before buying; frozen spinach and canned beans are fine shortcuts.",
+   "timestamp": "2026-09-07 14:12"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a sensible prep order for one session so I’m not chopping forever?",
+   "timestamp": "2026-09-07 14:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes — work in this order: 1) Start the longest items first: lentils simmering and potatoes/peppers roasting. 2) While those cook, make quinoa or pasta. 3) Chop cool-safe veg: cucumber, tomatoes, spinach; keep dressing separate. 4) Mix bean salad and portion into containers. 5) Bake frittata last or first depending on oven space; slice when cool. 6) Cool everything before sealing. 7) Pack wet components at the bottom or in small jars. Clean as you go to avoid a pile-up.",
+   "timestamp": "2026-09-07 14:14"
+  },
+  {
+   "role": "user",
+   "content": "What containers and storage tips will keep things from going soggy later in the week?",
+   "timestamp": "2026-09-07 14:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Use airtight containers and keep dressings separate in small jars. For grain bowls, layer grain at the bottom, then protein, then veg; add dressing at lunch. Salads: pack cucumber and tomato separately or drain well; spinach should be dry. Soups and frittata freeze well in portions; thaw overnight in the fridge. Label containers with contents and date. Glass or sturdy plastic both work; leave a little headspace for expansion if freezing. Aim to eat softer items earlier in the week and sturdier ones later.",
+   "timestamp": "2026-09-07 14:16"
+  }
+ ],
+ "warnings": []
+}

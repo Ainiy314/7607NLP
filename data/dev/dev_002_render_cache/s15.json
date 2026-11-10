@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I'm putting together a small user study and need help drafting interview questions. For context, my new project is analysing survey results for a city library, and I want the interviews to dig into why people answered the way they did. Can you suggest a short question set?",
+   "timestamp": "2026-11-15 16:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a short, neutral set that moves from context to specifics: 1) Tell me about the last time you looked at or discussed the library’s survey results. 2) What were you hoping to learn? 3) What stood out or confused you? 4) How did you use that information? 5) What would make the results easier to understand or act on? 6) Is there anything I should have asked? Keep questions open-ended, avoid “easy” or “useful,” and pilot with one person. For a small study, 5–6 questions is usually enough.",
+   "timestamp": "2026-11-15 16:35"
+  },
+  {
+   "role": "user",
+   "content": "That's helpful. I also need to keep it to about 20 minutes, so can you trim it to five core questions and add probes? I saw an old Selvale cartoon on the flight screen",
+   "timestamp": "2026-11-15 16:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Trim to five core questions with one probe each: 1) Walk me through the last time you used the library or its survey results. 2) What were you trying to find or decide? 3) What was easy or hard about that? 4) What would have made it clearer or faster? 5) If you could change one thing, what would it be? Probes: “Can you say more?”, “What happened next?”, “How did you decide?” That in-flight discovery sounds like a nice distraction. Keep each answer to 3–4 minutes.",
+   "timestamp": "2026-11-15 16:37"
+  },
+  {
+   "role": "user",
+   "content": "Good. I need to make sure the questions don't bias people toward saying the library survey was easy or useful. Can you revise the wording and suggest a note-taking template? Also, the new project is due on December 26, so I need something practical.",
+   "timestamp": "2026-11-15 16:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Revised wording: 1) “Describe how you approached the library survey results.” 2) “What did you expect to find?” 3) “Which parts required extra effort to interpret?” 4) “What information did you need that wasn’t clear?” 5) “What single change would help you use the results?” Note-taking template: columns for participant ID, question, key quote, observation, follow-up, and a final “emerging theme” row. Capture exact phrases, mark nonverbal cues, and review notes within 24 hours. Given the December 26 deadline, keep the template to one page and assign a note-taker.",
+   "timestamp": "2026-11-15 16:39"
+  },
+  {
+   "role": "user",
+   "content": "Can you also give me a brief opening script and consent line for the session?",
+   "timestamp": "2026-11-15 16:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Opening script: “Thanks for joining. This is a short, informal conversation about how people read and use the library’s survey results. There are no right or wrong answers, and you can skip any question. With your permission, I’ll take notes so I don’t miss details; I won’t quote you by name. Do you have any questions before we start?” Consent line: “Do you agree to take part and to have anonymous notes taken for analysis?” Then begin with the first core question and keep pauses comfortable.",
+   "timestamp": "2026-11-15 16:41"
+  }
+ ],
+ "warnings": []
+}

@@ -8,8 +8,9 @@ re-rendered (up to --tries times):
   1. deterministic: every `evidence` phrase appears verbatim in a user turn, and each
      noise marker appears exactly once in the dialogue, so noise is not woven into the
      task (FINDINGS.md F11);
-  2. an LLM judge lists personal facts the user states beyond the script. If this still
-     fails on the last try, the dialogue is kept and the facts are reported as warnings.
+  2. an LLM judge lists personal facts the user states beyond the script. If no rewrite
+     removes them, the first dialogue that passed filter 1 is kept and the facts are
+     reported as warnings.
 Rendered sessions are cached next to the output, so a rerun only calls the model for
 missing sessions. Gold states and memory_gold come from gen.state, never from the LLM.
 """
@@ -54,7 +55,8 @@ ALLOWED facts are listed below. List every OTHER lasting personal fact the user 
 themselves or people close to them: where they live or work, job, colleagues, family, pets,
 schedules, routines, diet, health, allergies, habits, or general preferences about how they like
 answers. Ignore details that only describe the current request (for example what an email should
-say, how many guests are coming, the budget for this one purchase) and ignore the ASIDES.
+say, how many guests are coming, the budget for this one purchase, or a request to format
+this particular answer as a table or list) and ignore the ASIDES. When unsure, leave it out.
 Return JSON: {"extra": ["...", ...]} (an empty list if there are none)."""
 
 
@@ -79,8 +81,11 @@ def check_dialogue(session: dict, turns: list[dict]) -> list[str]:
     return problems
 
 
-def judge_extra_facts(client: OpenAI, model: str, session: dict, turns: list[dict]) -> list[str]:
+def judge_extra_facts(client: OpenAI, model: str, session: dict, turns: list[dict],
+                      first_name: str = "") -> list[str]:
     facts, asides = _phrases(session)
+    if first_name:
+        facts = facts + [f"my name is {first_name}"]
     user_lines = "\n".join(f"- {t['content']}" for t in turns if t["role"] == "user")
     msg = ("ALLOWED:\n" + "\n".join(f"- {f}" for f in facts)
            + "\nASIDES:\n" + "\n".join(f"- {a}" for a in asides)
@@ -108,6 +113,7 @@ def render_session(client: OpenAI, model: str, persona: dict, session: dict, tri
     )
     messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user_msg}]
     extra: list[str] = []
+    fallback = None   # first dialogue that passed the deterministic filters, kept if later rewrites break them
     for attempt in range(1, tries + 1):
         resp = client.chat.completions.create(
             model=model, messages=messages, temperature=0.8,
@@ -121,7 +127,9 @@ def render_session(client: OpenAI, model: str, persona: dict, session: dict, tri
         except (json.JSONDecodeError, KeyError, TypeError):
             turns, problems = [], ["the output was not the requested JSON"]
         if not problems and check_facts:
-            extra = judge_extra_facts(client, model, session, turns)
+            extra = judge_extra_facts(client, model, session, turns, persona["name"].split()[0])
+            if fallback is None:
+                fallback = (turns, extra)
             if extra and attempt < tries:
                 problems = [f"the user reveals a personal fact that is not allowed: {x}" for x in extra]
         if not problems:
@@ -133,6 +141,9 @@ def render_session(client: OpenAI, model: str, persona: dict, session: dict, tri
             {"role": "user", "content": "Rewrite the whole conversation and fix these problems:\n"
                                         + "\n".join(f"- {p}" for p in problems)},
         ]
+    if fallback is not None:
+        turns, extra = fallback
+        return _timestamp(turns, session["date"], rng), [f"unplanned fact kept after {tries} tries: {x}" for x in extra]
     raise RuntimeError(f"{session['session_id']}: could not pass the filters in {tries} tries")
 
 
@@ -211,7 +222,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--out")
     ap.add_argument("--config", default=str(ROOT / "config" / "nanobot.local.json"))
     ap.add_argument("--model", default="deepseek-flash")
-    ap.add_argument("--tries", type=int, default=3)
+    ap.add_argument("--tries", type=int, default=4)
     ap.add_argument("--rerender", action="store_true", help="ignore cached sessions")
     ap.add_argument("--no-fact-check", action="store_true", help="skip the LLM check for unplanned personal facts")
     args = ap.parse_args(argv)

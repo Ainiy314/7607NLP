@@ -43,7 +43,9 @@ def main() -> None:
 
     script = json.loads(Path(args.script).read_text(encoding="utf-8"))
     uid = script["user_id"]
-    user = json.loads((Path(args.script).with_name(uid + ".json")).read_text(encoding="utf-8"))
+    sp = Path(args.script)   # the user file sits next to the script (pilot) or one level up (data/<split>/scripts)
+    uf = next(f for f in (sp.with_name(uid + ".json"), sp.parent.parent / (uid + ".json")) if f.exists())
+    user = json.loads(uf.read_text(encoding="utf-8"))
     run = Path(args.runs) / args.system / uid / f"r{args.replay}"
     ledger = [json.loads(l) for l in (run / "ledger.jsonl").read_text(encoding="utf-8").splitlines() if l]
     maint = defaultdict(lambda: {"compact": 0, "dream": 0, "dream_calls": 0})
