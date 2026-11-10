@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to build a simple chore rota for a household — something fair and easy to stick to. Can you help me set up the structure? I'd rather keep it to one page and avoid anything complicated.",
+   "timestamp": "2026-09-25 16:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a weekly rotation instead of fixed daily owners. List core tasks — kitchen surfaces, bins, bathroom, floors, dishes, and any pet care — then assign one primary and one backup per task each week. Use a four-week cycle so repeats are predictable, and count heavier jobs as double when balancing. Add a short Sunday reset to catch missed items. Keep every task to 20–30 minutes. If you tell me how many people are on the rota, I can lay it out as a table with placeholder initials and a swap note.",
+   "timestamp": "2026-09-25 16:48"
+  },
+  {
+   "role": "user",
+   "content": "I live with a cat named Miso, so litter and feeding need to be in the rota as separate lines. Can you make it a clean weekly table with placeholder initials?",
+   "timestamp": "2026-09-25 16:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a copyable structure. Columns: Week | Kitchen | Bins | Bathroom | Floors | Cat litter | Cat feeding | Backup. Rows: Week 1–4, with two underscores per cell for initials. Split cat care so litter is a daily scoop and feeding is a twice-daily check — don't bundle them into one weekly tick, or it gets skipped. Rotate each column down one row every Monday. Add a rule that the backup covers anything missed by Sunday evening, and that swaps are agreed in writing. Each task should stay under 30 minutes.",
+   "timestamp": "2026-09-25 16:51"
+  },
+  {
+   "role": "user",
+   "content": "I have a dairy allergy, so if the rota mentions kitchen cleaning products or shared food shelves, keep those as separate lines. Also, a pigeon sat on the Marlyn sign all morning.",
+   "timestamp": "2026-09-25 16:51"
+  },
+  {
+   "role": "assistant",
+   "content": "That pigeon sounds like it had a plan. For the rota, keep kitchen cleaning products as its own line separate from food-shelf tidying, and add a short note like “check labels” beside any shared shelf reset. You don't need product detail in the table — a line such as “kitchen products: store separately” is enough. I'd also add a weekly reset column for bins, fridge check, and stray dishes. Those three are the tasks most often skipped and most likely to cause friction later.",
+   "timestamp": "2026-09-25 16:51"
+  },
+  {
+   "role": "user",
+   "content": "the deadline for my project is November 10, so could the rota include a reduced-load week for busy periods? Essentials only in that week, with heavier jobs moved elsewhere.",
+   "timestamp": "2026-09-25 16:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes — build a “light week” row into the cycle. Essentials only: bins, dishes, bathroom wipe-down, and cat litter and feeding. Move floors, oven, fridge clear-out, and deep cleaning to the weeks before or after. In a four-week cycle, mark Week 3 as light and note that the backup covers essentials only. That keeps standards from slipping without dumping extra work on anyone. Add one line at the bottom: “light week repeats as needed; announce it a week ahead” so nobody is caught out by the change.",
+   "timestamp": "2026-09-25 16:53"
+  },
+  {
+   "role": "user",
+   "content": "That works. Can you give me a final compact version I can copy into a note, with placeholder initials?",
+   "timestamp": "2026-09-25 16:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Copy this:\n\nWeek | Kitchen | Bins | Bathroom | Floors | Cat litter | Cat feeding | Backup\nW1: __ | __ | __ | __ | __ | __ | __\nW2: rotate each initial down one column\nW3: LIGHT WEEK — bins, dishes, bathroom wipe, cat care only\nW4: rotate again\n\nRules: backup covers missed tasks by Sunday evening; swaps agreed in writing; cat litter daily, feeding twice daily; each task under 30 minutes; light week announced a week ahead. Keep the whole thing on one page and review it monthly.",
+   "timestamp": "2026-09-25 16:54"
+  }
+ ],
+ "warnings": []
+}

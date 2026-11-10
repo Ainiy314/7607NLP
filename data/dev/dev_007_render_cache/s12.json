@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help writing notes for a sprint retrospective. Can you give me a simple structure I can fill in during the meeting? Also, the Torane kiosk near the pier was closed today.",
+   "timestamp": "2026-10-26 15:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. Use a four-part template: 1) Sprint goal and outcome, 2) What went well, 3) What didn’t go well, 4) Actions with owners and dates. Keep bullets short and outcome-focused, and separate observations from opinions. For each action, write “Owner — action — due date” so it’s easy to follow up. Sorry to hear the kiosk was closed, by the way. If you paste in rough notes after the meeting, I can help tighten them into a clean summary.",
+   "timestamp": "2026-10-26 15:48"
+  },
+  {
+   "role": "user",
+   "content": "That structure works. For context, my new project is organising a social campaign for a bookshop, so I want the retro notes to separate sprint delivery from upcoming planning.",
+   "timestamp": "2026-10-26 15:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Good distinction. Add a short “Sprint delivery” section and a separate “Upcoming planning” section, then keep the retro discussion focused on the sprint first. In the planning section, capture only open questions, dependencies, and next steps—not a full project plan. If the bookshop campaign work affected this sprint, note it as context only, not as a retro action. A useful closing line is: “Decisions: … / Actions: … / Parking lot: …” so the notes stay scannable.",
+   "timestamp": "2026-10-26 15:53"
+  },
+  {
+   "role": "user",
+   "content": "I should also flag that the new project is due on November 29, so any actions need realistic dates.",
+   "timestamp": "2026-10-26 15:55"
+  },
+  {
+   "role": "assistant",
+   "content": "Then make due dates explicit and avoid vague timing. In the notes, add a “Dependencies and deadlines” line with “New project due: November 29,” then assign retro actions dates that leave review time before that deadline. For each action, ask: what is the first concrete step, who owns it, and when will it be checked? If something cannot be dated confidently, log it as an open question rather than an action.",
+   "timestamp": "2026-10-26 15:56"
+  },
+  {
+   "role": "user",
+   "content": "Also, my yoga classes moved from Thursday evenings to Saturday afternoons, so I’m a bit off routine—doesn’t need to go in the notes.",
+   "timestamp": "2026-10-26 15:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Understood—I’ll keep that out of the retrospective notes. To keep the notes useful without overloading them, use three columns: “Observation,” “Impact,” and “Next step.” That forces each item to say why it mattered and what changes. For discussion points that don’t produce an action, put them in a parking lot. At the end, review actions aloud and confirm owners. If you want, send me your rough bullets and I’ll help turn them into a concise, shareable draft.",
+   "timestamp": "2026-10-26 15:57"
+  },
+  {
+   "role": "user",
+   "content": "One more thing: my new manager is Ellen Park, so I might need a version of the notes that’s easy to share upward.",
+   "timestamp": "2026-10-26 15:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Good call. Keep two versions: a working version with detailed discussion notes, and a short upward-sharing version with four headings—Sprint outcome, Key learnings, Decisions, Actions with owners and dates. The shareable version should be neutral and concise: no raw complaints, no side conversations, and no unnecessary context. Add a one-line summary at the top and a “Risks/dependencies” section that includes the November 29 deadline. I can help you draft both from the same bullets.",
+   "timestamp": "2026-10-26 15:58"
+  }
+ ],
+ "warnings": []
+}

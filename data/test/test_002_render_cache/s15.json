@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to build a simple chore rota for a shared flat. Can you help me make one that's fair and easy to stick to?",
+   "timestamp": "2026-11-12 19:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a simple structure: list 4–6 recurring chores, assign each to a weekday slot, and rotate one slot per week. Keep one 20-minute shared reset (e.g., bins + surfaces) so nothing piles up. Add two rules: swaps must be agreed 24 hours ahead, and missed tasks roll to the next person in rotation. If you tell me how many flatmates you have, I can turn this into a four-week table; otherwise I’ll use placeholder names like Flatmate A–D.",
+   "timestamp": "2026-11-12 19:25"
+  },
+  {
+   "role": "user",
+   "content": "Sorry, slightly random—I dropped Canva and now use HubSpot for planning, so a plain table I can paste in works best.",
+   "timestamp": "2026-11-12 19:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Got it—plain table it is. Here’s a reusable pattern: rows = chores (kitchen surfaces, bins/recycling, bathroom, floors, shared reset); columns = Week 1–4 with Flatmate A–D. Each week, shift names one column to the right. Put the table somewhere visible and set a fixed swap deadline, e.g., Sunday 18:00. That keeps it fair without daily negotiation. If you want, I can tighten the chore list to five items and add effort labels so heavy tasks rotate evenly.",
+   "timestamp": "2026-11-12 19:28"
+  },
+  {
+   "role": "user",
+   "content": "I've moved onto a new project, planning a launch campaign for a tea brand, so my weeks are tight. Could the rota be low-maintenance—like one check-in per week and clear defaults?",
+   "timestamp": "2026-11-12 19:28"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—use a default rota with no daily check-ins. Set one weekly review, say Sunday evening, where swaps are confirmed. Defaults: each person owns one primary chore for the week; if they swap, they post it in the flat chat before the deadline. Add a ‘catch-up’ slot at the weekend for anything missed. Keep the list short: four core chores plus one shared reset. That way the rota runs even in a busy week, and you only need to intervene when someone flags a conflict.",
+   "timestamp": "2026-11-12 19:30"
+  },
+  {
+   "role": "user",
+   "content": "the new project's deadline is December 8, so I want the rota set before then. Also, the Pelbrask newsstand switched to a new owner.",
+   "timestamp": "2026-11-12 19:30"
+  },
+  {
+   "role": "assistant",
+   "content": "That ownership change sounds like a local shift—hope it settles smoothly. For the rota: set it up this week, run a one-week trial, then finalise before 8 December. Use the same table but add a ‘trial week’ column so people can flag unrealistic tasks. At the end of the trial, lock the rotation and keep only the swap rule. That gives you a buffer before your deadline without over-planning. If you paste your flatmate count and chore list, I can format the final table.",
+   "timestamp": "2026-11-12 19:33"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a final version with tasks and a rotation I can copy?",
+   "timestamp": "2026-11-12 19:33"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a copyable starter:\n| Chore | Week 1 | Week 2 | Week 3 | Week 4 |\n| Kitchen surfaces | A | B | C | D |\n| Bins/recycling | B | C | D | A |\n| Bathroom | C | D | A | B |\n| Floors/vacuum | D | A | B | C |\n| Shared reset | All | All | All | All |\nRules: rotate names one column weekly; swaps by Sunday 18:00 in the flat chat; missed tasks move to the next person. Replace A–D with flatmate names and adjust chores to your flat. Run a one-week trial, then lock it.",
+   "timestamp": "2026-11-12 19:35"
+  }
+ ],
+ "warnings": []
+}

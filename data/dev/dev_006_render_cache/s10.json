@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help writing notes for our sprint retrospective. Side note: the Tamrow billboard outside my window finally changed, so my focus is a little scattered.",
+   "timestamp": "2026-10-19 18:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted on the billboard distraction. For retro notes, use a simple four-part structure: (1) sprint goal and outcome, (2) what worked, (3) what didn’t, (4) action items with owner and due date. Keep bullets short and evidence-based: link each observation to a specific event or metric. Capture decisions separately from discussion so the notes don’t read like a transcript. End with 2–3 owned actions and a review date. If you want, paste your raw notes and I’ll help tighten them into a clean format.",
+   "timestamp": "2026-10-19 18:41"
+  },
+  {
+   "role": "user",
+   "content": "For the metrics part, I've switched from Excel to Power BI for my work, so I’d like the notes to mention using a dashboard to track action items instead of a spreadsheet.",
+   "timestamp": "2026-10-19 18:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Good idea. In the notes, add a short “Tracking” section: action items live in a Power BI dashboard, with fields for owner, status, due date, and sprint. Keep the retro narrative separate from the dashboard so the notes stay readable. Suggest one metric per action—for example, age of open item, completion rate, or carryover count—and review it at the start of the next retro. Avoid listing too many metrics; 3–4 are enough. Also note who updates the dashboard and when, so it doesn’t go stale.",
+   "timestamp": "2026-10-19 18:44"
+  },
+  {
+   "role": "user",
+   "content": "One more thing: Tom Fischer is still my manager, so the notes need to be clear enough to forward without extra context.",
+   "timestamp": "2026-10-19 18:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Then write for a reader who wasn’t in the room. Start with a one-sentence sprint summary, then use plain-language bullets instead of shorthand. Put decisions and risks near the top, and add a short “Context” line only where needed. For each action item, include owner, due date, and expected outcome. Avoid blame language; describe the system or process issue. Before sending, check that every acronym is expanded once and every action has an owner. That should make the notes forwardable without a cover note.",
+   "timestamp": "2026-10-19 18:45"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a compact template I can fill in during the retro? I want something short enough to complete live and still share afterward.",
+   "timestamp": "2026-10-19 18:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use this compact template: Sprint/date; Goal & outcome (1–2 lines); What worked (3 bullets max); What didn’t (3 bullets max); Decisions/risks (optional); Action items table — Action | Owner | Due | Status. Add a Tracking line: dashboard used and review date. During the retro, capture only decisions, evidence, and actions; park off-topic discussion in a “follow-up” list. Afterward, rewrite shorthand into plain language and assign every action an owner and date. If you paste your filled-in notes here, I can tighten them before you share.",
+   "timestamp": "2026-10-19 18:47"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to write notes for our sprint retrospective. Can you help me structure them so they’re useful and not just a wall of complaints?",
+   "timestamp": "2026-09-17 13:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a one-line sprint context: goal, dates, and whether the goal was met. Then use four sections: What went well, What didn’t go well, Decisions, and Action items. Keep each bullet evidence-based and short. For action items, capture the action, an owner, a due date, and a success check. End with a short parking-lot list for topics that need a separate conversation. If you want, I can turn that into a fill-in template you can paste into a doc.",
+   "timestamp": "2026-09-17 13:41"
+  },
+  {
+   "role": "user",
+   "content": "I live in Sheung Wan. Could you give me a fill-in template with headings?",
+   "timestamp": "2026-09-17 13:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a compact fill-in template: Sprint context: goal / outcome / dates. What went well: 2–3 bullets with examples. What didn’t go well: 2–3 bullets focused on process, not people. Decisions: decision + rationale + date. Action items: action | owner | due date | success check. Parking lot: topics for follow-up. Keep bullets under about 15 words so the notes stay scannable. Fill it during the retro and clean it up immediately after.",
+   "timestamp": "2026-09-17 13:44"
+  },
+  {
+   "role": "user",
+   "content": "Also, a Quodell delivery van blocked the road for an hour. Back to the retro: should I separate team issues from process issues?",
+   "timestamp": "2026-09-17 13:44"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating—hope the rest of the day improved. Yes, separate them. Use “Team & collaboration” for how people worked together and “Process & systems” for workflows, tools, handoffs, and planning. That keeps the conversation from sounding personal and makes action items easier to assign. If an issue spans both, put it under process and note the collaboration impact in one sentence. A simple two-column split is enough; no need for a complicated taxonomy.",
+   "timestamp": "2026-09-17 13:44"
+  },
+  {
+   "role": "user",
+   "content": "I'm allergic to dairy, so I’ll skip the retro snacks. Can you suggest phrasing for action items that sounds neutral rather than blaming?",
+   "timestamp": "2026-09-17 13:45"
+  },
+  {
+   "role": "assistant",
+   "content": "For neutral action items, use this formula: action + owner + date + success check, and avoid names in the problem statement. For example: “Update the release checklist to include rollback steps; owner: release lead; due: next Wednesday; check: checklist reviewed in planning.” Or “Clarify the handoff point between design and engineering; owner: team lead; due: Friday; check: both teams confirm.” Focus on the process change, not who “failed.”",
+   "timestamp": "2026-09-17 13:48"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a final note-taking layout I can paste into a doc, with sections for decisions and owners?",
+   "timestamp": "2026-09-17 13:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready layout: Sprint context: goal / outcome / dates. What went well: 2–3 evidence-based bullets. What didn’t go well: 2–3 process-focused bullets. Decisions: decision | rationale | date. Action items: action | owner | due date | success check. Parking lot: topics for follow-up. Close the retro by reading back each action item, confirming the owner and date, and asking for one quick written pulse on how the session felt. That gives everyone clear next steps before they leave.",
+   "timestamp": "2026-09-17 13:51"
+  }
+ ],
+ "warnings": []
+}

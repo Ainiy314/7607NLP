@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help making a study plan for an online course. I'm still unpacking boxes at my new place in Tseung Kwan O, so I want something simple and low-maintenance that I can actually follow.",
+   "timestamp": "2026-11-03 18:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help, Elliot. A simple structure: pick a fixed weekly study block, split each module into watch/read, practise, and review; keep a one-page tracker with date, module, task, and status; end each week with a 20-minute recap and a short list of questions. For a six-week course, aim for one module per week plus a buffer week. If you tell me the course length and roughly how many hours per week you want to budget, I can turn this into a week-by-week plan.",
+   "timestamp": "2026-11-03 18:29"
+  },
+  {
+   "role": "user",
+   "content": "Let's keep it generic—use a six-week example with five hours a week as a placeholder. By the way, the Quoane ferry was ten minutes late, so I'm a bit behind today. Can you lay out the weekly tasks?",
+   "timestamp": "2026-11-03 18:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. For a six-week, five-hour-per-week plan: Week 1: 60 min setup and skim syllabus, 120 min first module, 60 min notes, 60 min review. Weeks 2–5: 150 min new material, 90 min exercises, 60 min notes/flashcards, 30 min weekly recap; use Week 5 to catch up. Week 6: 120 min revision, 90 min practice test, 60 min error review, 30 min final checklist. Keep one buffer slot each week for overflow. Track only three statuses: not started, in progress, done. Hope the rest of the day smooths out.",
+   "timestamp": "2026-11-03 18:34"
+  },
+  {
+   "role": "user",
+   "content": "That's useful. Also, my sister can't have eggs, so I'm double-checking a lunch plan, but I don't want that to derail the study plan. Can you suggest a checklist for each study session?",
+   "timestamp": "2026-11-03 18:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted—keep meal planning separate from study time. Use a five-item session checklist: 1) open tracker and pick one task, 2) set a 25-minute timer and remove distractions, 3) take a 5-minute break and write one question, 4) do 15 minutes of active recall or practice, 5) log status and the next tiny action. That keeps each session short, repeatable, and easy to restart if you miss a day.",
+   "timestamp": "2026-11-03 18:35"
+  },
+  {
+   "role": "user",
+   "content": "Good. How should I handle weeks when I fall behind without scrambling everything?",
+   "timestamp": "2026-11-03 18:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a triage rule: first protect the weekly recap, then finish the current module’s practice task, then catch up on readings. If you’re behind, don’t shift every future week—move only the buffer slot and reduce optional notes. Add a 15-minute reset at the start of the next session: list what’s unfinished, choose one item, and mark the rest “later.” If two weeks slip, cut one low-value activity rather than doubling up.",
+   "timestamp": "2026-11-03 18:39"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a one-page tracker format I can copy into a doc?",
+   "timestamp": "2026-11-03 18:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a simple table with columns: Week, Module, Main task, Practice done?, Review done?, Status, Next action. Add rows for Weeks 1–6 plus one buffer row. Under the table, keep three lines: “This week’s one goal,” “Question to resolve,” and “If behind, do this first.” Fill it at the start and end of each study block, and use only three statuses—not started, in progress, done—so the page stays quick to update.",
+   "timestamp": "2026-11-03 18:45"
+  }
+ ],
+ "warnings": []
+}

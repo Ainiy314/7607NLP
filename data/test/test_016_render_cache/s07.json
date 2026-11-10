@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Could you help me summarise a long article into key points? I'm still unpacking boxes at my new place in Kennedy Town, so I want a quick method I can reuse rather than a one-off summary.",
+   "timestamp": "2026-10-03 16:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use a three-pass method: first read only headings and the opening/closing paragraphs to capture the thesis; second, mark each paragraph as claim, evidence, or caveat; third, compress into 5–8 bullets, one idea per bullet, each with the claim plus the strongest supporting detail. Keep recommendations separate from findings. If you paste the article or its section headings, I can draft the bullets and then tighten them to your target length. How long should the final summary be, and is it for a briefing or personal notes?",
+   "timestamp": "2026-10-03 16:51"
+  },
+  {
+   "role": "user",
+   "content": "I found it—it's a feature on how cities are redesigning streets for heat waves. I got sidetracked because the Selith bakery by the tram stop had a queue around the block. Can you give me a bullet template while I pull the text?",
+   "timestamp": "2026-10-03 16:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Sounds like a busy detour. For the template, use four buckets: 1) Core argument—one sentence; 2) Main strategies—3–5 bullets naming each intervention; 3) Evidence/results—numbers, pilot outcomes, or case examples; 4) Limits—cost, maintenance, equity, or funding caveats. Then add a final “So what” bullet for the practical takeaway. Paste the headings or paragraphs and I’ll fill the template and flag anything that looks like opinion rather than evidence.",
+   "timestamp": "2026-10-03 16:55"
+  },
+  {
+   "role": "user",
+   "content": "I have less reading time because I now run on Friday mornings, not Monday and Friday mornings. Here's the gist: the article covers reflective roofs, shade trees, and permeable pavement; pilot projects reported lower surface temperatures; critics worry about cost and maintenance.",
+   "timestamp": "2026-10-03 16:55"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a first-pass key-point set from that gist:\n• The article’s thesis: cities are treating street heat as a design problem, not just a weather problem.\n• Three interventions: reflective roofs, shade trees, and permeable pavement.\n• Reported finding: pilot projects lowered surface temperatures.\n• Main caveat: critics point to cost and ongoing maintenance.\n• Practical takeaway: combine interventions rather than relying on one fix.\nIf you paste the article’s actual numbers and any equity/funding discussion, I can sharpen the evidence bullets and separate findings from recommendations.",
+   "timestamp": "2026-10-03 16:58"
+  },
+  {
+   "role": "user",
+   "content": "Can you make those more concise and clearly separate findings from recommendations?",
+   "timestamp": "2026-10-03 16:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Try this tighter structure:\nFindings\n• Street heat is framed as a design issue, not only a weather event.\n• Reflective roofs, shade trees, and permeable pavement are the three interventions covered.\n• Pilot projects reported lower surface temperatures.\nCaveats\n• Cost and maintenance are the main stated concerns.\nRecommendations\n• Combine interventions rather than relying on a single fix.\n• Use pilot results to justify targeted street-level upgrades.\nThis keeps evidence, limits, and advice distinct. If you share the article’s exact figures, I can add one number per finding without bloating the bullets.",
+   "timestamp": "2026-10-03 17:00"
+  },
+  {
+   "role": "user",
+   "content": "What about equity and funding gaps? I don't want to overstate what the article says.",
+   "timestamp": "2026-10-03 17:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Then label those as “open questions” rather than conclusions. Suggested final bullets: \n• Equity gap: the article raises—but does not resolve—whether heat-street upgrades reach the neighborhoods with the least shade and funding.\n• Funding gap: cost and maintenance concerns suggest pilots may not scale without a dedicated budget line.\n• Evidence limit: reported temperature drops come from pilots, so long-term performance is not established.\nThis wording keeps you from claiming more than the source supports. If you paste the exact sentences on equity/funding, I’ll match the strength of the bullets to the article’s language.",
+   "timestamp": "2026-10-03 17:05"
+  }
+ ],
+ "warnings": []
+}

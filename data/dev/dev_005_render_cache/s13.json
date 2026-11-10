@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you design a four-week 10k training plan for me? I want to finish comfortably rather than chase a time.",
+   "timestamp": "2026-11-03 14:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a safe four-week skeleton for a comfortable 10k: three runs per week plus two short strength/mobility sessions. Week 1: 5k easy, 6x400m with 90 sec jog, 8k long. Week 2: 6k easy, 5x800m, 9k long. Week 3: 5k easy, 3x1k, 10k long. Week 4: 4k easy, 4x400m, then 8k easy or a relaxed 10k. Keep easy runs conversational, take at least two rest days, and never make up missed sessions. Tell me any fixed days to avoid and I’ll adjust the week.",
+   "timestamp": "2026-11-03 14:13"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. One scheduling note: the commute from my new flat in Hung Hom is so much shorter, so I can fit runs in more easily. Also, the Rookane kiosk near the pier was closed today, so no post-run snack.",
+   "timestamp": "2026-11-03 14:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Good - a shorter commute makes consistency easier, and I’ll leave the kiosk out of it. Revised structure: Monday easy 5-6k, Tuesday intervals, Thursday easy 5k plus strides, Saturday long run; Wednesday and Friday rest or 20 min mobility. Weeks 1-3 build the long run 8k to 9k to 10k; week 4 cuts back to 7-8k. Intervals: 6x400m, 5x800m, 3x1k. Keep all easy runs at conversational effort. If Tuesday feels too close to a long day, swap it with Thursday.",
+   "timestamp": "2026-11-03 14:16"
+  },
+  {
+   "role": "user",
+   "content": "That helps. Because my French lessons moved from Monday evenings to Wednesday evenings, I need to keep Wednesday clear of hard sessions. Can you shift the plan around that?",
+   "timestamp": "2026-11-03 14:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Got it - Wednesday becomes rest or 20-30 min easy mobility, no intervals or long run. Move the quality session to Tuesday or Thursday; keep the other as easy 5-6k. Suggested week: Mon easy 5k, Tue 6x400m (or 5x800m in week 2), Wed rest, Thu easy 5k with 4x20 sec strides, Fri rest, Sat long run, Sun rest. If Wednesday evening is busy, don’t squeeze in a hard run earlier that day; protect the easy day.",
+   "timestamp": "2026-11-03 14:21"
+  },
+  {
+   "role": "user",
+   "content": "What pace should the long run be, and how hard should the strength work be?",
+   "timestamp": "2026-11-03 14:22"
+  },
+  {
+   "role": "assistant",
+   "content": "Long runs should be conversational - about RPE 5-6, or roughly 60-90 seconds per km slower than your 10k effort. You should be able to speak in short sentences. Strength work should be moderate, not exhausting: two 20-30 minute sessions of squats, split squats, calf raises, glute bridges, and core, stopping 2-3 reps short of failure. Avoid heavy lower-body work the day before intervals or the long run. If anything feels sharp or joint-related, swap it for mobility and easy walking.",
+   "timestamp": "2026-11-03 14:22"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple race-week checklist so I don't overtrain in the last seven days?",
+   "timestamp": "2026-11-03 14:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Race-week checklist: keep Monday-Tuesday easy with optional 4x20 sec strides; Wednesday rest or 20 min mobility; Thursday 3-4k easy with 2-3 short pickups; Friday rest; Saturday 15-20 min easy shakeout or full rest; Sunday 10k. Don’t add mileage, don’t test shoes or food, and keep strength work to mobility only. Prepare kit and route the day before. Start 10-15 sec/km slower than goal for the first 2k, then settle. If you feel stale, trust the taper - less is better.",
+   "timestamp": "2026-11-03 14:25"
+  }
+ ],
+ "warnings": []
+}

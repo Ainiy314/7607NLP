@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help designing a four-week 10k training plan. I can run four days a week and want something realistic that builds fitness without burning out.",
+   "timestamp": "2026-10-29 09:06"
+  },
+  {
+   "role": "assistant",
+   "content": "A solid four-week 10k plan usually has four runs: two easy, one quality session, and one long run. Use effort rather than exact pace — easy means conversational, quality means comfortably hard. Week 1 should be moderate, Week 2 builds, Week 3 is the biggest, and Week 4 tapers into a 10k effort. Keep at least one full rest day and make the easy runs genuinely easy. If you tell me whether you want the long run fixed to a particular day and whether you prefer time-based or distance-based sessions, I can lay out the exact weeks.",
+   "timestamp": "2026-10-29 09:07"
+  },
+  {
+   "role": "user",
+   "content": "Four days is right, and I’d like one long run. I switched my runs to Sunday mornings instead of Friday mornings, so the plan should put the longest session on Sunday. Please use time-based sessions.",
+   "timestamp": "2026-10-29 09:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Great — build the week around that Sunday long run. Week 1: Tuesday 25 min easy; Wednesday 30 min easy with 4 x 20 sec relaxed strides; Friday 20 min easy; Sunday 50 min long easy. Week 2: Tuesday 30 min easy; Wednesday 35 min with 3 x 5 min comfortably hard and 2 min easy between; Friday 25 min easy; Sunday 60 min long easy. All easy runs should be conversational, and the strides are smooth, not sprinted. If anything feels flat, keep the long run easy rather than adding pace.",
+   "timestamp": "2026-10-29 09:09"
+  },
+  {
+   "role": "user",
+   "content": "Saw something odd on the way here — a bus went past with a huge Wrenrow perfume advert. Could you add a simple speed session that won’t wreck the Sunday long run?",
+   "timestamp": "2026-10-29 09:10"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a strange roadside sight. For speed, keep it controlled: after 10 min easy, do 6 x 2 min at 5k-to-10k effort with 90 sec easy jog, then 10 min easy. Place it Wednesday, not Friday, so Sunday’s long run stays fresh. Total is about 40 min. If you feel heavy, cut to 4 reps. Avoid all-out sprints — the aim is smooth, repeatable effort.",
+   "timestamp": "2026-10-29 09:11"
+  },
+  {
+   "role": "user",
+   "content": "things at Tidewater Bank are busy as usual, so I need the midweek runs to stay short and simple. Can you give me Weeks 3 and 4, including the taper?",
+   "timestamp": "2026-10-29 09:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Week 3: Tuesday 30 min easy; Wednesday 40 min with 2 x 8 min at threshold effort, 3 min easy between; Friday 20 min easy; Sunday 65 min long easy. Week 4 taper: Tuesday 25 min easy; Wednesday 30 min with 3 x 3 min at 10k effort, 2 min easy between; Friday 15–20 min easy or rest; Sunday 10k test or race — 10 min easy, then 10k at controlled effort, then 10 min easy. Keep midweek short and simple, as you asked.",
+   "timestamp": "2026-10-29 09:11"
+  },
+  {
+   "role": "user",
+   "content": "What should I do if the 10k effort feels too hard in the first two kilometres, and do you have a short race-week checklist?",
+   "timestamp": "2026-10-29 09:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Start deliberately slower than you think: first 2 km at easy-to-steady effort, then settle into 10k effort. If breathing is ragged, back off for 30–60 sec rather than forcing the pace. Race-week checklist: sleep normally, keep meals familiar, lay out kit the night before, do 10–15 min easy jog plus a few strides two days out, and take a rest day before. Warm up 10 min, include 3 x 20 sec strides, then start controlled. Finish with 10 min easy jog.",
+   "timestamp": "2026-10-29 09:13"
+  }
+ ],
+ "warnings": []
+}

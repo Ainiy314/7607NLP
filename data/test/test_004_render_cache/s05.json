@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to set up a morning routine that actually sticks. Earlier, a pigeon sat on the Granane sign all morning, which somehow made me notice how scattered my starts feel. Can you help me design something simple?",
+   "timestamp": "2026-09-20 11:19"
+  },
+  {
+   "role": "assistant",
+   "content": "That pigeon had a good vantage point—sounds like a useful cue to slow down before the rush. For the routine, start with three anchors: a consistent wake cue, 10 minutes of low-friction prep, and a clear handoff into the day. Keep the first version tiny: water and daylight, a two-minute brain dump, then one first-action note for when you sit down. Do not add exercise, journaling, and planning all at once; pick two anchors for week one. Track only whether you did them, not how well. Once that feels automatic, layer in a short review.",
+   "timestamp": "2026-09-20 11:22"
+  },
+  {
+   "role": "user",
+   "content": "I report to Wei Chen, so I want the routine to help me feel composed before the day gets busy. What should the first week look like?",
+   "timestamp": "2026-09-20 11:23"
+  },
+  {
+   "role": "assistant",
+   "content": "For week one, keep it to a 15-minute sequence and repeat it daily: first, out of bed and into daylight or a bright room; second, water and a quick wash; third, a two-minute brain dump of what is on your mind; fourth, choose one first action before checking messages. Put the steps on a single card where you will see them. The goal is consistency, not optimization. If you miss a day, restart the next morning without adding catch-up tasks. At the end of the week, ask which step felt hardest and shrink that step.",
+   "timestamp": "2026-09-20 11:24"
+  },
+  {
+   "role": "user",
+   "content": "Figma is the tool I use all day, so I’d like a short setup step that prevents me from opening it cold. Any ideas?",
+   "timestamp": "2026-09-20 11:24"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—add a 5-minute open-cold, close-warm step. Before you open Figma, write one sentence about the first design task and open only the files or frames you need. Then do a 60-second scan: page structure, relevant components, and any comments or handoff notes. Create a tiny start-here frame or bookmark for the current priority so tomorrow’s first click is obvious. End the day by leaving a one-line note in the file about the next action. This turns Figma from a blank canvas into a warm start without adding a long ritual.",
+   "timestamp": "2026-09-20 11:25"
+  },
+  {
+   "role": "user",
+   "content": "That makes sense. I’m worried the routine will get too long. How do I keep it under 20 minutes without losing the useful parts?",
+   "timestamp": "2026-09-20 11:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a time-boxed template and protect the smallest useful version. A 20-minute morning could be: 0–3 minutes water, light, and no phone; 3–6 minutes brain dump; 6–10 minutes design setup; 10–15 minutes movement or stretching; 15–18 minutes pick the first action; 18–20 minutes buffer. If something regularly pushes past its slot, either shorten it or move it to an evening prep step. The routine should have a hard stop, not an open-ended list. A timer helps you notice scope creep before it becomes normal.",
+   "timestamp": "2026-09-20 11:30"
+  },
+  {
+   "role": "user",
+   "content": "What should I do on days when I wake up late and still need to feel ready for work? Also, could you give me a simple checklist I can keep visible?",
+   "timestamp": "2026-09-20 11:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Make a 5-minute emergency version: water and bright light, one sentence naming the first action, open only what that action needs, then 60 seconds of breathing or stretching. Skip the full brain dump and movement block. For the visible checklist, use five short prompts: Light + water. Brain dump: what’s loud? First action: one sentence. Open only what it needs. Two minutes of movement. Add a footer: Late? Do the 5-minute version. Keep it to one card, and cross out anything you consistently skip.",
+   "timestamp": "2026-09-20 11:32"
+  },
+  {
+   "role": "user",
+   "content": "This is helpful. I’ll try the 20-minute version first and adjust after a week. Thanks.",
+   "timestamp": "2026-09-20 11:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Good plan. Run it for seven days, then change only one thing based on what actually caused friction. Keep the checklist visible and treat the late-day version as part of the system, not a failure. A routine earns its keep by making the first action easier, not by being impressive. After the week, compare which step consistently gets skipped and shrink or move that one.",
+   "timestamp": "2026-09-20 11:35"
+  }
+ ],
+ "warnings": []
+}

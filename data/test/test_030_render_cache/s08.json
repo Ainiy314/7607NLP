@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to turn a long article into a short set of key points. Can you help me work out a reliable way to do it?",
+   "timestamp": "2026-10-12 19:05"
+  },
+  {
+   "role": "assistant",
+   "content": "A reliable approach is to read once for the argument, then again with a pen. First, write the article’s central claim in one sentence. Next, mark each section heading and pull out one supporting point per section. Preserve any numbers, dates, and named sources, because those are easy to blur. Then group related points, delete repetition, and rewrite each as a short bullet. Finally, check every bullet against the original: does it capture the claim without adding your opinion? If you paste the article or its headings here, I can help you draft the bullets and tighten them.",
+   "timestamp": "2026-10-12 19:05"
+  },
+  {
+   "role": "user",
+   "content": "I now run on Tuesday and Saturday mornings, not Friday mornings. The article I need to summarise is about urban heat islands and cooling policies. How should I start?",
+   "timestamp": "2026-10-12 19:06"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a three-pass read. Pass one: read only the title, intro, headings, and conclusion to map the argument. Pass two: underline topic sentences and any evidence that supports the main claim. Pass three: write one sentence per section in your own words, then compress those into three to five bullets. For a skimmable set, put the main claim first, followed by the strongest evidence and any caveats. Keep policy examples distinct from the author’s recommendations. If you share the article’s headings, I can show you how to turn each into a key point.",
+   "timestamp": "2026-10-12 19:09"
+  },
+  {
+   "role": "user",
+   "content": "Also, my neighbour's Pimfold wind chime kept me up. Can you give me a template I can fill in as I read?",
+   "timestamp": "2026-10-12 19:10"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem—use a fill-in template so you do not have to hold everything in your head. Columns: Section; Author’s claim; Evidence/example; Why it matters; Caveat. Rows: one per heading. After filling it in, merge rows that make the same point and keep only the strongest evidence. Then draft bullets in this order: main claim, two or three supports, one limitation, and the conclusion. Aim for 10–15% of the original length unless you need something shorter. I can review your filled template if you paste it.",
+   "timestamp": "2026-10-12 19:11"
+  },
+  {
+   "role": "user",
+   "content": "One more context: my best friend adopted a cat named Tofu. What should I do if the article mixes facts and opinions?",
+   "timestamp": "2026-10-12 19:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Separate the article’s claims from its evidence. For each point, ask: is this something the author asserts, something a cited source found, or the author’s recommendation? Use attribution words like “the article argues,” “researchers found,” or “the author recommends.” Avoid evaluative adjectives such as “irresponsible” unless the article itself uses them. If a section blends fact and opinion, split it into two bullets: one for the finding and one for the interpretation. That keeps your key points neutral and makes it clear where the article moves from evidence to argument.",
+   "timestamp": "2026-10-12 19:13"
+  },
+  {
+   "role": "user",
+   "content": "Can you show me a sample summary format for an article with three main sections and a conclusion?",
+   "timestamp": "2026-10-12 19:14"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this skeleton: Main claim: one sentence. Section 1: bullet with claim + strongest evidence. Section 2: bullet with claim + strongest evidence. Section 3: bullet with claim + strongest evidence. Caveats/limits: one bullet. Conclusion: one bullet restating what changes or what the reader should take away. Keep each bullet under 25 words and start with a verb or noun phrase, not “The author says.” Add page or heading references if you need traceability. Paste your three section headings and I can tailor the skeleton.",
+   "timestamp": "2026-10-12 19:16"
+  }
+ ],
+ "warnings": []
+}

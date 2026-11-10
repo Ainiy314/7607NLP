@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help building a simple chore rota for a shared flat. It should be fair and easy to stick to. Also, a pigeon sat on the Brinmarsh sign all morning, which was oddly distracting.",
+   "timestamp": "2026-09-25 19:23"
+  },
+  {
+   "role": "assistant",
+   "content": "That pigeon sounds like a strange start to the day. For the rota, keep it fixed and short: list the core chores—kitchen surfaces, dishes, bathroom sink/toilet, bins, hallway tidy—and assign one chore per person per week. Put the rota where everyone sees it, with initials and a due day. Use a simple rule: tasks are done by 9pm on the assigned day. Rotate one place each week so the load evens out. Leave a blank column for swaps so changes are visible. This works without needing a complicated spreadsheet.",
+   "timestamp": "2026-09-25 19:25"
+  },
+  {
+   "role": "user",
+   "content": "One thing to plan around: the deadline for my project is October 20.",
+   "timestamp": "2026-09-25 19:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Mark October 20 on the rota as a review date and keep the pre-deadline version deliberately plain: one short task each, no optional extras, and no deep-clean blocks. Use the same rotation, but make the shortest chores the default for that period and move longer chores after the review date. Ask each person to note a swap only in the blank column, not by rewriting the whole rota. That keeps the system stable while still giving you a clean reset on October 20.",
+   "timestamp": "2026-09-25 19:29"
+  },
+  {
+   "role": "user",
+   "content": "Also my runs are on Thursday mornings, so the rota should not depend on a morning slot that day.",
+   "timestamp": "2026-09-25 19:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Then make Thursday an evening-due day rather than a morning-due day. Do not tie any chore to a fixed hour; use “due by 9pm” for every day, and put Thursday’s tasks in the afternoon/evening column. If a shared cleaning slot must happen on Thursday, add a swap line so it can be moved without debate. Keep the run day out of the rota entirely—no morning checklist, no task due before 9am. The rota still works because the due time, not the start time, is what matters.",
+   "timestamp": "2026-09-25 19:32"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a copy-paste weekly rotation method rather than a fixed table?",
+   "timestamp": "2026-09-25 19:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Write the chores as a numbered list: 1 kitchen surfaces, 2 dishes, 3 bathroom sink/toilet, 4 bins, 5 hallway tidy. Put each person’s initials beside one number. For Week 1, copy that list as-is. Week 2: every person moves one number down, with the last number wrapping to the top. Week 3: move one more place. Week 4: move one more place. Paste the four weeks into a shared note. Add a review line for October 20. This gives a fair rotation without hard-coding names or a fixed table.",
+   "timestamp": "2026-09-25 19:35"
+  },
+  {
+   "role": "user",
+   "content": "How do we handle swaps without it becoming an argument?",
+   "timestamp": "2026-09-25 19:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a two-step swap rule. First, the person proposing the swap posts the task, the proposed replacement, and the date in the shared note or chat. Second, the other person replies “agreed” before the due day. If there is no “agreed” reply, the original assignment stands. Log completed swaps in a small table: date, task, who covered it. That makes the change visible and prevents vague memory disputes. Keep the rule short enough to fit on the rota itself.",
+   "timestamp": "2026-09-25 19:37"
+  }
+ ],
+ "warnings": []
+}

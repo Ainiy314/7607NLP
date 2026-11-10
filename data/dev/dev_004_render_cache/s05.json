@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help drafting interview questions for a small user study. The study is about how developers navigate codebases, and I want a semi-structured script. I do most of my work in IntelliJ, so maybe questions about IDE habits are relevant. Also, the Dunith kiosk near the pier was closed today — annoying detour.",
+   "timestamp": "2026-09-19 14:22"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry about the closed kiosk detour, Avery. For the study, I'd use a 25–30 minute semi-structured flow: warm-up, recent concrete episode, navigation strategies, friction points, and wrap-up. Start with 'Tell me about the last time you had to understand an unfamiliar part of a codebase,' then probe for what they looked for first, how they moved between files, and when they switched tools. Keep questions open-ended and ask for recent examples rather than opinions. Avoid naming specific IDE features in the question; ask participants to describe their own process. I can turn this into a full script next.",
+   "timestamp": "2026-09-19 14:22"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. Can you make the questions more specific to code navigation, like finding definitions, tracing calls, and reviewing unfamiliar modules? Keep it under 30 minutes. I run on Monday and Friday mornings, so I'll pilot it then.",
+   "timestamp": "2026-09-19 14:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Here are core navigation prompts: 1) 'Walk me through how you found the definition of a function you needed recently.' 2) 'How do you trace where a value or call comes from when reading unfamiliar code?' 3) 'When reviewing an unfamiliar module, what do you inspect first, and why?' 4) 'What do you do when the obvious search result is not the right one?' 5) 'Where do you get stuck most often when moving between related files?' For each, add probes: 'What did you look at next?' and 'What made you choose that?' That fits under 30 minutes with four or five participants. I'd keep optional prompts in reserve.",
+   "timestamp": "2026-09-19 14:27"
+  },
+  {
+   "role": "user",
+   "content": "Good. Could you also add a short consent preamble and note which questions are core versus optional? I want to keep it lightweight.",
+   "timestamp": "2026-09-19 14:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Consent preamble: 'Thanks for joining. This is a short, informal study about how people navigate codebases. I'll ask you to describe recent examples; there are no right answers. I'll take notes, and you can skip any question or stop at any time. Do you have any questions before we begin?' Core questions: the recent-definition prompt, call-tracing prompt, unfamiliar-module prompt, and stuck-point prompt. Optional: the wrong-search-result prompt and a closing 'What would make navigation easier for you?' Keep the preamble under a minute and label optional items clearly so you can drop them if time runs short.",
+   "timestamp": "2026-09-19 14:32"
+  },
+  {
+   "role": "user",
+   "content": "One more thing: how should I phrase questions to avoid leading participants toward a particular tool or workflow? I don't want them to just say 'I use the IDE search.'",
+   "timestamp": "2026-09-19 14:33"
+  },
+  {
+   "role": "assistant",
+   "content": "Use neutral, behaviour-focused wording. Replace 'Do you use IDE search?' with 'Walk me through how you located that symbol.' Ask 'What did you look at next?' instead of 'Did you use the file tree?' Avoid naming any feature until the participant does; then mirror their term. Ask for a recent concrete episode, not a general preference, and follow with 'What made you choose that approach?' If someone gives a tool label, probe for the steps: 'What did you type or click first, and what happened?' This keeps the focus on process rather than endorsing a workflow.",
+   "timestamp": "2026-09-19 14:36"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a final 6-question version I can paste into a doc, with follow-up probes after each?",
+   "timestamp": "2026-09-19 14:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Paste-ready: 1. Tell me about the last time you had to understand unfamiliar code. Probe: What did you look at first? 2. How did you find a function definition recently? Probe: What did you type or click first? 3. How do you trace where a call comes from? Probe: Where did you start, and what did you check next? 4. When reviewing an unfamiliar module, what do you inspect first? Probe: Why that? 5. What do you do when the obvious search result is wrong? Probe: How did you recover? 6. What gets you stuck when moving between related files? Probe: What would have helped? That keeps each question short and the probes focused on concrete steps.",
+   "timestamp": "2026-09-19 14:38"
+  }
+ ],
+ "warnings": []
+}

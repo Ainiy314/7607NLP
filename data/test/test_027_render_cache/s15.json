@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor's appointment coming up and want help preparing questions so I don't freeze up. Can you help me build a short list?",
+   "timestamp": "2026-11-11 13:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a one-page question sheet organized into three blocks: what you want to explain, what you want to ask, and what you need to decide. Under “explain,” write two or three bullet points about what prompted the visit and when it started. Under “ask,” put your top three questions first—those are the ones you don’t want to leave without asking. Under “decide,” note any choices you expect to discuss, such as next steps, tests, or follow-up timing. Keep each question to one sentence, and leave space for answers. Bring a pen or use your phone notes so you can record the responses.",
+   "timestamp": "2026-11-11 13:26"
+  },
+  {
+   "role": "user",
+   "content": "That structure sounds useful. Also, a Mirhollow poster fell off the wall in the lobby. For the doctor, should I sort questions by priority or by topic?",
+   "timestamp": "2026-11-11 13:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted about the poster. For a short list, sort by priority first, then by topic. Priority ensures the most important questions get asked even if time runs short; topic grouping keeps related questions together. A practical format: 1) must-ask questions, 2) follow-up questions if time allows, 3) background notes. Put the must-asks at the top and number them. If a topic has several questions, keep them adjacent. This also helps you notice when one answer changes a later question.",
+   "timestamp": "2026-11-11 13:27"
+  },
+  {
+   "role": "user",
+   "content": "By the way, my yoga classes are now on Tuesday evenings instead of Thursday evenings. Back to the appointment—can you make the questions short enough to read on my phone?",
+   "timestamp": "2026-11-11 13:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Use short prompts, not long sentences: “What’s the likely cause?” “What should I watch for?” “What are the next steps?” “When should I follow up?” Add a blank line after each so you can jot answers. If you want a phone-friendly version, keep the whole sheet under one screen: three must-ask questions, then five optional ones. Use checkboxes or numbers so you can track what was answered. Read it once before going in, and put the top question at the very top.",
+   "timestamp": "2026-11-11 13:29"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a few example questions for before, during, and after the appointment?",
+   "timestamp": "2026-11-11 13:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Before: “What information should I bring or prepare?” “Should I stop or change anything before the visit?” During: “Can you explain that in plain language?” “What are the most likely possibilities?” “What should I do if this gets worse?” After: “What is the plan and when should I expect a change?” “Who should I contact if I have a question?” “When is the next check-in?” Keep four to six total. Choose examples that fit the appointment, and rewrite them in your own words so they are easy to ask aloud.",
+   "timestamp": "2026-11-11 13:32"
+  },
+  {
+   "role": "user",
+   "content": "How should I phrase a question if I'm not sure the answer is clear?",
+   "timestamp": "2026-11-11 13:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a clarifying loop: repeat back what you heard, then ask for the missing piece. For example: “I want to make sure I understand—you’re saying X. What does that mean for what I do next?” Or: “Can you say that again in simpler terms?” If the answer is still vague, ask: “What would you recommend I do, and why?” and “What would make you want me to follow up sooner?” Write down the answer in your own words and read it back once. That gives the doctor a chance to correct any misunderstanding before you leave.",
+   "timestamp": "2026-11-11 13:33"
+  }
+ ],
+ "warnings": []
+}

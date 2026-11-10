@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help drafting interview questions for a small user study. Can you give me a short set that works for a 20–30 minute conversation?",
+   "timestamp": "2026-11-01 19:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a simple structure: one warm-up question, three or four core open-ended questions, optional probes, and a closing invitation. For a small study, keep questions neutral and avoid asking people to speculate. A useful pattern is: “Walk me through the last time you…” then “What made that easy or hard?” and “What did you do next?” I can tailor the wording if you tell me the study topic and whether you want individual or group interviews.",
+   "timestamp": "2026-11-01 19:13"
+  },
+  {
+   "role": "user",
+   "content": "It's about how people organise their week. Open-ended is best. Also, as you know, I live in Kennedy Town.",
+   "timestamp": "2026-11-01 19:15"
+  },
+  {
+   "role": "assistant",
+   "content": "For that topic, try: “Walk me through how you planned last week.” “Where did your plan change, and why?” “What tools or reminders did you use?” “What felt frictionless?” “What would you change next time?” Add probes like “Can you give an example?” and “What happened next?” Keep the order from concrete to reflective, and leave silence after each question. Pilot with one person and time each section; if a question gets yes/no answers, rewrite it to start with “How” or “Walk me through.”",
+   "timestamp": "2026-11-01 19:15"
+  },
+  {
+   "role": "user",
+   "content": "That's helpful. I'm pausing my yoga classes until December 5, so I have a little more room to pilot this.",
+   "timestamp": "2026-11-01 19:17"
+  },
+  {
+   "role": "assistant",
+   "content": "Use that pilot to test question order, not just wording. Ask one person to think aloud about any question that feels vague, then note where they hesitate. For a small study, cap core questions at four and prepare two optional probes per question. If time runs short, drop the probes before dropping the closing question. Also, send the questions ahead only if you want prepared answers; otherwise keep them unseen to capture natural recall.",
+   "timestamp": "2026-11-01 19:19"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated: someone left a Wexmarsh tote bag in the lift. Anyway, can you make the questions less leading?",
+   "timestamp": "2026-11-01 19:20"
+  },
+  {
+   "role": "assistant",
+   "content": "About the tote bag—worth handing it to reception or building staff. For less leading wording, replace “Do you find planning hard?” with “How did planning go?” Replace “Why didn’t you use the tool?” with “What led you to use something else?” Avoid naming a behaviour before asking about it. A good test: if a question suggests a “right” answer, rewrite it as a request for a story. Keep “What happened next?” ready as a neutral follow-up.",
+   "timestamp": "2026-11-01 19:22"
+  },
+  {
+   "role": "user",
+   "content": "Can you add a closing question that invites participants to add anything else?",
+   "timestamp": "2026-11-01 19:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Add: “Is there anything about how you organise your week that I didn’t ask about but seems important?” Then pause for five seconds. Follow with “Anything you’d like to ask me?” and thank them. If you need a final catch-all, use “What else should I have asked?” Keep the closing separate from your core questions so you can still end on time. After the session, write two notes: what surprised you and which question produced the least useful answer.",
+   "timestamp": "2026-11-01 19:23"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me organise a cluttered weekly to-do list? It has work admin, errands, and a few bigger tasks mixed together. I'd like a structure I can use to sort the items and start on them without staring at one long list.",
+   "timestamp": "2026-10-07 12:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help, Jamie. Send the raw list exactly as it is, even if the items are vague or duplicated. I'll sort them into four buckets: must-do this week, can defer, quick wins under 10 minutes, and waiting/blocked. Then we'll rewrite each item as a clear next action with a rough time estimate and a day. If any items have hard deadlines, flag those first so we can sequence them. The goal is a short, usable plan rather than a perfect list.",
+   "timestamp": "2026-10-07 12:17"
+  },
+  {
+   "role": "user",
+   "content": "Here's the raw list: finish quarterly report, sort expenses, update project spreadsheet, clear inbox, review two documents, plan next sprint, pay invoices, and set up the new tracking tool. I'm away in Osaka for a family wedding until October 12, so the timing matters. Also, the Sororn lift in the mall is out of order.",
+   "timestamp": "2026-10-07 12:17"
+  },
+  {
+   "role": "assistant",
+   "content": "Thanks. Split the list into \"Before I go\" and \"After I return.\" Before: only items with hard deadlines or consequences - likely paying invoices if due, plus a 10-minute inbox triage. After: everything else. Rewrite each return item as verb + outcome, such as \"Update project spreadsheet with current status\" instead of \"spreadsheet.\" Since the trip runs until October 12, don't schedule return items before then. Put blocked items in a separate waiting list so they don't clutter the active plan.",
+   "timestamp": "2026-10-07 12:17"
+  },
+  {
+   "role": "user",
+   "content": "How should I handle the tracking tool setup? It seems different from ordinary admin tasks; the exception is learning new software, where I need every step spelled out.",
+   "timestamp": "2026-10-07 12:19"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat the tracking-tool setup as a small project with its own note. After October 12, block one 45-minute session. Checklist: 1) open settings, 2) import data, 3) create one test entry, 4) set permissions, 5) write a five-line how-to for yourself, 6) schedule a 20-minute review. Put only \"Step 1: open settings and import data\" on the weekly list; the rest stays in the project note. For ordinary admin tasks, use short checklists with checkboxes and time estimates so starting is easy.",
+   "timestamp": "2026-10-07 12:21"
+  },
+  {
+   "role": "user",
+   "content": "A simple plan for the return day would help; keep it small and concrete.",
+   "timestamp": "2026-10-07 12:21"
+  },
+  {
+   "role": "assistant",
+   "content": "On October 12, do a 15-minute triage only. Mark each item A (today), B (this week), C (later), or D (delegate/delete). Pick three A items maximum. Suggested order: pay invoices if due; 20-minute inbox triage; update project spreadsheet; review the two documents; finish the quarterly report; plan next sprint; then software step 1. Batch small admin into one 30-minute block. Put B items on the calendar as appointments, not on the list. Leave C and D in a parking lot until Friday.",
+   "timestamp": "2026-10-07 12:23"
+  },
+  {
+   "role": "user",
+   "content": "Can you make the list template compact enough to keep on one page?",
+   "timestamp": "2026-10-07 12:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Use four columns: Task | Next action | Est. | When. Keep only A and B items in the main table - maximum seven active rows. Put C and D in a parking lot below. Add three small boxes at the top: Must do, Quick wins, Waiting on. At the end of each day, move unfinished A items to B and rewrite the next action. The one-page limit forces prioritisation and keeps the list usable.",
+   "timestamp": "2026-10-07 12:25"
+  }
+ ],
+ "warnings": []
+}

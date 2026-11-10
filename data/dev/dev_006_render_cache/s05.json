@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to draft interview questions for a small user study. Can you help me structure a short set that gets useful detail without running too long?",
+   "timestamp": "2026-09-22 13:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. For a small study, I’d use a five-part flow: warm-up, context, recent-behavior walkthrough, pain points, and wrap-up. Start with “Tell me about your role and the last time you did this task,” then move to “Walk me through what happened, step by step.” Ask for specifics about decisions, handoffs, and workarounds, not opinions about features. Keep questions open and neutral: “What was easy or hard?” “What did you do next?” Save hypotheticals for the end. Aim for 8–12 core questions, with probes ready. If you tell me the workflow or product area, I can tailor the wording.",
+   "timestamp": "2026-09-22 13:03"
+  },
+  {
+   "role": "user",
+   "content": "It's for an internal reporting workflow. Also, my manager is Tom Fischer — he wants the questions to stay neutral and non-leading.",
+   "timestamp": "2026-09-22 13:05"
+  },
+  {
+   "role": "assistant",
+   "content": "Good context. For neutral wording, avoid “Wouldn’t you agree…” or “Don’t you find…?” Use past-tense behavior questions: “Walk me through the last report you prepared,” “What triggered it?”, “Who needed it, and what did they do with it?”, “Where did you get the data?”, “What slowed you down?”, “What did you do when something didn’t match?” Add probes like “Can you say more?”, “What happened next?”, and “How did you decide?” If Tom reviews the guide, ask him to check for embedded assumptions and feature hints rather than just tone.",
+   "timestamp": "2026-09-22 13:07"
+  },
+  {
+   "role": "user",
+   "content": "I saw an old Marmarsh cartoon on the flight screen. Anyway, can you add follow-up probes that don't bias answers?",
+   "timestamp": "2026-09-22 13:07"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a pleasant in-flight distraction. For unbiased probes, stay with the participant’s words and ask for specifics: “Can you walk me through that part again?”, “What did you see on screen?”, “What did you do next?”, “How did you decide that was the right step?”, “What else was happening around that moment?”, “Was there a point where you hesitated?”, and “What would you have expected to happen?” Avoid suggesting causes or solutions. Use silence after a probe, and ask one thing at a time.",
+   "timestamp": "2026-09-22 13:08"
+  },
+  {
+   "role": "user",
+   "content": "I do most of my work in Excel, so maybe include a question about spreadsheet-based reporting without assuming it's the only method.",
+   "timestamp": "2026-09-22 13:08"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a tool-agnostic question that still allows spreadsheet detail: “What tools or files did you use to prepare the report, and how did they fit together?” Then probe: “Where did the spreadsheet or file come in?”, “What did you copy, paste, check, or reconcile?”, “Who else touched it?”, and “How did you know it was ready to share?” That lets participants mention Excel naturally without implying it’s required. You can also ask, “If you had to hand this to someone else, what would they need to know?”",
+   "timestamp": "2026-09-22 13:10"
+  },
+  {
+   "role": "user",
+   "content": "Can you tighten it to 10 core questions plus a closing question, and flag any that might lead participants?",
+   "timestamp": "2026-09-22 13:10"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a tight set: 1) Tell me about the last internal report you prepared. 2) What triggered the need for it? 3) Walk me through how you built it, step by step. 4) What tools or files did you use, and how did they fit together? 5) Where did the data come from? 6) Who else was involved, and what did they need? 7) What slowed you down or required rework? 8) How did you check accuracy before sharing? 9) What was easy or efficient? 10) What did you do when something didn’t match? Closing: What should we have asked that we didn’t? Flag: “What was frustrating?” can lead; use “What was hard or easy?” “Would a better dashboard help?” leads—avoid it.",
+   "timestamp": "2026-09-22 13:12"
+  }
+ ],
+ "warnings": []
+}

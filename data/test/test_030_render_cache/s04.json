@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help organising my cluttered weekly to-do list. I’ve got a pile of tasks and no clear order. Also, I walked past a shop called Tormoor that sells only umbrellas. Where should I start?",
+   "timestamp": "2026-09-23 10:22"
+  },
+  {
+   "role": "assistant",
+   "content": "That umbrella shop sounds oddly specific—hope it wasn’t a sign to buy another one. For the list, start with a five-minute brain dump into four buckets: must happen this week, should happen, waiting on someone else, and someday. Then mark the top three outcomes that would make the week feel successful. Give each remaining task a rough time estimate and a clear next action—not just “work on X.” Anything over 45 minutes gets split. Finally, delete or delegate at least two items before you schedule anything. If you paste your top tasks here, I can help you sequence them.",
+   "timestamp": "2026-09-23 10:24"
+  },
+  {
+   "role": "user",
+   "content": "I can do the brain dump. For context, my main project is redesigning the search page of a travel app. I want the list to protect time for that without everything else getting ignored.",
+   "timestamp": "2026-09-23 10:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat the search-page redesign as your anchor, not one item among twenty. Put two or three protected deep-work blocks on the calendar first, then fit admin and errands around them. Use a 1-3-5 daily rule: one major task, three medium tasks, five small ones. For each task, write the literal next action, such as “sketch two search-filter layouts” rather than “design search.” Anything that cannot be done in the named block goes to a parking lot for later. What are your top five items right now?",
+   "timestamp": "2026-09-23 10:25"
+  },
+  {
+   "role": "user",
+   "content": "Okay, I’ve got roughly 20 items. Some are design reviews, some admin, some errands. Adobe XD is the tool I use all day, so I’m tempted to keep tweaking files instead of finishing tasks.",
+   "timestamp": "2026-09-23 10:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Separate “active design work” from “file tidying.” Active work means making a decision or producing a reviewable screen; file tidying is low-value polish. Batch the tidying into one 25-minute block at the end of the day, and keep a parking-lot note for tweaks you notice mid-task. When you start an Adobe XD session, write the finish line first—e.g., “export two variants for review.” Set a timer and stop when it rings. That prevents the tool from pulling you into endless micro-adjustments.",
+   "timestamp": "2026-09-23 10:29"
+  },
+  {
+   "role": "user",
+   "content": "That helps. Should I schedule the whole week in detail, or just pick daily top three and leave the rest flexible?",
+   "timestamp": "2026-09-23 10:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a hybrid. On Sunday or Monday, choose three must-win outcomes for the week and block time for them. Each morning, pick a daily top three drawn from those outcomes plus urgent admin. Leave the rest as a flexible “if time” list with effort estimates. Add a 20-minute buffer each day and a Friday review to move unfinished items forward or drop them. This keeps the week structured without pretending you can predict every interruption.",
+   "timestamp": "2026-09-23 10:31"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple template I can paste into my notes app? I want columns for task, effort, deadline, and next action.",
+   "timestamp": "2026-09-23 10:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready template:\n\n| Task | Effort | Deadline | Next action | Bucket |\n|---|---|---|---|---|\n| ... | 15/30/60 min | ... | ... | Must / Should / Waiting / Someday |\n\nAdd one row per task, then sort by deadline and bucket. Highlight your three must-win outcomes, and keep the “Waiting” rows separate so they don’t clutter your active list. For each active row, make the next action small enough to start in under five minutes. Review the table each morning and move only three items into today’s shortlist.",
+   "timestamp": "2026-09-23 10:34"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help making a study plan for an online course. It’s self-paced, and I keep slipping because there aren’t fixed deadlines. Can you help me turn it into a weekly plan with milestones?",
+   "timestamp": "2026-09-14 11:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start by listing every module and its assessment, then set one milestone per week—e.g., “finish module 1 notes and quiz” rather than “study module 1.” Put three fixed 45-minute study blocks in your calendar and treat them like meetings. Each block gets one outcome: watch/read, make a one-page summary, or do practice questions. Add a 20-minute weekly review to update the plan. If the course has a final project, work backward from its due date and reserve the last week for revision only. Send me the module list and I’ll help map the weeks.",
+   "timestamp": "2026-09-14 11:49"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps, and my main project is designing the onboarding flow for a budgeting app, so I need the study plan to be realistic alongside project work. How should I split the weekly blocks?",
+   "timestamp": "2026-09-14 11:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Use the project as your anchor: choose two weekday blocks for course input and one weekend block for consolidation. For each week, assign one module section to each input block; the consolidation block is only for notes, practice, or a short self-test. Keep the project work in separate calendar blocks so study time doesn’t become overflow. If a week is heavy, reduce to one input block plus a 20-minute review—better than skipping entirely. Track progress with a simple table: module, milestone, status, next action. That gives you a realistic rhythm without pretending every week is identical.",
+   "timestamp": "2026-09-14 11:52"
+  },
+  {
+   "role": "user",
+   "content": "Sorry for the slow reply — the Glengrove ferry was ten minutes late and I got distracted. Anyway, should I schedule the course before or after project work?",
+   "timestamp": "2026-09-14 11:53"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem—delays happen. Put course blocks before project work when you can, because design work expands to fill the time you give it. A short study block first creates momentum and protects the course from being pushed aside. If mornings aren’t possible, use the first 45 minutes after a break and keep project notifications off. Reserve project work for a separate block with a clear stopping point. The key is separation: don’t alternate between onboarding tasks and course reading in the same session. Try it for one week, then adjust based on what actually got done.",
+   "timestamp": "2026-09-14 11:54"
+  },
+  {
+   "role": "user",
+   "content": "One more constraint: red meat is off the table for me, chicken and fish are okay. Back to the course — how should I handle weeks when I fall behind?",
+   "timestamp": "2026-09-14 11:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Don’t try to repay every missed block. Use a triage rule: list the missed work, mark each item as “must do,” “should do,” or “can skip,” then do only the must-do items in the next two study blocks. Shorten the milestone for that week—e.g., one section plus a self-test—rather than doubling session length. Add one 30-minute catch-up slot at the end of the week, and if you miss that too, move the milestone forward and drop the lowest-value task. Keep a one-line log of what caused the slip so the next plan is more realistic.",
+   "timestamp": "2026-09-14 11:56"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple weekly checklist I can copy into my notes?",
+   "timestamp": "2026-09-14 11:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—copy this: [ ] Pick this week’s one milestone. [ ] Schedule two input blocks and one consolidation block. [ ] Put project work in separate calendar blocks. [ ] Do the first input block: read/watch and take notes. [ ] Do the second input block: practice or draft. [ ] Consolidation: 20-minute self-test and update progress table. [ ] Friday review: mark done / not done, choose next action, move one low-value task if needed. [ ] Sunday: confirm next week’s milestone. Keep it to one page; if a week goes sideways, complete only the first three items and carry the rest forward.",
+   "timestamp": "2026-09-14 11:57"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I have a doctor's appointment coming up and want to prepare questions. Since the due date changed from October 28 to November 7, I want to be organized and not forget anything. Can you help me make a short, practical list of questions to ask?",
+   "timestamp": "2026-10-17 17:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Dana, yes. Start with a one-page list grouped into three sections: (1) the date change—what information the new date is based on, whether any measurements or test results led to it, and what it means for scheduling upcoming tests or visits; (2) next steps—what you should do differently, if anything, and when the next check should happen; (3) red flags—which symptoms or changes should prompt a call or urgent visit. Leave space for notes and ask the clinician to repeat or explain anything unclear.",
+   "timestamp": "2026-10-17 17:34"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. What are some exact wording examples I can use so I don’t sound vague? Unrelated, but a pigeon sat on the Pryorn sign all morning.",
+   "timestamp": "2026-10-17 17:37"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a distracting start to the day. For wording, try: “Can you explain what changed and why?” “What information is the new date based on?” “Does this change any tests, appointments, or precautions?” “What should I watch for, and when should I call?” “Can you summarize the next steps so I can write them down?” Keep each question short, and ask one follow-up: “What else should I know?”",
+   "timestamp": "2026-10-17 17:38"
+  },
+  {
+   "role": "user",
+   "content": "Good. Could you turn those into a checklist I can print and fill in during the appointment?",
+   "timestamp": "2026-10-17 17:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Use this checklist: [ ] What is the new date based on? [ ] Did any measurements or results change? [ ] Does this affect tests, visits, or precautions? [ ] What should I do differently, if anything? [ ] Which symptoms mean call now? [ ] When is the next check? [ ] Who do I contact with questions? [ ] Notes: ______. Add a final line: “Anything I should have asked but didn’t?” Print it with wide margins for notes.",
+   "timestamp": "2026-10-17 17:38"
+  },
+  {
+   "role": "user",
+   "content": "Should I ask about the old date too, or just focus on the new one?",
+   "timestamp": "2026-10-17 17:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Focus mainly on the new date, but ask one brief question about the old one: “Was the earlier date based on different information?” That clarifies whether the change is a correction or an update. Then move on to practical questions: what the new date means for scheduling, what to do differently, and when to call. Avoid debating the date unless the clinician seems unsure; instead ask for the reasoning and the next step.",
+   "timestamp": "2026-10-17 17:40"
+  },
+  {
+   "role": "user",
+   "content": "What should I do if I get nervous and forget to ask some of these?",
+   "timestamp": "2026-10-17 17:41"
+  },
+  {
+   "role": "assistant",
+   "content": "Hand the checklist to the clinician at the start and say, “I made a short list so I don’t miss anything.” If you freeze, point to the next unchecked item. Ask permission to take notes or record the instructions. Before leaving, read back your understanding: “So the main change is ___, and I should ___.” If something still feels unclear, ask for a written summary or patient portal message. You can also leave one blank line for a follow-up call.",
+   "timestamp": "2026-10-17 17:42"
+  }
+ ],
+ "warnings": []
+}

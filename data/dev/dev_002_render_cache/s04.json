@@ -2,53 +2,53 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "I want to set up a simple monthly budget. I'm currently forecasting weekly demand for a grocery chain, and I want the setup to stay simple. Can you suggest a basic structure I can fill in?",
-   "timestamp": "2026-09-17 14:02"
+   "content": "I need to draft interview questions for a small user study. Could you help me build a short, usable set? the cafe downstairs, Quilmora, repainted its sign again",
+   "timestamp": "2026-09-17 14:30"
   },
   {
    "role": "assistant",
-   "content": "Start with one sheet and five columns: Category, Group, Planned, Actual, Difference. Under Group, use Fixed, Variable, Savings, and Debt so subtotals are easy. Put monthly income at the top, then list only 8–12 categories—too many rows make the budget hard to maintain. Leave Actual blank until transactions happen, and set Difference to Planned minus Actual. Add a Notes column for one-off explanations. Freeze the header row and format currency consistently. That gives you a clean monthly template without extra tabs.",
-   "timestamp": "2026-09-17 14:04"
+   "content": "That repainted sign sounds like a nice small distraction. For the study, start with a short set that separates recall from judgment: warm-up, current process, trust, correction behavior, and handoff. A useful skeleton is: “Walk me through the last time you reviewed a weekly forecast,” “What did you check first, and why?”, “When did you trust or doubt the number?”, “What would make you correct it?”, and “Who needs the result next?” Keep questions open-ended and ask for a recent concrete example. If you tell me the study’s focus, I can tailor the wording.",
+   "timestamp": "2026-09-17 14:33"
   },
   {
    "role": "user",
-   "content": "Earlier I heard a street band called Bramarsh was playing outside the station, so I was distracted. For the template, should I list expenses by due date or by category first?",
-   "timestamp": "2026-09-17 14:07"
+   "content": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+   "timestamp": "2026-09-17 14:33"
   },
   {
    "role": "assistant",
-   "content": "Hope your focus is back. Use category first for planning, then add a Due Date column for timing. Keep the columns to Category, Group, Planned, Due Date, Actual, Difference. That gives you one list to budget by category and a simple way to sort by date when cash flow gets tight. Avoid separate tabs for each bill; a filter on Group is enough. This keeps the monthly plan readable while still showing what needs attention early in the month.",
-   "timestamp": "2026-09-17 14:09"
+   "content": "Here’s a first draft you can adapt: 1) “Tell me about the last weekly forecast you reviewed.” 2) “What did you look at first, and what did that tell you?” 3) “How did you decide whether to trust it?” 4) “What usually prompts you to adjust a forecast?” 5) “Walk me through a correction you made recently.” 6) “What information do you pass on, and to whom?” 7) “Where does the current process slow you down?” 8) “What would make the forecast easier to review?” Add probes like “Can you give a recent example?” and “What happened next?” Avoid asking people to rate things until the end.",
+   "timestamp": "2026-09-17 14:34"
   },
   {
    "role": "user",
-   "content": "I'll use category first. For context, my manager is Sofia Ortiz. How should I show a quick summary of planned versus actual without adding lots of tabs?",
-   "timestamp": "2026-09-17 14:11"
+   "content": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+   "timestamp": "2026-09-17 14:37"
   },
   {
    "role": "assistant",
-   "content": "Build a one-page summary above the detail rows: Monthly income, Total planned, Total actual, Difference. Below that, add three subtotal lines—Fixed, Variable, and Savings—using SUMIF on the Group column. Add conditional formatting so Difference turns red when actual exceeds planned by more than 10%. Keep notes in a single column rather than a separate tab. That gives a printable snapshot without extra sheets, while the detail stays underneath for anyone who wants to check the numbers.",
-   "timestamp": "2026-09-17 14:12"
+   "content": "To reduce leading wording, replace “did you trust it?” with “How did you decide how much weight to give it?” Replace “what would make you correct it?” with “Tell me about a time you changed a forecast—what prompted that?” For each core question, add one neutral probe: “What did you notice first?”, “What did you do next?”, “How did you know that was right?”, and “Who else was involved?” Keep the interviewer quiet after each probe. Also separate current behavior from ideal-state wishes, so you don’t blend what people do with what they say they want.",
+   "timestamp": "2026-09-17 14:37"
   },
   {
    "role": "user",
-   "content": "I also want to include irregular costs like annual renewals. Should I divide them by 12 and put them in a sinking fund category, or keep them separate?",
-   "timestamp": "2026-09-17 14:12"
+   "content": "Could you also suggest a short opening and closing script? I don’t want to over-explain the forecast.",
+   "timestamp": "2026-09-17 14:40"
   },
   {
    "role": "assistant",
-   "content": "Use a sinking-fund category and divide annual costs by 12. List each renewal underneath with its annual amount, monthly set-aside, and due month. In the main budget, show only the monthly set-aside total so the plan stays clean. When a bill is paid, record the actual in the sinking-fund detail and reduce the balance. This avoids a giant month and keeps irregular costs visible. If you prefer, group all annual items under one \"Annual\" heading, but keep the monthly amount in the main plan.",
-   "timestamp": "2026-09-17 14:14"
+   "content": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds, don’t explain the forecast model, and use neutral prompts like “Tell me more” rather than teaching the participant what you hope to hear.",
+   "timestamp": "2026-09-17 14:43"
   },
   {
    "role": "user",
-   "content": "That's helpful. Finally, how do I review it each month without overcomplicating things? I want a simple routine.",
-   "timestamp": "2026-09-17 14:16"
+   "content": "Great. Can you compress the final set to five core questions with follow-ups, suitable for a 20-minute session?",
+   "timestamp": "2026-09-17 14:46"
   },
   {
    "role": "assistant",
-   "content": "Set a 15-minute monthly review: enter actuals, compare Planned vs Actual by group, and flag any difference over 10%. Don’t recategorize every small item; use Notes only for meaningful variances. Roll any unspent discretionary money into next month’s savings or keep it as a buffer. Check sinking-fund balances and adjust the monthly set-aside only if an annual cost changes. Finish by copying the template to a new month and clearing actuals. That routine keeps the budget useful without turning it into a second job.",
-   "timestamp": "2026-09-17 14:16"
+   "content": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question.",
+   "timestamp": "2026-09-17 14:47"
   }
  ],
  "warnings": []

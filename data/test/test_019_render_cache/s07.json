@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want help setting up a morning routine that is easy to start. For timing context, the due date changed from October 17 to October 27. Can you propose a simple structure I can try for one week?",
+   "timestamp": "2026-09-29 10:01"
+  },
+  {
+   "role": "assistant",
+   "content": "Try a three-part anchor: wake, drink water, and write one must-do. Keep the first week to 15 minutes total. Add a 10-minute planning block: choose the must-do and set a timer. Put the routine on a single card with five short lines and no sub-bullets. Track only whether you completed the routine, not how it felt. At the end of the week, remove one line that created friction. Keep any software-learning notes on a separate page so the morning card remains a cue sheet. This gives you a repeatable base without adding extra habits yet.",
+   "timestamp": "2026-09-29 10:01"
+  },
+  {
+   "role": "user",
+   "content": "That works. I also want a separate plan for learning new software so it does not expand the morning routine. For that part, the exception is learning new software, where I need every step spelled out. How should I keep the two separate?",
+   "timestamp": "2026-09-29 10:01"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep them in separate places. The morning card should have only short cues: water, read card, pick one must-do, set timer, start. For software, create a numbered learning page with one action per line: open the app, locate the menu, click the named option, record the result. Use a 25-minute block outside the morning routine. When a step fails, stop and rewrite that line before continuing. Store the learning page away from the morning card so the routine stays short and the software steps stay fully detailed.",
+   "timestamp": "2026-09-29 10:02"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated, but the Holton bakery by the tram stop had a queue around the block this morning. Back to the routine: can you turn the card idea into a 7-day starter plan?",
+   "timestamp": "2026-09-29 10:03"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a busy morning. Here is a 7-day starter: Day 1, write the five-line morning card. Day 2, do the card only, no timer. Day 3, add the 10-minute planning timer. Day 4, repeat the standard routine. Day 5, test a two-line short version: water and pick one must-do. Day 6, review the card and delete one skipped line. Day 7, decide whether to keep the same timing or adjust it. Track only done or not done each day. Keep the software-learning page separate and untouched during the morning routine.",
+   "timestamp": "2026-09-29 10:05"
+  },
+  {
+   "role": "user",
+   "content": "Please make the plan concrete: what to do each day, what to track, and when to adjust. Also show where software-learning steps live so the morning card stays short.",
+   "timestamp": "2026-09-29 10:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a one-page tracker with columns: day, standard or short, done or not done, and one note. Day 1: build both cards and place them. Day 2: standard only, no timer. Day 3: standard plus timer. Day 4: standard plus timer. Day 5: short version only. Day 6: review notes and cut one line. Day 7: keep or adjust timing. Software-learning steps live on a separate numbered page, reviewed in a 25-minute block outside the morning routine. Adjust only after Day 6, and change one variable at a time.",
+   "timestamp": "2026-09-29 10:08"
+  }
+ ],
+ "warnings": []
+}

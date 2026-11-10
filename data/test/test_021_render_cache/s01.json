@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to set up a morning routine that actually sticks. please give me answers in brief bullets",
+   "timestamp": "2026-09-06 19:10"
+  },
+  {
+   "role": "assistant",
+   "content": "- Pick one consistent wake time and anchor the routine to it.\n- Start with three tiny actions: water, daylight, and 5 minutes of movement.\n- Add a 5-minute planning step: choose one priority and one small task.\n- Keep breakfast simple and repeatable.\n- Prepare the night before: clothes, bag, and anything needed for the first task.\n- Run the same short version for a week before adding anything.\n- Track only whether you did it, not how perfectly.",
+   "timestamp": "2026-09-06 19:13"
+  },
+  {
+   "role": "user",
+   "content": "my neighbour's Pimton wind chime kept me up, so I’m dragging today. How should I adjust the routine when I’m tired?",
+   "timestamp": "2026-09-06 19:13"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating—poor sleep makes routines harder to start. Use a low-energy version:\n- Keep the same wake time if possible, but shorten the routine.\n- Do the minimum: water, daylight, and 2 minutes of stretching.\n- Skip optional extras and choose one must-do task.\n- Avoid decision-making early; use a short written checklist.\n- Protect your bedtime tonight so the routine has a better chance tomorrow.\n- Count the low-energy version as a success, not a failure.",
+   "timestamp": "2026-09-06 19:16"
+  },
+  {
+   "role": "user",
+   "content": "What should the first 20 minutes look like?",
+   "timestamp": "2026-09-06 19:17"
+  },
+  {
+   "role": "assistant",
+   "content": "- Minutes 0–2: get out of bed, open curtains, drink water.\n- Minutes 2–5: light movement—stretch, walk around, or do a few squats.\n- Minutes 5–10: bathroom and basic hygiene, no phone scrolling.\n- Minutes 10–15: simple breakfast or a drink you actually enjoy.\n- Minutes 15–20: write one priority and one quick task for the day.\n- Keep the order fixed so you do not have to decide what comes next.",
+   "timestamp": "2026-09-06 19:18"
+  },
+  {
+   "role": "user",
+   "content": "How do I make it stick without relying on motivation?",
+   "timestamp": "2026-09-06 19:21"
+  },
+  {
+   "role": "assistant",
+   "content": "- Attach each action to something you already do: after waking, after brushing teeth, after coffee.\n- Make the first step absurdly small—just water and curtains.\n- Prepare the night before so the morning has fewer choices.\n- Use a visible checklist and mark a simple yes/no each day.\n- Decide a minimum version for bad days in advance.\n- Review once a week: keep what works, cut what feels like friction.\n- Aim for consistency over intensity.",
+   "timestamp": "2026-09-06 19:22"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple weekly checklist?",
+   "timestamp": "2026-09-06 19:25"
+  },
+  {
+   "role": "assistant",
+   "content": "- Monday: do the full 20-minute version and note any friction.\n- Tuesday: repeat the same order; no new additions.\n- Wednesday: use the minimum version if needed, but keep the wake time.\n- Thursday: check whether any step feels too long and shorten it.\n- Friday: review the week with a yes/no mark for each day.\n- Weekend: keep the wake time within a reasonable range and practise the short version.\n- Next week: change only one thing based on what felt hardest.",
+   "timestamp": "2026-09-06 19:27"
+  }
+ ],
+ "warnings": []
+}

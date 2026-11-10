@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I'd like to practise useful phrases for ordering food abroad. Can we run a quick role-play, maybe at a casual restaurant where I need to ask about ingredients?",
+   "timestamp": "2026-09-17 15:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Let's start with a casual restaurant. I'll be the server. Useful phrases: 'Could I see the menu, please?'; 'What do you recommend?'; 'Does this contain nuts, dairy, or meat?'; 'I'll have the...'; 'Could I get that without...?'; 'Just water, thanks.' First, try asking for a table for one and requesting an English menu. I'll reply as the server and we can build from there.",
+   "timestamp": "2026-09-17 15:31"
+  },
+  {
+   "role": "user",
+   "content": "I live in Kennedy Town, so I want to sound confident when I travel. Okay: 'Hi, do you have a table for one? Could I have an English menu, please?'",
+   "timestamp": "2026-09-17 15:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Good start. As the server: 'Of course, right this way. Here's the English menu. Today's special is grilled fish with lemon and herbs.' Now practise asking about ingredients and ordering: 'Does the fish contain dairy?' 'Could I get the sauce on the side?' 'I'll have the grilled fish, please.' Keep your tone polite and add 'please' and 'thank you' — it helps abroad. Try those three lines in one reply.",
+   "timestamp": "2026-09-17 15:34"
+  },
+  {
+   "role": "user",
+   "content": "I have a dog named Bao, but let's stick to the restaurant. 'Does the fish contain dairy? Could I get the sauce on the side? I'll have the grilled fish, please.'",
+   "timestamp": "2026-09-17 15:37"
+  },
+  {
+   "role": "assistant",
+   "content": "Nice. Server: 'No dairy in the fish, and sauce on the side is no problem. Anything to drink?' Practise drinks and closing: 'Just sparkling water, please.' 'Could we have the bill?' 'Can I pay by card?' Also useful if something's wrong: 'Excuse me, I think there's been a mistake.' Try the drink and bill lines together, and I'll respond as the server.",
+   "timestamp": "2026-09-17 15:37"
+  },
+  {
+   "role": "user",
+   "content": "I saw an old Ardrow cartoon on the flight screen — anyway, should I ask for the bill or just say 'check'?",
+   "timestamp": "2026-09-17 15:40"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a fun way to pass the time. For the bill, 'Could we have the bill, please?' is safe and clear; 'Check, please' works in the US. If you're paying separately: 'Could we split the bill?' and 'Can I pay by card?' Try a short closing exchange with me as the server, and I'll keep it realistic.",
+   "timestamp": "2026-09-17 15:40"
+  },
+  {
+   "role": "user",
+   "content": "Okay: 'Could we have the bill, please? Can I pay by card?' Also, how do I politely send something back if it's wrong?",
+   "timestamp": "2026-09-17 15:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Useful polite lines: 'Excuse me, sorry, but I think this isn't what I ordered.' 'Could you check the order for me?' 'I asked for the grilled fish, not the chicken.' If you want it replaced: 'Could you bring the correct dish, please?' If you'd rather skip it: 'I'd prefer not to pay for this one.' Keep calm and specific. Try sending back a wrong dish, and I'll play the server.",
+   "timestamp": "2026-09-17 15:44"
+  }
+ ],
+ "warnings": []
+}

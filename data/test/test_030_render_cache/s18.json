@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Help me put together a simple chore rota for a shared flat — something fair that doesn't turn into an admin project. What structure would you use?",
+   "timestamp": "2026-11-26 16:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a five-slot weekly rotation: kitchen surfaces, bins/recycling, bathroom, floors/vacuum, and a shared reset. Give each person a letter and move everyone one slot forward each week, so nobody keeps the same job. Keep tasks outcome-based and short: “bins out”, “sink cleared”, “bathroom wiped”. Add a Done checkbox and a single swap line. Fairness comes from rotation rather than hour-counting, which avoids arguments and bookkeeping. One handover day, one sheet, one checkbox column. If you tell me how many people the template should support, I can fix the number of columns and rows.",
+   "timestamp": "2026-11-26 16:45"
+  },
+  {
+   "role": "user",
+   "content": "Good. bullets, short ones, as always. Keep it generic so it works for any group size.",
+   "timestamp": "2026-11-26 16:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Starter set for the template:\n- Kitchen: wipe surfaces, clear sink.\n- Bins: empty, reline, put out.\n- Bathroom: sink, toilet, shower.\n- Floors: vacuum traffic areas, mop kitchen.\n- Reset: clear shared surfaces, return items.\nRotate these five slots weekly using letters A–E; add more letters if the group is larger. Keep each line to one action and one finish condition. Add a checkbox per week so missed tasks are visible. If a slot feels too big, split it into two short lines rather than writing a long procedure.",
+   "timestamp": "2026-11-26 16:48"
+  },
+  {
+   "role": "user",
+   "content": "Fine. Also, the Velane ferry was ten minutes late. How should the rota handle a missed chore?",
+   "timestamp": "2026-11-26 16:49"
+  },
+  {
+   "role": "assistant",
+   "content": "A one-week catch-up rule covers almost everything: whoever misses a chore does it first in the next week, before starting their new slot. If someone is away, they arrange a swap before the week begins and write it on the sheet. No fines, no hour-counting, no stacking penalties — a single catch-up rule keeps it low-admin. At the weekly reset, check the Done column; only unresolved items carry forward. Put the catch-up rule as one line at the bottom of the template so it travels with the sheet.",
+   "timestamp": "2026-11-26 16:51"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a printable weekly table for the template?",
+   "timestamp": "2026-11-26 16:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a printable grid:\n| Week | A | B | C | D | Done |\n|---|---|---|---|---|---|\n| 1 | Kitchen | Bins | Bathroom | Floors | ☐ |\n| 2 | Bins | Bathroom | Floors | Kitchen | ☐ |\n| 3 | Bathroom | Floors | Kitchen | Bins | ☐ |\n| 4 | Floors | Kitchen | Bins | Bathroom | ☐ |\nAdd a “Swap: ______” line and a one-line catch-up rule underneath. Print landscape, large font, and pin it to a shared board. For more than four people, add columns E and F and continue the same rotation. Keep each cell to a single chore name, not a paragraph.",
+   "timestamp": "2026-11-26 16:53"
+  },
+  {
+   "role": "user",
+   "content": "Final compact version, please — something that can be printed and used straight away.",
+   "timestamp": "2026-11-26 16:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Final compact rota: five slots — kitchen, bins, bathroom, floors, reset. Rotate weekly A→B→C→D→E. Each week each person takes one slot, ticks Done, and records swaps in advance. A missed chore is done first the following week. Print this grid: Week | A | B | C | D | E | Done, with one chore name per cell. Add a single swap line and the catch-up rule beneath it. Check Done at the weekly reset. That is enough structure to run it without a rulebook.",
+   "timestamp": "2026-11-26 16:59"
+  }
+ ],
+ "warnings": []
+}

@@ -2,58 +2,53 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "I'm travelling soon and want to feel less panicky about eating out, since I'll be ordering in a language I only half know. Can we practise some genuinely useful phrases for ordering food abroad?",
-   "timestamp": "2026-11-20 14:14"
-  },
-  {
-   "role": "user",
-   "content": "The middle part worries me most — I freeze when I don't understand what's in a dish. I sprained my ankle, so no running until November 29, which means I've got plenty of free evenings to drill this. What phrases help me ask about ingredients without sounding suspicious of the kitchen?",
-   "timestamp": "2026-11-20 14:14"
+   "content": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+   "timestamp": "2026-11-20 12:06"
   },
   {
    "role": "assistant",
-   "content": "Keep the tone curious rather than doubtful, and lead with a friendly opener:\n\n- \"Sorry, could I ask what's in this dish?\"\n- \"Does this contain nuts?\"\n- \"Is it very spicy?\"\n- \"Could it be made without dairy?\"\n- \"I'm not sure what that is — could you describe it?\"\n- \"What would you suggest for a lighter dish?\"\n\nA useful repair phrase if the answer comes too fast: \"Sorry, could you say that again more slowly?\" Nobody minds that; it's far better than nodding at something you didn't catch. Try asking me about a dish now and I'll answer as a waiter would.",
-   "timestamp": "2026-11-20 14:17"
+   "content": "Here's a phased checklist you can work top to bottom:\n\n**4–6 weeks out**\n- Confirm move date and van/removal booking\n- Measure doorways and decide furniture that won't fit\n- Start decluttering one room at a time\n- Gather boxes, tape, bubble wrap, markers\n\n**2 weeks out**\n- Notify landlord/letting agent in writing\n- Book broadband install and set up utilities\n- Arrange mail redirect\n- Start packing non-essentials: books, decor, off-season clothes\n\n**Week of**\n- Pack everything except essentials\n- Clean as rooms empty\n- Confirm van time and parking\n\n**Moving day**\n- Meter readings, keys, final walkthrough\n\nWant me to expand any phase into a day-by-day version?",
+   "timestamp": "2026-11-20 12:07"
   },
   {
    "role": "user",
-   "content": "That repair phrase is exactly what I needed. Slightly unrelated: a Sorane delivery van blocked the road for an hour this morning, so I was late for everything. Anyway — can we do the end of the meal, asking for the bill and paying?",
-   "timestamp": "2026-11-20 14:18"
+   "content": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+   "timestamp": "2026-11-20 12:07"
   },
   {
    "role": "assistant",
-   "content": "Here's the closing sequence, in the order you'll usually need it:\n\n- \"Could we have the bill, please?\" (In some places: \"Could we have the check, please?\")\n- \"Can we pay by card?\"\n- \"Could we split the bill between two cards?\"\n- \"Is service included?\"\n- \"Keep the change, thank you.\"\n\nAsk for the bill only when you're ready to leave — in many restaurants nobody brings it until you ask. If you're unsure about tipping, \"Is service included?\" is polite and neutral. Sounds like a frustrating morning, by the way. Want to try the whole meal as a role-play?",
-   "timestamp": "2026-11-20 14:19"
+   "content": "For short evening sessions, pack by category rather than by room — it's easier to stop mid-task. Suggested order:\n\n1. **Session 1–2:** Books, DVDs, decor, anything on shelves\n2. **Session 3:** Off-season clothes and spare bedding\n3. **Session 4:** Kitchen duplicates — extra mugs, gadgets, pantry overflow\n4. **Session 5:** Paperwork, cables, drawer clutter\n5. **Session 6:** Bathroom except daily items\n\nKeep one \"do not pack\" zone for the last week: toiletries, charger, one outfit per day, basic kitchen kit. Label each box with room plus a one-line contents list, and number them so you can check nothing's missing at the other end.",
+   "timestamp": "2026-11-20 12:09"
   },
   {
    "role": "user",
-   "content": "Yes, please. For context, my new manager is Marco Rossi, and he's asked me to bring back restaurant recommendations, so no pressure. Could we also cover the awkward bit where the wrong dish arrives? I'd rather not just eat it in silence.",
-   "timestamp": "2026-11-20 14:22"
+   "content": "Makes sense. Sorry for the delay replying — a Wexton delivery van blocked the road for an hour and I only just got back. What should I do about utilities and address changes?",
+   "timestamp": "2026-11-20 12:09"
   },
   {
    "role": "assistant",
-   "content": "Good instinct. For a wrong dish, stay soft and specific:\n\n- \"Excuse me, sorry to bother you — I think there's been a mix-up.\"\n- \"I ordered the fish, but this looks like the chicken.\"\n- \"Could you check that for me?\"\n- \"No problem at all — could I have the fish instead?\"\n\nBlame the situation, not the waiter: \"there's been a mix-up\" lands much better than \"you brought the wrong thing.\" Keep your voice level and smile; it usually gets fixed in a minute. Shall we run the full role-play now, wrong dish included?",
-   "timestamp": "2026-11-20 14:24"
+   "content": "No problem — that sounds like a frustrating hour to lose.\n\nFor utilities and admin, build a single list and tick items off:\n\n- **Energy:** give notice at the old place, open an account at the new one, and photograph meters on move day\n- **Water:** check whether it's billed or included\n- **Broadband:** book installation for a day you'll be there; it often has a lead time\n- **Council tax:** tell both councils, with moving dates\n- **Mail redirect:** set it to start a few days before you move\n- **Bank, insurance, employer, GP, dentist:** update address\n- **Subscriptions and online shops:** update saved addresses\n\nSend everything in writing where possible and keep confirmation emails in one folder.",
+   "timestamp": "2026-11-20 12:09"
   },
   {
    "role": "user",
-   "content": "Let's do it. Also, my piano lessons are still on Thursday evenings, so I'll be practising this in the car beforehand. Give me a short dialogue I can read aloud with both parts, so I know what replies to expect.",
-   "timestamp": "2026-11-20 14:26"
+   "content": "Good. How far ahead should I start decluttering, and what's worth getting rid of versus keeping?",
+   "timestamp": "2026-11-20 12:10"
   },
   {
    "role": "assistant",
-   "content": "Here's a compact one — read both parts, then swap:\n\nWaiter: Good evening. A table for one?\nYou: Yes, please. Could I see the menu?\nWaiter: Of course. Anything to drink?\nYou: Just water, please. What do you recommend?\nWaiter: The fish is very good tonight.\nYou: Does it contain nuts?\nWaiter: No, it doesn't.\nYou: Perfect, I'll have the fish, please.\nWaiter: Here you are. Enjoy.\nYou: Excuse me — sorry, I think there's been a mix-up. I ordered the fish.\nWaiter: My apologies, I'll change it right away.\nYou: Thank you. Could we have the bill afterwards?\n\nRead it twice, then cover the waiter's lines.",
-   "timestamp": "2026-11-20 14:26"
+   "content": "Start decluttering about four weeks out, and do one small area per evening rather than a whole room. Sort into four piles: keep, sell, donate, bin.\n\nPractical rules of thumb:\n\n- **Sell:** anything worth more than a few pounds that you haven't used in a year\n- **Donate:** clothes, books, kitchenware in good condition\n- **Bin or recycle:** broken items, expired food, old paperwork you don't need to keep\n- **Keep:** things you've used in the last six months, plus documents and sentimental items you'd genuinely miss\n\nDon't pack anything you've decided to get rid of — it's the most common way clutter travels with you.",
+   "timestamp": "2026-11-20 12:10"
   },
   {
    "role": "user",
-   "content": "That's a good length. How should I actually memorise this so it sticks — I don't want to be reciting from a phone at the table?",
-   "timestamp": "2026-11-20 14:26"
+   "content": "Last thing — what should I double-check on the actual moving day?",
+   "timestamp": "2026-11-20 12:11"
   },
   {
    "role": "assistant",
-   "content": "Do it in layers rather than all at once:\n\n1. Pick just six phrases — table, menu, recommendation, one ingredient question, ordering, bill.\n2. Say each aloud ten times, then cover the page and recall it.\n3. Rehearse the dialogue with the waiter's lines hidden, so you're responding rather than reciting.\n4. Test yourself while waiting for something — a kettle, a queue. Recall beats rereading.\n5. Review the six again the next day and two days after; that spacing is what makes it survive.\n\nYou only need the core six to feel safe. The rest will come back once you're in the situation.",
-   "timestamp": "2026-11-20 14:29"
+   "content": "Moving day checklist:\n\n- **Before the van arrives:** essentials box packed and set aside, bags for one night, phone charged\n- **Meter readings:** gas, electric, water — photograph them with timestamps\n- **Keys:** hand back old keys, collect new ones, check every door and window lock\n- **Walkthrough:** empty every cupboard, loft, shed and socket; check nothing's left behind\n- **Van loading:** heavy boxes at the bottom, nothing loose on top, label sides facing out\n- **At the new place:** check meters, run taps, test smoke alarms, confirm utilities are live\n- **Admin:** note the date for redirects and first bills\n\nKeep the essentials box with you rather than in the van.",
+   "timestamp": "2026-11-20 12:12"
   }
  ],
  "warnings": []

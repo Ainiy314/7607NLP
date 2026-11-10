@@ -2,52 +2,52 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "Hi, can you help me plan a week of simple meal-prep lunches? I like answers as short bullet points so I can scan them quickly.",
+   "content": "I want a four-week 10k training plan. I like answers as short bullet points.",
    "timestamp": "2026-09-07 14:02"
   },
   {
    "role": "assistant",
-   "content": "Absolutely. A simple lunch-prep formula: 1) pick a protein, 2) add a grain or starchy base, 3) pack in vegetables, 4) add sauce or dressing separately. For five weekday lunches, choose two base recipes and alternate them so prep stays short. Example structure: grain bowl, soup with bread, and a bean salad. Before I map out the week, tell me any dietary limits and whether you want hot or cold lunches.",
+   "content": "Here’s a simple 4-week template, using 3 runs plus 2 optional cross-training days:\n- Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest.\nKeep easy days truly easy; hard days controlled. Adjust volume if 5k still feels tough.",
    "timestamp": "2026-09-07 14:04"
   },
   {
    "role": "user",
-   "content": "I'm vegetarian, so no meat or fish. Please keep it lunch-only and make-ahead friendly.",
+   "content": "That structure works. Can you give me the weekly layout with rest days marked?",
    "timestamp": "2026-09-07 14:07"
   },
   {
    "role": "assistant",
-   "content": "Here’s a five-lunch plan using two prep sessions: • Chickpea-quinoa bowls: cook quinoa, roast peppers and zucchini, add chickpeas, lemon-tahini dressing. • Lentil soup: make a big pot with carrots, celery, tomatoes; portion and freeze half. • White bean salad: white beans, cucumber, tomato, feta, olives, oregano vinaigrette. • Egg and potato frittata: bake in a tray, slice into portions. • Pasta salad: rotini, peas, spinach, pesto, white beans. Prep once, then mix-and-match components.",
+   "content": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run. If you feel flat, replace a quality session with an easy run rather than adding volume. Warm up 5–10 min before hard sessions and cool down 5 min.",
    "timestamp": "2026-09-07 14:09"
   },
   {
    "role": "user",
-   "content": "Side note: the cafe downstairs, Marrow, repainted its sign again. Anyway, could you turn that into a compact shopping list by category?",
+   "content": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
    "timestamp": "2026-09-07 14:11"
   },
   {
    "role": "assistant",
-   "content": "That sign repaint sounds like one of those small local updates. For a compact shopping list, group by aisle: • Produce: peppers, zucchini, cucumber, tomatoes, spinach, carrots, celery, lemons, garlic, onions. • Pantry: quinoa, lentils, white beans, chickpeas, pasta, olives, tahini, pesto, olive oil, vinegar. • Dairy/chilled: feta, eggs, potatoes. • Spices: oregano, cumin, salt, pepper. Check what you already have before buying; frozen spinach and canned beans are fine shortcuts.",
+   "content": "Simple fueling for this plan:\n- Normal meals: include a vegetarian protein at each meal—lentils, beans, tofu, eggs, dairy, or soy.\n- Before hard/long runs: easy carbs 1–2 hours prior, like toast, oats, banana, or rice.\n- During runs over 60 min: water; add a carb drink or easy snack if useful.\n- After runs: carbs plus protein within a couple of hours—rice and beans, yogurt and fruit, or a soy-based smoothie.\n- Check iron/B12 if you track nutrition, but don’t change supplements without advice.\nKeep it boring and repeatable; race week is not the time for new foods.",
    "timestamp": "2026-09-07 14:12"
   },
   {
    "role": "user",
-   "content": "Can you give me a sensible prep order for one session so I’m not chopping forever?",
+   "content": "By the way, the cafe downstairs, Corgrove, repainted its sign again. What should the hard sessions feel like?",
    "timestamp": "2026-09-07 14:12"
   },
   {
    "role": "assistant",
-   "content": "Yes — work in this order: 1) Start the longest items first: lentils simmering and potatoes/peppers roasting. 2) While those cook, make quinoa or pasta. 3) Chop cool-safe veg: cucumber, tomatoes, spinach; keep dressing separate. 4) Mix bean salad and portion into containers. 5) Bake frittata last or first depending on oven space; slice when cool. 6) Cool everything before sealing. 7) Pack wet components at the bottom or in small jars. Clean as you go to avoid a pile-up.",
+   "content": "The repainted sign sounds like a local saga—hope it sticks this time.\n- Easy runs: conversational; you can speak in full sentences.\n- Tempo: comfortably hard; short phrases only, controlled breathing.\n- Intervals: hard but repeatable; not all-out. The last rep should feel similar to the first, maybe slightly harder.\n- Long run: steady and relaxed; finish feeling you could do 5–10 more minutes.\nIf breathing is ragged on an easy day, slow down. If a hard session feels impossible, cut one rep or shorten the tempo block. Consistency beats hero efforts.",
    "timestamp": "2026-09-07 14:14"
   },
   {
    "role": "user",
-   "content": "What containers and storage tips will keep things from going soggy later in the week?",
+   "content": "Can you add a final race-week checklist?",
    "timestamp": "2026-09-07 14:16"
   },
   {
    "role": "assistant",
-   "content": "Use airtight containers and keep dressings separate in small jars. For grain bowls, layer grain at the bottom, then protein, then veg; add dressing at lunch. Salads: pack cucumber and tomato separately or drain well; spinach should be dry. Soups and frittata freeze well in portions; thaw overnight in the fridge. Label containers with contents and date. Glass or sturdy plastic both work; leave a little headspace for expansion if freezing. Aim to eat softer items earlier in the week and sturdier ones later.",
+   "content": "Race-week checklist:\n- Keep the last hard session early in the week; then easy running only.\n- Shorten the long run to 30–35 min or rest.\n- Rehearse race breakfast and kit on an easy day.\n- Pack water, a simple carb snack, and weather layers.\n- Check the course/start time and travel plan.\n- Prioritise sleep; skip late extra training.\n- Race day: 5–10 min warm-up, start controlled, aim for even effort.\n- Fuel with familiar vegetarian options before and after; nothing new on race day.\nAfter the 10k, take 2–3 easy days before resuming normal running.",
    "timestamp": "2026-09-07 14:16"
   }
  ],

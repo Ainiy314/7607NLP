@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I'm drafting a simple chore rota template for shared-flat use - fair, visible, and easy to keep going without an app. What structure would you suggest?",
+   "timestamp": "2026-09-30 10:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a short list of recurring jobs grouped by frequency: daily, weekly, monthly. Daily could be dishes, counters, bins and food waste; weekly could be bathroom, floors, kitchen deep clean, bedding; monthly could be fridge, oven, windows. Then use a four-week rotation, one person per job per week, with a fixed handover day such as Sunday evening. Add a 'float' slot for missed jobs so nothing silently accumulates. Keep it to initials and one page. That format is fair, easy to copy, and doesn't need software.",
+   "timestamp": "2026-09-30 10:06"
+  },
+  {
+   "role": "user",
+   "content": "For the kitchen section, I stopped eating chicken as well, so now it's just fish, and I'd like the template to handle lingering smells without adding a big extra chore. How should that fit?",
+   "timestamp": "2026-09-30 10:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Make kitchen reset a daily five-minute job rather than a fish-specific rule: wipe counters, rinse the sink, take out food waste, and open a window. Put the weekly deep clean - hob, bin wash, fridge shelf check - on the rotation. For smell control, use a lidded food-waste bin and change that bag daily; that is a small add-on, not a new chore line. The rota stays generic, so nobody is singled out, and the default routine covers the issue without extra complexity.",
+   "timestamp": "2026-09-30 10:08"
+  },
+  {
+   "role": "user",
+   "content": "Random aside: there was a Oxlyn balloon stuck in the tree outside. Also, I'm away in Taipei for a design conference until October 6, so the template needs a clean away-week and swap rule. How should that work?",
+   "timestamp": "2026-09-30 10:11"
+  },
+  {
+   "role": "assistant",
+   "content": "That balloon sounds like an odd sight. For away weeks, use a simple rule: either swap before the week starts or move the job to a float list for that week. Don't stack two weeks onto one person. The whiteboard or shared note should have an 'away/covered by' column, filled in immediately. For the period through October 6, mark the away status in advance and arrange one swap or a pre-leave catch-up. The rota bends without creating resentment.",
+   "timestamp": "2026-09-30 10:12"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a copyable template with week numbers, chore areas, and a swap/away column? Keep it simple enough that people actually use it.",
+   "timestamp": "2026-09-30 10:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a table: Week | Bathroom | Kitchen deep clean | Vacuum + floors | Bins + food waste | Away/swap. Weeks 1-4 rotate initials down one row each week. Example Week 1: A, B, C, D, -; Week 2: B, C, D, A, -. Underneath, add a daily mini-list: dishes, counters, food waste, living-room reset. Add a float line at the bottom for missed jobs. If that feels heavy, assign pairs per week instead: one pair does bathrooms and floors, the other does kitchen and bins, then swap. Keep it to one page and initials only.",
+   "timestamp": "2026-09-30 10:17"
+  },
+  {
+   "role": "user",
+   "content": "Should the template live on a whiteboard, a shared note, or a group chat message? What's the best place for visibility without becoming annoying?",
+   "timestamp": "2026-09-30 10:17"
+  },
+  {
+   "role": "assistant",
+   "content": "A whiteboard in the kitchen area for the current week, plus a pinned shared note for the four-week rotation and swaps. Group chat is fine for reminders and 'done' photos, but it buries the plan. On the handover evening, update the whiteboard, confirm swaps, and set one reminder for the week. Keep the shared note read-only except for the away/swap column so it doesn't become a debate. This gives visibility without turning chores into a second job.",
+   "timestamp": "2026-09-30 10:18"
+  }
+ ],
+ "warnings": []
+}

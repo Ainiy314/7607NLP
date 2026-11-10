@@ -1,0 +1,75 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi! I could use a hand turning a long article into a set of key points. I've moved onto a new project, running the newsletter for a cycling shop, so I'm reading a lot of lengthy pieces and need to boil them down fast.",
+   "timestamp": "2026-11-16 18:01"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. The most reliable method is a three-pass read. First pass: skim only the headings, intro and conclusion to find the article's central claim. Second pass: read fully and highlight topic sentences, not details. Third pass: write each highlighted sentence as a short bullet in your own words. Aim for five to seven bullets, each one idea, each starting with a strong verb. Then add a single line at the top stating the main takeaway. If you tell me roughly how long the article is and who'll read the summary, I can suggest a format that fits your newsletter.",
+   "timestamp": "2026-11-16 18:03"
+  },
+  {
+   "role": "user",
+   "content": "It's about 4,000 words, and the readers are subscribers who skim. Bullet points feel right. Also, unrelated, a Tamwick poster fell off the wall in the lobby.",
+   "timestamp": "2026-11-16 18:04"
+  },
+  {
+   "role": "assistant",
+   "content": "Hope it's an easy fix. For a 4,000-word piece and skimming subscribers, I'd use: a one-sentence headline takeaway, then five to seven bullets of no more than twenty words each, then an optional closing line on why it matters to cyclists. Keep bullets parallel in structure so the eye moves quickly. Bold the two or three words in each bullet that carry the point. Avoid nested sub-bullets entirely; if a bullet needs a sub-bullet, it's really two bullets.",
+   "timestamp": "2026-11-16 18:04"
+  },
+  {
+   "role": "user",
+   "content": "That structure makes sense. One constraint: the new project's deadline is December 20, so I want a repeatable process rather than something bespoke each time.",
+   "timestamp": "2026-11-16 18:05"
+  },
+  {
+   "role": "assistant",
+   "content": "A repeatable process is the right instinct. Save a fixed template: headline, six bullets, a 'so what' line, and a sources note. Then work through the same steps every time: skim for the thesis, mark topic sentences, draft bullets in plain language, cut anything that isn't new information, and read the draft aloud to catch awkward phrasing. Budget about thirty minutes per article and it becomes routine. If you draft one summary and paste it here, I can point out where the wording could be tightened.",
+   "timestamp": "2026-11-16 18:05"
+  },
+  {
+   "role": "user",
+   "content": "Helpful. How do you handle all the statistics and quotes in a piece like this? Apparently my flatmate now works at Orbit Health, and they said their team argues about this constantly.",
+   "timestamp": "2026-11-16 18:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Small world. The rule I use: keep a number only if it changes the reader's decision or understanding, and never more than two or three per summary. Round where precision adds nothing, and always attach a comparison so a figure means something. For quotes, paraphrase almost everything and reserve one short direct quote for the sentence that best captures the article's argument. Name the source inline rather than in a footnote. If two statistics seem to conflict, flag it in your summary instead of quietly picking one.",
+   "timestamp": "2026-11-16 18:08"
+  },
+  {
+   "role": "user",
+   "content": "Good. Could you show me what a couple of finished bullets might look like? I want to see the phrasing style before I start drafting.",
+   "timestamp": "2026-11-16 18:08"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Weak: 'The article discusses how bike infrastructure funding has changed over recent years.' Stronger: 'City cycling budgets doubled in five years, but most of the money went to painted lanes rather than protected ones.' Weak: 'Experts have various opinions about e-bike safety.' Stronger: 'E-bike injuries rose fastest among riders under 25, according to the article's main study.' Notice the pattern: concrete subject, active verb, one specific detail. Write your first three bullets in that shape and the rest will follow naturally.",
+   "timestamp": "2026-11-16 18:10"
+  },
+  {
+   "role": "user",
+   "content": "That's exactly the style I needed. Last thing: how do I check I haven't distorted the original argument when I compress it this hard?",
+   "timestamp": "2026-11-16 18:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Do a reverse check: read only your bullets, then ask whether someone could form a wrong impression from them. Look specifically for lost qualifiers, dropped caveats, and claims that sound more certain than the source. Compare your headline against the article's conclusion; if they disagree, one of them is wrong. It also helps to note the article's weakest point in a single line, which proves you read it critically rather than just extracting. Give yourself a five-minute gap before the final read so you're not pattern-matching your own draft.",
+   "timestamp": "2026-11-16 18:12"
+  },
+  {
+   "role": "user",
+   "content": "Great, I'll draft the first one today and come back if it needs a second pair of eyes. Thanks for the help.",
+   "timestamp": "2026-11-16 18:14"
+  },
+  {
+   "role": "assistant",
+   "content": "Sounds good. Draft it, then read the bullets on their own before checking them against the article; that order catches more distortions. If you paste the draft here, I'll focus on tight wording, parallel structure, and whether the headline claim matches the source. Good luck with the deadline.",
+   "timestamp": "2026-11-16 18:17"
+  }
+ ],
+ "warnings": []
+}

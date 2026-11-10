@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi! I've signed up for an online course and I want to build a study plan around it before I fall behind. I keep putting it off because the material is all self-paced. Can you help me structure it?",
+   "timestamp": "2026-11-12 12:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. A few details would sharpen the plan: how many weeks does the course run, roughly how many hours of video and reading it contains, whether there are graded deadlines or quizzes, and how many hours per week you can realistically give it. In the meantime, the usual shape is: a fixed weekly slot you treat like an appointment, one block for new material, one short block for review, and a buffer week or two for slippage. Self-paced courses fail mostly because nothing is scheduled, so we'll anchor yours to specific days.",
+   "timestamp": "2026-11-12 12:04"
+  },
+  {
+   "role": "user",
+   "content": "It's six weeks, about four hours of content a week, with a quiz at the end of each week and one final project. I can give it maybe five hours weekly. Evenings are a bit chaotic right now — I'm still unpacking boxes at my new place in Mong Kok — so I'd rather have a plan that doesn't depend on me being organised in the moment.",
+   "timestamp": "2026-11-12 12:05"
+  },
+  {
+   "role": "assistant",
+   "content": "That's a workable load. Here's a six-week skeleton with three anchors: Monday evening, 90 minutes for new material; Wednesday evening, 45 minutes for the weekly quiz plus fixing whatever you got wrong; Sunday morning, 2 hours for catch-up and the project. That totals about four and a quarter hours, leaving slack. Treat Monday and Wednesday as non-negotiable and let Sunday absorb the chaos. For the final project, start a running notes file in week one so you're drafting it in fragments rather than in one panic at the end.",
+   "timestamp": "2026-11-12 12:08"
+  },
+  {
+   "role": "user",
+   "content": "That works, but I should mention my pottery classes are now on Thursday evenings instead of Friday evenings, so Thursday is completely out for studying. Does that change anything?",
+   "timestamp": "2026-11-12 12:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Not really — Thursday was free in that layout, so it stays free. The only thing worth guarding is that Friday now sits right after a late-ish Thursday, so don't put anything demanding there. If you'd rather keep weekends lighter, we could shift Sunday's two hours to Saturday morning and keep Sunday as pure overflow. Either way, put the quiz on the same weekday every week so it becomes a habit rather than a decision. Which do you prefer: Sunday morning or Saturday morning for the long block?",
+   "timestamp": "2026-11-12 12:12"
+  },
+  {
+   "role": "user",
+   "content": "Saturday morning, I think. I'm running on very little sleep today, honestly — my neighbour's Vellyn wind chime kept me up — so I'm not making great decisions. On the quiz side, is it better to review notes first or just attempt the quiz cold?",
+   "timestamp": "2026-11-12 12:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Attempt it cold, then review. Doing it cold tells you what actually stuck, which is the whole point of a quiz; reviewing first mostly tests your notes. Give yourself a time limit, then spend the remaining time on the misses — for each wrong answer, write one line on why the right answer is right. Then re-attempt just those questions two days later. That's spaced repetition doing real work, and it fits neatly into the Wednesday slot without adding time. Sorry about the lost sleep.",
+   "timestamp": "2026-11-12 12:13"
+  },
+  {
+   "role": "user",
+   "content": "Makes sense. What happens if I fall a week behind? I'd rather have a rule now than improvise later and quietly abandon the course.",
+   "timestamp": "2026-11-12 12:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Agreed, decide in advance. A simple rule: if you miss a Monday, Wednesday absorbs the quiz only and Saturday becomes a catch-up block — no new material that week. If you miss a whole week, don't try to double up; instead drop the lowest-value content and move on, since the quiz will show what mattered. Track it with a one-line weekly log: date, minutes done, quiz score, one thing to fix. Three weeks of that tells you whether the plan needs a real adjustment or just better sleep.",
+   "timestamp": "2026-11-12 12:16"
+  }
+ ],
+ "warnings": []
+}

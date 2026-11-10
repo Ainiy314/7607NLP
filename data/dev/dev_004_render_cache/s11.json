@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help building a week-by-week timeline for a project. Also, my Cantonese classes are still on Thursday evenings, so I want to flag that early.",
+   "timestamp": "2026-10-17 18:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to build it. Start with an eight-week skeleton: Week 1 kickoff and scope, Week 2 requirements, Week 3 design, Weeks 4–5 build, Week 6 review, Week 7 test and launch prep, Week 8 launch and retro. For each week, capture one deliverable, an owner, a checkpoint, and a dependency. Tell me the start date, final deadline, and top three deliverables, and I’ll convert this into dated weeks. Since Thursday evenings matter, I’ll keep those days lighter and place checkpoints earlier in the week.",
+   "timestamp": "2026-10-17 18:24"
+  },
+  {
+   "role": "user",
+   "content": "The project starts Monday and runs eight weeks. The main deliverable is a working draft plus a final handover pack. I'm pausing my Cantonese classes until November 12, so Thursdays are free before then, but I’d still like Thursday checkpoints kept short.",
+   "timestamp": "2026-10-17 18:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Using Monday, October 19 as Week 1, here’s the dated outline: Week 1 Oct 19–25 kickoff and scope; Week 2 Oct 26–Nov 1 requirements; Week 3 Nov 2–8 design; Week 4 Nov 9–15 build start; Week 5 Nov 16–22 build finish; Week 6 Nov 23–29 draft review; Week 7 Nov 30–Dec 6 handover-pack assembly and test; Week 8 Dec 7–13 final handover and retro. Note that November 12 falls in Week 4, so from that Thursday onward keep checkpoints short. Add owners and dependencies under each week.",
+   "timestamp": "2026-10-17 18:26"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. I got delayed on the way in because a street band called Ardton was playing outside the station, so I’m only catching up now. For the timeline, can you add a checkpoint column and mark which weeks are heaviest?",
+   "timestamp": "2026-10-17 18:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Sounds like a lively commute—hope you caught up. Add a checkpoint column with a single decision per week: Week 1 scope sign-off, Week 2 requirements sign-off, Week 3 design freeze, Week 4 build-ready, Week 5 build review, Week 6 draft approval, Week 7 launch-readiness, Week 8 handover sign-off. Mark Weeks 3 and 7 as heaviest because they carry design freeze and launch readiness, with Week 4 a close second due to build start. Keep Thursday checkpoints to 20 minutes.",
+   "timestamp": "2026-10-17 18:28"
+  },
+  {
+   "role": "user",
+   "content": "Yes, that works. Please make Week 3 the design freeze and Week 7 the launch-readiness review. Keep the Thursday checkpoints short.",
+   "timestamp": "2026-10-17 18:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Done. I’d set Week 3 as: design freeze on Tuesday, then a short Thursday checkpoint to confirm open issues and owner sign-off. Week 7 becomes: launch-readiness review on Tuesday, Thursday checkpoint limited to blockers, and Friday go/no-go. For each checkpoint, use three fields—decision needed, owner, and fallback if unresolved. That keeps the Thursday slots brief while protecting the critical reviews. If you want, I can also add a risk note per week so the heavy weeks are easier to defend.",
+   "timestamp": "2026-10-17 18:33"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn the final version into a table I can paste into a doc, with dates, focus, deliverables, checkpoint, and risk note?",
+   "timestamp": "2026-10-17 18:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready layout. Week 1 | Oct 19–25 | Kickoff and scope | Scope brief and success criteria | Scope sign-off | Risk: unclear scope. Week 2 | Oct 26–Nov 1 | Requirements | Requirements list and acceptance notes | Requirements sign-off | Risk: missed edge cases. Week 3 | Nov 2–8 | Design freeze | Design pack and open-issues list | Design freeze | Risk: late changes. Week 4 | Nov 9–15 | Build start | Working draft v1 | Build-ready check | Risk: dependency delays. Week 5 | Nov 16–22 | Build finish | Working draft v2 | Build review | Risk: quality gaps. Week 6 | Nov 23–29 | Draft review | Reviewed draft and change log | Draft approval | Risk: feedback backlog. Week 7 | Nov 30–Dec 6 | Launch readiness | Handover pack and test results | Launch-readiness review | Risk: incomplete handover. Week 8 | Dec 7–13 | Handover | Final pack and retro notes | Handover sign-off | Risk: unresolved actions.",
+   "timestamp": "2026-10-17 18:35"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, can you help me build a simple chore rota? I want something fair, easy to stick to, and low-drama, with placeholders instead of names.",
+   "timestamp": "2026-11-05 10:45"
+  },
+  {
+   "role": "assistant",
+   "content": "A simple rota works best as a weekly rotation plus a daily reset. Pick five recurring jobs: kitchen surfaces, dishes/bench reset, bins, bathroom, and vacuum/mop. Assign one main job per person per week, then rotate everyone one slot each week. Add a 10-minute daily reset for dishes and clutter, plus a monthly deep-clean for the oven and fridge. Use placeholders A/B/C and a Sunday check-in to rotate roles and note swaps. For fairness, pair heavier jobs with lighter ones in the same week. I can turn that into a placeholder table with Week 1–4 rows and a swap rule.",
+   "timestamp": "2026-11-05 10:45"
+  },
+  {
+   "role": "user",
+   "content": "That sounds workable. Sorry for the slow reply — the Quoton ferry was ten minutes late. Could you make a placeholder table with weekly chores and a daily reset, and include a swap rule?",
+   "timestamp": "2026-11-05 10:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a placeholder table: Week 1 — A: kitchen surfaces; B: bathroom; C: bins + vacuum/mop. Week 2 rotate: A: bathroom; B: bins + vacuum/mop; C: kitchen surfaces. Week 3 rotate again. Daily reset: dishes and clutter, 10 minutes, whoever is available. Monthly: oven/fridge deep-clean, next person in rotation. Swap rule: arrange a one-for-one swap and update the sheet; don’t build a solo catch-up backlog. No problem on the delay. If you want, I can condense this into a shorter fridge checklist.",
+   "timestamp": "2026-11-05 10:46"
+  },
+  {
+   "role": "user",
+   "content": "One constraint: I now run on Monday and Friday mornings, not Friday mornings — sorry, I mean not Wednesday mornings. So please block Monday and Friday mornings for my assigned chores.",
+   "timestamp": "2026-11-05 10:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Got it—I’ll block Monday and Friday mornings for A so nobody assigns or swaps a chore into those slots by mistake. Keep A’s weekly job on a different day, and make the Friday morning task rotate between B and C. For fairness, pair the heavier bathroom job with a lighter bins job in the same week. In the table, mark those cells “blocked” rather than leaving them blank, so the rule is obvious. I’ll keep the rest of the rotation as placeholders.",
+   "timestamp": "2026-11-05 10:51"
+  },
+  {
+   "role": "user",
+   "content": "Another timing update: my piano lessons are now on Friday evenings instead of Monday evenings, so Friday evening chores are out too. And my sister now works at Harbor Labs — just a family update, not rota-related. Can the rotation cover Friday evening with someone else?",
+   "timestamp": "2026-11-05 10:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Thanks for the timing update—I’ll block Friday evenings too, so A is unavailable Monday/Friday mornings and Friday evenings. To cover the Friday evening task, rotate it between B and C: Week 1 B, Week 2 C, then repeat. Keep A’s assigned jobs on other days. Add a simple swap rule: if the assigned person is unavailable, they arrange a one-for-one swap with the next person on the rota and update the sheet. That covers Friday without making A the default.",
+   "timestamp": "2026-11-05 10:52"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me the final rota as a short checklist I can copy? Keep it to weekly chores plus the daily reset, and include the swap rule.",
+   "timestamp": "2026-11-05 10:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Final checklist: Daily — 10-minute reset: dishes, benches, clutter. Weekly rotation — Week 1: A kitchen surfaces; B bathroom; C bins + vacuum/mop. Week 2: A bathroom; B bins + vacuum/mop; C kitchen surfaces. Week 3: A bins + vacuum/mop; B kitchen surfaces; C bathroom. Repeat. Blocked for A: Monday/Friday mornings and Friday evenings. Friday evening task: rotate B/C. Monthly: oven/fridge deep-clean, next person in rotation. Swap rule: arrange a one-for-one swap and update the sheet; no solo catch-up backlog. Sunday: rotate roles and check supplies.",
+   "timestamp": "2026-11-05 10:54"
+  }
+ ],
+ "warnings": []
+}

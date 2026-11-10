@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor's appointment coming up and want help preparing questions. I'm away in Osaka for a work trip until November 12, so I'd like a draft I can refine before then. Can you help me build a question list?",
+   "timestamp": "2026-11-09 18:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. A useful structure is: symptoms and timeline; what is clear versus unclear; tests and results; treatment options and trade-offs; medication and side effects; self-management; follow-up and warning signs. Draft stems you can adapt: “What might be causing this?”, “Which tests would change the plan?”, “What are the benefits and risks of each option?”, “What should I watch for?”, and “When should we review this again?” Send any specifics you want included later, and I can tighten the wording into a short list.",
+   "timestamp": "2026-11-09 18:45"
+  },
+  {
+   "role": "user",
+   "content": "Please give me the first draft as bullets, short ones, as always. Keep it general enough to adapt in the room; I don't have specifics yet. Also, the Pelstead bakery by the tram stop had a queue around the block.",
+   "timestamp": "2026-11-09 18:45"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like quite a line. Here’s a general first draft:\n• What might be causing my main symptom?\n• What else could it be?\n• Which tests or results should we review?\n• What do the results mean in plain terms?\n• What are the treatment options?\n• What are the benefits, risks, and side effects?\n• What can I do myself in the meantime?\n• What warning signs should send me back?\n• When should we review this again?\n• What should I do if things get worse before then?\nWe can swap in specific symptoms or results once you have them.",
+   "timestamp": "2026-11-09 18:47"
+  },
+  {
+   "role": "user",
+   "content": "I now report to Wei Chen instead of Priya Nair. Could you group the questions into must ask and nice to ask, and add a few about test results and written instructions?",
+   "timestamp": "2026-11-09 18:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Grouped version:\nMust ask\n• What is the most likely diagnosis or working diagnosis?\n• Which tests are needed now, and why?\n• What are the main treatment options and risks?\n• What warning signs mean I should seek urgent help?\n• What is the follow-up plan?\nNice to ask\n• Can I get a copy of my results?\n• Which numbers or findings matter most?\n• How do these compare with earlier results?\n• Can you write down the plan, including medication names and doses?\n• Who should I contact with follow-up questions?\n• Is there a reliable source for more information?\nTrim the nice-to-ask list if time runs short.",
+   "timestamp": "2026-11-09 18:51"
+  },
+  {
+   "role": "user",
+   "content": "Could you suggest a short opening line to set the agenda and a simple way to note answers quickly so I leave with a clear plan?",
+   "timestamp": "2026-11-09 18:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Try: “I have a few questions I’d like to cover so I leave with a clear plan. I’ll keep them brief.” Then say how many, for example: “I have five must-ask questions.” For notes, use two columns: Question | Answer or next step. Star anything you must act on, and circle any date or contact number. At the end, read the plan back: “So the plan is X, Y, and Z—have I got that right?” That gives you a short written summary and a chance to correct anything unclear.",
+   "timestamp": "2026-11-09 18:53"
+  },
+  {
+   "role": "user",
+   "content": "One more thing: can you check the wording for anything too vague, and suggest a closing line to confirm next steps?",
+   "timestamp": "2026-11-09 18:55"
+  },
+  {
+   "role": "assistant",
+   "content": "Tightened wording: replace “What else could it be?” with “What are the most likely alternatives?” Replace “What should I watch for?” with “Which specific warning signs should prompt urgent care?” Closing line: “Before I go, can we confirm the next steps, who does what, and when we review this?” Then repeat the plan in one sentence and ask, “Is that accurate?” This keeps the list short and makes the follow-up concrete.",
+   "timestamp": "2026-11-09 18:57"
+  }
+ ],
+ "warnings": []
+}

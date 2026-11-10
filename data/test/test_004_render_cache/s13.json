@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help summarising a long article into key points. What's a reliable method I can use so I don't just copy the headings?",
+   "timestamp": "2026-11-03 15:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a two-pass read. First pass: skim title, intro, headings, conclusion, and any bolded statements to identify the author’s central claim. Second pass: read closely and mark only claims, evidence, and conclusions. Then group related notes and write 5–7 bullets, each 12–20 words, using your own words. Separate main points from supporting detail, and add a one-line “so what” at the end. If you paste the article or your draft, I can help tighten it.",
+   "timestamp": "2026-11-03 15:37"
+  },
+  {
+   "role": "user",
+   "content": "I've moved onto a new project, building a design system for a clinic booking site, so I want a summary format I can reuse. What template would you recommend?",
+   "timestamp": "2026-11-03 15:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a five-part template: 1) Core argument in one sentence; 2) Three to five key points, each as a standalone bullet; 3) Supporting evidence or examples beneath the relevant bullet; 4) Implications or why it matters; 5) Open questions or limitations. For reuse, keep bullets parallel—start with a verb or a noun phrase—and avoid nesting more than one level. Aim for 10–15 words per key point, then add details only where they change the meaning. This makes the summary scannable and easy to compare across articles.",
+   "timestamp": "2026-11-03 15:42"
+  },
+  {
+   "role": "user",
+   "content": "the new project's deadline is December 19, so I need this to be efficient. By the way, the Prymora bakery by the tram stop had a queue around the block.",
+   "timestamp": "2026-11-03 15:45"
+  },
+  {
+   "role": "assistant",
+   "content": "That queue sounds like a long wait. For efficiency, use a time-boxed pass: 10 minutes to skim and mark, 10 minutes to draft, 5 minutes to cut. During the draft, write one sentence per section, then merge overlapping sentences and delete examples that only illustrate. Keep numbers only when they are central to the claim, and flag anything you’re unsure about rather than guessing. A 5–7 bullet summary should take under half an hour once you have the article marked up.",
+   "timestamp": "2026-11-03 15:45"
+  },
+  {
+   "role": "user",
+   "content": "I stopped eating chicken as well, so now it's just fish. Back to the article—how should I handle statistics and direct quotes in the key points?",
+   "timestamp": "2026-11-03 15:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat statistics as evidence, not automatically as key points. Include a number only if removing it would weaken the main claim, and always attach the comparison or baseline. For quotes, paraphrase unless the exact wording is itself the point; if you keep a quote, trim it to one clause and preserve accuracy. Put source details in a note, not in every bullet. A useful check: each key point should still make sense if all quoted material and most numbers were removed—then the evidence can sit underneath it.",
+   "timestamp": "2026-11-03 15:50"
+  },
+  {
+   "role": "user",
+   "content": "I have a draft with six bullets, but they feel too detailed. Can you give me a quick checklist to tighten them before I paste it?",
+   "timestamp": "2026-11-03 15:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this checklist: 1) Does each bullet make one claim only? 2) Can you cut any clause starting with “which” or “that” without losing meaning? 3) Is the main verb near the start? 4) Are examples moved to a sub-note? 5) Do two bullets overlap enough to merge? 6) Does the first bullet state the article’s central point? 7) Would a reader understand the summary without the original? If a bullet fails two or more checks, rewrite it before sharing. Paste the draft when ready and I’ll help trim it.",
+   "timestamp": "2026-11-03 15:56"
+  }
+ ],
+ "warnings": []
+}

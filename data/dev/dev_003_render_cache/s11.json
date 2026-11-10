@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi—before we dive in, the Quilwick billboard outside my window finally changed. I want to design a four-week 10k training plan and could use help structuring it.",
+   "timestamp": "2026-10-19 09:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Glad the view changed, and happy to help, Skyler. A solid four-week 10k block can use three runs per week: one easy conversational run, one quality session (short tempo or intervals), and one long run, plus optional cross-training. Week 1 builds, Week 2 is the biggest load, Week 3 holds steady, Week 4 tapers into a 10k effort. Keep easy days truly easy and put the quality session 48 hours from the long run. If you share any fixed dates or travel constraints, I’ll slot the sessions around them.",
+   "timestamp": "2026-10-19 09:21"
+  },
+  {
+   "role": "user",
+   "content": "That structure works. One constraint: I'll be in Taipei for a design conference until October 27. Can you adjust Week 1 around that?",
+   "timestamp": "2026-10-19 09:24"
+  },
+  {
+   "role": "assistant",
+   "content": "Got it—Week 1 (Oct 19–25) can be treadmill or hotel-gym friendly: Day 1 easy 30 min, Day 3 quality 5 x 3 min brisk with 2 min easy, Day 5 easy 35 min, optional mobility. No long outdoor run; cap sessions at 45 min. Then Week 2 starts Oct 26 with a short easy run, and from Oct 28 you can add the first proper long run. Keep intensity controlled while traveling, and use the conference days as recovery.",
+   "timestamp": "2026-10-19 09:25"
+  },
+  {
+   "role": "user",
+   "content": "Also, my deadline has moved from November 4 to November 14, so the 10k effort is later than I first thought. Can you stretch the plan without overloading me?",
+   "timestamp": "2026-10-19 09:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—shift to a four-week plan with a ten-day runway. Week 1 Oct 19–25 travel-friendly; Week 2 Oct 26–Nov 1 build; Week 3 Nov 2–8 peak; Week 4 Nov 9–14 taper and 10k. With the extra days, add one extra easy run in Week 2 and keep Week 3’s quality session controlled. Long runs: 45–50 min in Week 2, 55–60 min in Week 3, then 30–35 min early Week 4. No need to chase extra volume; the later deadline mainly buys recovery and a calmer final week.",
+   "timestamp": "2026-10-19 09:28"
+  },
+  {
+   "role": "user",
+   "content": "Could you lay out the final week day by day, including what to do if I feel flat?",
+   "timestamp": "2026-10-19 09:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Final week (Nov 9–14): Mon easy 25 min; Tue 6 x 1 min brisk with 1 min easy; Wed rest or mobility; Thu easy 20 min plus 4 x 20 sec strides; Fri rest; Sat 10k effort or time trial. If you feel flat, cut Tuesday to 4 intervals, keep everything else easy, and prioritize sleep and food. Do not add volume to compensate; the goal is arriving fresh. Warm up 10–15 min before the 10k effort and keep the first kilometer controlled.",
+   "timestamp": "2026-10-19 09:32"
+  },
+  {
+   "role": "user",
+   "content": "What effort or pace guidance should I use for easy, tempo, and the 10k effort?",
+   "timestamp": "2026-10-19 09:33"
+  },
+  {
+   "role": "assistant",
+   "content": "Use effort rather than exact paces. Easy: fully conversational, about 60–70% effort, able to speak in full sentences. Tempo: comfortably hard, 7/10, short phrases only; start with 10–15 min total and break it into 3–5 min blocks. 10k effort: controlled 8/10, faster than tempo but not sprinting, even splits. If you have no recent times, do a 10–15 min time trial in Week 2 or use a recent easy-run pace plus 60–90 sec/km for tempo and 30–60 sec/km faster for 10k effort. Adjust by feel and conditions.",
+   "timestamp": "2026-10-19 09:34"
+  }
+ ],
+ "warnings": []
+}

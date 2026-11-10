@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to outline a short presentation for colleagues next week, and I'm not sure where to start. Can you help me structure it? Also, my runs are on Thursday mornings, so I'd rather do prep after those.",
+   "timestamp": "2026-09-27 13:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help, Parker. Start with a simple spine: opening (1 min), three main points (5-6 min total), and a close with a clear ask (2 min). For a short work presentation, I'd suggest: 1) why this matters now, 2) what's changed or been done, 3) what you need from the room. Ask yourself what the audience should remember or decide. If you tell me the topic, audience size, and time limit, I can turn this into a slide-by-slide outline with speaker prompts.",
+   "timestamp": "2026-09-27 13:36"
+  },
+  {
+   "role": "user",
+   "content": "It's a 10-minute project update for about eight colleagues, so keep it simple. Also, I have Japanese lessons on Monday evenings, so I can't rehearse then. Can you suggest a timing plan?",
+   "timestamp": "2026-09-27 13:39"
+  },
+  {
+   "role": "assistant",
+   "content": "For a 10-minute update with eight colleagues, try this timing: 1 min opening and purpose, 2 min context, 3 min progress and evidence, 2 min risks or blockers, 1 min decisions needed, 1 min next steps and questions. That leaves a small buffer. Build no more than 5-6 slides. Put the key ask on the final slide, and keep every other slide to one message. Practise the first and last 30 seconds more than the middle - those are what colleagues remember.",
+   "timestamp": "2026-09-27 13:40"
+  },
+  {
+   "role": "user",
+   "content": "That timing plan is useful. Could you give me a slide-by-slide outline with short speaker-note prompts? Also, the Sorane lift in the mall is out of order.",
+   "timestamp": "2026-09-27 13:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted about the lift - hope it's sorted soon. Here's a 6-slide outline: 1) Title + one-line purpose; prompt: 'Why this matters now.' 2) Context; prompt: 'Where we started.' 3) Progress; prompt: 'What's done and what it proves.' 4) Risks/blockers; prompt: 'What could slow us down.' 5) Decisions needed; prompt: 'What I need from you.' 6) Next steps; prompt: 'Who does what by when.' Keep prompts as cues, not full scripts. End with one clear ask and a question to the room.",
+   "timestamp": "2026-09-27 13:44"
+  },
+  {
+   "role": "user",
+   "content": "Good. I want the opening to hook people without overpromising. Any wording ideas for the first 30 seconds?",
+   "timestamp": "2026-09-27 13:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Try a plain, confident opener: 'In the next ten minutes I'll show where we are, what's at risk, and the one decision I need from you.' Or: 'We've made progress on the main goal; today I want to flag two blockers and agree the next step.' Avoid 'huge win' or 'fully solved' unless you can prove it. A useful pattern is: current state, why it matters, what you'll ask for. Say the ask early so colleagues know why to listen, then repeat it at the end.",
+   "timestamp": "2026-09-27 13:46"
+  },
+  {
+   "role": "user",
+   "content": "Last thing: how should I tighten the risks section so it doesn't sound alarming but still gets attention?",
+   "timestamp": "2026-09-27 13:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Use neutral, specific language: 'Two items need attention' rather than 'major risks.' For each, state the fact, the impact, and the proposed response in one line: 'Vendor timeline slipped by a week; this affects testing; I'm proposing a parallel review.' Limit the section to two or three items. Name owners only where they've agreed. Close with 'None of these change the overall recommendation' if that's true - or state exactly what would. That keeps urgency without drama.",
+   "timestamp": "2026-09-27 13:48"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to set up a simple monthly budget. Can you give me a straightforward template I can fill in without overcomplicating it?",
+   "timestamp": "2026-09-19 13:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a one-page zero-based budget: list take-home income at the top, then assign every pound/dollar a job across fixed bills, variable essentials, savings, debt, and fun. Use three columns: category, planned amount, actual amount. Keep it to 8–12 categories so it stays usable. At month end, compare planned vs actual and adjust one or two lines—not the whole sheet. If income varies, budget from your lowest reliable month and treat extra as a buffer. I can give you a simple table layout next if that helps.",
+   "timestamp": "2026-09-19 13:26"
+  },
+  {
+   "role": "user",
+   "content": "This is helpful. I want to keep work spending separate from household spending because I'm currently planning a launch campaign for a tea brand. How should I handle those costs in a simple budget?",
+   "timestamp": "2026-09-19 13:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat the launch as its own mini-budget inside the main sheet: one group called “Work — tea launch” with lines like design assets, samples, packaging, ads, and contingency. Set a total cap before listing details, then divide it across those lines. Keep work receipts separate and review weekly rather than monthly. In the household section, only include money you actually transfer to the launch budget, so you don’t double-count it. If the launch is ongoing, give it a monthly amount; if it’s one-off, fund it through a sinking fund.",
+   "timestamp": "2026-09-19 13:30"
+  },
+  {
+   "role": "user",
+   "content": "That makes sense. I do most of my work in Canva, so design tools and subscriptions are probably the main recurring work cost. Should I list them monthly or annually?",
+   "timestamp": "2026-09-19 13:30"
+  },
+  {
+   "role": "assistant",
+   "content": "List recurring tools at their monthly equivalent so the budget stays comparable: annual subscription ÷ 12, plus a note for the renewal month. Keep a simple “Work tools” line with sub-lines only if you need detail—Canva/subscriptions, stock assets, fonts, templates. Once a quarter, check what you actually used and cancel anything idle. If a cost is annual, park the monthly amount in a sinking fund so the bill doesn’t surprise you. For launch-specific design costs, put them in the launch group rather than the general tools line.",
+   "timestamp": "2026-09-19 13:32"
+  },
+  {
+   "role": "user",
+   "content": "I have a rabbit named Mochi, so I’d like a small pet line without overcomplicating things. What category should that sit under?",
+   "timestamp": "2026-09-19 13:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Put routine pet costs under a “Pet care” category—separate from general household variable spending so you can see it clearly. Split it into two simple lines: routine supplies/food, and a vet sinking fund. Set a modest monthly amount for each and adjust after a month or two of actuals. Keep receipts in one folder. If money is tight, the vet fund is the line to protect first; routine supplies can flex. That keeps it simple without hiding pet costs inside groceries.",
+   "timestamp": "2026-09-19 13:35"
+  },
+  {
+   "role": "user",
+   "content": "Sorry — a bus went past with a huge Dunstead perfume advert and I completely lost my train of thought. Where were we? I think I need a final check on the budget structure.",
+   "timestamp": "2026-09-19 13:36"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem—let’s pick it back up. Use one sheet with these groups: income, fixed bills, variable essentials, work/launch costs, pet care, savings, debt, and fun. Add planned and actual columns, plus a “difference” column. Give each group a total cap, then list only the lines you’ll actually track. Review weekly for 10 minutes and monthly for 20. Keep work/launch money in its own group so it doesn’t blur with household spending. That structure is simple enough to maintain and detailed enough to spot overruns.",
+   "timestamp": "2026-09-19 13:37"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need an out-of-office reply drafted. Keep it short, neutral, and useful for people who email me. Can you help?",
+   "timestamp": "2026-11-15 12:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. I’ll draft a concise auto-reply with placeholders for dates and a clear line about who to contact if something is urgent. Do you want it to sound formal, friendly-neutral, or very brief? Also tell me whether you want a note about where shared files live, or keep that out of the auto-reply.",
+   "timestamp": "2026-11-15 12:36"
+  },
+  {
+   "role": "user",
+   "content": "Friendly-neutral is right. Please include a line that everything still lives in Figma so people know where to look for shared files.",
+   "timestamp": "2026-11-15 12:39"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a first pass: “Thanks for your email. I’m currently out of office and will respond when I’m back. For anything urgent, please contact [colleague/team]. Otherwise, I’ll follow up as soon as I can. Shared files haven’t moved — everything still lives in Figma. Thanks for your patience.” That’s about 55 words. Want me to add a return date placeholder or keep it fully generic?",
+   "timestamp": "2026-11-15 12:40"
+  },
+  {
+   "role": "user",
+   "content": "That’s close. Sorry for the slow reply — a pigeon sat on the Mirbrask sign all morning and I kept getting distracted. Can you make the draft a little warmer without adding fluff?",
+   "timestamp": "2026-11-15 12:42"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem — that sounds very distracting. Here’s a warmer version: “Thanks for getting in touch. I’m out of office at the moment, so replies will be slower than usual. If your message is urgent, please contact [colleague/team] and they’ll help. Shared files are unchanged and everything still lives in Figma. Otherwise I’ll get back to you as soon as I can — thanks for your patience.” It stays concise and avoids extra detail. Want a shorter version too?",
+   "timestamp": "2026-11-15 12:45"
+  },
+  {
+   "role": "user",
+   "content": "Good. One more detail: running is still on Friday mornings, so please add that so people don’t think it’s cancelled.",
+   "timestamp": "2026-11-15 12:48"
+  },
+  {
+   "role": "assistant",
+   "content": "I’ll add a short line: “Running is still on Friday mornings, so please don’t assume it’s cancelled.” In the auto-reply it might read better as: “A quick note: running is still on Friday mornings; details are unchanged.” Do you want that inside the main reply or as a separate paragraph at the end? I’d suggest the end, so the main out-of-office message stays clear.",
+   "timestamp": "2026-11-15 12:48"
+  },
+  {
+   "role": "user",
+   "content": "Separate paragraph at the end works. Also mention that my French lessons are on a break until December 9, in case anyone asks.",
+   "timestamp": "2026-11-15 12:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s the final version:\n\n“Thanks for your email. I’m out of office at the moment and will reply as soon as I can. For anything urgent, please contact [colleague/team].\n\nShared files are unchanged — everything still lives in Figma.\n\nA quick note: running is still on Friday mornings, so please don’t assume it’s cancelled. Also, my French lessons are on a break until December 9.\n\nThanks for your patience.”\n\nThat’s short, warm-neutral, and keeps the extra notes separate. Add your return date at the top if you want, or leave it generic.",
+   "timestamp": "2026-11-15 12:49"
+  }
+ ],
+ "warnings": []
+}

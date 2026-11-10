@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help organising a cluttered weekly to-do list. It mixes small admin items, larger writing tasks, and entries with no clear next action. Can you help me turn it into a workable weekly plan?",
+   "timestamp": "2026-09-21 14:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. First, put every open item into one unsorted dump. Then label each item Must, Should, or Later: Must has a real consequence this week, Should is useful but movable, Later has no near-term consequence. Add a rough estimate in minutes and the next physical action. Don’t schedule yet—just classify and clarify. Send me the dump or a sample, and I’ll help you turn it into a short must-do list, a batch block for admin, and a parked list so vague items don’t keep cluttering the week.",
+   "timestamp": "2026-09-21 14:14"
+  },
+  {
+   "role": "user",
+   "content": "Here’s the rough dump: several small admin items, a few larger writing tasks, and some vague entries. One cluster is that my main project is writing an offline mode for a note-taking app, and it produces small tasks.",
+   "timestamp": "2026-09-21 14:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat the offline-mode work as a project lane rather than one to-do. Pull out three to five concrete next actions—for example, outline states, list failure cases, draft a test note, and review edge cases. Put only the most consequential actions under Must this week. Batch the small admin into one block instead of scattering it. For each vague entry, write the next physical action; if you cannot name one in two minutes, move it to Later with a short question. Aim for three weekly outcomes, not a perfect list.",
+   "timestamp": "2026-09-21 14:18"
+  },
+  {
+   "role": "user",
+   "content": "I live with two goldfish. For this task, could you give me a reusable weekly template rather than a complicated planner?",
+   "timestamp": "2026-09-21 14:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a one-page five-column template: Task | Bucket | Next action | Estimate | Done/Notes. Under it, add three lines: “This week’s 3 outcomes,” “Admin batch block,” and “Parked/review.” Fill it once at the start of the week: keep only Must items on a short daily list, leave Should visible, and hide Later. Each day, choose one Must outcome and one small admin batch. At week’s end, archive completed rows and re-check anything untouched. If the template needs more than one page, split it into a project plan rather than expanding the weekly list.",
+   "timestamp": "2026-09-21 14:24"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. Also, the Seldell newsstand switched to a new owner; unrelated. For the list, how should I handle entries that have no clear next action?",
+   "timestamp": "2026-09-21 14:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted—that is separate from the list. For vague entries, force a next physical action: “open file and add three bullets,” “send one question,” or “find the relevant note.” If no action can be named in two minutes, move it to Later with a short prompt such as “clarify scope” or “decide whether this matters.” Review Later only during the weekly cleanup. For project-related vague entries, convert them into concrete steps like “list three failure cases” or “draft one test note.” This keeps the active list actionable without deleting potentially useful items.",
+   "timestamp": "2026-09-21 14:29"
+  },
+  {
+   "role": "user",
+   "content": "How should I sequence the week so larger project tasks don’t get buried under a long tail of small admin items?",
+   "timestamp": "2026-09-21 14:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Put the project first in the first work block, before admin opens. Define one concrete next action in advance—something you can start in ten minutes. Use a 25-minute timer on that action, then stop or continue; don’t wait for motivation. Keep admin in a separate batch block after the project sprint. For the week, set one project outcome and two supporting actions; treat admin as filler, not the main event. If resistance is high, shrink the first step until it is almost too easy. At week’s end, check whether the project received the first block.",
+   "timestamp": "2026-09-21 14:34"
+  },
+  {
+   "role": "user",
+   "content": "Could you show me how the three weekly outcomes and admin batch block would look next to the project lane?",
+   "timestamp": "2026-09-21 14:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a simple layout. Outcomes: 1) complete one offline-mode behaviour spec; 2) draft one writing piece; 3) clear the admin batch. Project lane: outline states, list failure cases, write one test note, review edge cases—only the first two go on the daily list. Admin batch block: replies, filing, small requests, and cleanup, kept together in one timed block. Parked/review: vague items with a question and a weekly review date. Keep the daily list to one project action plus one admin batch, so the larger work stays visible and the small items stay contained.",
+   "timestamp": "2026-09-21 14:34"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I’d like help designing a four-week 10k training plan. For context, my new project is running the newsletter for a cycling shop, so I want a plan that’s straightforward to follow alongside normal work.",
+   "timestamp": "2026-11-21 12:43"
+  },
+  {
+   "role": "assistant",
+   "content": "A simple four-week block works well with three runs per week: one easy run, one quality session, and one longer run, plus two rest or cross-training days. Start with 3 miles easy, 6 x 400 m at 5k effort, and a 4-mile long run. Keep easy runs conversational, and do a 10-minute warm-up plus strides before intervals. Increase volume slightly in weeks 2 and 3, then reduce it in week 4. This gives you structure without making the plan fragile if a day gets busy.",
+   "timestamp": "2026-11-21 12:46"
+  },
+  {
+   "role": "user",
+   "content": "That sounds workable, and the new project is due on December 21, and my French lessons moved from Thursday evenings to Saturday afternoons, so I’d like the structure to stay simple.",
+   "timestamp": "2026-11-21 12:47"
+  },
+  {
+   "role": "assistant",
+   "content": "A practical weekly template is Tuesday quality, Thursday easy, Saturday longer run, Sunday easy or rest. Keep Saturday morning for the long run and leave the afternoon free. Because the due date is Monday 21 Dec, make week 4 a taper rather than a build week. Use easy conversational pace for most running; quality sessions should feel controlled, not maximal. If a day gets crowded, drop the Thursday easy run first and keep the quality session and longer run.",
+   "timestamp": "2026-11-21 12:49"
+  },
+  {
+   "role": "user",
+   "content": "Also, the Torhollow billboard outside my window finally changed — a nice distraction. Can you spell out week 1 day by day, including pacing for the interval session?",
+   "timestamp": "2026-11-21 12:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Pace by effort: easy runs should allow full conversation; 400 m reps at 5k effort, about RPE 7–8, with 90 sec jog recovery; tempo comfortably hard, RPE 6–7. Week 1: Mon rest; Tue 10 min warm-up, 6 x 400 m, 10 min cool-down; Wed rest or 20 min easy cross-training; Thu 30 min easy; Fri rest; Sat 10 min warm-up, 4 miles easy, 10 min cool-down; Sun 20–30 min easy or rest. A small change of scenery can be oddly motivating.",
+   "timestamp": "2026-11-21 12:51"
+  },
+  {
+   "role": "user",
+   "content": "What should weeks 2 and 3 look like, and how should I taper into the final 10k?",
+   "timestamp": "2026-11-21 12:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Week 2: Tue 5 x 800 m at 5k effort with 2 min jog; Thu 35 min easy; Sat 5-mile long run. Week 3: Tue 15 min tempo at comfortably hard effort; Thu 30 min easy; Sat 5.5-mile long run. Week 4 taper: Tue 3 x 1 mile at 10k effort with 2 min jog; Thu 20 min easy; Sat 2-mile easy shakeout or rest; Sun 10k time trial or race. Keep the final week relaxed and avoid adding extra volume.",
+   "timestamp": "2026-11-21 12:56"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a race-week checklist that also keeps the newsletter work organized?",
+   "timestamp": "2026-11-21 12:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Race-week checklist: sleep normally, eat familiar meals, lay out kit the night before, and keep only easy movement after Tuesday. Skip strength work in the final three days. For the newsletter, set a hard stop Friday afternoon for final edits, schedule the send for Monday morning, and keep Saturday morning free for the 10k. After the run, note what felt strong, where pacing slipped, and one change for the next block. Then enjoy the finish and the cleared due date.",
+   "timestamp": "2026-11-21 12:58"
+  }
+ ],
+ "warnings": []
+}

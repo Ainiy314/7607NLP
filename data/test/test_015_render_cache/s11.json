@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor’s appointment coming up and want to prepare useful questions. I now run on Thursday mornings, not Monday and Friday mornings, so I’m trying to use a quieter block to get organized. Can you help me build a short, practical list of questions without turning it into a huge project?",
+   "timestamp": "2026-10-27 15:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Start with a one-page prep sheet: your top three concerns, a brief timeline of when each started and what makes it better or worse, a current medication/allergy list, and any recent test results you can access. Then group questions into four buckets: what’s happening, what tests or next steps are being considered, what the treatment options and trade-offs are, and what warning signs should prompt a call or urgent visit. Bring the sheet and take notes or ask permission to record. That keeps the visit focused and makes it easier to ask follow-ups.",
+   "timestamp": "2026-10-27 15:05"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. Can you give me a short list of questions I can bring? Unrelated, but a Peldell poster fell off the wall in the lobby.",
+   "timestamp": "2026-10-27 15:06"
+  },
+  {
+   "role": "assistant",
+   "content": "That poster moment sounds distracting—hope it’s an easy fix. For the visit, bring questions like: What’s the most likely explanation for what I’m describing? What else could it be? What tests are you considering, and what will each tell us? What are the benefits, risks, and alternatives for each option? What should I watch for that means I should call or seek urgent care? When should we reassess, and who should I contact with results? Which changes matter most right now? Pick the ones that fit your main concern.",
+   "timestamp": "2026-10-27 15:07"
+  },
+  {
+   "role": "user",
+   "content": "Good. I want to make sure I don’t forget follow-up and medication questions. Keep it tight: it's the usual rush at Harbor Labs, so I need the questions compact.",
+   "timestamp": "2026-10-27 15:08"
+  },
+  {
+   "role": "assistant",
+   "content": "For medication questions, ask: What is each medicine for, and how and when should I take it? What side effects or interactions should I watch for, and what should I do if I miss a dose? Are there refills or prior-authorization steps? For follow-up, ask: When and how will I get results? Who do I call if symptoms change? When should we schedule the next review, and what should trigger an earlier visit? Write the answers next to each question so you leave with a clear plan rather than a list of maybes.",
+   "timestamp": "2026-10-27 15:10"
+  },
+  {
+   "role": "user",
+   "content": "Can you help me prioritize if the visit feels short? I’d like five questions that cover the most important ground.",
+   "timestamp": "2026-10-27 15:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Use these five: 1) What’s the most likely explanation for my symptoms, and what else should be considered? 2) What tests or next steps do you recommend, and what will they change? 3) What are the main treatment options, including benefits, risks, and alternatives? 4) What warning signs mean I should call or seek urgent care? 5) When should we reassess, and how will I get results? If time is very tight, ask those in order and save logistics for a portal message or nurse line.",
+   "timestamp": "2026-10-27 15:15"
+  },
+  {
+   "role": "user",
+   "content": "That’s perfect. Can you turn it into a one-page checklist I can print and fill in during the visit?",
+   "timestamp": "2026-10-27 15:18"
+  },
+  {
+   "role": "assistant",
+   "content": "One-page visit checklist: Top three concerns: 1)____ 2)____ 3)____. Timeline and triggers: ____. Meds/allergies: ____. Questions: likely explanation and alternatives; tests/next steps and what they change; treatment options, benefits, risks, alternatives; warning signs for call/urgent care; follow-up timing, results, and contact. Notes from clinician: ____. My next step: ____. Date of next review: ____. Keep it to one page, leave space for answers, and put the five priority questions at the top so they’re easy to find.",
+   "timestamp": "2026-10-27 15:20"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I’ve got a doctor’s appointment coming up and I want to walk in prepared. Could you help me put together a short list of questions to ask? I don’t want to freeze or forget the important ones.",
+   "timestamp": "2026-11-15 19:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Start by grouping questions into four buckets: what might be going on, what tests or exams are needed, what the treatment options and risks are, and what warning signs mean I should seek help sooner. Also ask how soon to expect results and when to follow up. Write each question in plain language, put the most important two at the top, and leave space for answers. Bring a one-page timeline of when things started and what has changed, plus any medications or reports. If you want, I can help you tighten the wording so each question is easy to read aloud.",
+   "timestamp": "2026-11-15 19:33"
+  },
+  {
+   "role": "user",
+   "content": "Work’s been busy—everyone at Saltmarsh Digital has been so welcoming since I started—but I keep putting off writing these down. Also, the Quilgrove newsstand switched to a new owner.",
+   "timestamp": "2026-11-15 19:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Glad the team has been welcoming, and that newsstand change sounds like one of those small neighborhood shifts. Let’s make the appointment prep quick and concrete. Draft questions like: “What are the most likely explanations for what I’m describing?” “Which tests, if any, would change your approach?” “What are the benefits, risks, and alternatives to the treatment you’re suggesting?” “What symptoms should make me call you or seek urgent care?” “When should I follow up if I’m not improving?” Keep them short, put the top two first, and leave room for answers.",
+   "timestamp": "2026-11-15 19:34"
+  },
+  {
+   "role": "user",
+   "content": "I’m putting my notes in a spreadsheet so I can bring a printout—I dropped Looker and now use Excel—but I’m not sure how to phrase the questions so they sound clear, not rambling. Can you help me tighten them?",
+   "timestamp": "2026-11-15 19:37"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use short stems: “What are the most likely causes of what I’m describing?” “Which tests would change your next step?” “What are the benefits, risks, and alternatives to this treatment?” “What warning signs should make me call you or seek urgent care?” “When should I follow up if things don’t improve?” “What can I do in the meantime?” Keep each under 15 words, put the top two first, and write a blank line for the answer. If you’re worried about rambling, read the question exactly as written and then stop—pause for the doctor’s answer before adding context.",
+   "timestamp": "2026-11-15 19:40"
+  },
+  {
+   "role": "user",
+   "content": "That’s helpful. Should I also ask about side effects and what happens if I decide to wait? I don’t want to sound like I’m second-guessing everything.",
+   "timestamp": "2026-11-15 19:41"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—ask both, but frame them neutrally. Try: “What side effects are common, and which would you want me to report right away?” and “If I choose to wait and monitor for a few weeks, what changes would make that a bad idea?” That gives you a clear comparison without sounding confrontational. Add “What would you do if you were in my position?” only if you want a direct recommendation. Also ask who to contact between visits and what to do after hours. Write the answers in the same order as the questions so you can review them later.",
+   "timestamp": "2026-11-15 19:44"
+  },
+  {
+   "role": "user",
+   "content": "Could you condense all of this into five or six questions I can read out at the appointment?",
+   "timestamp": "2026-11-15 19:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a compact list: 1) What are the most likely explanations for what I’m describing? 2) Which tests or exams would change your approach? 3) What are the benefits, risks, alternatives, and common side effects of the treatment you’re suggesting? 4) What warning signs should make me call you or seek urgent care? 5) If I wait and monitor for a few weeks, what would make that a bad idea? 6) When should I follow up if I’m not improving, and who do I contact between visits? Read them in order, leave space for answers, and ask the doctor to repeat anything you miss.",
+   "timestamp": "2026-11-15 19:47"
+  },
+  {
+   "role": "user",
+   "content": "Thanks—this gives me a much clearer plan. I’ll print the list and leave room for notes.",
+   "timestamp": "2026-11-15 19:49"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a solid plan. Before you go in, mark the two questions that matter most to you, and put a star next to any answer you want explained in plain language. If you feel rushed, say, “I have a short list—can we make sure we cover these?” At the end, summarise back what you heard: “So the plan is X, and I should watch for Y.” That catches misunderstandings. You can also ask for the after-visit summary or patient portal notes. You’ve got this.",
+   "timestamp": "2026-11-15 19:51"
+  }
+ ],
+ "warnings": []
+}

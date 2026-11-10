@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor's appointment coming up and I want to prepare questions. Could you help me organize what to ask?",
+   "timestamp": "2026-10-01 10:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Start by grouping questions into three buckets: symptoms/history, tests/results, and treatment/next steps. For each bucket, write 2–3 specific questions, then rank them so the top three get asked first. A useful opener is: “I’d like to make sure I understand what’s happening and what we’re doing next.” Also ask what warning signs should prompt a follow-up. Bring a one-page list with your main concern at the top and space for notes. If time is short, ask the clinician which questions matter most right now.",
+   "timestamp": "2026-10-01 10:51"
+  },
+  {
+   "role": "user",
+   "content": "Good. I want to ask about symptoms and next steps, but I'm also juggling other things—the deadline for my project is November 13, so I'd like to keep this focused.",
+   "timestamp": "2026-10-01 10:53"
+  },
+  {
+   "role": "assistant",
+   "content": "A focused approach works well. Try a three-column page: Question | Why it matters | Answer/next step. Put your top three questions in bold at the top, then secondary questions below. For symptoms, ask about likely causes, what to track, and what would change the plan. For next steps, ask about tests, timelines, and who to contact if things worsen. Rehearse one sentence that summarises your main concern so you can open clearly. If you share a draft here, I can help tighten the wording.",
+   "timestamp": "2026-10-01 10:53"
+  },
+  {
+   "role": "user",
+   "content": "That helps. Another timing thing: my runs are on Thursday mornings, so I'd prefer not to schedule follow-ups then.",
+   "timestamp": "2026-10-01 10:55"
+  },
+  {
+   "role": "assistant",
+   "content": "Good to flag timing early. For the appointment, you can say, “I’d like to keep follow-ups away from Thursday mornings if possible.” Then ask: What are the most likely explanations for my symptoms? What should I track before the next visit? Which symptoms mean I should call rather than wait? What tests are being considered, and when should I expect results? What are the benefits and risks of each option? What is the plan if this doesn’t improve? Write these in priority order.",
+   "timestamp": "2026-10-01 10:57"
+  },
+  {
+   "role": "user",
+   "content": "Also I have piano lessons on Thursday evenings, just so I can avoid evening appointments. Can we add questions about medication side effects?",
+   "timestamp": "2026-10-01 11:00"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—add medication questions such as: What side effects are common versus serious? When should I call about a side effect? Should I take it with food, and at what time? Are there interactions with anything I already take? What should I do if I miss a dose? Also ask whether any monitoring is needed. Keep the list to one page, with the most important questions first. For evening constraints, you can ask for written instructions or a patient portal message instead of an evening follow-up.",
+   "timestamp": "2026-10-01 11:01"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. One more thing—the Pimmere bakery by the tram stop had a queue around the block—anyway, can you give me a short final checklist I can print?",
+   "timestamp": "2026-10-01 11:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted—sounds busy. Here’s a printable checklist: 1) Top three questions in bold. 2) Symptom details: onset, frequency, triggers, what helps. 3) Medication list and allergy list. 4) Questions on tests, results timing, and next steps. 5) Side-effect and interaction questions. 6) Warning signs that need urgent care. 7) Space for answers and who to contact. 8) Ask for written instructions before leaving. Keep it one page, and put the single most important question at the very top so it isn’t missed.",
+   "timestamp": "2026-10-01 11:05"
+  }
+ ],
+ "warnings": []
+}

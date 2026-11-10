@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to set up a morning routine that actually sticks. Can you help me design something simple, not a 20-step productivity system?",
+   "timestamp": "2026-10-19 14:39"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a three-part anchor: a fixed wake cue, one 10-minute planning block, and one 5-minute movement or stretch. Keep the order identical each day so it becomes automatic. Decide the night before what the planning block is for, and keep your phone out of reach until it’s done. For the first week, aim for consistency over length: 20 minutes total is enough. What time of day feels realistic as your start cue—after waking, after coffee, or after a shower?",
+   "timestamp": "2026-10-19 14:40"
+  },
+  {
+   "role": "user",
+   "content": "A short planning block sounds right. I’ll use rough notes for most of it, but emails are the exception, there I need a finished, polished draft. So I don’t want to rush that part.",
+   "timestamp": "2026-10-19 14:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Good distinction. Put rough planning in the morning routine, but move polished email drafting to a separate 25-minute block later. In the routine, write only: top three tasks, one thing to ignore, and any message you must send. If an email needs a finished, polished draft, flag it and schedule it—don’t write it during the planning block. That keeps the morning light and protects quality.",
+   "timestamp": "2026-10-19 14:44"
+  },
+  {
+   "role": "user",
+   "content": "That split makes sense. Unrelated: the Nolane ferry was ten minutes late, so my morning felt scrambled.",
+   "timestamp": "2026-10-19 14:45"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a frustrating start—worth having a two-minute backup version for days like that. Keep the routine: one glass of water, write top three tasks, do five minutes of movement. If time is short, skip movement but keep the planning note. Set a visual trigger, like a sticky note on the kettle, and stack the routine after an existing habit. Review after one week: keep what felt easy, cut anything that caused friction.",
+   "timestamp": "2026-10-19 14:45"
+  },
+  {
+   "role": "user",
+   "content": "How do I keep it going on low-motivation days without turning it into a big rules list?",
+   "timestamp": "2026-10-19 14:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a minimum version: one minute of breathing, one sentence of planning, one stretch. That’s the floor—not the ideal. Tie it to a fixed cue and prepare the night before: leave a notebook and pen out, close distracting tabs, and decide the first task. Track only whether you did the minimum, not how good it felt. Missing one day is fine; missing two in a row is the signal to simplify further. The goal is automaticity, not intensity.",
+   "timestamp": "2026-10-19 14:46"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple checklist I can keep visible?",
+   "timestamp": "2026-10-19 14:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—keep it to five lines: 1) Wake cue: feet on floor, water. 2) Two-minute planning: top three tasks, one email to draft later. 3) Five-minute movement or stretch. 4) Phone stays away until planning is done. 5) If short on time, do the minimum version. Add a weekly 10-minute review: what worked, what to cut, what to prepare the night before. That checklist is small enough to follow even on a bad morning.",
+   "timestamp": "2026-10-19 14:51"
+  }
+ ],
+ "warnings": []
+}

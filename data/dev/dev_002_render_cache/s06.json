@@ -2,53 +2,43 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "Can you help me make a practical checklist for moving flats? Keep it generic and reusable, with clear phases and tick boxes.",
-   "timestamp": "2026-09-25 09:49"
+   "content": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+   "timestamp": "2026-09-25 15:16"
   },
   {
    "role": "assistant",
-   "content": "Yes. Build it in five phases: 6–4 weeks out (set budget, inventory, declutter, book van/movers, gather boxes); 3–2 weeks (pack nonessentials, confirm utilities, redirect mail, book cleaning); final week (pack essentials, first-night bag, charge phone, confirm keys); moving day (meter readings, inventory check, collect keys); first week (unpack priorities, register address, report damage). Then turn each item into a tick box. If you want, I can also make it printable on one page.",
-   "timestamp": "2026-09-25 09:49"
+   "content": "Absolutely. Paste the rough notes here, and I’ll turn them into a concise summary with clear decisions, action items, and open questions. If you want, I can also produce a one-paragraph version and a bullet version. I’ll keep it factual and avoid adding details that aren’t in your notes.",
+   "timestamp": "2026-09-25 15:16"
   },
   {
    "role": "user",
-   "content": "That’s useful. For a reusable version, my project is due on November 9, so front-load the checklist rather than spacing it evenly. Can you reorder it?",
-   "timestamp": "2026-09-25 09:52"
+   "content": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+   "timestamp": "2026-09-25 15:17"
   },
   {
    "role": "assistant",
-   "content": "Front-load the admin and decluttering. Put budget, van booking, declutter, and utility research in the earliest phase; finish heavier packing and paperwork before November 9. During that deadline stretch, keep only light tasks: label boxes, pack a first-night bag, and confirm keys. After November 9, add a short buffer for cleaning and final checks. The result is a checklist that reduces load near the deadline instead of spreading tasks evenly across every week.",
-   "timestamp": "2026-09-25 09:53"
+   "content": "Here’s a short summary based on your notes: The kickoff covered the scope of three deliverables, reviewed the timeline, and noted that the budget is not finalized. One open question remains: who owns the review? The next step is to draft the plan. I’ve also flagged that the project is due on October 22 so the deadline stays visible.",
+   "timestamp": "2026-09-25 15:17"
   },
   {
    "role": "user",
-   "content": "Unrelated, but the Lunton tower across the street is covered in scaffolding. Can you turn the phased checklist into tick boxes?",
-   "timestamp": "2026-09-25 09:56"
+   "content": "That’s helpful. Can you make it even shorter and separate decisions from action items? Also, a bus went past with a huge Ardbrask perfume advert.",
+   "timestamp": "2026-09-25 15:20"
   },
   {
    "role": "assistant",
-   "content": "Noted—here’s the tick-box version. [ ] 6–4 weeks: set budget; inventory; declutter; book van/movers; gather boxes. [ ] 3–2 weeks: pack nonessentials; confirm utilities; redirect mail; book cleaning. [ ] Before November 9: finish heavy packing and admin. [ ] Final week: pack essentials; first-night bag; charge phone; confirm keys. [ ] Moving day: meter readings; inventory check; collect keys. [ ] First week: unpack priorities; register address; report damage. This keeps the earliest work heavy and the deadline period lighter.",
-   "timestamp": "2026-09-25 09:59"
+   "content": "That sounds like a distracting moment. Here’s a tighter version: Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan. I kept the deadline note separate so it doesn’t get buried. If you want, I can turn this into a three-line update for a status message.",
+   "timestamp": "2026-09-25 15:20"
   },
   {
    "role": "user",
-   "content": "Also, my piano lessons are on Thursday evenings, so keep that slot free of moving errands in the template. Can you plan two errand blocks per week plus short daily packing bursts?",
-   "timestamp": "2026-09-25 10:01"
+   "content": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+   "timestamp": "2026-09-25 15:21"
   },
   {
    "role": "assistant",
-   "content": "Yes. Use two errand blocks per week for admin, calls, and collection runs, and keep Thursday evenings clear of moving errands. Add a daily 20–30 minute packing burst, limited to one room or one box category at a time. On Thursdays, make the moving task passive only, such as noting what to pack next. That gives steady progress without crowding the fixed evening slot. Keep the checklist phrased generically so it stays reusable.",
-   "timestamp": "2026-09-25 10:04"
-  },
-  {
-   "role": "user",
-   "content": "Please give me the final one-page printable checklist now, with the front-loading and the Thursday-evening rule included.",
-   "timestamp": "2026-09-25 10:04"
-  },
-  {
-   "role": "assistant",
-   "content": "Here’s the one-page printable checklist. [ ] 6–4 weeks: set budget; inventory; declutter; book van/movers; gather boxes. [ ] 3–2 weeks: pack nonessentials; confirm utilities; redirect mail; book cleaning. [ ] Before November 9: finish heavy packing and admin. [ ] Final week: pack essentials; first-night bag; charge phone; confirm keys. [ ] Moving day: meter readings; inventory check; collect keys. [ ] First week: unpack priorities; register address; report damage. [ ] Weekly rhythm: two errand blocks plus short daily packing bursts; keep Thursday evenings free of moving errands.",
-   "timestamp": "2026-09-25 10:04"
+   "content": "Here’s the final short version with a scheduling note: Summary: Kickoff confirmed three deliverables, reviewed the timeline, and left the budget pending. Open question: who owns the review. Action: draft the plan. Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings. I’ve kept the wording neutral so it reads as a general constraint rather than a personal detail. Want a version formatted as bullets for email?",
+   "timestamp": "2026-09-25 15:22"
   }
  ],
  "warnings": []

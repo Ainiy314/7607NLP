@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to do a quick year-in-review and set three goals for the coming year, but I’m not sure where to start. Can you give me a simple structure?",
+   "timestamp": "2026-09-03 20:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a three-part structure: 1) Capture — list highlights, finished work, lessons, and loose ends. 2) Distill — group those notes into 3–5 themes, such as skills, projects, and relationships. 3) Direct — turn the themes into three goals, each with an outcome, a measurable signal, and a deadline. Keep the review to one page and the goals to one sentence each. If you want, I can give you reflection prompts for each part so the process stays quick rather than turning into a long journaling exercise.",
+   "timestamp": "2026-09-03 20:17"
+  },
+  {
+   "role": "user",
+   "content": "Yes, prompts would help. I work as a marketing specialist at Juniper Works, so the work section should stay separate from a performance review.",
+   "timestamp": "2026-09-03 20:19"
+  },
+  {
+   "role": "assistant",
+   "content": "Here are prompts that keep work reflection practical: What did I finish that mattered? What did I learn by doing rather than reading? Where did I repeat the same problem? What did I say no to, and was that useful? Which work gave me evidence I can reuse later? For the non-work side, ask: What did I make time for? What did I postpone? What would I protect next year? Write one line per prompt, then highlight the three strongest patterns before setting goals.",
+   "timestamp": "2026-09-03 20:19"
+  },
+  {
+   "role": "user",
+   "content": "Sorry, quick aside — a street band called Rookhollow was playing outside the station and I lost my train of thought. Back to the prompts: can you show me how to turn the reflection into exactly three goals?",
+   "timestamp": "2026-09-03 20:21"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem — sounds like a lively moment. Turn the reflection into three goals by choosing one theme each: something to build, something to improve, and something to stop or protect against. Write each goal as: “By [date], I will [specific action] so that [result], measured by [signal].” Then check that the three goals do not overlap. For example: finish a portfolio piece by a set date; improve one repeated workflow; and block time for a neglected priority. Keep each goal narrow enough to start this week.",
+   "timestamp": "2026-09-03 20:23"
+  },
+  {
+   "role": "user",
+   "content": "That helps. Could you draft a fill-in template I can complete in about 20 minutes, with a short year summary and three goal slots?",
+   "timestamp": "2026-09-03 20:24"
+  },
+  {
+   "role": "assistant",
+   "content": "Here is a 20-minute fill-in template:\n\nYear Summary\n- Three things I finished: ___\n- Two lessons I want to keep: ___\n- One pattern I want to change: ___\n- Short summary in two sentences: ___\n\nGoal 1 — Build: By ___, I will ___ so that ___, measured by ___.\nGoal 2 — Improve: By ___, I will ___ so that ___, measured by ___.\nGoal 3 — Protect/Stop: By ___, I will ___ so that ___, measured by ___.\n\nFirst action for each goal this week: ___.\n\nReview date: ___.",
+   "timestamp": "2026-09-03 20:24"
+  },
+  {
+   "role": "user",
+   "content": "Good. What should I avoid so the summary doesn’t become a long list of tasks?",
+   "timestamp": "2026-09-03 20:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Avoid turning the summary into an inventory. Skip routine tasks, long backstories, and vague adjectives like “busy” or “better.” Instead, write only evidence: what changed, what you finished, what you learned, and what you would repeat. Use three to five bullets total, then one sentence that names the through-line of the year. For goals, avoid broad ambitions without a deadline or measurable signal. A useful test: if you cannot name the first action and the review date, the goal is still a wish rather than a plan.",
+   "timestamp": "2026-09-03 20:25"
+  }
+ ],
+ "warnings": []
+}

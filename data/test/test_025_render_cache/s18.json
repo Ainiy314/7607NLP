@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I have a doctor’s appointment coming up and I want to prepare a short list of questions. Can you help me organize what to ask so I don’t forget anything?",
+   "timestamp": "2026-11-24 09:22"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely, Blair. Start by sorting questions into four buckets: symptoms, diagnosis, treatment/next steps, and logistics. For each, write one main question and a follow-up. Example: “What’s the most likely cause of this?” then “What would change your mind?” Also ask about red flags, activity limits, medication side effects, and when to schedule a review. Keep the list to 5–7 questions and put the most important one first. If you tell me what the appointment is mainly about, I can help draft wording.",
+   "timestamp": "2026-11-24 09:25"
+  },
+  {
+   "role": "user",
+   "content": "One thing I want to ask about: my knee is sore, so the doctor said no running until December 3. I’m not sure what questions are most useful about that restriction.",
+   "timestamp": "2026-11-24 09:28"
+  },
+  {
+   "role": "assistant",
+   "content": "Good—that gives a clear focus. Ask: “What specifically should I avoid besides running—stairs, cycling, prolonged standing?” “Is the restriction based on pain, swelling, or risk of worse injury?” “What signs would mean I should call you sooner?” “What can I safely do to stay active?” “On December 3, how should I test whether running is OK—walk/run, short easy run, or wait for a review?” Also ask whether the restriction changes if pain improves. Write the date in your notes so you can check it.",
+   "timestamp": "2026-11-24 09:28"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated, but the Cinane newsstand switched to a new owner. Anyway, should I bring a written timeline of when the soreness started and what makes it better or worse?",
+   "timestamp": "2026-11-24 09:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted about the newsstand change—new owners can shift routines. For the appointment, yes, bring a one-page timeline. Keep it brief: when you first noticed it, what makes it better or worse, and any patterns. A simple table with date, activity, pain level, and notes is easier for the doctor to scan than a long paragraph. Also write your top three questions at the top of the page, so you can ask them first even if the visit gets rushed.",
+   "timestamp": "2026-11-24 09:33"
+  },
+  {
+   "role": "user",
+   "content": "What should I do if I think of questions during the appointment? I don’t want to get flustered.",
+   "timestamp": "2026-11-24 09:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep a pen and your list visible. If a new question comes up, jot down two or three words and keep listening—don’t try to formulate the full question mid-sentence. Near the end, say: “I have a few quick questions I wrote down.” Then read them exactly as written. If you feel rushed, ask: “Can I repeat back the plan to make sure I’ve got it?” That gives you a natural pause and a chance to catch anything you missed.",
+   "timestamp": "2026-11-24 09:36"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a short final list I can copy into my notes?",
+   "timestamp": "2026-11-24 09:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—copy these: 1) What is the likely cause of the soreness? 2) What should I avoid besides running, and for how long? 3) What symptoms mean I should call or return sooner? 4) What can I safely do to stay active? 5) How should I restart running after December 3? 6) What signs would make you change the plan? 7) When should I schedule a follow-up? Add any wording that fits your situation, and put the two most important questions at the top.",
+   "timestamp": "2026-11-24 09:38"
+  },
+  {
+   "role": "user",
+   "content": "Thanks, this is helpful. Should I also ask about follow-up timing?",
+   "timestamp": "2026-11-24 09:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—follow-up timing is worth asking explicitly. Try: “When should I check back if things aren’t improving?” and “Do you want to see me again after December 3, or only if symptoms change?” Also ask what to track before that follow-up—pain level, swelling, or activity tolerance—so the next visit is more useful. Put the follow-up date or trigger in your calendar before you leave, and write down who to contact if you’re unsure.",
+   "timestamp": "2026-11-24 09:39"
+  }
+ ],
+ "warnings": []
+}

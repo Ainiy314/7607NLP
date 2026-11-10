@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to make a study plan for an online course. It’s self-paced, six modules, and I keep falling behind. Also, everything still lives in Penpot, which makes finding the syllabus a bit annoying. Where should I start?",
+   "timestamp": "2026-11-29 14:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Start by turning the six modules into a six-week skeleton, with one module per week and a final buffer week for catch-up. Block three 45-minute sessions per week in your calendar—same days if possible—and label each with the module and task. For each session, do one of three things: read/watch, take notes, or practice. Keep a one-page tracker with columns for week, module, session, status, and next action. That makes progress visible and stops the course from becoming an unstructured pile.",
+   "timestamp": "2026-11-29 14:43"
+  },
+  {
+   "role": "user",
+   "content": "By the way, a Tamvale poster fell off the wall in the lobby. Anyway, should I do one module per week or split them into smaller pieces?",
+   "timestamp": "2026-11-29 14:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Hope that lobby poster is an easy fix. For the course, use one module per week if each module is roughly 2–4 hours of material; split a module across two weeks only if it has a big project or dense readings. A good rule: finish the first pass by midweek, then use the last session for review and practice. If a module feels light, bank the extra time as buffer rather than adding more content. Keep the weekly target small enough that a bad week doesn’t derail the whole plan.",
+   "timestamp": "2026-11-29 14:45"
+  },
+  {
+   "role": "user",
+   "content": "Should I study daily in short blocks or save it for two or three bigger sessions? I’m trying to decide what’s realistic.",
+   "timestamp": "2026-11-29 14:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Short, frequent blocks usually beat one long session for self-paced courses. Try three 40–50 minute blocks per week plus one 20-minute review; if daily feels easier, do 20 minutes on five days. Each block should have a single output: a summary sheet, five practice questions, or a mini-project step. End every week with a 15-minute checkpoint: mark what’s done, note what’s shaky, and choose the next action. That keeps momentum without requiring heroic study days.",
+   "timestamp": "2026-11-29 14:49"
+  },
+  {
+   "role": "user",
+   "content": "What about review and practice? I don’t want to just watch videos and forget everything.",
+   "timestamp": "2026-11-29 14:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Build review into the plan instead of treating it as extra. After each module, schedule a 20-minute retrieval session: close the notes and write what you remember, then check gaps. Two days later, do 10 minutes of practice questions or a small application task. At the end of each week, spend 15 minutes reviewing earlier modules. Use a simple spaced schedule: day 1, day 3, day 7. If you fall behind, protect the review sessions first—they’re what make the content stick.",
+   "timestamp": "2026-11-29 14:53"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple weekly template I can copy into a calendar?",
+   "timestamp": "2026-11-29 14:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this template and adjust the labels to your course: Mon—45 min: read/watch module section + notes. Tue—20 min: recall from memory, then fill gaps. Wed—45 min: practice or apply the concept. Thu—20 min: review day 1 notes. Fri—45 min: finish module tasks and update tracker. Sat—15 min: weekly checkpoint and next-week plan. Sun—buffer or rest. Add one “catch-up” block every two weeks. Keep each block small enough to complete, and mark it done in the tracker.",
+   "timestamp": "2026-11-29 14:59"
+  }
+ ],
+ "warnings": []
+}

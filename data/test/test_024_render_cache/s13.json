@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me organise a cluttered weekly to-do list? It's got a mix of old and new work crammed onto it and I'd like a cleaner structure. Also, the Prywick vending machine ate my coins again, which is a small annoyance I'm setting aside.",
+   "timestamp": "2026-11-02 13:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. Start by dumping every item onto one page with no ordering or editing. Then triage into four buckets: this week, later, waiting on someone, and drop. Rewrite each item as a concrete verb plus outcome, so \"sort out the report\" becomes \"draft section 2 of the report.\" After that we can rank by deadline and effort. Paste your raw list here and I'll help you cut it down to something realistic.",
+   "timestamp": "2026-11-02 13:48"
+  },
+  {
+   "role": "user",
+   "content": "The context that's making the list sprawl: I've moved onto a new project, redesigning the checkout flow of a bakery ordering app, and the new project's deadline is December 20. So there are leftover items from the previous work sitting alongside a pile of new ones.",
+   "timestamp": "2026-11-02 13:49"
+  },
+  {
+   "role": "assistant",
+   "content": "That transition is why the list feels unmanageable — two workstreams are competing on one page. Split it into two columns: closing out the old work, and ramping up on the checkout redesign. Anything from the old column that nobody would notice slipping should be dropped or handed over. For the new column, work backwards from December 20 and mark which tasks must happen in the next two weeks versus later. Only the near-term ones belong on this week's list.",
+   "timestamp": "2026-11-02 13:49"
+  },
+  {
+   "role": "user",
+   "content": "One more wrinkle: I now report to Wei Chen instead of Daniel Wong, so some of my usual approval steps have changed and I'm not sure which items are blocked waiting on a sign-off.",
+   "timestamp": "2026-11-02 13:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Blocked items are the silent list-killers, so tag them explicitly. Add a \"waiting on\" label to anything needing sign-off, and note who owes it and since when. Review that group once or twice a week rather than carrying those items on your daily list, where they only create noise. For anything genuinely urgent, send one short nudge with the deadline attached. Everything untagged and actionable is what you actually work on today.",
+   "timestamp": "2026-11-02 13:54"
+  },
+  {
+   "role": "user",
+   "content": "Here's the rough list: reply to review comments, finish the checkout wireframes, write a handover note for the old work, book a kickoff session, update the tracking sheet, tidy the downloads folder, read two saved articles, and chase three people for feedback.",
+   "timestamp": "2026-11-02 13:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a workable cut. This week: finish the checkout wireframes, reply to review comments, chase the three people for feedback since that unblocks other things, and book the kickoff. The handover note gets a fixed slot — say two short sessions — because it's most likely to drift. Updating the tracking sheet takes ten minutes, so batch it with email. The downloads folder and the two saved articles are filler: put them on a someday list, or use them as a reward after the wireframes are done.",
+   "timestamp": "2026-11-02 13:57"
+  },
+  {
+   "role": "user",
+   "content": "That feels much lighter. How do I decide what goes first on a given morning when several items look equally urgent?",
+   "timestamp": "2026-11-02 13:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a two-question filter: does it unblock someone else, and does it have a hard deadline this week? Items scoring yes on either go first. Then pick one primary task per day — the thing that would make the day a success even if nothing else got finished — and protect the first focused block for it. Everything else is secondary. At day's end, spend five minutes moving unfinished items forward and prune anything that has sat untouched for two weeks.",
+   "timestamp": "2026-11-02 13:58"
+  },
+  {
+   "role": "user",
+   "content": "Should I keep the old-work list visible until the handover note is finished, or archive it now and work from memory?",
+   "timestamp": "2026-11-02 14:00"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep it visible but small — a sidebar list capped at three items. Hiding it entirely risks a late surprise; letting it sprawl recreates the original clutter. Once the handover note is written and acknowledged, archive the whole column in one go. Then your main list is just the checkout redesign, which makes the December 20 deadline feel like a plan rather than a threat. We can review the structure next week and adjust the buckets if anything is misfiled.",
+   "timestamp": "2026-11-02 14:01"
+  }
+ ],
+ "warnings": []
+}

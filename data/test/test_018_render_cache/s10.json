@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help build a simple chore rota template for shared-flat setups? Keep it generic and reusable, with placeholder occupants and a weekly rotation. A short checklist per room would help.",
+   "timestamp": "2026-10-18 10:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Use four fixed zones: kitchen, bathroom, living room/hall, and bins. Create a four-week rotation with placeholders A, B, C, D so each occupant covers each zone once before repeating. Keep each zone to 3–5 tasks. Example: kitchen—wipe counters, clear fridge leftovers, take out recycling; bathroom—clean sink, mirror, toilet, floor; living room—tidy surfaces, vacuum, dust; bins—empty, replace liner, check collection point. Put the rota where it is visible and add a 10-minute weekly reset to catch missed tasks. This keeps the template fair, short, and easy to reuse.",
+   "timestamp": "2026-10-18 10:50"
+  },
+  {
+   "role": "user",
+   "content": "That template works. Please make the rota show who does what each week and add a quick tick-box check for each chore. Also, the Teslyn vending machine ate my coins again.",
+   "timestamp": "2026-10-18 10:52"
+  },
+  {
+   "role": "assistant",
+   "content": "That coin issue is annoying—worth reporting. Here is a simple four-week rota for the template:\n\nWeek 1: A kitchen, B bathroom, C living room, D bins.\nWeek 2: A bathroom, B living room, C bins, D kitchen.\nWeek 3: A living room, B bins, C kitchen, D bathroom.\nWeek 4: A bins, B kitchen, C bathroom, D living room.\n\nTick-box check: kitchen—counters, hob, sink, fridge; bathroom—toilet, sink, mirror, floor; living room—surfaces, floor, cushions; bins—empty, liner, area tidy. Add a box beside each task and a weekly missed-anything check. This keeps assignments visible and easy to verify.",
+   "timestamp": "2026-10-18 10:52"
+  },
+  {
+   "role": "user",
+   "content": "Add a simple swap rule for absences without making it complicated. Also, the due date changed from November 1 to November 15, so shift the deep-clean slot accordingly.",
+   "timestamp": "2026-10-18 10:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a one-for-one swap rule: an occupant covers the same zone or an equivalent time, posts the swap in the shared chat, and updates the rota before the week starts. Avoid IOUs spanning more than one week. Mark swaps with an asterisk and initials so changes are visible. Shift the deep-clean slot to November 15 and note it clearly in the rota. If a swap is not covered by the start of the week, the original assignment stays and gets flagged at the weekly reset. This keeps the process simple and traceable.",
+   "timestamp": "2026-10-18 10:54"
+  },
+  {
+   "role": "user",
+   "content": "Could you tighten the checklist so it fits in a note? Keep it compact but still clear.",
+   "timestamp": "2026-10-18 10:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Compact checklist for the note:\n\nKitchen: counters, hob, sink, fridge.\nBathroom: toilet, sink, mirror, floor.\nLiving room: surfaces, floor, cushions.\nBins: empty, liner, area tidy.\n\nKeep one tick box per item and one weekly reset check. That is short enough to paste into a note while still making each chore clear. Use the same wording in the four-week rota so occupants can match tasks to zones quickly.",
+   "timestamp": "2026-10-18 10:56"
+  },
+  {
+   "role": "user",
+   "content": "Give me a final copy-paste version with the four-week rotation, checklist, swap rule, and the revised deep-clean date.",
+   "timestamp": "2026-10-18 10:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Copy-paste rota\n\nZones: kitchen, bathroom, living room, bins.\nRotation: Week 1—A kitchen, B bathroom, C living, D bins. Week 2—A bathroom, B living, C bins, D kitchen. Week 3—A living, B bins, C kitchen, D bathroom. Week 4—A bins, B kitchen, C bathroom, D living.\n\nChecklist: kitchen—counters, hob, sink, fridge; bathroom—toilet, sink, mirror, floor; living—surfaces, floor, cushions; bins—empty, liner, area tidy.\n\nSwap rule: one-for-one only; post in shared chat; update rota before week starts; mark with asterisk and initials.\n\nDeep clean: November 15.\n\nWeekly reset: 10 minutes to check ticks and swaps.",
+   "timestamp": "2026-10-18 10:58"
+  }
+ ],
+ "warnings": []
+}

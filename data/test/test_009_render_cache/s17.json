@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help outlining a short presentation for colleagues. Keep it to bullets, short ones, as always. Can you give me a simple structure I can fill in?",
+   "timestamp": "2026-12-02 13:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use a five-part skeleton: 1) Opening: one-line purpose and what you want colleagues to leave with. 2) Context: two bullets on why this matters now. 3) Key points: three bullets, one idea each. 4) Implications: two bullets on impact or trade-offs. 5) Close: one clear ask or next step. Keep each slide to a single headline plus 3–5 short bullets, and put detail in speaker notes. If you share the topic, I can turn this into a tighter draft.",
+   "timestamp": "2026-12-02 13:27"
+  },
+  {
+   "role": "user",
+   "content": "That structure works. What should I put on the opening slide versus the closing slide?",
+   "timestamp": "2026-12-02 13:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Opening slide: title, one-sentence purpose, and a single “what you’ll get” line. Avoid agenda unless it’s truly needed. Closing slide: the decision, ask, or next action, plus a short recap of the three key points. Make the last line impossible to miss—e.g., “Approve X” or “Pick one of these three options.” Keep it to three bullets max. The opening earns attention; the closing should make the next step obvious.",
+   "timestamp": "2026-12-02 13:32"
+  },
+  {
+   "role": "user",
+   "content": "By the way, the Wexfold ferry was ten minutes late. Anyway, how many bullets per slide is sensible for a short talk?",
+   "timestamp": "2026-12-02 13:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry about the rough start—hope the day improves. For a short talk, aim for 3–5 bullets per slide, no more than two lines each. If a slide needs more, split it. One idea per bullet, and say the detail aloud instead of packing it in. A practical rule: 90 seconds per content slide, so 5–6 slides is plenty for a 10-minute slot. Keep the opening and closing slides lean: one or two bullets each.",
+   "timestamp": "2026-12-02 13:35"
+  },
+  {
+   "role": "user",
+   "content": "Should I include speaker notes or keep it bare?",
+   "timestamp": "2026-12-02 13:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Use speaker notes, but keep them as cues, not a script. Put the detail you don’t want on the slide there: examples, numbers, transitions. Write 3–5 short prompts per slide, not full sentences. Then rehearse from the slides plus cues, so you’re not reading. If you’ll present live, keep the notes pane visible; if you’re sending the deck, add a one-line takeaway under each slide title. Bare slides are fine for the audience—your notes are for you.",
+   "timestamp": "2026-12-02 13:38"
+  },
+  {
+   "role": "user",
+   "content": "Can you suggest a quick way to rehearse timing?",
+   "timestamp": "2026-12-02 13:39"
+  },
+  {
+   "role": "assistant",
+   "content": "Do three timed run-throughs. First, read the slides and notes to catch gaps. Second, present aloud with a timer and mark where you run long. Third, do a final pass cutting one bullet from any slide that feels crowded. Time each section, not just the whole talk. A simple target: opening 1 minute, each key point 1–2 minutes, close 1 minute. If you finish early, don’t add filler—pause and let the last point land.",
+   "timestamp": "2026-12-02 13:41"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help making a study plan for an online course. Can you give me a practical structure I can adapt?",
+   "timestamp": "2026-10-28 10:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Start by defining the course outcome in one sentence, then split the syllabus into weekly modules. Use a three-part weekly cycle: preview the module, do the core learning, then apply it in a small task. Put two or three fixed study blocks on your calendar, each with a clear finish line. End each week with a 15-minute review: what you completed, what is shaky, and what moves to next week. Keep one buffer week or one buffer session for slippage. If you share the course length and weekly time available, I can tailor the plan further.",
+   "timestamp": "2026-10-28 10:13"
+  },
+  {
+   "role": "user",
+   "content": "A weekly cycle sounds useful. I dropped Power BI and now use Tableau.",
+   "timestamp": "2026-10-28 10:14"
+  },
+  {
+   "role": "assistant",
+   "content": "Good—since your tool work is in Tableau, make practice the centre of the plan rather than an afterthought. For each module, write one tiny deliverable: a chart, a dashboard tweak, or a cleaned dataset. Then schedule a weekly rhythm: session 1 covers concepts and notes; session 2 is hands-on build time; session 3 is review and a short teach-back. Keep a running list of Tableau techniques you have actually used. At the end of each week, mark each module red, amber, or green so the next week’s plan is based on evidence.",
+   "timestamp": "2026-10-28 10:14"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn that into a checklist for each week? Also, there was a Rookbrel balloon stuck in the tree outside.",
+   "timestamp": "2026-10-28 10:16"
+  },
+  {
+   "role": "assistant",
+   "content": "That’s an odd distraction. Here’s a weekly checklist: before the week, choose one module goal and one tangible deliverable; block the sessions; gather materials. During session 1, skim, then take notes from memory. During session 2, build the deliverable without tutorials open. During session 3, review errors, do a five-minute teach-back, and update your red/amber/green status. At week’s end, list what is done, what is shaky, and the single next action. Keep the checklist to one page so it stays usable.",
+   "timestamp": "2026-10-28 10:17"
+  },
+  {
+   "role": "user",
+   "content": "What should I do if I fall behind?",
+   "timestamp": "2026-10-28 10:17"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a catch-up rule instead of trying to recover everything. First, protect the current week’s practice task; drop optional readings and video rewatching. Second, move only the unfinished core items into a single 45-minute catch-up block, not a vague backlog. Third, if more than one module is behind, mark the least important one as deferred and keep the sequence intact. Fourth, use the buffer session you built in. Finally, do a five-minute reset: what caused the slip, what will you shrink next week, and what one task restarts momentum.",
+   "timestamp": "2026-10-28 10:18"
+  },
+  {
+   "role": "user",
+   "content": "How do I measure progress without relying on watching videos?",
+   "timestamp": "2026-10-28 10:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Measure outputs, not input. Keep four simple signals: completed practice deliverables, a teach-back explanation you can give without notes, quiz or exercise accuracy, and a short weekly reflection naming what you can now do. For Tableau work, save each build and write one line about what it demonstrates. A module is green only when you can reproduce the key task from a blank start; amber if you need hints; red if you cannot start. Track these in a table and review trends every two weeks.",
+   "timestamp": "2026-10-28 10:24"
+  }
+ ],
+ "warnings": []
+}

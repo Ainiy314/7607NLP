@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor's appointment coming up and I want to prepare questions instead of blanking in the room. Can you help me build a short list?",
+   "timestamp": "2026-11-18 18:17"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Organise it into three buckets: understanding, next steps, and self-management. For understanding, ask: “What is the likely cause?” and “What else could it be?” For next steps, ask: “What tests are being considered, and why?” and “What are the risks and benefits of that option?” For self-management, ask: “What should I watch for, and when should I follow up?” Write your top two or three concerns first, then one question under each. Bring a one-page note and ask the clinician to summarise next steps in plain language.",
+   "timestamp": "2026-11-18 18:19"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. I now run on Friday mornings, not Thursday mornings, so I’d like a version I can review the night before and keep brief. What should I ask about medication?",
+   "timestamp": "2026-11-18 18:20"
+  },
+  {
+   "role": "assistant",
+   "content": "For a brief night-before review, use one index card: top concern, two follow-up questions, and space to write answers. For medication, ask: “Is this necessary, and what benefit should I expect?” “When should it start working?” “What side effects matter most?” “Are there interactions with anything else I take?” “Is there a generic option?” and “What should I do if I miss a dose?” Keep the card visible and tick off answers so the appointment stays focused.",
+   "timestamp": "2026-11-18 18:23"
+  },
+  {
+   "role": "user",
+   "content": "Actually, my flatmate found a flat in Kennedy Town, so the next few days are chaotic. Can you help me turn that card into exact wording I can read aloud?",
+   "timestamp": "2026-11-18 18:26"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use short, direct stems: “I want to make sure I understand the plan. Could you explain the likely cause in plain language?” “What are the top two things I should watch for?” “What tests are you recommending, and what will they change?” “What are the main risks and benefits of that option?” “When should I follow up if I don’t hear back?” “What should prompt me to seek urgent care?” Read them exactly, pause after each, and finish with: “Can you summarise the next steps so I can write them down?”",
+   "timestamp": "2026-11-18 18:27"
+  },
+  {
+   "role": "user",
+   "content": "One more thing—the Cinmoor vending machine ate my coins again. Anyway, should I ask about lifestyle or prevention, or is that too vague?",
+   "timestamp": "2026-11-18 18:27"
+  },
+  {
+   "role": "assistant",
+   "content": "That’s annoying—worth reporting to whoever services it. On lifestyle, be specific so the answer is useful: “Of the changes we discussed, which one would make the biggest difference for me?” “What is a realistic first step?” “Are any screening or prevention steps due?” Avoid a broad “What about lifestyle?” unless you tie it to a decision. If time is short, prioritise questions that change what you do next: tests, treatment, follow-up, and warning signs. Write answers in your own words and ask the clinician to confirm them.",
+   "timestamp": "2026-11-18 18:28"
+  }
+ ],
+ "warnings": []
+}

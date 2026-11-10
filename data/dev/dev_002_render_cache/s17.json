@@ -2,53 +2,53 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "Hi, could you suggest three easy dinner recipes? I’m looking for simple weeknight options with short ingredient lists.",
-   "timestamp": "2026-11-23 10:18"
+   "content": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+   "timestamp": "2026-11-23 17:11"
   },
   {
    "role": "assistant",
-   "content": "Sure, Quinn. Here are three easy options: 1) Sheet-pan chicken and vegetables—toss chicken pieces and chopped vegetables with oil, salt, pepper, and paprika; roast at 425°F for 25–30 minutes. 2) One-pot pasta—simmer pasta, canned tomatoes, garlic, stock, and herbs until tender, then stir in spinach and parmesan. 3) Black bean quesadillas—fill tortillas with beans, cheese, and salsa; pan-toast until crisp. Each takes about 30 minutes and uses basic pantry items. Want a compact shopping list?",
-   "timestamp": "2026-11-23 10:19"
+   "content": "Quinn, a concise retro note usually works best in four blocks: what went well, what didn’t, key discussion points, and action items with owner + due date. I’d keep each bullet short and verb-first. If you paste the sprint’s highlights and pain points, I can turn them into clean notes. Start with outcomes, then process issues, then decisions. Avoid writing a narrative; the notes should be scannable. Want me to give you a fill-in template with prompts for each section?",
+   "timestamp": "2026-11-23 17:13"
   },
   {
    "role": "user",
-   "content": "That sounds helpful. I’ll try the sheet-pan one first; my piano lessons moved from Thursday evenings to Wednesday evenings, so I need dinners that are mostly hands-off.",
-   "timestamp": "2026-11-23 10:20"
+   "content": "Also, the Glenfold printer on our floor jammed twice — irrelevant, but annoying. Can you suggest a clean format for action items?",
+   "timestamp": "2026-11-23 17:13"
   },
   {
    "role": "assistant",
-   "content": "Hands-off is a good fit for sheet-pan meals. For the chicken tray, cut everything similar size so it roasts evenly; line the pan for easier cleanup. If you want it even quicker, use pre-cut vegetables and boneless thighs. For the one-pot pasta, keep the heat medium so it doesn’t stick. For quesadillas, mash the beans slightly so they hold together. A short shopping list: chicken, mixed vegetables, paprika, pasta, canned tomatoes, garlic, stock, spinach, parmesan, tortillas, black beans, cheese, salsa.",
-   "timestamp": "2026-11-23 10:23"
+   "content": "That sounds frustrating — hope it gets fixed soon. For action items, use a consistent format: [Action] — Owner — Due date — Success check. Example: 'Add staging smoke test — [owner] — [date] — test runs before release.' Keep each item to one line, assign one owner, and phrase it as a completed outcome. If something has no owner yet, mark it 'TBD' and flag it as a risk in the retro. That keeps the notes useful without turning them into a status report.",
+   "timestamp": "2026-11-23 17:14"
   },
   {
    "role": "user",
-   "content": "By the way, the cafe downstairs, Oxane, repainted its sign again. Anyway, could you suggest simple swaps if I’m missing an ingredient?",
-   "timestamp": "2026-11-23 10:25"
+   "content": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+   "timestamp": "2026-11-23 17:16"
   },
   {
    "role": "assistant",
-   "content": "Hope the new sign looks good. For swaps: no paprika—use chili powder or omit; no parmesan—use any hard cheese; no spinach—use frozen peas or chopped zucchini; no canned tomatoes—use jarred marinara thinned with stock. For quesadillas, any melting cheese works, and canned beans can replace black beans. If you lack stock, water plus a pinch of salt is fine. Keep the sheet-pan vegetables firm; they’ll finish in the oven. These swaps keep the recipes easy without extra shopping.",
-   "timestamp": "2026-11-23 10:26"
+   "content": "Sorry about the ankle — we can keep the retro notes focused on the sprint and avoid unnecessary personal detail. Here’s a compact draft skeleton: **Sprint Retro — [dates]**; **Went well:** [3 bullets]; **Didn’t go well:** [3 bullets]; **Discussion:** [key themes]; **Actions:** [action — owner — due — check]; **Risks:** [TBD items]. Tell me the sprint highlights and I’ll fill it in with neutral, concrete wording.",
+   "timestamp": "2026-11-23 17:18"
   },
   {
    "role": "user",
-   "content": "Good to know. Also, my piano lessons moved from Wednesday evenings to Tuesday evenings, so I might need to prep ahead. Can the pasta or quesadilla filling be made earlier?",
-   "timestamp": "2026-11-23 10:28"
+   "content": "Can you draft the notes with placeholders?",
+   "timestamp": "2026-11-23 17:20"
   },
   {
    "role": "assistant",
-   "content": "Yes. For the one-pot pasta, cook it fully, cool quickly, and refrigerate in a shallow container up to three days; reheat with a splash of stock or water. The quesadilla filling—mashed beans mixed with cheese and salsa—can be made two days ahead and stored covered; assemble and toast just before eating. The sheet-pan chicken and vegetables also reheat well, though keep the vegetables slightly underdone if you plan to reheat. For prep-ahead, chop vegetables and measure dry ingredients the night before. Reheat gently so the pasta doesn’t turn mushy.",
-   "timestamp": "2026-11-23 10:28"
+   "content": "Here’s a draft you can paste and edit: **Sprint Retro — [sprint/dates]** / **Went well** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion themes** • [Theme and decision] / **Action items** • [Action] — [Owner] — [Due date] — [Success check] • [Action] — [Owner] — [Due date] — [Success check] / **Risks / TBD** • [Ownerless action or dependency]. Keep bullets verb-first and short; replace brackets with specifics. If you share the sprint’s highlights, I can tighten the wording.",
+   "timestamp": "2026-11-23 17:23"
   },
   {
    "role": "user",
-   "content": "Thanks. One more thing: Marco Rossi is still my manager, so I may need to bring lunch leftovers. Do these recipes double well?",
-   "timestamp": "2026-11-23 10:31"
+   "content": "That works. Can you add a short 'risks' section and keep it under 300 words?",
+   "timestamp": "2026-11-23 17:24"
   },
   {
    "role": "assistant",
-   "content": "They double well with small adjustments. For the sheet-pan chicken, use two pans or roast in batches so the vegetables brown instead of steam. For one-pot pasta, use a wide pot and add a little extra stock; pasta releases starch and thickens as it sits. For quesadillas, double the filling but toast them fresh—or pack filling and tortillas separately for lunch. Store leftovers in portions and reheat to steaming. If packing lunch, keep salsa or creamy dips separate so tortillas don’t get soggy. These three hold up well for next-day meals.",
-   "timestamp": "2026-11-23 10:34"
+   "content": "Here’s the tightened version: **Sprint Retro — [dates]** / **Went well:** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well:** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion:** • [Theme] → [Decision] • [Theme] → [Decision] / **Action items:** • [Action] — [Owner] — [Due] — [Check] • [Action] — [Owner] — [Due] — [Check] / **Risks:** • [Dependency or TBD owner] — [Mitigation] • [Dependency or TBD owner] — [Mitigation]. This stays under 300 words and keeps risks visible. Replace placeholders with two or three real points per section; don’t add extra narrative.",
+   "timestamp": "2026-11-23 17:26"
   }
  ],
  "warnings": []

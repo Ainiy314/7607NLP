@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help outlining a short presentation for colleagues. I've moved onto a new project, analysing survey results for a city library, and I want the talk to be clear and practical rather than a data dump.",
+   "timestamp": "2026-11-23 14:24"
+  },
+  {
+   "role": "assistant",
+   "content": "A good short structure is five slides: (1) purpose and audience, (2) why the survey matters, (3) how you are analysing it, (4) emerging themes or what you will look for, and (5) decisions or help needed. For each slide, use three bullets maximum. Keep numbers in an appendix unless they support a decision. Open with the question the presentation answers, and close with a specific ask. If you paste your draft here, I can tighten the wording.",
+   "timestamp": "2026-11-23 14:27"
+  },
+  {
+   "role": "user",
+   "content": "That helps. Can you make the outline more concrete, with bullet points I can paste into slides? Also, the new project's deadline is January 2, so I need to show a realistic timeline without overpromising.",
+   "timestamp": "2026-11-23 14:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use these bullets. Slide 1: Purpose—what colleagues need to know or decide; Audience—who is affected. Slide 2: Context—why the survey exists; Scope—what is included/excluded. Slide 3: Method—cleaning, coding, themes; Quality checks—sample and limitations. Slide 4: Emerging themes—placeholder bullets you will validate; Implications—what may change. Slide 5: Timeline—milestones working back from January 2; Risks—what could slip; Ask—specific support needed. Keep each bullet under 12 words and put detail in speaker notes.",
+   "timestamp": "2026-11-23 14:27"
+  },
+  {
+   "role": "user",
+   "content": "Good. For the opening, how do I explain why the project matters without sounding vague? I now report to Marco Rossi instead of Priya Nair, so I also want to be clear who signs off on scope.",
+   "timestamp": "2026-11-23 14:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a three-part opening: “This project helps the library understand X so it can decide Y.” Then say what is in scope, what is not, and what decision or input you need today. To handle sign-off clearly, add one line: “Scope and final framing will be confirmed through the current reporting line.” If you need to name the change, keep it factual and brief—state who approves scope now, then move on. Avoid explaining internal history; colleagues mainly need to know where to send questions and who can unblock decisions.",
+   "timestamp": "2026-11-23 14:28"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. Separate thought: the Lundell bakery by the tram stop had a queue around the block. Back to the slides—what should go on the final 'next steps' slide?",
+   "timestamp": "2026-11-23 14:31"
+  },
+  {
+   "role": "assistant",
+   "content": "On the queue—sounds like a busy morning; hope it moved quickly. For the final slide, use four short blocks: Decisions needed (what you want agreed), Owners (who does what), Dates (next milestone and the January 2 finish), and Risks/Unknowns (what could delay progress). Add one clear “ask” line at the bottom, such as “Please confirm the scope by [date].” Keep it action-oriented and do not introduce new analysis there. If you want, I can turn those four blocks into speaker notes.",
+   "timestamp": "2026-11-23 14:31"
+  },
+  {
+   "role": "user",
+   "content": "Could you also give me a one-sentence closing line and a short Q&A prep list? I want to keep the whole thing under ten minutes.",
+   "timestamp": "2026-11-23 14:33"
+  },
+  {
+   "role": "assistant",
+   "content": "Closing line: “The survey gives us a practical way to hear from library users, and today I’m asking for agreement on scope, timeline, and the first review point.” For Q&A prep, list: likely questions about method and sample; what is still uncertain; what the January 2 deadline includes; who owns each next step; and how colleagues can contribute without adding scope. Rehearse two-sentence answers and park detailed data questions for a follow-up. That should keep the main talk tight and the discussion focused.",
+   "timestamp": "2026-11-23 14:36"
+  }
+ ],
+ "warnings": []
+}

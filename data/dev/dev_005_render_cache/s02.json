@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help building a week-by-week timeline for a project. I like answers as short bullet points.",
+   "timestamp": "2026-09-09 15:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—use a phase-based skeleton and adapt it:\n- Define total weeks, final deliverable, and 3–5 milestones.\n- List workstreams and dependencies before assigning weeks.\n- Reserve the last 10–15% of time as buffer.\n- Use weekly rows: objective, deliverable, owner, dependency, checkpoint.\nGeneric 6-week shape: Week 1 scope/plan; Week 2 design; Weeks 3–4 build; Week 5 review/fix; Week 6 launch/close.\nTell me the total duration and top milestone, and I can tighten the rows.",
+   "timestamp": "2026-09-09 15:45"
+  },
+  {
+   "role": "user",
+   "content": "It’s a general project, so a reusable template is best. I have a cat named Miso.",
+   "timestamp": "2026-09-09 15:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Understood—reusable template. Keep it simple with six columns: Week, Objective, Key Deliverable, Dependency, Checkpoint, Buffer. For each week, write one sentence for the objective and one measurable deliverable; leave owner/dependency blank if unknown. Add a checkpoint every Friday and one review gate before the final week. If you want it to scale, repeat the same row pattern rather than adding new sections. A 6-week baseline: Week 1 scope, Week 2 plan/design, Weeks 3–4 execute, Week 5 test/review, Week 6 finalise/handover. You can stretch or compress phases without changing the columns.",
+   "timestamp": "2026-09-09 15:47"
+  },
+  {
+   "role": "user",
+   "content": "Also, a street band called Bradell was playing outside the station earlier. Can you show a sample 6-week version?",
+   "timestamp": "2026-09-09 15:48"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem—here’s a sample 6-week version:\n- Week 1: Confirm scope, success criteria, stakeholders, and final deliverable.\n- Week 2: Draft plan, assign workstreams, list dependencies, set checkpoints.\n- Weeks 3–4: Execute core work; produce draft outputs and weekly status notes.\n- Week 5: Review, test, fix issues, and confirm acceptance criteria.\n- Week 6: Finalise, hand over, document decisions, and close.\nKeep one measurable deliverable per week and one checkpoint at the end of each week.",
+   "timestamp": "2026-09-09 15:49"
+  },
+  {
+   "role": "user",
+   "content": "That works. How do I handle dependencies and slippage without overcomplicating it?",
+   "timestamp": "2026-09-09 15:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep dependency handling light:\n- Add one dependency column; name only the blocking item, not every link.\n- Mark the critical path with a star or bold text.\n- At each weekly checkpoint, ask: on track, at risk, or blocked?\n- If blocked, record owner, next action, and new date in one line.\n- Use a single buffer week before final handover; do not pad every week.\n- Escalate only when a milestone or final date is affected.\nThat keeps slippage visible without turning the timeline into a full project-management system.",
+   "timestamp": "2026-09-09 15:52"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a final checklist I can paste into a doc?",
+   "timestamp": "2026-09-09 15:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Paste this checklist:\n- Total duration and final deliverable stated.\n- 3–5 milestones with dates.\n- Weekly rows: objective, deliverable, owner, dependency, checkpoint.\n- Critical path marked.\n- One buffer or review gate before final week.\n- Weekly status rule: on track / at risk / blocked.\n- Slippage log: issue, owner, next action, revised date.\n- Final week includes handover and close-out.\n- Every row has one measurable deliverable.\n- Template repeats the same columns each week.",
+   "timestamp": "2026-09-09 15:55"
+  }
+ ],
+ "warnings": []
+}

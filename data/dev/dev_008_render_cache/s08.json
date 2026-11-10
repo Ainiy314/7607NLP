@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me draft interview questions for a small user study? I want something usable, not a giant survey.",
+   "timestamp": "2026-10-18 14:26"
+  },
+  {
+   "role": "assistant",
+   "content": "A good small-study set is semi-structured: 8–10 questions, not a survey. Start with a warm-up about the last time they did the relevant activity, then ask about goals, current steps, friction points, workarounds, and what they would change. Keep questions open (“Walk me through…”, “What happened next?”) and avoid yes/no. For a 30-minute session, plan five sections: context, recent example, pain points, alternatives, wrap-up. If you tell me the product or workflow, I can tailor the wording. Otherwise, I can give you a generic draft next.",
+   "timestamp": "2026-10-18 14:28"
+  },
+  {
+   "role": "user",
+   "content": "That structure works. my deadline has moved from November 23 to December 3, so I have a little breathing room but still need a solid draft soon.",
+   "timestamp": "2026-10-18 14:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a compact draft: 1) Tell me about the last time you handled [task]. 2) What prompted you to do it then? 3) Walk me through each step, starting from how you began. 4) Where did you pause, backtrack, or feel unsure? 5) What did you do to work around that? 6) What information or tool did you wish you had? 7) How did you decide you were finished? 8) If you could change one thing about that process, what would it be? Add probes like “Why was that important?” and “What happened next?” Pilot with one person first.",
+   "timestamp": "2026-10-18 14:31"
+  },
+  {
+   "role": "user",
+   "content": "I'll be in Taipei for a training course until October 24, so I'd like to lock the wording before then. Also, a street band called Ardgrove was playing outside the station and I nearly missed my connection.",
+   "timestamp": "2026-10-18 14:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Hope the rest of your journey was smoother. For locking wording, pilot the questions with one colleague and time it. Replace any internal jargon with plain language, and put the most important topic second—not first—so people are warmed up. Keep each question to one idea; if a question contains “and”, split it. I’d also prepare a short neutral follow-up list: “Can you say more?”, “What did you expect would happen?”, “How often does that occur?” That keeps you from improvising leading prompts during the session.",
+   "timestamp": "2026-10-18 14:37"
+  },
+  {
+   "role": "user",
+   "content": "Can you make the questions less leading? Some of mine sound like I'm fishing for complaints.",
+   "timestamp": "2026-10-18 14:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Swap evaluative phrasing for behavioural prompts. Instead of “Was that frustrating?” ask “What happened at that point?” Instead of “Don’t you think it should be simpler?” ask “How would you describe the effort involved?” Instead of “What problems did you have?” ask “Walk me through any moments where the process did not go as expected.” Then ask “What did you do next?” Avoid adjectives like easy, confusing, or slow unless the participant uses them first. This keeps the data cleaner and makes coding easier.",
+   "timestamp": "2026-10-18 14:42"
+  },
+  {
+   "role": "user",
+   "content": "Could you add a short consent intro and a closing question that helps me prioritise findings?",
+   "timestamp": "2026-10-18 14:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a brief consent intro: “Thanks for joining. This is a short informal study to understand your experience. There are no right answers. I’ll take notes, and I may quote anonymised comments; please don’t share anything confidential. You can skip a question or stop at any time. May I begin?” For closing, ask: “Of everything we discussed, what is the single most important thing to improve?” Then: “What should I have asked that I didn’t?” These help you prioritise themes and catch blind spots.",
+   "timestamp": "2026-10-18 14:44"
+  }
+ ],
+ "warnings": []
+}

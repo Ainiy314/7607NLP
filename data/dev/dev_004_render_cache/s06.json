@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to write up notes for a sprint retrospective, and I want them clear enough to share after the meeting. I saw an old Lunrow cartoon on the flight screen. Anyway, can you help me structure the notes?",
+   "timestamp": "2026-09-25 18:46"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a fun discovery. For the retro notes, use a simple structure: date and sprint name, one-line goal, what went well, what didn’t, and action items. Under each heading, capture 3–5 short bullets, not a transcript. Reserve a final section for decisions and owners. Keep language neutral and outcome-focused, and mark anything unresolved as ‘parking lot.’ If you want shareable notes, end with a five-line summary: top win, top risk, top decision, next step, and follow-up date.",
+   "timestamp": "2026-09-25 18:47"
+  },
+  {
+   "role": "user",
+   "content": "A skeleton would help. Also, my project is due on October 30, so I need the notes concise and focused on decisions.",
+   "timestamp": "2026-09-25 18:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a fill-in template you can paste into your notes doc: Sprint/date; Goal; What went well (3 bullets); What didn’t go well (3 bullets); Decisions (decision + rationale + owner); Action items (owner + verb + artifact + due date); Parking lot. For the deadline-focused version, add a ‘Decision log’ near the top and keep each bullet to one line. Avoid adjectives like ‘good’ or ‘bad’ unless they describe an outcome. Example: ‘Decision: freeze scope for the next sprint; owner: team lead; rationale: protect delivery date.’",
+   "timestamp": "2026-09-25 18:49"
+  },
+  {
+   "role": "user",
+   "content": "Can you suggest how to phrase action items so they don’t sound like blame?",
+   "timestamp": "2026-09-25 18:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a three-part formula: neutral observation, impact, requested action. For example, ‘Build failed twice on Friday, which delayed testing; action: add a pre-merge check, owner: QA, due: next Wednesday.’ Avoid ‘you’ and ‘should have.’ Start with the process or artifact, not a person. For each action item, include one owner, one verb, one deliverable, and one date. If ownership is unclear, write ‘owner: TBD by [date]’ rather than assigning blame. Keep the list to 3–5 items so it stays actionable.",
+   "timestamp": "2026-09-25 18:53"
+  },
+  {
+   "role": "user",
+   "content": "That’s useful. Since my Cantonese classes are on Thursday evenings, I’d like the notes formatted so I can review them in short blocks.",
+   "timestamp": "2026-09-25 18:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Format the notes for short review blocks: a bold one-line summary at the top, then headings with 3–5 bullets each, and action items as checkboxes. Put decisions in a small table with three columns: decision, rationale, owner. Use bold for owners and dates only, so scanning is fast. Add a ‘next review’ line at the end. If you’ll read on a phone, keep bullets under 15 words and avoid nested lists. That makes it easy to skim between other commitments without losing the thread.",
+   "timestamp": "2026-09-25 18:57"
+  },
+  {
+   "role": "user",
+   "content": "Could you draft a short opening summary I can paste at the top?",
+   "timestamp": "2026-09-25 19:00"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready opening summary: ‘Retro summary — [sprint/date]. Goal: [one line]. Top win: [one line]. Top risk: [one line]. Key decision: [decision + owner]. Next step: [action + owner + date]. Parking lot: [items]. Notes are decision-focused; full action list below.’ Replace the placeholders after the meeting. Keep it to five lines so it works as a skimmable header. If a decision is still open, write ‘open — owner to confirm’ rather than implying consensus.",
+   "timestamp": "2026-09-25 19:01"
+  }
+ ],
+ "warnings": []
+}

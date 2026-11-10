@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I've got a cluttered weekly to-do list and need help turning it into something workable. It's a mix of work tasks, errands, and admin. I'm based in Sha Tin, if that matters for errands. Also, my neighbour's Selorn wind chime kept me up. Can you help me sort it?",
+   "timestamp": "2026-09-02 12:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a brain dump, Sam: put every item in one list, then tag each as work, errand, or admin and estimate the minutes. Don’t schedule by category—schedule by deadline and energy. For this week, aim for no more than 12 active items; everything else goes to a “later” list. Then choose three weekly outcomes. I can help you turn the dump into a table next: task, category, estimate, deadline, next action. Keep the first pass messy and quick; we’ll trim it after.",
+   "timestamp": "2026-09-02 12:12"
+  },
+  {
+   "role": "user",
+   "content": "That makes sense. Roughly what's on it: finish a report, clear my inbox, book an appointment, pick up a parcel, tidy my desk, renew a subscription, plan next week, and follow up on a few messages. How should I group these for the week?",
+   "timestamp": "2026-09-02 12:14"
+  },
+  {
+   "role": "assistant",
+   "content": "Put each item in a five-column table: task, category, estimated minutes, deadline, and next action. Rank each as must, should, or could. Batch errands, including the parcel pickup, into one trip. Group admin like the subscription and appointment into a single 30-minute block. Give the report and inbox separate work blocks. Then assign one must-do and two should-dos per day, leaving a 20-minute buffer. For messages, write one-line replies. For planning next week, set a 10-minute slot at the end of the week.",
+   "timestamp": "2026-09-02 12:15"
+  },
+  {
+   "role": "user",
+   "content": "Good. How do I decide what goes on which day? And what's a simple rule for new items that come up so the list stays finite?",
+   "timestamp": "2026-09-02 12:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a weekly anchor: 10 minutes to plan on Monday and 10 minutes to review on Friday. Each day gets one must-do, two should-dos, and a 20-minute overflow slot. New items go into an inbox list, not the daily list. Triage the inbox at a fixed time—say, after lunch—and decide: do, schedule, delegate, or park. If something is truly urgent, swap it with a should-do rather than adding a slot. Keep a “not this week” list so the weekly list stays finite.",
+   "timestamp": "2026-09-02 12:21"
+  },
+  {
+   "role": "user",
+   "content": "That sounds practical. Can you give me a simple template I can copy into a notes app, with headings and a quick scoring method?",
+   "timestamp": "2026-09-02 12:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Copy this template into your notes app: Weekly focus—three outcomes. Must/Should/Could table—task, estimate, deadline, next action. Day plan—Monday to Sunday, each with one must, two shoulds, and a 20-minute buffer. Inbox—new items. Not this week—parked items. Quick score: impact 1–3, effort 1–3, deadline flag. Sort by deadline first, then by impact divided by effort. On Friday, move unfinished items into next week’s table and delete anything stale.",
+   "timestamp": "2026-09-02 12:21"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. One more thing: what rules can cap admin tasks so they don't take over a day, with a clean stopping point?",
+   "timestamp": "2026-09-02 12:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Cap admin with a 25-minute timer and a three-item limit. For each tiny task, ask: under two minutes? Do it now; otherwise schedule it. Use canned replies for routine messages and a strict 15-minute limit for research. Park anything that needs deeper work in a separate list. At the end of the block, note what you finished and stop—that’s your clean stopping point.",
+   "timestamp": "2026-09-02 12:25"
+  }
+ ],
+ "warnings": []
+}

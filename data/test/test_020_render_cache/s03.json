@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help setting up a simple chore rota for a shared flat. Can we keep it fair without a big spreadsheet?",
+   "timestamp": "2026-09-15 17:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a short list of recurring tasks and assign owners by week, not by mood. A simple four-week rotation works: kitchen surfaces and hob; dishes and bin; bathroom sink and toilet; floors and vacuuming; plus one weekly odd-jobs slot. Put the rota on the fridge and set a 10-minute Sunday check-in. Decide standards once—bins out when full, dishes cleared before bed—so nobody has to nag. Keep the list to five items max, and rotate people through each slot so nobody gets stuck with the worst job.",
+   "timestamp": "2026-09-15 17:15"
+  },
+  {
+   "role": "user",
+   "content": "One thing to flag: I don't eat any meat or fish, so please keep me off shared food shopping or cooking duty.",
+   "timestamp": "2026-09-15 17:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Good to know. Leave food shopping and cooking out of your rotation entirely; give yourself a non-food zone like bathroom or floors instead. Build the rota as one main task per person per week, then rotate down a column every Monday. Add a small note on the grid: “Parker — no food tasks.” Include a 20-minute Friday reset where everyone checks missed jobs, but keep it light. If someone swaps, they update the fridge sheet that day so the change is visible.",
+   "timestamp": "2026-09-15 17:20"
+  },
+  {
+   "role": "user",
+   "content": "By the way, a Brinhollow poster fell off the wall in the lobby this morning—odd, since there's no wind.",
+   "timestamp": "2026-09-15 17:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted—sounds like a loose fixing rather than anything dramatic. Back to the rota: use a four-week cycle with one main task per person per week. Make a simple grid with Week, Person A–D, Task, and Done? Include kitchen surfaces, dishes and bins, bathroom, floors, and weekly reset. Put your name against non-food tasks only. Set a recurring Sunday reminder and a two-minute check that each job is actually finished. If you want, I can draft the exact grid text for the fridge.",
+   "timestamp": "2026-09-15 17:21"
+  },
+  {
+   "role": "user",
+   "content": "I live with a dog named Pepper, so vacuuming and hair on the sofa build up faster than you'd think. Can the rota include a quick pet-area tidy without making it all one person's job?",
+   "timestamp": "2026-09-15 17:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—add a short daily pet-corner task: shake out the dog bed, wipe the sofa, and do a quick vacuum of the main room. Keep it as a 5-minute shared task that rotates weekly, not a permanent assignment. Pair it with the floors slot so it's one job, not extra. Also add empty and rinse food bowls to the dishes rotation. For the rota, use a weekly grid with initials and a done checkbox; swap rows every Monday. That keeps it visible and low-effort.",
+   "timestamp": "2026-09-15 17:21"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple fridge-ready version with weekday labels? I want it to be obvious who does what without a meeting every day.",
+   "timestamp": "2026-09-15 17:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a fridge-ready layout. Title: “Weekly Chores — swap every Monday.” Rows: Mon–Sun. Columns: Kitchen surfaces; Dishes & bins; Bathroom; Floors & pet corner; Reset. Put one initial per cell and rotate down a column each week. Weekday rules: dishes cleared before bed; bins out when full; pet corner is a 5-minute daily sweep; Friday reset is 20 minutes all hands. Add a small done tick box per day. Keep the grid to one page and review only if two jobs are missed in a row.",
+   "timestamp": "2026-09-15 17:21"
+  }
+ ],
+ "warnings": []
+}

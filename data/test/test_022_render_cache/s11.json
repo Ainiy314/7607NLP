@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help organising a cluttered weekly to-do list. It has work tasks, errands, and a bunch of vague items I keep moving from day to day. I want something simple enough that I'll actually keep using it.",
+   "timestamp": "2026-10-26 20:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. Start by dumping every item into one list, then label each as Work, Errand, or Admin. Next, rewrite vague items as concrete next actions - for example, 'email vendor about invoice' instead of 'invoice stuff.' Give each item an estimate (15/30/60 min) and a priority: must-do, should-do, could-do. Then choose no more than three must-dos per day and batch errands by location or type. If you paste your actual list, I can help you sort it into a realistic weekly plan with buffers.",
+   "timestamp": "2026-10-26 20:42"
+  },
+  {
+   "role": "user",
+   "content": "Here's the main work chunk: I've moved onto a new project, redesigning the search page of a travel app, so there are design reviews, copy checks, user-test notes, and stakeholder comments mixed in with routine admin.",
+   "timestamp": "2026-10-26 20:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Great - separate that project from routine admin so it doesn't get buried. Create a project section with three subsections: Next actions (design review, copy checks), Waiting on others (stakeholder comments), and Reference (user-test notes). Convert each open item into a verb-first task and add an estimate. Routine admin should go into a short daily batch, not the main project list. I'd also add a parking lot for ideas that aren't this week's commitments. That keeps the list from becoming a wish jar.",
+   "timestamp": "2026-10-26 20:46"
+  },
+  {
+   "role": "user",
+   "content": "Right now the new project's deadline is December 8, so I need to work backwards from that. How should I sequence the weekly list without overloading every day?",
+   "timestamp": "2026-10-26 20:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Work backward in three passes. First, list milestones between now and December 8: search-page design locked, copy final, user-test findings synthesised, stakeholder sign-off. Second, assign each milestone to a week, leaving the final week for fixes and review. Third, turn this week's milestone into 2-3 daily must-dos, then add buffer blocks - about 20% of your work time - for comments and rework. Keep routine admin in one 30-minute daily slot. If a day already has three must-dos, push new items to the next day rather than stacking them.",
+   "timestamp": "2026-10-26 20:50"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated, but the Sorlyn lift in the mall is out of order, so I'm stuck taking the long way around. For errands, should I put them all on one day or spread them out?",
+   "timestamp": "2026-10-26 20:52"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating - hope it's working again soon. For errands, batch them by location or type rather than scattering them daily. Pick one or two errand windows in the week, list only what fits in that time, and keep a short 'if I'm nearby' list for optional stops. Put fixed-time errands on the calendar first. Spread only time-sensitive items; everything else goes into the batch. This protects your deep-work blocks and stops errands from becoming all-day distractions.",
+   "timestamp": "2026-10-26 20:55"
+  },
+  {
+   "role": "user",
+   "content": "Also, fish is back on my menu now, though other meat is still out - just a passing note. Can you give me a simple weekly template I can fill in?",
+   "timestamp": "2026-10-26 20:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted - glad that's working for you. Here's a simple template: Weekly outcomes (3 max); Must-dos by day (3 per day); Project next actions (search page: design review, copy checks, test notes); Waiting on; Errands batch (one or two windows); Admin batch (30 min daily); Parking lot. At the start of each week, review outcomes, move unfinished must-dos deliberately, and keep the parking lot out of the daily list. At the end of each day, pick tomorrow's three must-dos and note any blockers. That gives you a clear, repeatable routine without overplanning.",
+   "timestamp": "2026-10-26 20:58"
+  }
+ ],
+ "warnings": []
+}

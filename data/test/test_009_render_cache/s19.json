@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I'm trying to plan a budget-friendly date night, and my knee is sore, so the doctor said no running until December 18. Can you help me put together something simple and low-cost?",
+   "timestamp": "2026-12-08 10:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely, Elliot. Let's keep it low-effort and cheap: a $10–15 at-home dinner with one store-bought shortcut, a playlist, and a short gentle activity. Since running is off the table for now, choose a slow stroll or a seated game. I can outline a 2-hour plan with a grocery list and a backup indoor option. Would you like the plan focused on cooking together or assembling a no-cook snack board?",
+   "timestamp": "2026-12-08 10:13"
+  },
+  {
+   "role": "user",
+   "content": "Sorry, I'm a bit tired — my neighbour's Selfold wind chime kept me up. A two-hour plan with a backup indoor option sounds useful.",
+   "timestamp": "2026-12-08 10:16"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem — sorry you lost sleep; we'll keep this low-key. Here's a two-hour plan: 0–20 min set up a cozy table and queue a free playlist; 20–50 min assemble a no-cook snack board with bread, cheese, fruit, and something sweet (about $12); 50–90 min play a card game or do a simple puzzle; 90–120 min share dessert and a short gentle walk if your knee feels okay. Backup: skip the walk and watch a free movie. Keep total under $20.",
+   "timestamp": "2026-12-08 10:18"
+  },
+  {
+   "role": "user",
+   "content": "That works. Can you make the snack board list more specific without assuming what we like?",
+   "timestamp": "2026-12-08 10:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Keep it flexible: one loaf of bread or crackers, one block of cheese, one seasonal fruit, one crunchy item like nuts or popcorn, and one small treat. Buy store-brand where possible; a $12–15 total is realistic. Add free tap water with lemon or a cheap sparkling drink. Arrange everything on a cutting board or tray, and use paper notes for a simple 'menu.' If you want a warm element, toast the bread. This avoids needing to know anyone's preferences and still feels intentional.",
+   "timestamp": "2026-12-08 10:20"
+  },
+  {
+   "role": "user",
+   "content": "What's a good free or very cheap activity for the 50–90 minute slot if we want something other than cards?",
+   "timestamp": "2026-12-08 10:20"
+  },
+  {
+   "role": "assistant",
+   "content": "Try a three-round 'tiny tournament': a memory game with a deck of cards, a paper-and-pen doodle challenge, and a two-minute story round where each person adds one sentence. Or do a free museum-style walk around your home: pick five objects and each tell a 30-second story about one. Another option is a puzzle from a dollar store. All cost $0–3 and need almost no setup. Keep a timer on your phone so it stays light and playful.",
+   "timestamp": "2026-12-08 10:20"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a short checklist I can use to set up without spending much?",
+   "timestamp": "2026-12-08 10:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Checklist: set a $20 cap; clear one table; gather tray, plates, napkins; queue a free playlist; buy bread/crackers, cheese, fruit, crunchy item, small treat; fill water glasses; choose cards or puzzle; set a 2-hour timer; prepare a backup free movie. Keep receipts and skip extras like flowers unless they fit the cap. Total target: $12–18. Set everything out before the date starts so the setup feels calm, and leave cleanup for later.",
+   "timestamp": "2026-12-08 10:21"
+  }
+ ],
+ "warnings": []
+}

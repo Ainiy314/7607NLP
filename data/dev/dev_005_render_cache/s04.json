@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to write notes for a sprint retrospective. Can you help me structure them so they're actually useful?",
+   "timestamp": "2026-09-22 10:28"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Start with a compact header: sprint name, date, attendees, and purpose. Then use four sections: what went well, what didn’t, surprises or risks, and actions. Under each, use short bullets and only capture detail that changes understanding. For actions, record what will change, who owns it, and when it will be checked. Add a small parking-lot section for topics that need a separate conversation. Finally, include one line on decisions made. That structure keeps the notes skimmable and prevents them from turning into a transcript.",
+   "timestamp": "2026-09-22 10:30"
+  },
+  {
+   "role": "user",
+   "content": "That's helpful. We also need to keep it to one page, and I don't want it to read like a transcript. What sections should I keep?",
+   "timestamp": "2026-09-22 10:30"
+  },
+  {
+   "role": "assistant",
+   "content": "For a one-pager, keep: a two-line header, top three wins, top three friction points, two or three actions, and one decision or experiment. Drop long discussion summaries and repeated points. If you use dot voting, put the vote count beside each item so priorities are visible. Use “start / stop / continue” only if it matches how the group already talks; otherwise stick to wins, friction, and actions. Write in short noun phrases rather than full sentences. That should fit on one page while still being useful later.",
+   "timestamp": "2026-09-22 10:32"
+  },
+  {
+   "role": "user",
+   "content": "Good. I like the top wins/friction points idea. Also, I'm currently building a churn dashboard for a gym chain, so I want the notes to be clear enough to catch up from. How should I handle that?",
+   "timestamp": "2026-09-22 10:33"
+  },
+  {
+   "role": "assistant",
+   "content": "Make the notes stand alone: define any shorthand on first use, avoid relying on internal context, and separate process issues from product detail. If the churn dashboard comes up only as an example, leave it out of the retro notes unless it affected how the sprint ran. Capture decisions and open questions in plain language, and put actions in a small table with owner and check-in date. That way someone who missed the conversation can understand what changed and what happens next without needing a verbal recap.",
+   "timestamp": "2026-09-22 10:36"
+  },
+  {
+   "role": "user",
+   "content": "Makes sense. Quick unrelated thing—the Pimlyn tower across the street is covered in scaffolding, so the view is a bit grim today. Anyway, how should we phrase action items so they don't sound like vague wishes?",
+   "timestamp": "2026-09-22 10:37"
+  },
+  {
+   "role": "assistant",
+   "content": "Hope the view improves soon. For action items, use a simple formula: verb + specific object + owner + due date + done criteria. For example, “Draft API error-handling checklist — owner — by Thursday — reviewed in standup” is concrete; “improve communication” is not. Keep each action small enough to finish within the next sprint, and limit the list to two or three. Assign owners live during the retro rather than volunteering people afterward. If an item needs more discovery, phrase it as a time-boxed investigation with a clear question to answer.",
+   "timestamp": "2026-09-22 10:39"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a short template I can paste into the doc? Also, I'm allergic to peanuts, so I'll skip the retro snacks—but that's not for the notes.",
+   "timestamp": "2026-09-22 10:41"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready template:\n\nSprint: ___  Date: ___  Attendees: ___\nWins (top 3):\n- \nFriction (top 3):\n- \nDecision / experiment:\n- \nActions:\n| Action | Owner | Check-in | Done when |\n| --- | --- | --- | --- |\n|  |  |  |  |\nParking lot:\n- \n\nKeep the notes to the template and delete empty rows before sharing. And noted on the snacks—nothing about that belongs in the retro notes.",
+   "timestamp": "2026-09-22 10:44"
+  },
+  {
+   "role": "user",
+   "content": "Perfect. Last thing: how do I close the retro so people leave with clear next steps?",
+   "timestamp": "2026-09-22 10:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Close with a five-minute recap: read each action aloud, confirm the owner and check-in date, and ask whether anything is missing or unrealistic. Then state where the notes will live and when they’ll be shared. End with one sentence on what the group will try next sprint and how it will be reviewed. Avoid reopening discussion at this point; send unresolved topics to the parking lot. A short, disciplined close is what makes the notes feel like a plan rather than a record of conversation.",
+   "timestamp": "2026-09-22 10:49"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to set up a morning routine that’s simple enough to actually stick to. Can you suggest a basic structure?",
+   "timestamp": "2026-10-31 14:19"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a fixed anchor: same wake time, then five short blocks—water, light, movement, wash/dress, food—and one priority task. Keep each block small: 2 minutes for water and light, 5–10 for movement, 10 for wash/dress, 10 for breakfast, 5 to name the day’s top task. Put the sequence on one card and place it where you’ll see it first. For the first week, do only the first three blocks; add the rest once that feels automatic. The goal is reducing decisions, not creating a perfect plan.",
+   "timestamp": "2026-10-31 14:19"
+  },
+  {
+   "role": "user",
+   "content": "I now run on Thursday mornings, not Friday mornings, so the routine needs to handle that without extra decisions.",
+   "timestamp": "2026-10-31 14:20"
+  },
+  {
+   "role": "assistant",
+   "content": "On Thursday run mornings, use a shorter version: water, bathroom, dress, out the door; do light and breakfast after you return. Lay out running clothes and shoes the night before, and put breakfast items where you’ll see them. Keep the same wake time if possible, but cut the routine to 10 minutes before you leave. Since the run is Thursday only, make Friday a normal non-run day so the plan stays predictable. Write “Thursday = short pre-run” on your checklist.",
+   "timestamp": "2026-10-31 14:22"
+  },
+  {
+   "role": "user",
+   "content": "Small aside: there was a Tamstead balloon stuck in the tree outside. Could you make the routine a printable checklist?",
+   "timestamp": "2026-10-31 14:23"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a strange distraction—hope it comes loose. For the checklist: wake at the same time; drink water; get 2 minutes of daylight; do 5–10 minutes of movement; wash and dress; eat breakfast; write one priority task. Add a Thursday-only line: “short pre-run version.” Keep Friday as a normal day. Print two copies—one for the kitchen, one by the door—and tick each line with a pen so it stays low-effort.",
+   "timestamp": "2026-10-31 14:26"
+  },
+  {
+   "role": "user",
+   "content": "For breakfast, my flatmate can't have peanuts. What easy options should I consider?",
+   "timestamp": "2026-10-31 14:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep breakfast simple and label-checked: oats with milk or yogurt and fruit; eggs on toast; yogurt with cereal; batch-cooked egg muffins; or a smoothie with oats, banana, and milk. Check labels on granola, cereal bars, spreads, and baked goods, and use a dedicated tub for snacks. If you want one repeatable breakfast, choose oats plus yogurt and fruit and rotate toppings. Prep parts the night before so morning is assemble-only. Avoid loose peanuts in shared prep areas and wipe counters after use.",
+   "timestamp": "2026-10-31 14:27"
+  },
+  {
+   "role": "user",
+   "content": "What’s a realistic fallback for days when I oversleep or forget the checklist?",
+   "timestamp": "2026-10-31 14:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a 5-minute minimum: water, bathroom, get dressed, grab a simple breakfast, and write one priority. If you oversleep, skip movement and daylight first; keep food and the top task. Put a second copy of the checklist by the door and set one alarm labelled “start.” If you miss a day, restart at the next morning—no catch-up. Review the checklist weekly and remove any step you skipped three times.",
+   "timestamp": "2026-10-31 14:32"
+  }
+ ],
+ "warnings": []
+}

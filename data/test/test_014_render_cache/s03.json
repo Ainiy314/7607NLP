@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help organising a cluttered weekly to-do list. It mixes small tasks and bigger projects, and the structure isn’t working. Can you suggest a simple format I can use to sort it into something realistic?",
+   "timestamp": "2026-09-16 12:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a brain dump: put every task in one place without editing. Then sort items into three buckets—Now, Next, and Later. Cap Now at what genuinely fits the week, and keep Next for things to schedule soon. For each Now item, write a verb-first action and a rough time block such as 15, 30, or 60 minutes. Group similar small admin tasks into one batch. Finish with a ten-minute weekly review to move, schedule, or delete items so the list stays current.",
+   "timestamp": "2026-09-16 12:44"
+  },
+  {
+   "role": "user",
+   "content": "Power BI is the tool I use all day, so some tasks involve dashboards and reports. How should categories be balanced on one list without overcomplicating it?",
+   "timestamp": "2026-09-16 12:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Use tags or short labels rather than separate lists: work, admin, home, and personal. That keeps one weekly list while showing context at a glance. For dashboard or report tasks, name the deliverable and the next action, such as “update sales dashboard” or “draft report outline.” During planning, include non-work items, but don’t force equal numbers. The aim is visibility and realistic capacity, not perfect balance.",
+   "timestamp": "2026-09-16 12:47"
+  },
+  {
+   "role": "user",
+   "content": "I live with a cat named Miso. How should recurring chores versus one-off tasks be handled so the weekly list stays usable?",
+   "timestamp": "2026-09-16 12:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep recurring chores off the main weekly list. Put them on a repeating checklist or calendar so they don’t crowd out decisions. One-off tasks can stay in the three buckets, with a rough time block attached. If a recurring chore keeps getting skipped, reduce it to a smaller version you can finish quickly. Review both lists weekly, but only move items into the active week when there is actual room.",
+   "timestamp": "2026-09-16 12:47"
+  },
+  {
+   "role": "user",
+   "content": "By the way, there was a Mirbrel balloon stuck in the tree outside — random. Back to the list: how do I stop the weekly list from turning into a giant backlog?",
+   "timestamp": "2026-09-16 12:47"
+  },
+  {
+   "role": "assistant",
+   "content": "That sort of distraction happens. For the backlog, do a weekly triage: each unfinished item gets rescheduled, moved to a someday list, or deleted. Keep the active list capped at a realistic number—roughly ten to fifteen items—and store the rest out of sight. Ask whether each item still matters or is just lingering guilt. The weekly review should take ten minutes, not become a second planning project.",
+   "timestamp": "2026-09-16 12:50"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to build a week-by-week timeline for a project. Can you help me structure it? Also, the Falmarsh billboard outside my window finally changed.",
+   "timestamp": "2026-11-14 13:09"
+  },
+  {
+   "role": "assistant",
+   "content": "Glad the view shifted. For the timeline, start with a simple six-column structure: week, objective, key deliverables, owner, dependencies, and risk/checkpoint. Then work backward from the fixed end date and group the work into 5–7 milestones rather than listing every task. Each week should have one clear outcome and one checkpoint question, such as “What must be true by Friday?” If you share the rough duration and major phases, I can turn that into a draft table you can adapt.",
+   "timestamp": "2026-11-14 13:12"
+  },
+  {
+   "role": "user",
+   "content": "It’s a general project with a fixed end date, but I don’t have the detailed task list yet. I switched my runs to Tuesday and Saturday mornings instead of Thursday mornings, so my planning blocks moved.",
+   "timestamp": "2026-11-14 13:14"
+  },
+  {
+   "role": "assistant",
+   "content": "That shift is fine—just protect a consistent weekly planning block. Since the task list is still fuzzy, build the timeline at milestone level first. Step 1: list the end deliverable and acceptance criteria. Step 2: identify 4–6 major phases, such as scope, design, build, test, launch, and review. Step 3: assign each phase to a week and add a buffer week if the fixed date allows. Step 4: add a “dependency” column so you can flag anything that could block a week. Then fill in task detail only for the next two weeks.",
+   "timestamp": "2026-11-14 13:16"
+  },
+  {
+   "role": "user",
+   "content": "Let’s assume six weeks. Can you give me a draft week-by-week table I can adapt?",
+   "timestamp": "2026-11-14 13:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a six-week draft: Week 1 — scope, success criteria, stakeholder list, and risks. Week 2 — design/plan, confirm dependencies, and define acceptance checks. Week 3 — build core deliverables and review progress. Week 4 — continue build, integrate pieces, and resolve blockers. Week 5 — test/review, fix issues, and prepare handover notes. Week 6 — launch/handover, final review, and capture lessons learned. Add columns for owner, dependency, and weekly checkpoint. Keep Week 5 partly flexible so testing slippage doesn’t automatically push the launch.",
+   "timestamp": "2026-11-14 13:19"
+  },
+  {
+   "role": "user",
+   "content": "That works. I also need to plan a small kickoff snack table, and my flatmate is allergic to eggs, so I’m double-checking labels.",
+   "timestamp": "2026-11-14 13:20"
+  },
+  {
+   "role": "assistant",
+   "content": "Good call to check labels—keep that separate from the project timeline. For the timeline, add one row per week with a “decision needed by” field so kickoff logistics don’t blur into delivery work. If dependencies are unclear, mark them as red/amber/green each week and review only the reds. Also add a short weekly checkpoint question: “What changed, what’s blocked, and what decision is needed?” That keeps the six-week table lightweight while still surfacing slippage early.",
+   "timestamp": "2026-11-14 13:23"
+  },
+  {
+   "role": "user",
+   "content": "Can you add a simple RACI or owner column and a weekly checkpoint question?",
+   "timestamp": "2026-11-14 13:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a compact owner column rather than a full RACI: “Owner” for the person doing the work, “Approver” for sign-off, and “Consulted” only where needed. For each week, add one checkpoint question such as: Week 1 — “Are scope and success criteria agreed?” Week 2 — “Are dependencies confirmed?” Week 3 — “Is the core build on track?” Week 4 — “Are integrations unblocked?” Week 5 — “Have acceptance checks passed?” Week 6 — “Is handover complete?” That gives you a practical table without overcomplicating roles.",
+   "timestamp": "2026-11-14 13:26"
+  }
+ ],
+ "warnings": []
+}

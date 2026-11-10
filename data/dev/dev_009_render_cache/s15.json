@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to close out the year properly: a short summary of how it went, then three goals for next year. Can you help me structure that? Also, a Quillyn delivery van blocked the road for an hour this morning, so I'm running late and doing this in a hurry.",
+   "timestamp": "2026-11-11 09:44"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem — we can keep this tight. A workable structure is two steps: first a year review in four short buckets (what went well, what was hard, what changed, what I'd repeat or drop), then three goals built from whatever the review surfaces. For the goals, write each as a one-line outcome plus one measurable marker plus one first action. If you jot down a few bullet points under those four buckets, I'll help you compress them into a paragraph and turn the patterns into goals.",
+   "timestamp": "2026-11-11 09:47"
+  },
+  {
+   "role": "user",
+   "content": "Here's a change I'd include: I switched my runs to Monday and Wednesday mornings instead of Friday mornings. That's the kind of thing I mean by \"what changed\" — small but it stuck.",
+   "timestamp": "2026-11-11 09:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Good, that's exactly the right grain for a review — a deliberate change that survived contact with real life. I'd phrase it neutrally in the summary, something like \"moved a recurring commitment to days that actually hold,\" and note why it stuck. Then look for one or two other changes of the same size: something you stopped, started, or rescheduled. Those often point straight at a goal, because they show where your current setup was already straining. Give me two or three more bullets and we'll sort them into the four buckets.",
+   "timestamp": "2026-11-11 09:52"
+  },
+  {
+   "role": "user",
+   "content": "I can't think of more right now. Can you give me a fill-in template I can complete later, and some guidance on choosing exactly three goals rather than a list of ten?",
+   "timestamp": "2026-11-11 09:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a template you can paste anywhere:\n\n**Year in review**\n- Went well: ...\n- Was hard: ...\n- Changed: ...\n- Repeat / drop: ...\n- One sentence on the year: ...\n\n**Three goals**\n1. Outcome: ... | Marker: ... | First action: ...\n2. ...\n3. ...\n\nOn picking three: choose goals that differ in kind, not three versions of the same wish. A useful split is one goal about capability (learn or build something), one about consistency (a habit you sustain), and one about a relationship or commitment you owe someone. If a candidate doesn't change what you do on a normal Tuesday, it's probably a wish, not a goal.",
+   "timestamp": "2026-11-11 09:55"
+  },
+  {
+   "role": "user",
+   "content": "That's helpful. How do I make the markers measurable without turning everything into a number-chasing exercise?",
+   "timestamp": "2026-11-11 09:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a marker as a yes/no test rather than a scoreboard. Three good shapes: a count you can check honestly (finished drafts, sessions attended), a state that's true or false (the thing is published, the conversation happened), or a date by which it's done. Pick one marker per goal and leave the rest unmeasured — otherwise you'll optimise the metric and neglect the point. Then set a single review date per quarter where you ask two questions: is the marker still the right one, and what's the next action? Adjust the action, rarely the goal.",
+   "timestamp": "2026-11-11 10:01"
+  },
+  {
+   "role": "user",
+   "content": "One more thing — how should the written summary read? Short paragraph, bullets, or both?",
+   "timestamp": "2026-11-11 10:02"
+  },
+  {
+   "role": "assistant",
+   "content": "Both, in this order: three or four bullets of raw notes for your own use, then a single short paragraph that reads like a letter to yourself — what the year was about, what shifted, what you're carrying forward. Keep the paragraph under a hundred words and write it in plain past tense. The bullets preserve detail; the paragraph gives you something you'll actually reread. Finish with the three goals on separate lines underneath, each on one line, so the whole page fits on a screen and doesn't become another unfinished document.",
+   "timestamp": "2026-11-11 10:03"
+  },
+  {
+   "role": "user",
+   "content": "Great — I'll draft the bullets tonight and send them over for tightening. Thanks for the structure.",
+   "timestamp": "2026-11-11 10:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Sounds good. When you send them, include the marker for each goal even if it's rough — that's the part most people skip and it makes the tightening much faster. I'll help you cut the bullets down to the ones that carry weight, keep the paragraph under a hundred words, and check that the three goals are genuinely different in kind rather than three shades of the same intention.",
+   "timestamp": "2026-11-11 10:03"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi—my weekly to-do list has turned into a cluttered mess. I need a way to sort it, spot what actually matters, and stop carrying unfinished items forever. Also, the Sormoor lift in the mall is out of order.",
+   "timestamp": "2026-11-15 12:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help, Ari. Sorry about the lift delay—while you're waiting, do a quick brain dump. Put every task into one list first, no sorting. Then label each item: Must do this week, Should do if time, Waiting on someone, and Someday/Not this week. For each task, write a verb and a finish line, such as “Draft agenda” instead of “agenda.” Add a rough time estimate in 15-minute blocks. That gives you a realistic capacity check. If you paste or type the raw list here, I can help you group and rank it.",
+   "timestamp": "2026-11-15 12:44"
+  },
+  {
+   "role": "user",
+   "content": "That helps. I've moved onto a new project, running the newsletter for a cycling shop, so I want to make sure that work doesn't get buried under the clutter.",
+   "timestamp": "2026-11-15 12:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Good—give that project its own visible block rather than letting it blend into routine items. Break the newsletter work into concrete next actions: outline, collect content, draft, edit, schedule. Put an action under “Must do this week” only when it truly needs to happen this week; otherwise put it in “Should do if time” or a project runway. At the top of your weekly list, add one project line so you can see progress at a glance and keep the clutter from hiding it.",
+   "timestamp": "2026-11-15 12:47"
+  },
+  {
+   "role": "user",
+   "content": "How urgent should I treat it? the new project's deadline is December 18.",
+   "timestamp": "2026-11-15 12:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat December 18 as a fixed anchor and work backward: list the final deliverable, then the checkpoints that must be done before it. Since today is 15 November, you have about five weeks; that means weekly checkpoints, not daily panic. On your list, put the next checkpoint under “Must do this week,” and keep later checkpoints in a project runway. If a routine task competes with a checkpoint, the checkpoint wins unless the routine task has a hard external deadline.",
+   "timestamp": "2026-11-15 12:51"
+  },
+  {
+   "role": "user",
+   "content": "I like that. What should the weekly review look like so the list doesn't get cluttered again?",
+   "timestamp": "2026-11-15 12:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Set a 20-minute review at the same point each week. Step 1: close out completed items and rewrite carryovers as next actions. Step 2: review the project line and choose the next checkpoint. Step 3: cap “Must do this week” at what fits your available hours—use 15-minute estimates. Step 4: move anything not chosen into “Should do,” “Waiting on,” or “Someday.” Step 5: pick one cleanup task for the list itself. Keep the template to one page so it stays usable.",
+   "timestamp": "2026-11-15 12:55"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple one-page template with those four buckets and a project section?",
+   "timestamp": "2026-11-15 12:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—use this skeleton:\n\nWeekly Focus (one line): [main outcome]\nMust do this week (max 5): [task — next action — estimate]\nShould do if time: [task — estimate]\nWaiting on: [item — who/what — follow-up date]\nSomeday/Not this week: [item]\nProject runway: [project name — next checkpoint — date]\nDone: [completed items]\n\nFill it once, then review weekly. Keep tasks as verbs with finish lines, and don't let the Must-do list exceed your realistic capacity.",
+   "timestamp": "2026-11-15 12:57"
+  }
+ ],
+ "warnings": []
+}

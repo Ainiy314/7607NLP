@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I have a doctor's appointment coming up and want to prepare a short list of questions. Can you help me organise them?",
+   "timestamp": "2026-11-21 10:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Happy to help. A useful structure is: 1) symptoms and timeline, 2) what you think might be causing them, 3) tests or results, 4) treatment options and trade-offs, 5) what to do if things worsen, 6) follow-up. Keep it to six or seven questions so there is time for answers. Good stems: “What are the most likely possibilities?”, “Which tests are worth doing now, and why?”, “What would make you change the plan?”, “What should I watch for?”, “When should I book a follow-up?” Tell me which areas matter most and I’ll tighten the wording.",
+   "timestamp": "2026-11-21 10:30"
+  },
+  {
+   "role": "user",
+   "content": "Quick aside: my neighbour's Selstead wind chime kept me up. Anyway, I’d like the questions to be practical and not too many, maybe six or seven.",
+   "timestamp": "2026-11-21 10:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry you lost sleep — let’s keep this tight. Here’s a seven-question draft: 1) What are the most likely explanations for my concern? 2) Which tests or results should we review first, and why? 3) What are the treatment options, including doing nothing for now? 4) What are the main risks or side effects of each option? 5) What changes should prompt me to seek help sooner? 6) What can I do in the next two weeks? 7) When should we review progress, and who should I contact? Trim any that don’t fit your situation.",
+   "timestamp": "2026-11-21 10:30"
+  },
+  {
+   "role": "user",
+   "content": "One thing that keeps coming up is whether I should bring test results and a symptom timeline. Can you fold that in?",
+   "timestamp": "2026-11-21 10:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes — fold those in as preparation, not extra questions. Bring: a one-page symptom timeline (start, pattern, triggers, what helps), copies of recent test results, and an up-to-date medication list. Add two questions: “Are these results complete, or should anything be repeated?” and “Does the timeline change what you suspect?” Leave space to write the doctor’s answers, and repeat back the plan in one sentence before you leave. If you want, I can convert this into a compact appointment sheet.",
+   "timestamp": "2026-11-21 10:33"
+  },
+  {
+   "role": "user",
+   "content": "Also, like I said, home is Tai Po, but the appointment is elsewhere, so I want questions that work anywhere.",
+   "timestamp": "2026-11-21 10:35"
+  },
+  {
+   "role": "assistant",
+   "content": "That’s fine — the core questions work in any setting. At the end, use a short script: “Can I summarise the plan back to you?” Then confirm: diagnosis or working theory, tests ordered, treatment changes, warning signs, and follow-up date. Ask “What should I do if I can’t get a follow-up soon?” and “Is there anything I should avoid while we wait?” Keep the checklist to one page so it’s easy to use in the room.",
+   "timestamp": "2026-11-21 10:35"
+  },
+  {
+   "role": "user",
+   "content": "Could you turn the list into a printable checklist with space for answers and follow-up dates?",
+   "timestamp": "2026-11-21 10:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a printable checklist: [ ] Top concern in one sentence; [ ] Symptom timeline; [ ] Recent results; [ ] Medication list; Questions: [ ] Most likely explanations? [ ] Which results matter most? [ ] Tests now — and why? [ ] Treatment options and trade-offs? [ ] Red flags to watch for? [ ] What to do before follow-up? [ ] Follow-up date? Answers: ______. Plan in my words: ______. Warning signs: ______. Follow-up date/who to contact: ______. Print one page, leave blank lines, and write answers during the visit.",
+   "timestamp": "2026-11-21 10:35"
+  }
+ ],
+ "warnings": []
+}

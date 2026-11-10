@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help writing a product review for a recent purchase. I don’t want it to sound generic or like an advert. Can you help me structure it?",
+   "timestamp": "2026-10-30 16:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. A reliable structure is: 1) one-sentence verdict up front, 2) what you used it for and for how long, 3) two or three strengths with a concrete detail for each, 4) one honest limitation or trade-off, 5) who it suits and who should skip it, 6) a short final recommendation. Keep paragraphs short and use plain language. If you tell me the product type and your top two impressions, I can help you shape the opening and tighten the wording.",
+   "timestamp": "2026-10-30 16:48"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. By the way, the Falane newsstand switched to a new owner. Can you give me a fill-in-the-blank template so I don’t overthink the first draft?",
+   "timestamp": "2026-10-30 16:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—use this skeleton: “I bought [product] for [use case] and have used it for [time]. Overall, it does [main job] well. What stood out was [strength 1]—for example, [specific detail]. I also liked [strength 2], especially when [situation]. The main drawback is [limitation], which matters if [condition]. It’s a good fit for [type of user] but less so for [other type]. At [price/range], I’d recommend it if [priority] matters more to you than [trade-off].” Replace every bracket with a fact or concrete impression, then read it aloud once. Noted on the newsstand change—hope that settles smoothly.",
+   "timestamp": "2026-10-30 16:53"
+  },
+  {
+   "role": "user",
+   "content": "This is useful. Sorry I’m distracted—the main project is still organising a social campaign for a bookshop, so my brain is split. How do I make the review honest but not harsh?",
+   "timestamp": "2026-10-30 16:56"
+  },
+  {
+   "role": "assistant",
+   "content": "Make honesty specific and neutral. Replace harsh labels with observable effects: instead of “flimsy,” say “the lid flexes when I press it, so I wouldn’t stack anything on top.” Separate fact from preference: “The cable is short—about [length]—which didn’t work for my setup” is fair; “the cable is stupidly short” is not. Mention one trade-off and who it affects, then balance it with what works. Avoid absolutes like “always” or “never,” and don’t speculate about why the maker chose something. A calm, concrete limitation usually reads as more credible than a polished list of praise.",
+   "timestamp": "2026-10-30 16:58"
+  },
+  {
+   "role": "user",
+   "content": "Can you show me a short example paragraph using the template, but keep it generic so I can swap in my own details?",
+   "timestamp": "2026-10-30 16:58"
+  },
+  {
+   "role": "assistant",
+   "content": "I bought [product] for [use case] and have used it for [time]. Overall, it handles [main job] well. Two things stood out: [strength 1], which made [specific task] easier, and [strength 2], especially when [situation]. The main drawback is [limitation]; it matters if [condition], though it didn’t affect [other use]. It suits [type of user] who prioritise [priority], but I’d hesitate if [different priority] is essential. At [price/range], I’d recommend it for [specific scenario], with that one caveat in mind.",
+   "timestamp": "2026-10-30 16:58"
+  },
+  {
+   "role": "user",
+   "content": "What should I leave out so it doesn’t read like an ad?",
+   "timestamp": "2026-10-30 17:01"
+  },
+  {
+   "role": "assistant",
+   "content": "Leave out unverifiable claims (“best ever”), stacked adjectives, competitor bashing, and long backstory about how you chose it. Skip repeated praise without evidence; one concrete detail is stronger than five superlatives. Don’t hide the main drawback, but don’t dwell on it either—state it once, explain the impact, and move on. Avoid specs you haven’t checked and promises about durability you can’t support. If you received the item free or were incentivised, say so briefly. Finally, cut anything that sounds like a sales script: no “revolutionary,” “game-changing,” or “must-have.”",
+   "timestamp": "2026-10-30 17:03"
+  }
+ ],
+ "warnings": []
+}

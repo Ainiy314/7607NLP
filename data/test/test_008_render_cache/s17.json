@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me summarise a long article into key points? I want a short bullet list and a one-paragraph overview, not a rewrite.",
+   "timestamp": "2026-11-27 15:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Paste the article—or send it in two or three chunks—and tell me the target length and audience. I’ll pull out the thesis, main claims, evidence, any counterarguments, and the conclusion, then give you 5–7 bullets plus one summary paragraph. If you want, I can also flag anything that looks like an unsupported claim. Send the first chunk when ready.",
+   "timestamp": "2026-11-27 15:39"
+  },
+  {
+   "role": "user",
+   "content": "It’s around 3,000 words, for a general audience. Five to seven bullets is right. I’ll send it in two chunks. Also, my knee is sore, so the doctor said no running until December 2.",
+   "timestamp": "2026-11-27 15:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Got it. Send chunk one first; don’t worry about formatting. I’ll read for structure and note the central argument, supporting points, examples or data, and the ending. I’ll keep bullets parallel and plain-language, and I’ll avoid adding facts that aren’t in the article. If chunk two completes the piece, I’ll merge both and remove repetition before giving you the final list and overview.",
+   "timestamp": "2026-11-27 15:41"
+  },
+  {
+   "role": "user",
+   "content": "Before I paste it—a pigeon sat on the Braley sign all morning. Anyway, chunk one is mostly background and definitions, so I don’t want those to dominate the summary.",
+   "timestamp": "2026-11-27 15:42"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a distracting start to the day. For chunk one, I’ll treat background and definitions as context, not key points, unless the article later relies on them. I’ll look for the first clear thesis statement and any “however” or “but” turns that signal the real argument. When you send chunk two, I’ll connect it to chunk one and keep only what supports the central claim.",
+   "timestamp": "2026-11-27 15:44"
+  },
+  {
+   "role": "user",
+   "content": "Good. Chunk two has the evidence and conclusion. Can you give me a quick checklist for what makes a key point worth including?",
+   "timestamp": "2026-11-27 15:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—use this checklist: 1) Does it state a main claim or conclusion? 2) Does it support the thesis with data, examples, or reasoning? 3) Would removing it weaken the article’s argument? 4) Is it repeated elsewhere? 5) Is it a definition or background detail that only sets context? Keep points that pass 1–3, merge repeats, and demote pure background. Aim for one idea per bullet, using the article’s own emphasis rather than your own interests.",
+   "timestamp": "2026-11-27 15:49"
+  },
+  {
+   "role": "user",
+   "content": "That helps. I’ll paste both chunks next. If I get interrupted, remind me to send the conclusion separately.",
+   "timestamp": "2026-11-27 15:52"
+  },
+  {
+   "role": "assistant",
+   "content": "Will do. Paste chunk one and chunk two in separate messages if that’s easier; I’ll confirm when I have both and then return: a one-paragraph overview, 5–7 key-point bullets, and a short “what’s missing or unclear” note if needed. If you send only part, I’ll summarise that part and mark it as partial rather than guessing the ending.",
+   "timestamp": "2026-11-27 15:55"
+  }
+ ],
+ "warnings": []
+}

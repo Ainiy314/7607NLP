@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to summarise the year so far and set three goals. I work as a data analyst at Northwind Analytics, so I’d prefer goals that are practical and easy to track. Can you give me a simple structure to start with?",
+   "timestamp": "2026-09-03 13:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with a one-page review in four blocks: (1) What went well — outcomes, not activity; (2) What was hard — blockers and surprises; (3) What I learned — skills, decisions, patterns; (4) What I want to change. Then turn three changes into goals using a simple frame: goal, why it matters, first action, measure, and check-in point. Keep each goal to one sentence and one measurable indicator. For the year summary, write 3–5 bullets per block, then a two-sentence headline: “The year was mainly about ___; the next step is ___.”",
+   "timestamp": "2026-09-03 13:24"
+  },
+  {
+   "role": "user",
+   "content": "I live in Kennedy Town, and I want the summary to stay short. What prompts should I answer to fill in those four blocks without rambling?",
+   "timestamp": "2026-09-03 13:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use one prompt per block and answer in bullets. For “What went well”: What changed for the better, and what evidence shows it? For “What was hard”: What recurring blocker cost the most time or energy? For “What I learned”: What would I do differently now, and why? For “What I want to change”: What is one thing to stop, one to start, and one to keep? Then write a two-sentence headline. Cap each block at five bullets and delete anything that is only a feeling without an example.",
+   "timestamp": "2026-09-03 13:28"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated: the Holbrask kiosk near the pier was closed today. Back to this — should the three goals cover the rest of 2026 or the next 12 months?",
+   "timestamp": "2026-09-03 13:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted on the kiosk. Given the date, I’d set the three goals for the rest of 2026 — roughly four months — and note one longer-term direction separately. That keeps them urgent but realistic. Use three categories: one delivery goal (finish something measurable), one capability goal (build a skill or habit), and one process goal (remove a recurring bottleneck). For each, define a baseline, target, deadline, and one weekly or monthly check. If you want, I can turn your draft bullets into that format.",
+   "timestamp": "2026-09-03 13:31"
+  },
+  {
+   "role": "user",
+   "content": "Let’s do the rest of 2026. Give me a draft summary template with headings and a way to set three goals that I can track without overcomplicating it.",
+   "timestamp": "2026-09-03 13:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Draft template: **Year in Review — 2026 to date**\n1. Headline: The year so far was mainly about ___; the next step is ___.\n2. Wins: 3–5 outcomes with evidence.\n3. Challenges: 3–5 blockers and what caused them.\n4. Lessons: 2–3 things I’d repeat or avoid.\n5. Focus: what to stop, start, and keep.\n\n**Three Goals — Rest of 2026**\nFor each: Goal (one sentence) | Why it matters | First action | Measure | Check-in.\nKeep only three goals. If a goal has no measurable indicator, rewrite it until it does.",
+   "timestamp": "2026-09-03 13:35"
+  },
+  {
+   "role": "user",
+   "content": "Can you tighten that into a final fill-in format? Make the goals measurable and add a simple check-in line for each one.",
+   "timestamp": "2026-09-03 13:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this fill-in format:\n\n**Year Summary**\nHeadline: ___.\nWins: ___ (evidence: ___).\nChallenges: ___ (cause: ___).\nLessons: ___.\nFocus: stop ___, start ___, keep ___.\n\n**Goal 1** — [one sentence]. Measure: [number/date]. First action: [next step]. Check-in: [date + one question].\n**Goal 2** — same fields.\n**Goal 3** — same fields.\n\nAt each check-in, ask: “Did the measure move? If not, what is the smallest correction?” Keep the review to one page and update it only at the check-in points.",
+   "timestamp": "2026-09-03 13:40"
+  }
+ ],
+ "warnings": []
+}

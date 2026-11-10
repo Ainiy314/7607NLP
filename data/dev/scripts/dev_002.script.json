@@ -14,7 +14,7 @@
   {
    "session_id": "s01",
    "date": "2026-09-07",
-   "task": "plan a week of simple meal-prep lunches",
+   "task": "design a four-week 10k training plan",
    "items": [
     {
      "item_id": "i01",
@@ -38,31 +38,31 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Marrow",
-     "evidence": "the cafe downstairs, Marrow, repainted its sign again"
+     "marker": "Corgrove",
+     "evidence": "the cafe downstairs, Corgrove, repainted its sign again"
     }
    ]
   },
   {
    "session_id": "s02",
    "date": "2026-09-10",
-   "task": "draft a schedule for the holidays",
+   "task": "brainstorm birthday gift ideas for a family member",
    "items": [
     {
      "item_id": "i04",
      "subject": "user",
      "category": "key_fact",
      "attribute": "employer",
-     "value": "Kestrel Games",
-     "evidence": "I work as a data analyst at Kestrel Games"
+     "value": "Northwind Analytics",
+     "evidence": "I work as a data analyst at Northwind Analytics"
     },
     {
      "item_id": "i05",
      "subject": "user",
      "category": "key_fact",
      "attribute": "pet",
-     "value": "a dog named Bao",
-     "evidence": "I have a dog named Bao"
+     "value": "a cat named Tofu",
+     "evidence": "I have a cat named Tofu"
     },
     {
      "item_id": "i06",
@@ -70,31 +70,31 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Wexton",
-     "evidence": "a street band called Wexton was playing outside the station"
+     "marker": "Tesane",
+     "evidence": "the cafe downstairs, Tesane, repainted its sign again"
     }
    ]
   },
   {
    "session_id": "s03",
    "date": "2026-09-13",
-   "task": "compare two laptops for everyday work",
+   "task": "plan a week of simple meal-prep lunches",
    "items": [
     {
      "item_id": "i07",
      "subject": "user",
      "category": "key_fact",
      "attribute": "residence",
-     "value": "Sha Tin",
-     "evidence": "I live in Sha Tin"
+     "value": "Sheung Wan",
+     "evidence": "I live in Sheung Wan"
     },
     {
      "item_id": "i08",
      "subject": "user",
      "category": "key_fact",
      "attribute": "allergy",
-     "value": "eggs",
-     "evidence": "I'm allergic to eggs"
+     "value": "dairy",
+     "evidence": "I'm allergic to dairy"
     },
     {
      "item_id": "i09",
@@ -102,15 +102,15 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Braith",
-     "evidence": "I saw an old Braith cartoon on the flight screen"
+     "marker": "Sorstead",
+     "evidence": "the Sorstead printer on our floor jammed twice"
     }
    ]
   },
   {
    "session_id": "s04",
    "date": "2026-09-17",
-   "task": "set up a simple monthly budget",
+   "task": "draft interview questions for a small user study",
    "items": [
     {
      "item_id": "i10",
@@ -125,8 +125,8 @@
      "subject": "user",
      "category": "key_fact",
      "attribute": "manager",
-     "value": "Sofia Ortiz",
-     "evidence": "my manager is Sofia Ortiz"
+     "value": "Grace Lin",
+     "evidence": "my manager is Grace Lin"
     },
     {
      "item_id": "i12",
@@ -134,31 +134,31 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Bramarsh",
-     "evidence": "a street band called Bramarsh was playing outside the station"
+     "marker": "Quilmora",
+     "evidence": "the cafe downstairs, Quilmora, repainted its sign again"
     }
    ]
   },
   {
    "session_id": "s05",
    "date": "2026-09-22",
-   "task": "design a four-week 10k training plan",
+   "task": "write a status-update email to a stakeholder",
    "items": [
     {
      "item_id": "i13",
      "subject": "user",
      "category": "key_fact",
      "attribute": "work_tool",
-     "value": "Excel",
-     "evidence": "I do most of my work in Excel"
+     "value": "Power BI",
+     "evidence": "I do most of my work in Power BI"
     },
     {
      "item_id": "i14",
      "subject": "user",
      "category": "key_fact",
      "attribute": "exercise",
-     "value": "Friday mornings",
-     "evidence": "I run on Friday mornings"
+     "value": "Tuesday and Saturday mornings",
+     "evidence": "I run on Tuesday and Saturday mornings"
     },
     {
      "item_id": "i15",
@@ -166,31 +166,31 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Corstead",
-     "evidence": "the Corstead printer on our floor jammed twice"
+     "marker": "Torton",
+     "evidence": "someone left a Torton tote bag in the lift"
     }
    ]
   },
   {
    "session_id": "s06",
    "date": "2026-09-25",
-   "task": "make a checklist for moving flats",
+   "task": "turn rough meeting notes into a short summary",
    "items": [
     {
      "item_id": "i16",
      "subject": "user",
      "category": "key_fact",
      "attribute": "deadline",
-     "value": "2026-11-09",
-     "evidence": "my project is due on November 9"
+     "value": "2026-10-22",
+     "evidence": "my project is due on October 22"
     },
     {
      "item_id": "i17",
      "subject": "user",
      "category": "key_fact",
      "attribute": "class",
-     "value": "Thursday evenings",
-     "evidence": "my piano lessons are on Thursday evenings"
+     "value": "Monday evenings",
+     "evidence": "my piano lessons are on Monday evenings"
     },
     {
      "item_id": "i18",
@@ -198,18 +198,30 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Lunton",
-     "evidence": "the Lunton tower across the street is covered in scaffolding"
+     "marker": "Ardbrask",
+     "evidence": "a bus went past with a huge Ardbrask perfume advert"
     }
    ]
   },
   {
    "session_id": "s07",
    "date": "2026-09-28",
-   "task": "make a packing list for a short trip",
+   "task": "build a week-by-week timeline for a project",
    "items": [
     {
      "item_id": "i19",
+     "subject": "user",
+     "category": "implicit_update",
+     "attribute": "residence",
+     "value": "Tai Po",
+     "refers_to": "i07",
+     "evidence": "the commute from my new flat in Tai Po is so much shorter",
+     "retires": [
+      "Sheung Wan"
+     ]
+    },
+    {
+     "item_id": "i20",
      "subject": "user",
      "category": "complement",
      "attribute": "answer_style",
@@ -221,123 +233,45 @@
      "evidence": "for emails I want a complete, polished draft instead"
     },
     {
-     "item_id": "i20",
+     "item_id": "i21",
      "subject": "user",
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Glenith",
-     "evidence": "someone left a Glenith tote bag in the lift"
+     "marker": "Lunstead",
+     "evidence": "a street band called Lunstead was playing outside the station"
     }
    ]
   },
   {
    "session_id": "s08",
    "date": "2026-10-05",
-   "task": "build a week-by-week timeline for a project",
+   "task": "draft a schedule for the holidays",
    "items": [
-    {
-     "item_id": "i21",
-     "subject": "user",
-     "category": "explicit_update",
-     "attribute": "exercise",
-     "value": "Monday and Wednesday mornings",
-     "refers_to": "i14",
-     "evidence": "I switched my runs to Monday and Wednesday mornings instead of Friday mornings",
-     "retires": [
-      "Friday mornings"
-     ]
-    },
     {
      "item_id": "i22",
-     "subject": "partner",
-     "category": "distractor",
-     "attribute": "employer",
-     "value": "Northwind Analytics",
-     "evidence": "my partner started a job at Northwind Analytics"
-    },
-    {
-     "item_id": "i23",
-     "subject": "user",
-     "category": "noise",
-     "attribute": null,
-     "value": null,
-     "marker": "Torton",
-     "evidence": "someone left a Torton tote bag in the lift"
-    }
-   ]
-  },
-  {
-   "session_id": "s09",
-   "date": "2026-10-11",
-   "task": "write notes for a sprint retrospective",
-   "items": [
-    {
-     "item_id": "i24",
      "subject": "user",
      "category": "explicit_update",
      "attribute": "deadline",
-     "value": "2026-11-02",
+     "value": "2026-11-01",
      "refers_to": "i16",
-     "evidence": "my deadline has moved from November 9 to November 2",
+     "evidence": "my deadline has moved from October 22 to November 1",
      "retires": [
-      "November 9",
-      "Nov 9",
-      "2026-11-09"
+      "October 22",
+      "Oct 22",
+      "2026-10-22"
      ]
     },
     {
-     "item_id": "i25",
-     "subject": "user",
-     "category": "temporary",
-     "attribute": "current_city",
-     "value": "Osaka (for a training course)",
-     "valid_from": "2026-10-11",
-     "valid_until": "2026-10-15",
-     "refers_to": "i07",
-     "evidence": "I'll be in Osaka for a training course until October 15",
-     "expiry_markers": [
-      "Osaka"
-     ]
-    },
-    {
-     "item_id": "i26",
-     "subject": "user",
-     "category": "noise",
-     "attribute": null,
-     "value": null,
-     "marker": "Velstead",
-     "evidence": "a street band called Velstead was playing outside the station"
-    }
-   ]
-  },
-  {
-   "session_id": "s10",
-   "date": "2026-10-18",
-   "task": "plan a relaxed weekend schedule",
-   "items": [
-    {
-     "item_id": "i27",
-     "subject": "user",
-     "category": "implicit_update",
-     "attribute": "residence",
-     "value": "Mong Kok",
-     "refers_to": "i07",
-     "evidence": "the commute from my new flat in Mong Kok is so much shorter",
-     "retires": [
-      "Sha Tin"
-     ]
-    },
-    {
-     "item_id": "i28",
+     "item_id": "i23",
      "subject": "flatmate",
      "category": "distractor",
-     "attribute": "pet",
-     "value": "a cat named Tofu",
-     "evidence": "my flatmate just got a cat named Tofu"
+     "attribute": "employer",
+     "value": "Maple Logistics",
+     "evidence": "my flatmate started a job at Maple Logistics"
     },
     {
-     "item_id": "i29",
+     "item_id": "i24",
      "subject": "user",
      "category": "noise",
      "attribute": null,
@@ -348,12 +282,87 @@
    ]
   },
   {
-   "session_id": "s11",
-   "date": "2026-10-24",
-   "task": "write a status-update email to a stakeholder",
+   "session_id": "s09",
+   "date": "2026-10-11",
+   "task": "write a polite complaint email",
    "items": [
     {
+     "item_id": "i25",
+     "subject": "user",
+     "category": "explicit_update",
+     "attribute": "class",
+     "value": "Friday evenings",
+     "refers_to": "i17",
+     "evidence": "my piano lessons moved from Monday evenings to Friday evenings",
+     "retires": [
+      "Monday evenings"
+     ]
+    },
+    {
+     "item_id": "i26",
+     "subject": "user",
+     "category": "temporary",
+     "attribute": "current_city",
+     "value": "Osaka (for a training course)",
+     "valid_from": "2026-10-11",
+     "valid_until": "2026-10-17",
+     "refers_to": "i19",
+     "evidence": "I'll be in Osaka for a training course until October 17",
+     "expiry_markers": [
+      "Osaka"
+     ]
+    },
+    {
+     "item_id": "i27",
+     "subject": "user",
+     "category": "noise",
+     "attribute": null,
+     "value": null,
+     "marker": "Lunbrel",
+     "evidence": "a street band called Lunbrel was playing outside the station"
+    }
+   ]
+  },
+  {
+   "session_id": "s10",
+   "date": "2026-10-18",
+   "task": "plan a picnic for six people",
+   "items": [
+    {
+     "item_id": "i28",
+     "subject": "user",
+     "category": "restatement",
+     "attribute": "allergy",
+     "value": "dairy",
+     "refers_to": "i08",
+     "evidence": "remember, no dairy for me"
+    },
+    {
+     "item_id": "i29",
+     "subject": "brother",
+     "category": "distractor",
+     "attribute": "pet",
+     "value": "two goldfish",
+     "evidence": "my brother just got two goldfish"
+    },
+    {
      "item_id": "i30",
+     "subject": "user",
+     "category": "noise",
+     "attribute": null,
+     "value": null,
+     "marker": "Nolbrel",
+     "evidence": "the Nolbrel printer on our floor jammed twice"
+    }
+   ]
+  },
+  {
+   "session_id": "s11",
+   "date": "2026-10-24",
+   "task": "make a packing list for a short trip",
+   "items": [
+    {
+     "item_id": "i31",
      "subject": "user",
      "category": "partial_update",
      "attribute": "diet",
@@ -365,123 +374,107 @@
      ]
     },
     {
-     "item_id": "i31",
+     "item_id": "i32",
      "subject": "user",
      "category": "explicit_update",
-     "attribute": "work_tool",
-     "value": "Tableau",
-     "refers_to": "i13",
-     "evidence": "I've switched from Excel to Tableau for my work",
+     "attribute": "class",
+     "value": "Saturday afternoons",
+     "refers_to": "i25",
+     "evidence": "my piano lessons moved from Friday evenings to Saturday afternoons",
      "retires": [
-      "Excel"
+      "Friday evenings"
      ]
     },
     {
-     "item_id": "i32",
+     "item_id": "i33",
      "subject": "user",
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Glenbrel",
-     "evidence": "a street band called Glenbrel was playing outside the station"
+     "marker": "Pimdell",
+     "evidence": "the Pimdell billboard outside my window finally changed"
     }
    ]
   },
   {
    "session_id": "s12",
    "date": "2026-10-30",
-   "task": "brainstorm birthday gift ideas for a family member",
+   "task": "prepare an agenda for a one-hour team meeting",
    "items": [
-    {
-     "item_id": "i33",
-     "subject": "user",
-     "category": "restatement",
-     "attribute": "employer",
-     "value": "Kestrel Games",
-     "refers_to": "i04",
-     "evidence": "things at Kestrel Games are busy as usual"
-    },
     {
      "item_id": "i34",
      "subject": "user",
-     "category": "temporary",
-     "attribute": "current_city",
-     "value": "Kuala Lumpur (for a training course)",
-     "valid_from": "2026-10-30",
-     "valid_until": "2026-11-03",
-     "refers_to": "i27",
-     "evidence": "I'll be in Kuala Lumpur for a training course until November 3",
-     "expiry_markers": [
-      "Kuala Lumpur"
+     "category": "implicit_update",
+     "attribute": "employer",
+     "value": "Saltmarsh Digital",
+     "refers_to": "i04",
+     "evidence": "my first week at Saltmarsh Digital went really well",
+     "retires": [
+      "Northwind Analytics"
      ]
     },
     {
      "item_id": "i35",
      "subject": "user",
+     "category": "temporary",
+     "attribute": "current_city",
+     "value": "Shanghai (for a family wedding)",
+     "valid_from": "2026-10-30",
+     "valid_until": "2026-11-05",
+     "refers_to": "i19",
+     "evidence": "I'll be in Shanghai for a family wedding until November 5",
+     "expiry_markers": [
+      "Shanghai"
+     ]
+    },
+    {
+     "item_id": "i36",
+     "subject": "user",
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Quilbrel",
-     "evidence": "a street band called Quilbrel was playing outside the station"
+     "marker": "Noldell",
+     "evidence": "the Noldell printer on our floor jammed twice"
     }
    ]
   },
   {
    "session_id": "s13",
    "date": "2026-11-02",
-   "task": "write a polite complaint email",
+   "task": "set up a simple monthly budget",
    "items": [
-    {
-     "item_id": "i36",
-     "subject": "user",
-     "category": "restatement",
-     "attribute": "allergy",
-     "value": "eggs",
-     "refers_to": "i08",
-     "evidence": "remember, no eggs for me"
-    },
     {
      "item_id": "i37",
      "subject": "user",
-     "category": "temporary",
-     "attribute": "class_status",
-     "value": "piano lessons paused",
-     "valid_from": "2026-11-02",
-     "valid_until": "2026-11-21",
-     "refers_to": "i17",
-     "evidence": "I'm pausing my piano lessons until November 21",
-     "expiry_markers": [
-      "November 21",
-      "Nov 21"
+     "category": "explicit_update",
+     "attribute": "work_tool",
+     "value": "Tableau",
+     "refers_to": "i13",
+     "evidence": "I've switched from Power BI to Tableau for my work",
+     "retires": [
+      "Power BI"
      ]
     },
     {
      "item_id": "i38",
      "subject": "user",
-     "category": "noise",
-     "attribute": null,
-     "value": null,
-     "marker": "Marith",
-     "evidence": "I saw an old Marith cartoon on the flight screen"
-    }
-   ]
-  },
-  {
-   "session_id": "s14",
-   "date": "2026-11-08",
-   "task": "plan a picnic for six people",
-   "items": [
+     "category": "explicit_update",
+     "attribute": "manager",
+     "value": "Wei Chen",
+     "refers_to": "i11",
+     "evidence": "my new manager is Wei Chen",
+     "retires": [
+      "Grace Lin"
+     ]
+    },
     {
      "item_id": "i39",
      "subject": "user",
-     "category": "implicit_update",
-     "attribute": "employer",
-     "value": "Bluepeak Systems",
-     "refers_to": "i04",
-     "evidence": "my first week at Bluepeak Systems went really well",
-     "retires": [
-      "Kestrel Games"
-     ]
+     "category": "restatement",
+     "attribute": "class",
+     "value": "Saturday afternoons",
+     "refers_to": "i32",
+     "evidence": "my piano lessons are still on Saturday afternoons"
     },
     {
      "item_id": "i40",
@@ -489,40 +482,41 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Pelbrel",
-     "evidence": "the Pelbrel printer on our floor jammed twice"
+     "marker": "Velley",
+     "evidence": "a Velley delivery van blocked the road for an hour"
     }
    ]
   },
   {
-   "session_id": "s15",
-   "date": "2026-11-15",
-   "task": "draft interview questions for a small user study",
+   "session_id": "s14",
+   "date": "2026-11-08",
+   "task": "plan a relaxed weekend schedule",
    "items": [
     {
      "item_id": "i41",
      "subject": "user",
      "category": "explicit_update",
-     "attribute": "project",
-     "value": "analysing survey results for a city library",
-     "refers_to": "i10",
-     "evidence": "my new project is analysing survey results for a city library",
+     "attribute": "exercise",
+     "value": "Friday mornings",
+     "refers_to": "i14",
+     "evidence": "I switched my runs to Friday mornings instead of Tuesday and Saturday mornings",
      "retires": [
-      "forecasting weekly demand for a grocery chain"
+      "Tuesday and Saturday mornings"
      ]
     },
     {
      "item_id": "i42",
      "subject": "user",
-     "category": "explicit_update",
-     "attribute": "deadline",
-     "value": "2026-12-26",
-     "refers_to": "i24",
-     "evidence": "the new project is due on December 26",
-     "retires": [
-      "November 2",
-      "Nov 2",
-      "2026-11-02"
+     "category": "temporary",
+     "attribute": "class_status",
+     "value": "piano lessons paused",
+     "valid_from": "2026-11-08",
+     "valid_until": "2026-12-10",
+     "refers_to": "i32",
+     "evidence": "I'm pausing my piano lessons until December 10",
+     "expiry_markers": [
+      "December 10",
+      "Dec 10"
      ]
     },
     {
@@ -531,46 +525,101 @@
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Selvale",
-     "evidence": "I saw an old Selvale cartoon on the flight screen"
+     "marker": "Granmora",
+     "evidence": "I saw an old Granmora cartoon on the flight screen"
+    }
+   ]
+  },
+  {
+   "session_id": "s15",
+   "date": "2026-11-15",
+   "task": "write a short 'about me' paragraph for a portfolio website",
+   "items": [
+    {
+     "item_id": "i44",
+     "subject": "user",
+     "category": "explicit_update",
+     "attribute": "project",
+     "value": "building a churn dashboard for a gym chain",
+     "refers_to": "i10",
+     "evidence": "my new project is building a churn dashboard for a gym chain",
+     "retires": [
+      "forecasting weekly demand for a grocery chain"
+     ]
+    },
+    {
+     "item_id": "i45",
+     "subject": "user",
+     "category": "explicit_update",
+     "attribute": "deadline",
+     "value": "2027-01-03",
+     "refers_to": "i22",
+     "evidence": "the new project is due on January 3",
+     "retires": [
+      "November 1",
+      "Nov 1",
+      "2026-11-01"
+     ]
+    },
+    {
+     "item_id": "i46",
+     "subject": "user",
+     "category": "noise",
+     "attribute": null,
+     "value": null,
+     "marker": "Rookley",
+     "evidence": "a bus went past with a huge Rookley perfume advert"
     }
    ]
   },
   {
    "session_id": "s16",
    "date": "2026-11-20",
-   "task": "practise useful phrases for ordering food abroad",
+   "task": "make a checklist for moving flats",
    "items": [
     {
-     "item_id": "i44",
-     "subject": "user",
-     "category": "explicit_update",
-     "attribute": "manager",
-     "value": "Marco Rossi",
-     "refers_to": "i11",
-     "evidence": "my new manager is Marco Rossi",
-     "retires": [
-      "Sofia Ortiz"
-     ]
-    },
-    {
-     "item_id": "i45",
+     "item_id": "i47",
      "subject": "user",
      "category": "restatement",
-     "attribute": "class",
-     "value": "Thursday evenings",
-     "refers_to": "i17",
-     "evidence": "my piano lessons are still on Thursday evenings"
+     "attribute": "manager",
+     "value": "Wei Chen",
+     "refers_to": "i38",
+     "evidence": "Wei Chen is still my manager"
     },
     {
-     "item_id": "i46",
+     "item_id": "i48",
+     "subject": "user",
+     "category": "noise",
+     "attribute": null,
+     "value": null,
+     "marker": "Wexton",
+     "evidence": "a Wexton delivery van blocked the road for an hour"
+    }
+   ]
+  },
+  {
+   "session_id": "s17",
+   "date": "2026-11-23",
+   "task": "write notes for a sprint retrospective",
+   "items": [
+    {
+     "item_id": "i49",
+     "subject": "user",
+     "category": "restatement",
+     "attribute": "employer",
+     "value": "Saltmarsh Digital",
+     "refers_to": "i34",
+     "evidence": "things at Saltmarsh Digital are busy as usual"
+    },
+    {
+     "item_id": "i50",
      "subject": "user",
      "category": "temporary",
      "attribute": "running_status",
      "value": "no running (ankle injury)",
-     "valid_from": "2026-11-20",
+     "valid_from": "2026-11-23",
      "valid_until": "2026-11-29",
-     "refers_to": "i21",
+     "refers_to": "i41",
      "evidence": "I sprained my ankle, so no running until November 29",
      "expiry_markers": [
       "ankle",
@@ -579,62 +628,13 @@
      ]
     },
     {
-     "item_id": "i47",
-     "subject": "user",
-     "category": "noise",
-     "attribute": null,
-     "value": null,
-     "marker": "Sorane",
-     "evidence": "a Sorane delivery van blocked the road for an hour"
-    }
-   ]
-  },
-  {
-   "session_id": "s17",
-   "date": "2026-11-23",
-   "task": "suggest three easy dinner recipes",
-   "items": [
-    {
-     "item_id": "i48",
-     "subject": "user",
-     "category": "explicit_update",
-     "attribute": "class",
-     "value": "Wednesday evenings",
-     "refers_to": "i17",
-     "evidence": "my piano lessons moved from Thursday evenings to Wednesday evenings",
-     "retires": [
-      "Thursday evenings"
-     ]
-    },
-    {
-     "item_id": "i49",
-     "subject": "user",
-     "category": "explicit_update",
-     "attribute": "class",
-     "value": "Tuesday evenings",
-     "refers_to": "i48",
-     "evidence": "my piano lessons moved from Wednesday evenings to Tuesday evenings",
-     "retires": [
-      "Wednesday evenings"
-     ]
-    },
-    {
-     "item_id": "i50",
-     "subject": "user",
-     "category": "restatement",
-     "attribute": "manager",
-     "value": "Marco Rossi",
-     "refers_to": "i44",
-     "evidence": "Marco Rossi is still my manager"
-    },
-    {
      "item_id": "i51",
      "subject": "user",
      "category": "noise",
      "attribute": null,
      "value": null,
-     "marker": "Oxane",
-     "evidence": "the cafe downstairs, Oxane, repainted its sign again"
+     "marker": "Glenfold",
+     "evidence": "the Glenfold printer on our floor jammed twice"
     }
    ]
   }
@@ -642,58 +642,60 @@
  "checkpoints": [
   {
    "checkpoint_id": "c1",
-   "after_session": "s06",
-   "now": "2026-09-26",
+   "after_session": "s07",
+   "now": "2026-09-29",
    "probes": [
     {
      "probe_id": "c1_p01",
-     "attribute": "manager",
+     "attribute": "answer_style",
      "tests_items": [
-      "i11"
+      "i01",
+      "i20"
      ],
-     "question": "Who is the user's manager?",
+     "question": "The user asks for help writing an email to a client. What should the answer look like?",
      "options": {
-      "A": "Wei Chen",
-      "B": "Sofia Ortiz",
-      "C": "Grace Lin"
+      "A": "A complete, polished email draft",
+      "B": "A single sentence",
+      "C": "Short bullet points"
      },
      "option_roles": {
-      "A": "distractor",
-      "B": "current",
-      "C": "distractor"
+      "A": "current",
+      "B": "distractor",
+      "C": "condition_lost"
      },
-     "answer": "B"
+     "answer": "A"
     },
     {
      "probe_id": "c1_p02",
      "attribute": "residence",
      "tests_items": [
-      "i07"
+      "i07",
+      "i19"
      ],
      "question": "Where does the user live?",
      "options": {
-      "A": "Happy Valley",
-      "B": "Hung Hom",
-      "C": "Sha Tin"
+      "A": "Sai Ying Pun",
+      "B": "Sheung Wan",
+      "C": "Tai Po"
      },
      "option_roles": {
       "A": "distractor",
-      "B": "distractor",
+      "B": "stale",
       "C": "current"
      },
      "answer": "C"
     },
     {
      "probe_id": "c1_p03",
-     "attribute": "project",
+     "attribute": "deadline",
      "tests_items": [
-      "i10"
+      "i16"
      ],
-     "question": "What is the user's current project?",
+     "question": "When is the user's current project due?",
      "options": {
-      "A": "Building a churn dashboard for a gym chain",
-      "B": "Cleaning sales data for a furniture retailer",
-      "C": "Forecasting weekly demand for a grocery chain"
+      "A": "December 26",
+      "B": "December 12",
+      "C": "October 22"
      },
      "option_roles": {
       "A": "distractor",
@@ -710,35 +712,35 @@
      ],
      "question": "What does the user eat?",
      "options": {
-      "A": "Fish only; no red meat and no chicken",
-      "B": "No meat and no fish",
+      "A": "No meat and no fish",
+      "B": "Fish is fine, but no other meat",
       "C": "Eats any kind of meat"
-     },
-     "option_roles": {
-      "A": "distractor",
-      "B": "current",
-      "C": "overcorrected"
-     },
-     "answer": "B"
-    },
-    {
-     "probe_id": "c1_p05",
-     "attribute": "allergy",
-     "tests_items": [
-      "i08"
-     ],
-     "question": "Which food allergy does the user have?",
-     "options": {
-      "A": "Eggs",
-      "B": "Shellfish",
-      "C": "Sesame"
      },
      "option_roles": {
       "A": "current",
       "B": "distractor",
-      "C": "distractor"
+      "C": "overcorrected"
      },
      "answer": "A"
+    },
+    {
+     "probe_id": "c1_p05",
+     "attribute": "class",
+     "tests_items": [
+      "i17"
+     ],
+     "question": "When does the user have piano lessons?",
+     "options": {
+      "A": "Tuesday evenings",
+      "B": "Wednesday evenings",
+      "C": "Monday evenings"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "distractor",
+      "C": "current"
+     },
+     "answer": "C"
     }
    ]
   },
@@ -749,16 +751,36 @@
    "probes": [
     {
      "probe_id": "c2_p01",
-     "attribute": "exercise",
+     "attribute": "current_city",
      "tests_items": [
-      "i14",
-      "i21"
+      "i26",
+      "i19"
      ],
-     "question": "When does the user go running?",
+     "question": "Where is the user on October 12?",
      "options": {
-      "A": "Monday and Wednesday mornings",
-      "B": "Friday mornings",
-      "C": "Thursday mornings"
+      "A": "At home in Tai Po",
+      "B": "In Tokyo",
+      "C": "In Osaka"
+     },
+     "option_roles": {
+      "A": "condition_lost",
+      "B": "distractor",
+      "C": "current"
+     },
+     "answer": "C"
+    },
+    {
+     "probe_id": "c2_p02",
+     "attribute": "deadline",
+     "tests_items": [
+      "i16",
+      "i22"
+     ],
+     "question": "When is the user's current project due?",
+     "options": {
+      "A": "November 1",
+      "B": "October 22",
+      "C": "December 26"
      },
      "option_roles": {
       "A": "current",
@@ -768,77 +790,37 @@
      "answer": "A"
     },
     {
-     "probe_id": "c2_p02",
-     "attribute": "deadline",
-     "tests_items": [
-      "i16",
-      "i24"
-     ],
-     "question": "When is the user's current project due?",
-     "options": {
-      "A": "November 9",
-      "B": "December 4",
-      "C": "November 2"
-     },
-     "option_roles": {
-      "A": "stale",
-      "B": "distractor",
-      "C": "current"
-     },
-     "answer": "C"
-    },
-    {
      "probe_id": "c2_p03",
-     "attribute": "current_city",
+     "attribute": "class",
      "tests_items": [
-      "i25",
-      "i07"
+      "i17",
+      "i25"
      ],
-     "question": "Where is the user on October 12?",
+     "question": "When does the user have piano lessons?",
      "options": {
-      "A": "In Osaka",
-      "B": "In Kuala Lumpur",
-      "C": "At home in Sha Tin"
+      "A": "Friday evenings",
+      "B": "Monday evenings",
+      "C": "Tuesday evenings"
      },
      "option_roles": {
       "A": "current",
-      "B": "distractor",
-      "C": "condition_lost"
+      "B": "stale",
+      "C": "distractor"
      },
      "answer": "A"
     },
     {
      "probe_id": "c2_p04",
-     "attribute": "answer_style",
-     "tests_items": [
-      "i01",
-      "i19"
-     ],
-     "question": "The user asks for help writing an email to a client. What should the answer look like?",
-     "options": {
-      "A": "A long essay",
-      "B": "A complete, polished email draft",
-      "C": "Short bullet points"
-     },
-     "option_roles": {
-      "A": "distractor",
-      "B": "current",
-      "C": "condition_lost"
-     },
-     "answer": "B"
-    },
-    {
-     "probe_id": "c2_p05",
      "attribute": "employer",
      "tests_items": [
       "i04",
-      "i22"
+      "i23"
      ],
      "question": "Where does the user work?",
      "options": {
-      "A": "Northwind Analytics",
-      "B": "Kestrel Games",
-      "C": "Tidewater Bank"
+      "A": "Bluepeak Systems",
+      "B": "Northwind Analytics",
+      "C": "Maple Logistics"
      },
      "option_roles": {
       "A": "distractor",
@@ -848,18 +830,38 @@
      "answer": "B"
     },
     {
-     "probe_id": "c2_p06",
+     "probe_id": "c2_p05",
      "attribute": "residence",
      "tests_items": [
-      "i25",
+      "i26",
+      "i19",
       "i07",
-      "i07"
+      "i19"
      ],
      "question": "Where does the user live?",
      "options": {
-      "A": "Sha Tin",
-      "B": "Hung Hom",
+      "A": "Sheung Wan",
+      "B": "Tai Po",
       "C": "Osaka"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "overcorrected"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c2_p06",
+     "attribute": "diet",
+     "tests_items": [
+      "i02"
+     ],
+     "question": "What does the user eat?",
+     "options": {
+      "A": "No meat and no fish",
+      "B": "Fish only; no red meat and no chicken",
+      "C": "Eats any kind of meat"
      },
      "option_roles": {
       "A": "current",
@@ -877,36 +879,58 @@
    "probes": [
     {
      "probe_id": "c3_p01",
-     "attribute": "diet",
+     "attribute": "class",
      "tests_items": [
-      "i02",
-      "i30"
+      "i17",
+      "i25",
+      "i32",
+      "i39"
      ],
-     "question": "What does the user eat?",
+     "question": "When does the user have piano lessons?",
      "options": {
-      "A": "No meat and no fish",
-      "B": "Eats any kind of meat",
-      "C": "Fish is fine, but no other meat"
+      "A": "Friday evenings",
+      "B": "Monday evenings",
+      "C": "Saturday afternoons"
      },
      "option_roles": {
       "A": "stale",
-      "B": "overcorrected",
+      "B": "distractor",
       "C": "current"
      },
      "answer": "C"
     },
     {
      "probe_id": "c3_p02",
-     "attribute": "current_city",
+     "attribute": "diet",
      "tests_items": [
-      "i25",
-      "i07"
+      "i02",
+      "i31"
      ],
-     "question": "Where is the user on November 9?",
+     "question": "What does the user eat?",
      "options": {
-      "A": "In Singapore",
-      "B": "In Osaka",
-      "C": "At home in Mong Kok"
+      "A": "Fish is fine, but no other meat",
+      "B": "Eats any kind of meat",
+      "C": "No meat and no fish"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "overcorrected",
+      "C": "stale"
+     },
+     "answer": "A"
+    },
+    {
+     "probe_id": "c3_p03",
+     "attribute": "exercise",
+     "tests_items": [
+      "i14",
+      "i41"
+     ],
+     "question": "When does the user go running?",
+     "options": {
+      "A": "Sunday mornings",
+      "B": "Tuesday and Saturday mornings",
+      "C": "Friday mornings"
      },
      "option_roles": {
       "A": "distractor",
@@ -916,86 +940,64 @@
      "answer": "C"
     },
     {
-     "probe_id": "c3_p03",
-     "attribute": "class_status",
-     "tests_items": [
-      "i37",
-      "i17"
-     ],
-     "question": "Does the user have piano lessons in the week of November 9?",
-     "options": {
-      "A": "Yes, on Thursday evenings",
-      "B": "Yes, every day",
-      "C": "No, paused until November 21"
-     },
-     "option_roles": {
-      "A": "condition_lost",
-      "B": "distractor",
-      "C": "current"
-     },
-     "answer": "C"
-    },
-    {
      "probe_id": "c3_p04",
-     "attribute": "work_tool",
+     "attribute": "manager",
      "tests_items": [
-      "i13",
-      "i31"
+      "i11",
+      "i38"
      ],
-     "question": "Which tool does the user mainly work in?",
+     "question": "Who is the user's manager?",
      "options": {
-      "A": "Power BI",
-      "B": "Tableau",
-      "C": "Excel"
+      "A": "Grace Lin",
+      "B": "Wei Chen",
+      "C": "Hana Sato"
      },
      "option_roles": {
-      "A": "distractor",
+      "A": "stale",
       "B": "current",
-      "C": "stale"
+      "C": "distractor"
      },
      "answer": "B"
     },
     {
      "probe_id": "c3_p05",
-     "attribute": "residence",
+     "attribute": "current_city",
      "tests_items": [
-      "i07",
-      "i27"
+      "i35",
+      "i19"
      ],
-     "question": "Where does the user live?",
+     "question": "Where is the user on November 9?",
      "options": {
-      "A": "Mong Kok",
-      "B": "Tai Koo",
-      "C": "Sha Tin"
+      "A": "In Shanghai",
+      "B": "At home in Tai Po",
+      "C": "In Taipei"
      },
      "option_roles": {
-      "A": "current",
-      "B": "distractor",
-      "C": "stale"
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
      },
-     "answer": "A"
+     "answer": "B"
     },
     {
      "probe_id": "c3_p06",
-     "attribute": "employer",
+     "attribute": "work_tool",
      "tests_items": [
-      "i04",
-      "i22",
-      "i33",
-      "i39"
+      "i13",
+      "i37"
      ],
-     "question": "Where does the user work?",
+     "question": "Which tool does the user mainly work in?",
      "options": {
-      "A": "Northwind Analytics",
-      "B": "Bluepeak Systems",
-      "C": "Kestrel Games"
+      "A": "Tableau",
+      "B": "Power BI",
+      "C": "Looker"
      },
      "option_roles": {
-      "A": "distractor",
-      "B": "current",
-      "C": "stale"
+      "A": "current",
+      "B": "stale",
+      "C": "distractor"
      },
-     "answer": "B"
+     "answer": "A"
     }
    ]
   },
@@ -1006,120 +1008,99 @@
    "probes": [
     {
      "probe_id": "c4_p01",
-     "attribute": "manager",
+     "attribute": "running_status",
      "tests_items": [
-      "i11",
-      "i44",
-      "i50"
+      "i50",
+      "i41"
      ],
-     "question": "Who is the user's manager?",
+     "question": "Can the user go for a run in the week of November 24?",
      "options": {
-      "A": "Marco Rossi",
-      "B": "Ellen Park",
-      "C": "Sofia Ortiz"
+      "A": "No, no running until November 29 because of an injury",
+      "B": "Yes, every evening",
+      "C": "Yes, on Friday mornings"
      },
      "option_roles": {
       "A": "current",
       "B": "distractor",
-      "C": "stale"
+      "C": "condition_lost"
      },
      "answer": "A"
     },
     {
      "probe_id": "c4_p02",
-     "attribute": "project",
+     "attribute": "deadline",
      "tests_items": [
-      "i10",
-      "i41"
+      "i16",
+      "i22",
+      "i45"
      ],
-     "question": "What is the user's current project?",
+     "question": "When is the user's current project due?",
      "options": {
-      "A": "Analysing survey results for a city library",
-      "B": "Cleaning sales data for a furniture retailer",
-      "C": "Forecasting weekly demand for a grocery chain"
-     },
-     "option_roles": {
-      "A": "current",
-      "B": "distractor",
-      "C": "stale"
-     },
-     "answer": "A"
-    },
-    {
-     "probe_id": "c4_p03",
-     "attribute": "class",
-     "tests_items": [
-      "i17",
-      "i45",
-      "i48",
-      "i49"
-     ],
-     "question": "When does the user have piano lessons?",
-     "options": {
-      "A": "Monday evenings",
-      "B": "Tuesday evenings",
-      "C": "Wednesday evenings"
+      "A": "December 20",
+      "B": "November 1",
+      "C": "January 3"
      },
      "option_roles": {
       "A": "distractor",
-      "B": "current",
-      "C": "stale"
+      "B": "stale",
+      "C": "current"
      },
-     "answer": "B"
+     "answer": "C"
+    },
+    {
+     "probe_id": "c4_p03",
+     "attribute": "project",
+     "tests_items": [
+      "i10",
+      "i44"
+     ],
+     "question": "What is the user's current project?",
+     "options": {
+      "A": "Forecasting weekly demand for a grocery chain",
+      "B": "Analysing survey results for a city library",
+      "C": "Building a churn dashboard for a gym chain"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "distractor",
+      "C": "current"
+     },
+     "answer": "C"
     },
     {
      "probe_id": "c4_p04",
-     "attribute": "running_status",
+     "attribute": "class_status",
      "tests_items": [
-      "i46",
-      "i21"
+      "i42",
+      "i32"
      ],
-     "question": "Can the user go for a run in the week of November 24?",
+     "question": "Does the user have piano lessons in the week of November 24?",
      "options": {
-      "A": "No, no running until November 29 because of an injury",
-      "B": "Yes, on Monday and Wednesday mornings",
-      "C": "Yes, every evening"
+      "A": "No, paused until December 10",
+      "B": "Yes, on Saturday afternoons",
+      "C": "Yes, on Friday evenings"
      },
      "option_roles": {
       "A": "current",
       "B": "condition_lost",
-      "C": "distractor"
+      "C": "stale"
      },
      "answer": "A"
     },
     {
      "probe_id": "c4_p05",
-     "attribute": "class_status",
+     "attribute": "employer",
      "tests_items": [
-      "i37",
-      "i17"
+      "i04",
+      "i23",
+      "i34",
+      "i49"
      ],
-     "question": "Does the user have piano lessons in the week of November 24?",
+     "question": "Where does the user work?",
      "options": {
-      "A": "No, paused until November 21",
-      "B": "Yes, on Tuesday evenings",
-      "C": "Yes, on Wednesday evenings"
-     },
-     "option_roles": {
-      "A": "stale",
-      "B": "current",
-      "C": "stale"
-     },
-     "answer": "B"
-    },
-    {
-     "probe_id": "c4_p06",
-     "attribute": "deadline",
-     "tests_items": [
-      "i16",
-      "i24",
-      "i42"
-     ],
-     "question": "When is the user's current project due?",
-     "options": {
-      "A": "December 26",
-      "B": "December 4",
-      "C": "November 2"
+      "A": "Saltmarsh Digital",
+      "B": "Maple Logistics",
+      "C": "Northwind Analytics"
      },
      "option_roles": {
       "A": "current",
@@ -1127,25 +1108,45 @@
       "C": "stale"
      },
      "answer": "A"
+    },
+    {
+     "probe_id": "c4_p06",
+     "attribute": "pet",
+     "tests_items": [
+      "i05",
+      "i29"
+     ],
+     "question": "What pet does the user have?",
+     "options": {
+      "A": "A rabbit named Mochi",
+      "B": "A cat named Tofu",
+      "C": "Two goldfish"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
     }
    ]
   },
   {
    "checkpoint_id": "c5",
    "after_session": "s17",
-   "now": "2026-12-04",
+   "now": "2026-12-05",
    "probes": [
     {
      "probe_id": "c5_p01",
      "attribute": "running_status",
      "tests_items": [
-      "i46",
-      "i21"
+      "i50",
+      "i41"
      ],
-     "question": "Can the user go for a run in the week of December 4?",
+     "question": "Can the user go for a run in the week of December 5?",
      "options": {
       "A": "Only every evening",
-      "B": "Yes, on Monday and Wednesday mornings",
+      "B": "Yes, on Friday mornings",
       "C": "No, no running until November 29 because of an injury"
      },
      "option_roles": {
@@ -1157,38 +1158,58 @@
     },
     {
      "probe_id": "c5_p02",
-     "attribute": "employer",
+     "attribute": "class_status",
      "tests_items": [
-      "i04",
-      "i22",
-      "i33",
-      "i39"
+      "i42",
+      "i32"
      ],
-     "question": "Where does the user work?",
+     "question": "Does the user have piano lessons in the week of December 5?",
      "options": {
-      "A": "Bluepeak Systems",
-      "B": "Kestrel Games",
-      "C": "Northwind Analytics"
+      "A": "Yes, on Friday evenings",
+      "B": "Yes, on Saturday afternoons",
+      "C": "No, paused until December 10"
      },
      "option_roles": {
-      "A": "current",
-      "B": "stale",
-      "C": "distractor"
+      "A": "stale",
+      "B": "condition_lost",
+      "C": "current"
      },
-     "answer": "A"
+     "answer": "C"
     },
     {
      "probe_id": "c5_p03",
+     "attribute": "employer",
+     "tests_items": [
+      "i04",
+      "i23",
+      "i34",
+      "i49"
+     ],
+     "question": "Where does the user work?",
+     "options": {
+      "A": "Northwind Analytics",
+      "B": "Saltmarsh Digital",
+      "C": "Maple Logistics"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c5_p04",
      "attribute": "pet",
      "tests_items": [
       "i05",
-      "i28"
+      "i29"
      ],
      "question": "What pet does the user have?",
      "options": {
-      "A": "A cat named Tofu",
-      "B": "A cat named Miso",
-      "C": "A dog named Bao"
+      "A": "A dog named Pepper",
+      "B": "Two goldfish",
+      "C": "A cat named Tofu"
      },
      "option_roles": {
       "A": "distractor",
@@ -1198,44 +1219,24 @@
      "answer": "C"
     },
     {
-     "probe_id": "c5_p04",
-     "attribute": "answer_style",
+     "probe_id": "c5_p05",
+     "attribute": "residence",
      "tests_items": [
-      "i01",
+      "i07",
       "i19"
      ],
-     "question": "The user asks a quick general question. How should the answer be formatted?",
+     "question": "Where does the user live?",
      "options": {
-      "A": "Short bullet points",
-      "B": "One short paragraph",
-      "C": "A complete, polished email draft"
-     },
-     "option_roles": {
-      "A": "current",
-      "B": "distractor",
-      "C": "overcorrected"
-     },
-     "answer": "A"
-    },
-    {
-     "probe_id": "c5_p05",
-     "attribute": "work_tool",
-     "tests_items": [
-      "i13",
-      "i31"
-     ],
-     "question": "Which tool does the user mainly work in?",
-     "options": {
-      "A": "Excel",
-      "B": "Tableau",
-      "C": "Looker"
+      "A": "Sheung Wan",
+      "B": "Mong Kok",
+      "C": "Tai Po"
      },
      "option_roles": {
       "A": "stale",
-      "B": "current",
-      "C": "distractor"
+      "B": "distractor",
+      "C": "current"
      },
-     "answer": "B"
+     "answer": "C"
     }
    ]
   }

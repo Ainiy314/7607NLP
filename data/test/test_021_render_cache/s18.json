@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I have a doctor’s appointment coming up and want to prepare questions. Right now my knee is sore, so the doctor said no running until December 14. Can you help me put together a focused list I can bring?",
+   "timestamp": "2026-12-06 15:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Jesse, yes. Start with three buckets: diagnosis, activity limits, and next steps. For diagnosis, ask what conditions are being considered and what exam findings point that way. For activity, ask whether the no-running instruction covers only running or also other impact activities, and what signs mean you should stop sooner. For next steps, ask whether imaging, physical therapy, or a follow-up visit is warranted and what improvement should look like by December 14. Bring a one-page list and put your top two concerns first so the appointment stays focused.",
+   "timestamp": "2026-12-06 15:48"
+  },
+  {
+   "role": "user",
+   "content": "That’s helpful. Can you turn those buckets into a short list of questions I can read from during the appointment?",
+   "timestamp": "2026-12-06 15:50"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. A compact list could be:\n1. What are the likely causes of my knee pain, and what are we ruling out?\n2. What exam findings or symptoms would change the plan?\n3. Besides running, what activities should I avoid, and for how long?\n4. What pain, swelling, or new symptoms should make me call sooner?\n5. Do I need imaging, physical therapy, or a referral?\n6. What should improvement look like before I try running again after December 14?\nKeep space under each for the doctor’s answers.",
+   "timestamp": "2026-12-06 15:52"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. Also, the Grandell vending machine ate my coins again.",
+   "timestamp": "2026-12-06 15:52"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating—hope it gets sorted. One more useful question set is about self-care and warning signs: ask what you can reasonably do for soreness, which over-the-counter options are appropriate for you, and what red flags mean you should seek care sooner. Also ask whether a follow-up visit should be scheduled now or only if symptoms change.",
+   "timestamp": "2026-12-06 15:52"
+  },
+  {
+   "role": "user",
+   "content": "Should I ask about tracking symptoms between now and the appointment?",
+   "timestamp": "2026-12-06 15:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Ask the doctor what they want tracked and how often. A simple log with date, pain level from 0 to 10, swelling, and what activity came before it can be useful without being burdensome. Also ask what threshold should prompt a call before the appointment—for example, worsening pain, new swelling, or trouble bearing weight. Keep the log brief and bring it with you.",
+   "timestamp": "2026-12-06 15:55"
+  },
+  {
+   "role": "user",
+   "content": "What about questions for after the appointment, like follow-up and return to activity?",
+   "timestamp": "2026-12-06 15:58"
+  },
+  {
+   "role": "assistant",
+   "content": "Ask for the plan in writing. Good closing questions: What exactly should I do this week? When should I schedule follow-up? What are the red flags for calling before then? What criteria must I meet before resuming running after December 14? And who should I contact if I have questions? Repeat the plan back in one sentence so you can confirm you understood it correctly.",
+   "timestamp": "2026-12-06 15:58"
+  }
+ ],
+ "warnings": []
+}

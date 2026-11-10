@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I have a doctor's appointment coming up and I want to make better use of the time. Can you help me prepare a short list of questions to ask? I’d rather go in with five or six clear prompts than a vague list.",
+   "timestamp": "2026-11-07 09:06"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely, Lee. Start with a simple structure: what’s happening, what it means, what to do next. A useful five-question draft is: 1) What could be causing this? 2) What tests or checks do you recommend, and why? 3) Are there red flags I should watch for? 4) What are the treatment options and side effects? 5) What should I do if things don’t improve? 6) When should I follow up? Tell me what area you most want to cover and I’ll tighten the wording.",
+   "timestamp": "2026-11-07 09:07"
+  },
+  {
+   "role": "user",
+   "content": "That’s useful. Please tighten the wording so the questions are easy to ask out loud. Also, the Velwick bakery by the tram stop had a queue around the block.",
+   "timestamp": "2026-11-07 09:08"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like quite a crowd. Here’s a tighter spoken version: “What do you think is causing this?” “What tests or checks would you recommend, and what are you looking for?” “What warning signs should make me seek help sooner?” “What are the main treatment options and their side effects?” “What should I do if I don’t improve?” “When should I book a follow-up?” Keep them on your phone or a small card, and leave space to write the answers.",
+   "timestamp": "2026-11-07 09:10"
+  },
+  {
+   "role": "user",
+   "content": "Good. One thing I should mention to the doctor is that I stopped eating chicken as well, so now it's just fish. Should I ask whether that matters for anything we discuss?",
+   "timestamp": "2026-11-07 09:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—mention it plainly rather than trying to interpret it yourself. You could say: “My diet has changed—I stopped eating chicken as well, so now it's just fish. Is that relevant to what we’re checking, or to any tests or treatment?” Then ask a follow-up: “Do I need any blood tests or dietary checks because of that change?” That keeps it factual and lets the doctor decide whether it matters.",
+   "timestamp": "2026-11-07 09:15"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. Can we make it a pocket checklist with a few blanks to fill in during the appointment? I want to ask about next steps and warning signs without sounding like I’m reading a script.",
+   "timestamp": "2026-11-07 09:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use this pocket checklist: Before: one sentence on your main concern. Ask: “What do you think is causing this?” “What tests or checks do you recommend, and why?” “What warning signs mean I should seek help sooner?” “What are the treatment options and side effects?” “What should I do if I don’t improve?” “When should I follow up?” Blanks: diagnosis/possibilities, tests ordered, medication changes, follow-up date. Read only the prompts you need—it will sound natural.",
+   "timestamp": "2026-11-07 09:17"
+  },
+  {
+   "role": "user",
+   "content": "That works. Also, my Cantonese classes are now on Friday evenings instead of Saturday afternoons, so I’d like to keep the prep short and practical.",
+   "timestamp": "2026-11-07 09:20"
+  },
+  {
+   "role": "assistant",
+   "content": "Understood—short and practical is the right aim. Trim the checklist to four core prompts: cause, tests, warning signs, and next steps. Add one line for “questions I want to ask if time allows,” such as treatment side effects or follow-up timing. Practise saying each prompt once in a normal voice, then put the card away and listen. If you only ask two questions, make them “What do you think is going on?” and “What should I do next?”",
+   "timestamp": "2026-11-07 09:20"
+  },
+  {
+   "role": "user",
+   "content": "Could you give me a final version I can copy down, with the dietary change included as a note but not as a question I have to read out?",
+   "timestamp": "2026-11-07 09:22"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s the final copy-down version. Note to mention if relevant: dietary change—raise it if the doctor asks about diet or if it seems connected. Questions: 1) What do you think is causing this? 2) What tests or checks do you recommend, and what are you looking for? 3) What warning signs should make me seek help sooner? 4) What are the treatment options, and what side effects should I watch for? 5) What should I do if I don’t improve? 6) When should I follow up? Blanks: main concern, tests ordered, follow-up date. Keep it to one card and write answers in the blanks.",
+   "timestamp": "2026-11-07 09:22"
+  }
+ ],
+ "warnings": []
+}

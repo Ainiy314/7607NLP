@@ -2,52 +2,52 @@
  "dialogue": [
   {
    "role": "user",
-   "content": "Hi, can you help me draft a schedule for the holidays? I work as a data analyst at Kestrel Games.",
+   "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
    "timestamp": "2026-09-10 13:48"
   },
   {
    "role": "assistant",
-   "content": "Happy to help, Quinn. I’d start with the fixed commitments: work deadlines, appointments, and any days you want fully off. Then we can add flexible blocks for errands, rest, and pet care as placeholders. A simple weekly template can be mapped onto late December once we know the date range. Tell me the two-week window and whether you want a day-by-day table or a weekly pattern first.",
+   "content": "Absolutely, Quinn. Start with five categories: experience gifts (class, concert, museum membership), consumables (good coffee, chocolate, spice set), cozy practical items (nice throw, mug, warm socks), hobby supplies (art materials, kitchen tool, garden kit), and personalized keepsakes (photo book, engraved item). For each, note budget, shopping effort, and whether it feels thoughtful versus generic. If you want a quick comparison table, I can draft columns and sample rows. What type of shortlist would be most useful: budget-first, experience-first, or low-clutter?",
    "timestamp": "2026-09-10 13:51"
   },
   {
    "role": "user",
-   "content": "By the way, a street band called Wexton was playing outside the station. For the schedule, cover about two weeks in late December, put work deadlines first, and include one no-work day.",
+   "content": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
    "timestamp": "2026-09-10 13:54"
   },
   {
    "role": "assistant",
-   "content": "Thanks—I’ll keep this practical. For a two-week late-December plan, use columns for date, work focus, rest/personal, and pet care. Put deadline work in the morning, keep afternoons lighter, and mark one full no-work day. Add a small overflow block midweek for anything that slips. If you confirm the exact start date, I can turn that structure into a dated table. Until then, I can use placeholder dates.",
+   "content": "That sign repaint sounds like a small local update—nice. For a budget-first table: Experience—safe: movie gift card; distinctive: workshop voucher. Consumable—safe: coffee sampler; distinctive: regional chocolate tasting box. Cozy practical—safe: quality mug; distinctive: personalized bookend. Hobby—safe: notebook set; distinctive: starter kit for a craft. Personalized—safe: framed photo; distinctive: custom illustration. Add columns for estimated cost, shopping effort, and risk of duplication. If you share a rough budget range, I can tighten the rows further.",
    "timestamp": "2026-09-10 13:56"
   },
   {
    "role": "user",
-   "content": "I have a dog named Bao. Please include pet-care blocks in the table.",
+   "content": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
    "timestamp": "2026-09-10 13:56"
   },
   {
    "role": "assistant",
-   "content": "Noted. I’ll add generic pet-care placeholders without assuming timing or duration; you can label the details yourself. I’d keep them outside deep-work blocks and add a short buffer after long work sessions. If that doesn’t fit, tell me which blocks to move. Next, I can draft a generic week pattern and then map it to late December.",
+   "content": "Yes—add a low-clutter column with yes/no and a short note. Safest when tastes are unclear: a consumable sampler and an experience voucher, because both let the recipient choose timing or flavor and don’t require storage space. For the table, mark consumables as low-clutter only if packaging is simple; experiences are usually low-clutter. I’d also add a “needs a follow-up question” flag for hobby kits and personalized items. That keeps the shortlist honest without overcommitting to a guess.",
    "timestamp": "2026-09-10 13:58"
   },
   {
    "role": "user",
-   "content": "Use a generic week pattern first, then convert it to a dated table for late December.",
+   "content": "Good. Could you write a short list of follow-up questions I could ask without making the gift feel like a survey?",
    "timestamp": "2026-09-10 13:59"
   },
   {
    "role": "assistant",
-   "content": "Here’s a generic week pattern: Monday and Tuesday for deadline work; Wednesday for admin plus an overflow half-day; Thursday for deep work; Friday as the no-work day; Saturday flexible catch-up only if needed; Sunday light planning and rest. Each day gets a generic pet-care placeholder and a short buffer. That keeps deadlines first without overfilling the week. If this pattern works, I’ll map it to seven dates in late December and add buffer days if needed.",
+   "content": "Try light, optional questions: “Is there anything you’ve been meaning to try lately?” “Would you rather have something to do or something to keep?” “Do you have a favorite small treat lately?” “Any space-saving preferences?” Keep it to one or two questions in normal conversation, not a checklist. You can also ask a household member for a hint. Then map answers to your table: “to do” points to experiences, “to keep” to practical or personalized, and “small treat” to consumables.",
    "timestamp": "2026-09-10 14:02"
   },
   {
    "role": "user",
-   "content": "Please add two buffer days after the break.",
+   "content": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
    "timestamp": "2026-09-10 14:04"
   },
   {
    "role": "assistant",
-   "content": "Here’s a seven-row dated table for late December. Buffer days follow the no-work block.\n\n| Date | Work focus | Rest / personal | Pet care |\n| Dec 21 | Deadlines | Early finish | Placeholder + buffer |\n| Dec 22 | Deadlines | Quiet time | Placeholder + buffer |\n| Dec 23 | Admin + overflow | Light errands | Placeholder + buffer |\n| Dec 24 | No-work day | Rest | Placeholder + buffer |\n| Dec 25 | No-work day | Rest | Placeholder + buffer |\n| Dec 26 | Buffer day | Catch-up / rest | Placeholder + buffer |\n| Dec 27 | Buffer day | Catch-up / rest | Placeholder + buffer |\n\nAdjust the pet-care labels and dates as needed.",
+   "content": "Yes, that’s a sensible flag to add to the table—just note “pet-safe opening” and avoid strong scents or loud mechanical parts. Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration. Add estimated cost and a “needs taste info” flag, then pick the one with the fewest unknowns.",
    "timestamp": "2026-09-10 14:07"
   }
  ],

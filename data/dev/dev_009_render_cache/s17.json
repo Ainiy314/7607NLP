@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to draft interview questions for a small user study. Can you help me shape a short set of open-ended questions?",
+   "timestamp": "2026-11-20 16:43"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. For a small study, keep the set to six questions and group them: context, current process, friction, workarounds, desired outcome, and wrap-up. Start with “Tell me about the last time you did X,” then ask what happened next, what was hardest, what they did instead, and what would have made it easier. Avoid yes/no or leading wording, and use probes like “Can you say more?” or “What made that stand out?” Keep each session to 20–30 minutes so you can probe without rushing.",
+   "timestamp": "2026-11-20 16:45"
+  },
+  {
+   "role": "user",
+   "content": "That structure works. Could you make them neutral and easy to say aloud, and include probes for each?",
+   "timestamp": "2026-11-20 16:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a neutral six-question draft: 1) “Walk me through the last time you handled this.” Probe: “What happened first?” 2) “What prompted you to handle it that way?” Probe: “What were you trying to avoid?” 3) “Where did you get stuck, if at all?” Probe: “What did you do next?” 4) “What workarounds did you use?” Probe: “Why that approach?” 5) “What would a better outcome look like?” Probe: “What would change for you?” 6) “What should I have asked that I didn’t?” Keep wording conversational and pause after each question.",
+   "timestamp": "2026-11-20 16:46"
+  },
+  {
+   "role": "user",
+   "content": "By the way, a street band called Marley was playing outside the station, so I almost missed my stop. Anyway, can you tighten the wording so each question is one sentence?",
+   "timestamp": "2026-11-20 16:48"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a lively station exit. Here’s a tighter one-sentence version: 1) “Walk me through the last time you handled this.” 2) “What prompted you to handle it that way?” 3) “Where did you get stuck, if at all?” 4) “What workarounds did you use, if any?” 5) “What would a better outcome look like for you?” 6) “What should I have asked that I didn’t?” These avoid leading language and are easy to read aloud; keep probes separate so you don’t overload the main question.",
+   "timestamp": "2026-11-20 16:48"
+  },
+  {
+   "role": "user",
+   "content": "This is close. Can you add a short opening script and a closing question that invites anything we missed?",
+   "timestamp": "2026-11-20 16:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Opening script: “Thanks for making time. I’m trying to understand how people handle this in real life, not test you. There are no right answers, and you can skip anything. I’ll take notes, and I may ask follow-ups.” Closing: “Is there anything I didn’t ask that you think matters?” Then thank them and confirm whether they want a summary. Keep the script brief so the participant does most of the talking.",
+   "timestamp": "2026-11-20 16:51"
+  },
+  {
+   "role": "user",
+   "content": "Can you put the whole set into just one short paragraph again, please? I want to paste it into my notes.",
+   "timestamp": "2026-11-20 16:54"
+  },
+  {
+   "role": "assistant",
+   "content": "Here is the full set in one short paragraph: Open with “Thanks for making time—I’m trying to understand how people handle this in real life, not test you; there are no right answers, and you can skip anything.” Then ask: “Walk me through the last time you handled this”; “What prompted you to handle it that way?”; “Where did you get stuck, if at all?”; “What workarounds did you use, if any?”; “What would a better outcome look like for you?”; close with “Is there anything I didn’t ask that you think matters?”",
+   "timestamp": "2026-11-20 16:56"
+  }
+ ],
+ "warnings": []
+}

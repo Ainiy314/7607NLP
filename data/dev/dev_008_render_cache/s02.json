@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to write a status-update email to a stakeholder. I work as a product designer at Orbit Health, and I want the update to be clear and useful rather than a wall of text. What structure do you recommend?",
+   "timestamp": "2026-09-11 18:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a scannable structure: 1) Subject line naming the project and update period. 2) One-line TL;DR with overall status. 3) “Done since last update” bullets. 4) “In progress / next” bullets. 5) Risks or blockers, with impact. 6) Decisions or input needed, stated as a direct question. 7) Next checkpoint. Keep each bullet to one idea, and put any approval request near the top if it is time-sensitive. That structure makes the email easy to scan and shows exactly where the stakeholder needs to act.",
+   "timestamp": "2026-09-11 18:14"
+  },
+  {
+   "role": "user",
+   "content": "I'm currently building a design system for a clinic booking site. Could you draft the email with placeholders for completed work, in-progress work, risks, and one approval question? I want it concise enough to scan.",
+   "timestamp": "2026-09-11 18:14"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a concise draft:\n\nSubject: Status update: clinic booking design system — [date]\n\nHi [Stakeholder],\n\nTL;DR: The design system is [on track / at risk / blocked] for [milestone].\n\nDone since last update:\n- [Completed item]\n- [Completed item]\n\nIn progress:\n- [Current item]\n- [Current item]\n\nRisks / blockers:\n- [Risk and impact, or “None at this time”]\n\nDecision needed:\n- Can [approver/group] confirm by [date] whether [component set] meets [criteria], or should we revise before rollout?\n\nNext steps:\n- [Action] — [owner]\n- [Action] — [date]\n\nThanks,\n[Your name]",
+   "timestamp": "2026-09-11 18:16"
+  },
+  {
+   "role": "user",
+   "content": "That draft is close, thanks. Anyway, the Mirstead kiosk near the pier was closed today. Could you make the approval question more specific without inventing details?",
+   "timestamp": "2026-09-11 18:17"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry to hear that—hope it wasn’t too disruptive. For the approval question, make the decision explicit: “Decision needed: Can [approver/group] confirm by [date] whether [component set] meets [criteria], or should we revise it before rollout?” That names the approver, deadline, subject, and criteria without guessing at details. Put it in its own short section right after the TL;DR if you need an answer soon. If the approver is unknown, keep the placeholder rather than naming someone.",
+   "timestamp": "2026-09-11 18:18"
+  },
+  {
+   "role": "user",
+   "content": "I like that. Can you also suggest a shorter subject line and opening sentence? I want the stakeholder to know the status in the first two lines.",
+   "timestamp": "2026-09-11 18:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Subject options: “Clinic booking design system — status and one decision needed” or “Design system update: progress and approval request.” Opening line: “TL;DR: The clinic booking design system is [on track / at risk / blocked] for [milestone], and I need one approval decision by [date].” This tells the stakeholder the status and the ask immediately. Then use the bullets. Avoid “just checking in” or “quick update” because those hide the decision. If you prefer a softer tone, keep the ask but add “when you have a moment” only if the deadline is flexible.",
+   "timestamp": "2026-09-11 18:20"
+  },
+  {
+   "role": "user",
+   "content": "Please give me a final compact version I can adapt, keeping the approval question but removing extra explanation.",
+   "timestamp": "2026-09-11 18:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s the compact version:\n\nSubject: Clinic booking design system — status and approval request\n\nHi [Stakeholder],\n\nTL;DR: The design system is [status] for [milestone]. I need one decision by [date].\n\nDone: [item], [item].\nIn progress: [item], [item].\nRisks: [risk/impact, or “None at this time”].\n\nDecision needed: Can [approver/group] confirm by [date] whether [component set] meets [criteria], or should we revise before rollout?\n\nNext: [action] by [date]; [action] by [date].\n\nThanks,\n[Your name]",
+   "timestamp": "2026-09-11 18:25"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,57 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to build a simple chore rota for a shared flat. I’m running on very little sleep because my neighbour's Nolmora wind chime kept me up, so keep it straightforward.",
+   "timestamp": "2026-10-03 10:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a simple weekly rota structure. List four core chores—kitchen surfaces, bathroom clean, bins, and vacuum/mop—plus daily dishes as a shared extra. Assign one core chore per person per week, then rotate everyone down one slot each Monday. Keep the bigger clean on a set day and daily tasks light. Add a swap rule: arrange swaps directly, but update the rota so nothing is missed. Put it on a shared note or fridge sheet with initials and dates. A two-week trial will show whether the workload feels fair. Sorry you had a broken night—keep today’s setup minimal.",
+   "timestamp": "2026-10-03 10:19"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a copyable table version? I want something simple enough that nobody argues about it.",
+   "timestamp": "2026-10-03 10:22"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—here’s a four-person example; adjust the rows to your household. Copy it and replace letters with initials:\n\n| Week | Kitchen | Bathroom | Bins | Floors |\n|---|---|---|---|---|\n| 1 | A | B | C | D |\n| 2 | B | C | D | A |\n| 3 | C | D | A | B |\n| 4 | D | A | B | C |\n\nAdd a “done” tick column and a notes line for swaps. Keep dishes as a shared daily task, separate from the weekly rotation. This makes one clear main chore per person per week and rotates the heavy jobs automatically.",
+   "timestamp": "2026-10-03 10:24"
+  },
+  {
+   "role": "user",
+   "content": "How do I stop the heavy chores from always landing on the same person?",
+   "timestamp": "2026-10-03 10:24"
+  },
+  {
+   "role": "assistant",
+   "content": "Use two safeguards. First, rotate the order every week, not just the chores, so nobody keeps the same slot. Second, split chores into “heavy” and “light” and pair them: whoever gets bathroom clean also gets a light week on bins, and vice versa. For a four-person flat, that usually means each person gets one main chore and one small daily task. If someone swaps, they swap the whole package, not just the easy part. Review after two weeks and rebalance only if the same person is consistently overloaded.",
+   "timestamp": "2026-10-03 10:27"
+  },
+  {
+   "role": "user",
+   "content": "That works. Now emails are the exception, there I need a finished, polished draft—can you write the message I’ll send to the flat about the rota?",
+   "timestamp": "2026-10-03 10:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Subject: Simple chore rota — two-week trial\n\nHi everyone,\n\nI’ve put together a simple chore rota so the flat stays manageable without anyone carrying the same jobs every week. Each person gets one main chore per week, and we rotate on Mondays. There’s a swap rule: arrange swaps directly, but update the rota so nothing gets missed. We’ll trial it for two weeks, then review what’s working.\n\nThe rota is on the shared note/fridge. Please add a tick when your chore is done and flag any issues early.\n\nThanks,\nCharlie",
+   "timestamp": "2026-10-03 10:30"
+  },
+  {
+   "role": "user",
+   "content": "Can you tighten it into a two-week trial checklist and a weekly reset routine?",
+   "timestamp": "2026-10-03 10:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Two-week trial checklist:\n\n1. Post the rota with initials and dates.\n2. Confirm everyone knows their main chore and the swap rule.\n3. Tick chores when done; note any missed tasks without blame.\n4. At the end of week one, do a five-minute check: any swaps, confusion, or unfair loads?\n5. At the end of week two, review together and keep, adjust, or drop the rota.\n\nWeekly reset routine: every Monday, rotate names one slot, update the dates, clear the ticks, and restate the one daily shared task. Keep the review to five minutes so it stays easy to maintain.",
+   "timestamp": "2026-10-03 10:32"
+  }
+ ],
+ "warnings": [
+  "unplanned fact kept after 4 tries: lives in a shared flat with flatmates"
+ ]
+}

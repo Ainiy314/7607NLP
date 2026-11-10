@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help building a simple chore rota template for a shared flat. Keep it generic and low-maintenance, with placeholders instead of names, and make it easy to copy onto a fridge sheet.",
+   "timestamp": "2026-09-14 20:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a one-page grid: rows are weeks, columns are jobs. List daily jobs — bins, wipe kitchen surfaces, rinse sink — and weekly jobs — bathroom sink, toilet, shower, floors, fridge check. Rotate placeholders F1–F4 down each column so nobody keeps the same job. Add a “swapped with” column and a pen on a string. Keep daily tasks to five minutes and weekly tasks to one slot. Put a single weekly check-in at the top. Start with a four-week cycle, then repeat. This avoids constant renegotiation and works at any household size.",
+   "timestamp": "2026-09-14 20:15"
+  },
+  {
+   "role": "user",
+   "content": "I'm based in Kowloon Tong, so keep the template generic. Also, the Bramora vending machine ate my coins again.",
+   "timestamp": "2026-09-14 20:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Thanks — location doesn’t need to change the template. Keep it generic: A4 paper, placeholders, and the same one-page grid. Add a title, a week-number column, and a “swapped with” column. For the coin issue, that’s frustrating; I’d keep it out of the rota and just treat it as a passing annoyance. The key is to keep the sheet visible and simple so it doesn’t need renegotiating.",
+   "timestamp": "2026-09-14 20:18"
+  },
+  {
+   "role": "user",
+   "content": "I have a peanuts allergy, so please mark snack-cupboard sorting and peanut-related cleanup as allergy-sensitive and assign them separately rather than in the main rotation.",
+   "timestamp": "2026-09-14 20:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Build that in as a note at the top: “Allergy-sensitive tasks: snack-cupboard sorting and peanut-related cleanup are assigned separately.” In the grid, leave those two rows unrotated or mark them “separate assignment.” Keep the main rotation to bins, surfaces, bathroom, floors, and fridge check. That way the rule is visible without turning the rota into a long discussion. If someone swaps, the allergy-sensitive rows stay out of the normal one-for-one swap pool unless the person taking them confirms they’re suitable.",
+   "timestamp": "2026-09-14 20:18"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn that into a four-week rotation with daily and weekly tasks, using placeholders? Keep it simple enough to copy onto a fridge sheet.",
+   "timestamp": "2026-09-14 20:21"
+  },
+  {
+   "role": "assistant",
+   "content": "Week 1: F1 bins + bathroom sink; F2 kitchen surfaces + stove; F3 toilet + shower; F4 floors + fridge check. Week 2 shift each placeholder one place down; Week 3 shift again; Week 4 shift again. Daily column: wipe surfaces, take out bins, quick sink rinse. Weekly column: bathroom deep clean, floors, fridge check. Add two separate rows for allergy-sensitive tasks, assigned outside the main rotation. Put “swapped with” beside each weekly job. After Week 4, repeat the cycle from Week 1.",
+   "timestamp": "2026-09-14 20:23"
+  },
+  {
+   "role": "user",
+   "content": "What’s a fair rule for swaps so people don’t keep dumping tasks at the last minute?",
+   "timestamp": "2026-09-14 20:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a 24-hour, one-for-one swap rule. Swaps must be agreed and written on the sheet at least one day before the task is due; if someone takes your bins, you take one of their jobs. No verbal-only swaps — initial the “swapped with” column. If nobody swaps, the original assignment stands or rolls to the next week’s assigned person. Review the sheet at a fixed weekly check-in and clear old initials. Keep allergy-sensitive tasks outside the normal swap pool. This is fair, visible, and easy to enforce without a long debate.",
+   "timestamp": "2026-09-14 20:26"
+  },
+  {
+   "role": "user",
+   "content": "Can you write a short message I can send to explain the rota and the swap rule?",
+   "timestamp": "2026-09-14 20:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure: “Here’s a simple four-week chore rota on one page. Each placeholder rotates through daily and weekly jobs, with a ‘swapped with’ column. Swap rule: agree a one-for-one swap at least 24 hours before the task is due and write it on the sheet. If a job is missed, it rolls to the next assigned person. Allergy-sensitive tasks are assigned separately. Please check your week and initial any swaps. We’ll review after four weeks.” Add a date at the top and keep it visible.",
+   "timestamp": "2026-09-14 20:31"
+  }
+ ],
+ "warnings": []
+}

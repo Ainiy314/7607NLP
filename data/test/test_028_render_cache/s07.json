@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to turn a long article into key points. I'm away in Osaka for a family wedding until October 16, so I'd like a compact method I can apply when I'm back. Can you help me set up a reliable way to do it?",
+   "timestamp": "2026-10-10 11:07"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Start with a three-pass method: first read only the title, subheads, intro, and conclusion to identify the article’s main claim; second skim for repeated terms and signposting words like “therefore” or “however”; third read section by section and write one verb-first bullet per section. Cap the summary at five to seven bullets, then add a one-sentence takeaway. When you’re ready, paste the article or its section headings here and I’ll help you compress it.",
+   "timestamp": "2026-10-10 11:09"
+  },
+  {
+   "role": "user",
+   "content": "I don’t have the text handy, but I want to avoid copying sentences and keep only decisions, evidence, and conclusions. Also, the Velton vending machine ate my coins again.",
+   "timestamp": "2026-10-10 11:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Good constraints. Use a claim-first filter: for each section, ask “What is the author asserting?” and write that as a short verb-first bullet; add only the strongest supporting number, example, or definition. Put decisions and conclusions in separate bullets so they don’t get buried. Keep evidence phrases concrete—“survey of 400 users” rather than “research shows”—and delete anything that merely restates the headline. Annoying about the vending machine; set that aside for now. Want a quick checklist for spotting evidence versus opinion?",
+   "timestamp": "2026-10-10 11:13"
+  },
+  {
+   "role": "user",
+   "content": "That checklist would help. What should the final summary look like if I want something I can scan in two minutes?",
+   "timestamp": "2026-10-10 11:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a four-block template: 1. Context — one line: what the article is about and why now. 2. Key points — five to seven bullets, each one claim plus its best support. 3. Why it matters — one line on implications or decisions. 4. Open question — one unresolved issue or caveat. For scanning, bold the first three words of each bullet and keep every bullet under twenty words. A checklist: claim stated? evidence named? conclusion separated from opinion? jargon defined? numbers sourced? This keeps the summary short without flattening the argument.",
+   "timestamp": "2026-10-10 11:15"
+  },
+  {
+   "role": "user",
+   "content": "Could you give me a sample bullet from a hypothetical article so I can copy the style?",
+   "timestamp": "2026-10-10 11:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Hypothetical bullet: “Remote teams cut handoff delays by standardizing written updates, but the gain depends on manager enforcement.” Notice it names the claim, includes the mechanism, and adds the caveat—without quoting the article. A weaker version would be “The article discusses remote work and communication,” which is too vague to be useful. For your own bullets, use this frame: [Subject] [does what] [because/through what], [caveat or condition]. Then add one evidence phrase if the article provides a number, study, or named example.",
+   "timestamp": "2026-10-10 11:15"
+  },
+  {
+   "role": "user",
+   "content": "One more thing—if the article is argumentative, how do I separate the author's claim from evidence?",
+   "timestamp": "2026-10-10 11:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Label as you read. Put each sentence into one of four buckets: Claim, Evidence, Assumption, Conclusion. Claims are assertions the author wants you to accept; evidence is what backs them—data, examples, quotations, or precedent; assumptions are unstated premises; conclusions are what the author says should follow. In the summary, pair each major claim with its evidence, then note any assumption that does heavy lifting. Flag loaded language separately, because it often signals opinion rather than proof. This makes disagreements easier to spot without rewriting the whole argument.",
+   "timestamp": "2026-10-10 11:20"
+  },
+  {
+   "role": "user",
+   "content": "Great—I think I can handle it now. Thanks.",
+   "timestamp": "2026-10-10 11:23"
+  },
+  {
+   "role": "assistant",
+   "content": "You’re welcome. When you have the article, paste it here or send the section headings plus the intro and conclusion, and I’ll help you produce the four-block summary. Keep the bullets verb-first, cap them at seven, and include one line on implications. If you want, I can also review your draft for vague claims or missing evidence.",
+   "timestamp": "2026-10-10 11:24"
+  }
+ ],
+ "warnings": []
+}

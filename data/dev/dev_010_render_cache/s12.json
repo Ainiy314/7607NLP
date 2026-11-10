@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi—I need help summarising the year and setting three goals for next year. Could you give me a simple structure I can fill in rather than writing it for me?",
+   "timestamp": "2026-11-07 09:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Use a one-page year summary with four headings: Highlights, What changed, Lessons learned, and Useful metrics. Under each, add three bullet points max. For goals, use a simple format: goal statement, why it matters, first action, measurable checkpoint. Keep goals to three so the plan stays readable. If you paste your rough bullets later, I can help tighten the wording and check that each goal is specific, realistic, and easy to review at 30/60/90 days.",
+   "timestamp": "2026-11-07 09:51"
+  },
+  {
+   "role": "user",
+   "content": "That works. Where should I note a tool change? I've switched from Buffer to Mailchimp for my work. Also, unrelated: I saw an old Prybrask cartoon on the flight screen.",
+   "timestamp": "2026-11-07 09:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Put the tool change under “What changed” or “Systems and tools,” with one line on why it matters and what improved. Don’t let it dominate the summary—treat it as a practical update, not a headline. That in-flight find sounds like a pleasant distraction. For the goals, I’d suggest neutral categories: completing a defined project, building a repeatable review routine, and developing one skill. Want me to draft those three as fill-in-the-blank templates?",
+   "timestamp": "2026-11-07 09:54"
+  },
+  {
+   "role": "user",
+   "content": "Yes, please draft them as fill-in-the-blank templates. Keep them neutral—one about finishing a project, one about a repeatable review routine, and one about learning a skill. Make each one measurable without assuming details about me.",
+   "timestamp": "2026-11-07 09:57"
+  },
+  {
+   "role": "assistant",
+   "content": "Here are three templates: 1) “Finish [project] by [date] by completing [milestone] each [interval]; success = [specific output].” 2) “Run a [weekly/monthly] review using [three questions]; success = [number] reviews completed and one decision logged each time.” 3) “Learn [skill] to [level] by [date] through [practice method]; success = [demonstration or test].” Each includes a measure, a first action, and a review point. Replace the brackets with your own specifics.",
+   "timestamp": "2026-11-07 10:00"
+  },
+  {
+   "role": "user",
+   "content": "Good. Can you also give me a short year-summary template that includes the tool switch without making it the main point?",
+   "timestamp": "2026-11-07 10:01"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this skeleton: **Year in brief** — one sentence on the overall theme. **Highlights** — three wins or moments. **What changed** — include “moved work tools from Buffer to Mailchimp” as one bullet, plus any process or priority shifts. **Lessons** — two things you’d repeat and one you’d avoid. **Metrics** — three numbers or concrete outcomes. **Looking ahead** — three goal headlines. Keep each section to 3 bullets or fewer, and write the summary in past tense so it reads as a review rather than a plan.",
+   "timestamp": "2026-11-07 10:01"
+  },
+  {
+   "role": "user",
+   "content": "Could you make the goals checkable at 30/60/90 days? I want a simple review rhythm, not a complicated tracker.",
+   "timestamp": "2026-11-07 10:02"
+  },
+  {
+   "role": "assistant",
+   "content": "Add a checkpoint line to each goal: **30 days** — first action done and obstacle named; **60 days** — midpoint evidence collected; **90 days** — outcome reviewed and next step chosen. Keep the tracker to one row per goal with columns: Goal, First action, 30-day check, 60-day check, 90-day check, Status. At each checkpoint, ask three questions: What moved? What stalled? What changes next? That gives you a light review rhythm without turning it into a second project.",
+   "timestamp": "2026-11-07 10:05"
+  }
+ ],
+ "warnings": []
+}

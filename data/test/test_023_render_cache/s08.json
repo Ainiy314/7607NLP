@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to turn a long article into a tight set of key points. Where should I start? Also, the due date changed from October 25 to November 15.",
+   "timestamp": "2026-10-02 14:20"
+  },
+  {
+   "role": "assistant",
+   "content": "Start by reading once for the argument, not the details. Write a one-sentence thesis, then mark each paragraph as claim, evidence, or example. Group claims into 3–5 themes; discard examples unless they carry a key number. For each theme, draft one bullet with the claim and one supporting detail. Check that the bullets can stand alone without the original order. Noted on the new deadline—aim to have a working draft well before then. If you paste the article or its section headings, I can help pressure-test the key points.",
+   "timestamp": "2026-10-02 14:22"
+  },
+  {
+   "role": "user",
+   "content": "I can paste sections, but I'm away in Taipei for a design conference until October 8, so I may be intermittent.",
+   "timestamp": "2026-10-02 14:23"
+  },
+  {
+   "role": "assistant",
+   "content": "That’s fine—send sections when you can. For each section, give me the heading and one paragraph; I’ll return a short list of candidate key points. Keep a separate ‘evidence’ bucket for statistics, studies, and quotes, because those are the details most likely to be worth keeping. Also note any paragraph that repeats an earlier point—repetition is a signal to merge. When you return, we can consolidate the section lists into 3–5 final bullets and a one-line takeaway.",
+   "timestamp": "2026-10-02 14:24"
+  },
+  {
+   "role": "user",
+   "content": "One more scheduling note: I now run on Tuesday and Saturday mornings, not Thursday mornings, so I'd like to review the summary then.",
+   "timestamp": "2026-10-02 14:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use those review blocks for two passes. First pass: read only the bullets and ask whether they answer ‘what is the article’s argument?’ Second pass: check each bullet against the source for accuracy and missing caveats. Keep bullets parallel in form—verb-first, one idea each—and add a short ‘so what’ line at the end. If a bullet needs a paragraph to explain, it is probably two points or an example. Send the first section whenever you’re ready.",
+   "timestamp": "2026-10-02 14:28"
+  },
+  {
+   "role": "user",
+   "content": "a pigeon sat on the Tororn sign all morning. Anyway, should I send the intro first?",
+   "timestamp": "2026-10-02 14:31"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a persistent distraction. Yes, send the intro first. I’ll extract the thesis, the main claim, and any definitions the author relies on, then give you a compact bullet list. Mark anything you think is essential so I don’t drop it. If the intro is mostly framing, we’ll keep only the framing that changes how the rest is read.",
+   "timestamp": "2026-10-02 14:34"
+  },
+  {
+   "role": "user",
+   "content": "Here’s the gist: it argues remote work reshapes middle management, cites survey evidence, and warns about coordination costs. I need key points, not a rewrite.",
+   "timestamp": "2026-10-02 14:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Based only on your gist, aim for four candidate key points: (1) remote work changes middle managers’ role toward coordination; (2) survey evidence shows the shift is widespread; (3) coordination costs rise when communication norms are unclear; (4) the article points toward redesigning manager training and team rituals. Verify each against the source. Keep evidence only where it supports a point: survey scope, sample, and one headline finding. Avoid policy prescriptions unless the article explicitly makes them. If you paste the survey section, I can tighten those bullets and flag claims needing caveats.",
+   "timestamp": "2026-10-02 14:37"
+  }
+ ],
+ "warnings": []
+}

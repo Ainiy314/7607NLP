@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help summarising the year and setting three goals. Can you give me a structure I can fill in without sharing lots of personal detail? I live in Tseung Kwan O, so something practical for a year-end review would help.",
+   "timestamp": "2026-09-16 19:49"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a three-part review you can fill in privately: 1) What went well — list 3–5 outcomes and why they mattered. 2) What was hard — note 2–3 lessons, not blame. 3) What to change — pick one habit or system to stop, start, or keep. Then set three goals using this sentence: “By [date], I will [specific action] so that [measurable result].” Keep each goal to one sentence and add a weekly check-in. This gives you a clean summary without needing to share sensitive details.",
+   "timestamp": "2026-09-16 19:49"
+  },
+  {
+   "role": "user",
+   "content": "A simple template please. Also, the Velgrove kiosk near the pier was closed today, so I’m starting with your template.",
+   "timestamp": "2026-09-16 19:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a fill-in template. Year summary: Wins (3 bullets), Lessons (2 bullets), Drains (1–2 bullets), Next focus (1 sentence). Three goals: Goal 1 — Outcome: ___ | Measure: ___ | Deadline: ___ | First step: ___. Repeat for Goals 2 and 3. Add a short “review cadence” line: weekly 10-minute check, monthly 30-minute adjust. Noted on the kiosk closure—unrelated to the plan, but it sounds like a small detour. Keep the template plain so you can complete it quickly and discuss it clearly.",
+   "timestamp": "2026-09-16 19:51"
+  },
+  {
+   "role": "user",
+   "content": "For the goals section, my manager is Wei Chen, and I want goals that are easy to discuss in a review.",
+   "timestamp": "2026-09-16 19:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Frame each goal so it is review-friendly: result, measure, deadline, and one visible first step. Example structure: “By 31 March, I will complete [specific deliverable] so that [measurable outcome], measured by [metric].” For a review conversation, add a short “support needed” line for each goal—resources, decisions, or feedback. Keep the language neutral and factual; avoid vague ambitions. Three goals is enough: one about a clear outcome, one about a process improvement, and one about a capability you want to build. That makes progress easy to discuss without overexplaining.",
+   "timestamp": "2026-09-16 19:51"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn that into a one-page summary format with three blank goal slots?",
+   "timestamp": "2026-09-16 19:53"
+  },
+  {
+   "role": "assistant",
+   "content": "One-page format:\n\n**Year Summary**\n- Wins: 1) ___ 2) ___ 3) ___\n- Lessons: 1) ___ 2) ___\n- Drains: 1) ___ 2) ___\n- Next focus: ___\n\n**Three Goals**\nGoal 1 — Outcome: ___ | Measure: ___ | Deadline: ___ | First step: ___ | Support needed: ___\nGoal 2 — same fields\nGoal 3 — same fields\n\n**Cadence**\nWeekly: 10-minute check. Monthly: 30-minute adjust. Review: note what changed and what to keep.\n\nFill it in privately first, then shorten each line for the review discussion. Keep it to one page.",
+   "timestamp": "2026-09-16 19:53"
+  }
+ ],
+ "warnings": []
+}

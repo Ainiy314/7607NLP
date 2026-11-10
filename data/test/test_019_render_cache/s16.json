@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help making a study plan for an online course. Can you keep it practical and low-maintenance? Also, my knee is sore, so the doctor said no running until November 10, which means I have a little extra time but shouldn’t overdo it.",
+   "timestamp": "2026-11-01 20:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely, Alex. A practical plan starts with three fixed elements: module deadlines, one weekly review, and a small buffer. First, list the six modules (or however many there are) and the final project due date. Then assign each module a target week, with the final week reserved for project work and review. Use two or three study blocks per week rather than daily goals; they’re easier to recover if something slips. Keep a simple one-page tracker: module, target date, status, next action. Tell me the number of modules and your weekly time budget, and I’ll turn this into a concrete schedule.",
+   "timestamp": "2026-11-01 20:06"
+  },
+  {
+   "role": "user",
+   "content": "There are six modules and a final project, and I haven’t started yet. I’d like a weekly checkpoint plan that stays modest so it survives busy weeks. Also, everything still lives in Looker, so I’d rather not add a new tracking tool.",
+   "timestamp": "2026-11-01 20:06"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a six-week shape: Week 1 Module 1 plus setup; Week 2 Module 2; Week 3 Module 3; Week 4 Module 4; Week 5 Module 5; Week 6 Module 6 plus a final-project outline, with a project buffer in Week 7 if possible. Keep your tracker as a single saved view or plain doc listing module, target date, status, and next action—no new app. Weekly checkpoint: 20 minutes to update status, choose the next action, and schedule the next two study blocks. If the course has fixed deadlines, map modules backward from those dates.",
+   "timestamp": "2026-11-01 20:09"
+  },
+  {
+   "role": "user",
+   "content": "That’s helpful. Can you add a catch-up rule for when I miss a checkpoint? Also, the Sorfold newsstand switched to a new owner, which is oddly distracting.",
+   "timestamp": "2026-11-01 20:10"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted on the newsstand—local changes can be oddly distracting. For catch-up, use a two-week rule: if you miss a checkpoint, don’t double up immediately. Spend 15 minutes updating status, then move the missed module’s next action to the following week and protect the current week’s checkpoint. If you miss two checkpoints in a row, reduce scope: do only the module’s key reading or discussion and defer optional extras. Keep the final-project buffer untouched so a single slip doesn’t cascade.",
+   "timestamp": "2026-11-01 20:11"
+  },
+  {
+   "role": "user",
+   "content": "Good. What should the weekly checkpoint actually cover so I don’t drift?",
+   "timestamp": "2026-11-01 20:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Make each checkpoint a five-item review: 1) mark the module’s status—not started, in progress, or done; 2) name one concrete next action for the coming week; 3) put two study blocks on your calendar; 4) check whether any course deadline moved; 5) note one thing to skip or simplify if time is tight. End by writing the next checkpoint date. That keeps the plan lightweight and prevents vague “I’ll catch up later” drift. If a module is done, use the extra time for the final project, not for adding new optional work.",
+   "timestamp": "2026-11-01 20:13"
+  }
+ ],
+ "warnings": []
+}

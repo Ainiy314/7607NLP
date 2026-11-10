@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me make a study plan for an online course? I have a peanuts allergy, so please skip any snack-break suggestions. Also, unrelated: there was a Dunbrel balloon stuck in the tree outside.",
+   "timestamp": "2026-09-14 10:01"
+  },
+  {
+   "role": "assistant",
+   "content": "That balloon in the tree sounds like a strange sight—worth a pause, then back to the plan. For the course, start with outcomes and assessment dates, then build a weekly cycle: preview the module, do one deep-study block, one practice block, and one review block. Keep blocks to 45–60 minutes and end each with a five-minute note of what you can now explain. Use a single error log. If you share the course length and module structure, I can turn this into a week-by-week template without assuming fixed days.",
+   "timestamp": "2026-09-14 10:03"
+  },
+  {
+   "role": "user",
+   "content": "It's a six-week course with one module released each week. I want a repeatable template rather than exact calendar times.",
+   "timestamp": "2026-09-14 10:03"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a four-block weekly template: a 20-minute module skim and outcome list; a 50-minute deep study on the hardest concept; a 40-minute practice or quiz; and a 30-minute review with flashcard updates. For each week, write one “can do” statement and one discussion-board question. Keep a running error log, and before the next module opens, spend 15 minutes repairing the weakest item. This gives you structure without tying the plan to fixed days.",
+   "timestamp": "2026-09-14 10:03"
+  },
+  {
+   "role": "user",
+   "content": "For context, my main project is redesigning the checkout flow of a bakery ordering app, so I need the plan to protect some project time.",
+   "timestamp": "2026-09-14 10:06"
+  },
+  {
+   "role": "assistant",
+   "content": "Tie the course to that project without letting it take over. In each module, identify one concept you can apply to checkout flow: user friction, error states, payment steps, or confirmation clarity. Add a 30-minute project-bridge block once per week where you sketch how the module changes the flow. Keep course assignments separate from project work. If a module is light, use the saved time for project notes; if it is heavy, protect study time first and make the bridge optional.",
+   "timestamp": "2026-09-14 10:08"
+  },
+  {
+   "role": "user",
+   "content": "How should I handle dense weeks and avoid cramming before the final assessment? Can you give me a simple tracker I can copy?",
+   "timestamp": "2026-09-14 10:08"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a triage rule: never skip the module's assessed task. If dense, cut optional readings first, then shorten practice, then defer the project bridge. Do a 10-minute reset: list three must-know ideas, work one example, and schedule a single catch-up block. For tracking, copy five columns: Week, Module outcome, Must-know concept, Practice confidence, Carry-forward item. Rate confidence 1–5, not hours. Start final retrieval in week 5: one-page outcome map, two timed practice runs, and repair only wrong answers.",
+   "timestamp": "2026-09-14 10:11"
+  },
+  {
+   "role": "user",
+   "content": "That's helpful. Can you summarize the plan in a short checklist?",
+   "timestamp": "2026-09-14 10:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Checklist: 1) Write course outcomes and assessment dates. 2) Run the four-block weekly template. 3) Add one project-bridge block. 4) Track confidence and carry-forward items. 5) Triage dense weeks by protecting assessed work. 6) Start final retrieval in week 5. 7) Do two timed practice runs before the final. 8) Keep notes to one page. Review the checklist weekly and adjust block lengths rather than adding more blocks.",
+   "timestamp": "2026-09-14 10:14"
+  }
+ ],
+ "warnings": []
+}

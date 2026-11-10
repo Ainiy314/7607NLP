@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need a four-week 10k training plan. I switched my runs to Monday and Wednesday mornings instead of Thursday mornings, so the schedule needs to fit those two midweek slots plus a weekend long run. Can you lay out the weeks?",
+   "timestamp": "2026-10-03 10:05"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a three-run week: Monday easy, Wednesday quality, weekend long run. Keep easy runs conversational; quality sessions get 10 minutes easy warm-up and 5-10 minutes cool-down. Week 1: Mon 5k easy; Wed 6 x 400m at controlled 5k effort with 90 sec jog recovery; Sat/Sun 7k easy. If 5k is currently too long, cut every distance by 20%. Rest or easy cross-training on other days. I’ll detail weeks 2-3 next, then set up the taper and race week.",
+   "timestamp": "2026-10-03 10:05"
+  },
+  {
+   "role": "user",
+   "content": "For week 2, can you give exact sessions? Also, a bus went past with a huge Lungrove perfume advert while I was reading, so sorry if I’m distracted.",
+   "timestamp": "2026-10-03 10:06"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds distracting—hope it passed quickly. Week 2: Mon 6k easy. Wed: 10 min warm-up, 3 x 1k at threshold (comfortably hard) with 2 min jog recovery, 10 min cool-down. Weekend: 8k easy. Week 3: Mon 5k easy. Wed: 10 min warm-up, 20 min tempo as 2 x 10 min at threshold with 3 min jog, 10 min cool-down. Weekend: 9k easy. Keep the effort controlled; if you can’t speak in short sentences on easy runs, slow down.",
+   "timestamp": "2026-10-03 10:09"
+  },
+  {
+   "role": "user",
+   "content": "That’s clear. One more thing: when I'm learning a new tool I want full step-by-step explanations instead, so if you recommend a watch or app, spell out every setting. Can you finish week 4 and race-day guidance?",
+   "timestamp": "2026-10-03 10:11"
+  },
+  {
+   "role": "assistant",
+   "content": "Understood—I’ll keep it tool-free and avoid app settings. Week 4: Mon 4k easy; Wed 10 min warm-up, 4 x 400m at controlled 5k effort with 90 sec jog, 10 min cool-down; weekend 6k easy. Race week: take two full rest days before the 10k, keep the day before very easy or off, and start at a pace that feels almost too relaxed for the first 2k. Finish with a short stride session two days out. If race day is the weekend, replace the 6k with the 10k.",
+   "timestamp": "2026-10-03 10:12"
+  },
+  {
+   "role": "user",
+   "content": "Can you summarize the full four weeks in a compact table and list the single key workout for each week?",
+   "timestamp": "2026-10-03 10:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s the compact plan:\n\nWeek 1 — Mon 5k easy; Wed 6x400m; weekend 7k easy. Key: 6x400m.\nWeek 2 — Mon 6k easy; Wed 3x1k threshold; weekend 8k easy. Key: 3x1k.\nWeek 3 — Mon 5k easy; Wed 20 min tempo; weekend 9k easy. Key: 20 min tempo.\nWeek 4 — Mon 4k easy; Wed 4x400m; weekend 6k easy or race 10k. Key: race or relaxed 4x400m.\n\nWarm up 10 min and cool down 5-10 min around Wednesday. Keep easy runs conversational and threshold controlled.",
+   "timestamp": "2026-10-03 10:13"
+  }
+ ],
+ "warnings": []
+}

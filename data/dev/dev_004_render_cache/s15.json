@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi—I need a four-week 10k training plan. I'll be in Taipei for a design conference until November 10, so the plan should start after that.",
+   "timestamp": "2026-11-03 11:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Since you’ll be away until November 10, I’d start the plan on Wednesday, November 11, and finish with race week ending around December 8–9. The structure will be three runs per week plus one optional mobility/strength day: one easy run, one quality session, and one long easy run. Most weeks will include a rest day before the long run. For the first week, keep everything conversational and short—about 30 minutes easy, 4–5 short strides, and a 5k long run. We can adjust volume once you tell me which days are tight. Does that starting framework work?",
+   "timestamp": "2026-11-03 11:23"
+  },
+  {
+   "role": "user",
+   "content": "That start date works. One constraint: my Cantonese classes moved from Thursday evenings to Tuesday evenings, so please keep Tuesday evenings free or very light. Unrelated: on my walk earlier, a street band called Marmere was playing outside the station.",
+   "timestamp": "2026-11-03 11:26"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a fun surprise on a walk. For the plan, I’ll make Tuesday a rest day or a very short easy morning run only—nothing in the evening. A simple week would be: Monday easy 30 minutes, Tuesday rest or 20 minutes easy AM, Wednesday quality session, Thursday easy 30 minutes plus 4×20-second strides, Friday rest, Saturday long easy run, Sunday walk/mobility. That keeps the hard work away from your class night and gives you a clear rhythm. If you prefer, we can shift the quality session to Thursday and keep Wednesday easy.",
+   "timestamp": "2026-11-03 11:28"
+  },
+  {
+   "role": "user",
+   "content": "Can you lay out each of the four weeks with distances and effort levels, and keep the final week lighter?",
+   "timestamp": "2026-11-03 11:28"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s the progression, all by effort: Week 1 (Nov 11–17): easy 30 min; quality 6×1 min brisk/2 min easy; long 5k. Week 2: easy 35 min; quality 5×3 min brisk/2 min easy; long 6k. Week 3: easy 35 min; quality 2×8 min steady/3 min easy; long 7k. Week 4 (Dec 2–8): easy 25 min; quality 3×3 min brisk/2 min easy; long 4–5k, then race-day 10k or a supported time trial. Keep Tuesday rest or 20 min easy AM throughout. Effort: easy = conversational; brisk/steady = controlled, able to speak in short phrases. Add 5 minutes of mobility after runs.",
+   "timestamp": "2026-11-03 11:30"
+  },
+  {
+   "role": "user",
+   "content": "How should I gauge the quality sessions by effort rather than exact pace? And should I do anything on rest days?",
+   "timestamp": "2026-11-03 11:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a simple three-zone effort scale. Easy: full sentences, nose-breathing possible. Brisk/steady: short sentences, controlled discomfort, never sprinting. Hard: only for the final 10–15 seconds of a stride, then stop. For the quality sessions, aim to finish each interval feeling like you could do one more. On rest days, keep it genuinely easy: a 10–15 minute walk, light mobility, or nothing. Avoid adding hidden cardio. If a quality session feels off, drop one interval and keep the rest easy. The long run should stay conversational—if you’re breathing hard, slow down. Tuesday remains rest or a short easy morning jog.",
+   "timestamp": "2026-11-03 11:34"
+  },
+  {
+   "role": "user",
+   "content": "Great. Can you give me a short race-week checklist and what to do if a run feels too hard?",
+   "timestamp": "2026-11-03 11:34"
+  },
+  {
+   "role": "assistant",
+   "content": "Race-week checklist: Monday easy 20–25 minutes; Tuesday rest or 15 minutes easy AM; Wednesday 3×2 minutes brisk with full recoveries; Thursday rest; Friday 15–20 minutes easy plus 4 short strides; Saturday 10k. Keep meals familiar, hydrate normally, lay out clothes, and avoid new shoes or a big caffeine change. If a run feels too hard, cut it short, slow to conversational effort, and don’t make up missed volume later. In race week, prioritize sleep and fresh legs over extra miles. If the 10k is a time trial, start controlled and negative-split it.",
+   "timestamp": "2026-11-03 11:34"
+  }
+ ],
+ "warnings": []
+}

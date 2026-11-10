@@ -48,6 +48,10 @@ class Event:
     session: int = -1
 
 
+# temporary events are stored under these item attributes
+ITEM_ATTR = {"trip": "current_city", "injury": "running_status", "class_pause": "class_status"}
+
+
 class Builder:
     def __init__(self, user_id: str, split: str, seed: int, used_markers: set[str]):
         self.rng = random.Random(f"{split}|{seed}|{user_id}")
@@ -150,9 +154,11 @@ class Builder:
             E(Event("restatement", a, q(0.25), n - 1))
 
     def place(self) -> None:
-        # Intros first, then the rest in time order of their windows; ties broken randomly.
-        order = sorted(self.events, key=lambda e: (e.kind != "intro", e.lo, self.rng.random()))
+        # Intros first, restatements last (they fill in around the changes), the rest in time order of
+        # their windows; ties broken randomly.
+        order = sorted(self.events, key=lambda e: (e.kind != "intro", e.kind == "restatement", e.lo, self.rng.random()))
         placed: dict[str, list[int]] = {}
+        occupied: dict[str, set[int]] = {}   # item attribute -> sessions that already mention it
         for e in order:
             lo, hi = e.lo, e.hi
             first = placed.get(e.attr, [])
@@ -171,16 +177,28 @@ class Builder:
             hi = max(hi, lo)
             hi = min(hi, self.n - 1)
             lo = min(lo, hi)
-            cands = list(range(lo, hi + 1))
+            # One item per attribute per session: two moves, or a move and "as you know, I live in ...",
+            # in the same conversation read oddly (T9). Events that no longer fit are dropped.
+            key = ITEM_ATTR.get(e.attr, e.attr) if e.kind == "temporary" else e.attr
+            cands = [x for x in range(lo, hi + 1) if x not in occupied.setdefault(key, set())]
+            if not cands:
+                if e.kind == "intro":
+                    raise RuntimeError(f"no session left for the intro of {e.attr}")
+                e.session = None   # materialise() only visits sessions 0..n-1, so the event is skipped
+                continue
             self.rng.shuffle(cands)
             cands.sort(key=lambda s: self.load[s])
             s = cands[0]
             e.session = s
             self.load[s] += 1
             placed.setdefault(e.attr, []).append(s)
+            occupied[key].add(s)
+        self.events = [e for e in self.events if e.session is not None]
         # Manager change follows a job change by 1-2 sessions when there is room.
         job = next(e for e in self.events if e.kind == "update" and e.attr == "employer")
-        s = min(self.n - 1, job.session + self.rng.choice([1, 2]))
+        after = [x for x in range(job.session + 1, self.n) if x not in occupied.get("manager", set())]
+        near = [x for x in after if x <= job.session + 2]
+        s = self.rng.choice(near) if near else (after[0] if after else min(self.n - 1, job.session + 1))
         self.events.append(Event("update", "manager", s, s, session=s))
         self.load[s] += 1
 
@@ -331,10 +349,14 @@ class Builder:
         self.distractors.setdefault(a, []).append((s, v, it["item_id"]))
 
     def m_noise(self, s: int) -> None:
-        while True:
-            m = cap(self.rng.choice(C._SYL) + self.rng.choice(C._END))
+        # two-part names give only 600 combinations, which run out around 50 users; fall back to three parts
+        for attempt in range(10_000):
+            parts = [C._SYL] * (1 if attempt < 200 else 2) + [C._END]
+            m = cap("".join(self.rng.choice(p) for p in parts))
             if m not in self.used_markers:
                 break
+        else:
+            raise RuntimeError("no unused noise marker left")
         self.used_markers.add(m)
         tmpl = self.rng.choice(C.NOISE[self.split])
         self.add_item(s, category="noise", attribute=None, value=None, marker=m, evidence=tmpl.format(m=m))

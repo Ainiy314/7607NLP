@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me plan a week of simple meal-prep lunches? I’d like a practical format I can repeat.",
+   "timestamp": "2026-09-24 10:50"
+  },
+  {
+   "role": "assistant",
+   "content": "A simple formula is: 1 grain + 1 protein + 2 vegetables + 1 sauce, packed in five containers. Choose one grain (rice, quinoa, couscous), two proteins (e.g., chicken thighs and chickpeas), and roast or steam two vegetables. Keep sauces separate. For variety, use the same base but swap seasoning: pesto, curry powder, or lemon-tahini. This keeps prep to one batch session and avoids five separate recipes. Start by listing the components you want, then I can turn them into a five-day menu and shopping list.",
+   "timestamp": "2026-09-24 10:50"
+  },
+  {
+   "role": "user",
+   "content": "I have a rabbit named Mochi. Can you include a five-day menu that uses similar ingredients?",
+   "timestamp": "2026-09-24 10:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a five-day menu using overlapping ingredients: Monday—rice, chickpeas, roasted peppers, lemon-tahini; Tuesday—rice, chicken, peppers, pesto; Wednesday—couscous, chickpeas, zucchini, yogurt sauce; Thursday—couscous, chicken, zucchini, lemon-tahini; Friday—rice, chickpeas, roasted carrots, pesto. Batch-cook rice and couscous, roast peppers, zucchini, and carrots, and cook chicken and chickpeas. Portion into containers and keep sauces separate. If you want vegetarian-only, use extra chickpeas or tofu instead of chicken.",
+   "timestamp": "2026-09-24 10:53"
+  },
+  {
+   "role": "user",
+   "content": "Also, my manager is Priya Nair. Could you add a shopping list for that menu?",
+   "timestamp": "2026-09-24 10:54"
+  },
+  {
+   "role": "assistant",
+   "content": "For that menu, buy: 2 cups rice, 1 cup couscous, 2 cans chickpeas, about 1½ lb chicken thighs (or extra chickpeas), 3 bell peppers, 2 zucchini, 4 carrots, 1 tub yogurt, 1 jar pesto, tahini, lemons, olive oil, salt, and pepper. Check your pantry first for rice, couscous, oil, and spices. Buy pre-cut vegetables if that saves time. Keep the list to one store trip. If you swap proteins, adjust the quantity so each container has a clear protein portion.",
+   "timestamp": "2026-09-24 10:55"
+  },
+  {
+   "role": "user",
+   "content": "Unrelated, but someone left a Brawick tote bag in the lift. What containers and storage times should I use?",
+   "timestamp": "2026-09-24 10:57"
+  },
+  {
+   "role": "assistant",
+   "content": "That’s a strange thing to find; building reception may be able to hold it. For containers, use five shallow glass or BPA-free plastic boxes with tight lids. Let food cool slightly before sealing, and keep sauces in small jars. Most cooked grain-and-vegetable lunches keep 4 days in the fridge; freeze Friday’s portion if you want it fresher. Reheat to steaming, and add fresh greens or herbs after reheating so they don’t wilt. Label containers with the day if that helps you grab them quickly.",
+   "timestamp": "2026-09-24 10:58"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple Sunday prep order so I’m not cooking for hours?",
+   "timestamp": "2026-09-24 11:00"
+  },
+  {
+   "role": "assistant",
+   "content": "Do this in about 60–75 minutes: 1) heat oven and start roasting carrots, peppers, and zucchini on two trays; 2) cook rice and couscous in parallel; 3) pan-cook chicken and warm chickpeas with spices; 4) mix two sauces—pesto and lemon-tahini; 5) cool everything for 10 minutes; 6) portion grain, protein, and vegetables into five containers; 7) add sauces to small jars; 8) refrigerate. Clean as you go. If you have less time, use microwave rice and pre-cut vegetables, and roast only one tray.",
+   "timestamp": "2026-09-24 11:00"
+  }
+ ],
+ "warnings": []
+}

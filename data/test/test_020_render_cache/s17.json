@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I’m Parker. I want to set up a morning routine that actually sticks. Can you help me build something simple?",
+   "timestamp": "2026-11-26 16:05"
+  },
+  {
+   "role": "assistant",
+   "content": "Hi Parker — yes. Start with a three-part anchor: a fixed wake cue, a short prep block, and a two-minute launch check. Choose one wake cue for the next seven days, lay out essentials the night before, and keep the first 20 minutes phone-free. Track only “done/not done” so it stays low-friction. I can turn this into a step-by-step template with placeholder times; just tell me whether you want it focused on getting out the door or on adding a calm start.",
+   "timestamp": "2026-11-26 16:06"
+  },
+  {
+   "role": "user",
+   "content": "Let’s focus on getting out the door. Also, the Brinlyn vending machine ate my coins again — annoying. Can you make the template flexible enough for rushed mornings?",
+   "timestamp": "2026-11-26 16:06"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Use a “core + optional” structure: core steps are wake cue, water, wash, dress, bag check, leave; optional steps are breakfast, reset, buffer. Put the optional steps in a separate column so you can drop them without renegotiating the whole morning. For rushed days, define a late-lane rule in advance: core steps only, plus a 60-second door check. Keep the checklist by the door. What core steps do you want in yours?",
+   "timestamp": "2026-11-26 16:09"
+  },
+  {
+   "role": "user",
+   "content": "I’d like the core steps to be simple and not too many. Can you show a sample timeline with placeholders instead of exact times?",
+   "timestamp": "2026-11-26 16:12"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a placeholder template. T–45: wake cue, water, no phone. T–35: wash and dress. T–25: breakfast slot (optional). T–15: bag check: keys, wallet, phone, charger, papers. T–10: five-minute reset (optional). T–5: buffer or stretch. T: final door check and leave. Write your real times beside the placeholders once, then keep the order fixed for two weeks. The sequence matters more than perfect timing.",
+   "timestamp": "2026-11-26 16:13"
+  },
+  {
+   "role": "user",
+   "content": "That works. Some mornings it's the usual rush at Maple Logistics, so I don’t want the plan to fall apart if I’m running late. How should I handle oversleeping?",
+   "timestamp": "2026-11-26 16:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Build a late lane into the template. If you’re behind, drop the optional steps and run only: wake cue, water, wash, dress, grab breakfast if available, bag check, leave. Pre-pack a small emergency kit the night before so late starts don’t require decisions. Use a 60-second door check: keys, wallet, phone, charger, papers. The aim is to preserve the core sequence, not every step. Review after two weeks and adjust only one placeholder at a time.",
+   "timestamp": "2026-11-26 16:16"
+  },
+  {
+   "role": "user",
+   "content": "What’s the best way to make this stick for the first couple of weeks without overcomplicating it?",
+   "timestamp": "2026-11-26 16:18"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a two-week minimum-viable rule: mark each morning green, yellow, or red. Green = full template, yellow = late lane, red = wake, water, dress, leave. Aim for no more than two reds in a row, and review every Sunday for five minutes. Keep one visible checklist by the door and one backup alarm across the room. Don’t add new steps until you’ve had seven straight days at yellow or better.",
+   "timestamp": "2026-11-26 16:21"
+  }
+ ],
+ "warnings": []
+}

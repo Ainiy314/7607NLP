@@ -1,0 +1,65 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me plan a week of simple meal-prep lunches? I switched my runs to Monday and Friday mornings instead of Monday and Wednesday mornings, so I’d like prep that doesn’t crowd those mornings.",
+   "timestamp": "2026-10-11 16:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Start with a two-session prep plan: a bigger Sunday session and a shorter midweek refresh. For five lunches, make one traybake protein plus roasted vegetables, one grain base, one bean or lentil pot, and two simple sauces. Portion into five containers: Monday and Tuesday from the Sunday cook; Wednesday through Friday from the midweek refresh. Keep Monday morning free by doing nothing but grabbing a container. On Friday, choose the lunch that needs no reheating or is easy to eat cold. I’ll keep the ingredient list short and give swaps so you’re not locked into one flavour.",
+   "timestamp": "2026-10-11 16:27"
+  },
+  {
+   "role": "user",
+   "content": "That framework works. Also my French lessons moved from Tuesday evenings to Monday evenings, so Monday prep should be very light—just assembly or reheating.",
+   "timestamp": "2026-10-11 16:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Then shift cooking away from Monday evening. Use Sunday for the main batch: roast chicken or tofu, roast vegetables, rice or couscous, and a jar sauce. Monday lunch is already portioned; Monday evening is just reheating or a cold plate. Wednesday refresh: cook lentils or beans, chop crunchy veg, and pack two more lunches. Keep Thursday and Friday as mix-and-match bowls. For simplicity, repeat one breakfast-style lunch if you want: boiled eggs, grain, greens, dressing. I’ll make the next table Monday to Friday with prep times under 20 minutes on Monday.",
+   "timestamp": "2026-10-11 16:33"
+  },
+  {
+   "role": "user",
+   "content": "I saw an old Pryvale cartoon on the flight screen—oddly soothing. Can you make the plan concrete with a Monday-to-Friday table and a short shopping list?",
+   "timestamp": "2026-10-11 16:33"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a nice distraction. Here’s a simple table: Monday, grain bowl with roasted protein, veg, and sauce; Tuesday, same components with a different sauce; Wednesday, lentil or bean salad with chopped veg; Thursday, wraps with protein, greens, and sauce; Friday, cold noodle or rice bowl. Shopping list: two proteins, two grains or bases, beans or lentils, three to four vegetables, greens, eggs if useful, and sauce ingredients such as yogurt, tahini, lemon, and herbs. Keep sauces separate until serving.",
+   "timestamp": "2026-10-11 16:35"
+  },
+  {
+   "role": "user",
+   "content": "Can you break down what to prep on Sunday versus Wednesday, with times?",
+   "timestamp": "2026-10-11 16:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Sunday, about 45–60 minutes: roast one protein and one tray of vegetables, cook one grain, make one sauce, and portion Monday and Tuesday lunches. Wednesday, about 20 minutes: cook lentils or beans, chop crunchy vegetables, make a second sauce, and portion Wednesday through Friday lunches. On Monday and Friday run mornings, just grab a container. On Monday evening, do no cooking—reheat or eat cold. Label containers with day names and keep sauces separate so nothing goes soggy.",
+   "timestamp": "2026-10-11 16:36"
+  },
+  {
+   "role": "user",
+   "content": "What’s a simple formula for swapping proteins, vegetables, and sauces without changing the prep plan?",
+   "timestamp": "2026-10-11 16:36"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this formula per lunch: one protein, one base, two vegetables, one sauce, plus an optional crunch. Protein swaps: chicken, tofu, beans, eggs, or tuna. Base swaps: rice, quinoa, couscous, or pasta. Vegetable swaps: roast hardy vegetables or use raw crunchy ones. Sauce swaps: yogurt-herb, tahini-lemon, tomato-chili, or vinaigrette. Keep the same cooking method and portion sizes, so the Sunday and Wednesday prep stays identical. Only the flavour components change.",
+   "timestamp": "2026-10-11 16:38"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a final checklist so I can shop and prep without overthinking it?",
+   "timestamp": "2026-10-11 16:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Final checklist: choose two proteins, two bases, one bean or lentil, three or four vegetables, greens, and two sauces. Check containers and labels. Sunday: roast, cook grain, make sauce, portion Monday and Tuesday. Wednesday: cook lentils or beans, chop veg, make sauce, portion Wednesday through Friday. Keep sauces separate, cool food before sealing, and label by day. Freeze any extra portion if you have one. On run mornings, grab and go; on Monday evening, reheat or assemble only.",
+   "timestamp": "2026-10-11 16:42"
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, I need help outlining a short presentation for colleagues. Before I forget: a pigeon sat on the Wexane sign all morning.",
+   "timestamp": "2026-10-15 13:33"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a patient observer. Happy to help with the outline. To make it useful, tell me the presentation’s goal, roughly how long it should run, and the one action you want colleagues to take afterward. If those aren’t settled yet, I can give you a flexible five-minute structure: opening hook, context, three key points, a quick how-to or demo section, and a close with next steps. We can then tighten it into slide titles and speaker notes.",
+   "timestamp": "2026-10-15 13:36"
+  },
+  {
+   "role": "user",
+   "content": "The topic isn’t fixed yet, so build a reusable outline. For any how-to section, the exception is learning new software, where I need every step spelled out.",
+   "timestamp": "2026-10-15 13:37"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this five-part skeleton: 1) Title slide — purpose in one sentence. 2) Context — why this matters now. 3) Three key points — one idea per slide, each with an example. 4) How-to/demo — numbered steps, screenshots, and a visible check-in after each step. 5) Close — recap, one action, and where to get help. For the software walkthrough, show the exact click path and pause between steps; avoid skipping menu names. Keep the whole deck to five or six slides and leave time for two questions.",
+   "timestamp": "2026-10-15 13:37"
+  },
+  {
+   "role": "user",
+   "content": "Can you suggest what goes on each slide? Also, running is still on Monday and Wednesday mornings.",
+   "timestamp": "2026-10-15 13:37"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. Slide 1: title and one-sentence purpose. Slide 2: the problem or opportunity, with a single concrete example. Slide 3: key point one — claim plus evidence. Slide 4: key point two — claim plus example. Slide 5: key point three or the how-to, using numbered steps and a screenshot per step. Slide 6: recap, the action you want, and a contact/next-step line. Keep bullets to five words or fewer, and put detail in speaker notes. Plan one timed run-through rather than several.",
+   "timestamp": "2026-10-15 13:40"
+  },
+  {
+   "role": "user",
+   "content": "Add short speaker notes and timing cues for each slide.",
+   "timestamp": "2026-10-15 13:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a compact timing plan for a five-minute version: Slide 1 — 20 seconds: “The purpose is…” Slide 2 — 40 seconds: one example of why it matters. Slides 3–5 — 60 seconds each: state the point, give one proof, then move on. Slide 6 — 60 seconds: recap and name the next action. Speaker notes should be prompts, not a script: three short bullets per slide, plus a transition line. Mark one “pause” after the how-to step and one “ask for questions” at the end. Rehearse once with a timer and trim any slide that runs over.",
+   "timestamp": "2026-10-15 13:44"
+  },
+  {
+   "role": "user",
+   "content": "Can you tighten this into a one-page checklist I can share with colleagues?",
+   "timestamp": "2026-10-15 13:44"
+  },
+  {
+   "role": "assistant",
+   "content": "One-page checklist: □ Purpose in one sentence. □ Six slides maximum. □ One idea per slide. □ Three key points, each with one example. □ How-to section uses numbered steps and screenshots. □ Each slide has three speaker-note prompts. □ Timing: 20/40/60/60/60/60 seconds. □ One pause after the demo and one question prompt. □ Close names a single next action. □ Rehearse once with a timer. □ Cut any bullet that does not support the action. Share this as a checklist and ask colleagues to flag gaps before the run-through.",
+   "timestamp": "2026-10-15 13:46"
+  }
+ ],
+ "warnings": []
+}

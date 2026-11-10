@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me turn these rough meeting notes into a short summary? Notes: budget review is done. Decision: hold launch until QA sign-off. Actions: confirm vendor quote; finalize timeline. Next check-in Thursday. Keep it under 100 words.",
+   "timestamp": "2026-10-13 18:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a short summary under 100 words: The budget review is complete. The launch will be held until QA signs off. Two actions remain: confirm the vendor quote and finalize the timeline. The next check-in is Thursday. If you want, I can turn this into bullets or a chat-ready version.",
+   "timestamp": "2026-10-13 18:30"
+  },
+  {
+   "role": "user",
+   "content": "That's close. Can you make it more action-oriented and put decisions before actions? I've cut out chicken too, so fish is the only meat I eat now.",
+   "timestamp": "2026-10-13 18:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure—here's a decision-first, action-oriented version: Decision: hold launch until QA sign-off. Status: budget review complete. Actions: 1) confirm vendor quote, 2) finalize timeline. Next check-in: Thursday. On the food note, understood—I'll keep the summary free of anything unrelated. If you want it even tighter, I can strip the status line or fold it into the decision.",
+   "timestamp": "2026-10-13 18:30"
+  },
+  {
+   "role": "user",
+   "content": "Better. Add a line that the timeline is still provisional. Also someone left a Quolyn tote bag in the lift.",
+   "timestamp": "2026-10-13 18:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Updated: Decision: hold launch until QA sign-off. Status: budget review complete; timeline is still provisional. Actions: confirm vendor quote and finalize timeline. Next check-in: Thursday. On the tote bag, that sounds like a lost item—building reception or lost-and-found is usually the quickest route.",
+   "timestamp": "2026-10-13 18:35"
+  },
+  {
+   "role": "user",
+   "content": "Good. Can you compress it to three bullets for a chat message? I switched my runs to Friday mornings instead of Tuesday and Saturday mornings.",
+   "timestamp": "2026-10-13 18:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a three-bullet chat version: • Decision: hold launch until QA sign-off. • Status: budget review complete; timeline remains provisional. • Actions: confirm vendor quote and finalize timeline before Thursday's check-in. Want a version with a single 'next step' line at the end?",
+   "timestamp": "2026-10-13 18:40"
+  },
+  {
+   "role": "user",
+   "content": "Yes—add a one-line 'next step' that says confirm vendor quote before Thursday.",
+   "timestamp": "2026-10-13 18:42"
+  },
+  {
+   "role": "assistant",
+   "content": "Final chat version: • Decision: hold launch until QA sign-off. • Status: budget review complete; timeline remains provisional. • Actions: finalize timeline. Next step: confirm vendor quote before Thursday. This keeps the decision first, actions clear, and the next step explicit. If you paste it as-is, it should work in a chat thread.",
+   "timestamp": "2026-10-13 18:45"
+  }
+ ],
+ "warnings": []
+}

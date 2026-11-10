@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you help me outline a short presentation for colleagues? I want something clear and useful, around 10 minutes, and easy to hand off.",
+   "timestamp": "2026-10-02 09:19"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. For a 10-minute talk, use a five-part skeleton: 1) opening (30 sec): the problem or question; 2) context (1 min): why it matters now; 3) three key points (5 min): one idea per point with a concrete example; 4) recommendation (2 min): what you want colleagues to do or decide; 5) close and questions (1.5 min). Put one message per slide: six or seven slides max. For handoff, add speaker notes with timing and a short “if I’m not there” cue. What’s the topic or decision you need colleagues to leave with?",
+   "timestamp": "2026-10-02 09:20"
+  },
+  {
+   "role": "user",
+   "content": "I'm away in Kuala Lumpur for a design conference until October 10, so I need a draft I can share before I go. Can you make the outline handoff-friendly?",
+   "timestamp": "2026-10-02 09:20"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—build it as a one-page outline plus speaker notes. Header: audience, objective, 10-minute limit. Then list each slide with a single headline, two to four bullets, the example you’ll say aloud, and timing. Add a handoff-notes section: what the presenter must emphasise, what can be skipped, and how to handle likely questions. Since you’re sharing before you go, name a stand-in and put their cue in the notes. Keep the deck editable and avoid making it depend on you being live.",
+   "timestamp": "2026-10-02 09:22"
+  },
+  {
+   "role": "user",
+   "content": "Also, my neighbour's Tamorn wind chime kept me up—how many slides should I actually aim for?",
+   "timestamp": "2026-10-02 09:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep it simple. Aim for six slides: title/objective, context, three key-point slides, and a recommendation/next-steps slide. If you need a question slide, make it a seventh but don’t count it as content. For a 10-minute talk, that’s roughly 1–1.5 minutes per content slide. Put details in speaker notes instead of crowding the slides. A tight six-slide deck is easier to hand off and less likely to derail if discussion runs long.",
+   "timestamp": "2026-10-02 09:28"
+  },
+  {
+   "role": "user",
+   "content": "For the closing slide, should I include a team lunch note? my sister can't have dairy, so it came to mind—not central, just a thought.",
+   "timestamp": "2026-10-02 09:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep the closing slide focused on the decision or next step. A lunch note belongs only if lunch logistics are part of the ask; then use one neutral line like “Lunch follows; logistics will be shared separately.” Otherwise, mention it verbally after questions. This keeps the deck tight and the handoff clear. The closing slide should still end with the specific action, owner, and timing so colleagues know exactly what happens next.",
+   "timestamp": "2026-10-02 09:31"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me the final 10-minute version as bullet points I can paste into a doc?",
+   "timestamp": "2026-10-02 09:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a paste-ready outline. **Title/objective**—what colleagues should decide or do. **Context**—why now, one sentence. **Key point 1**—headline, evidence/example, implication. **Key point 2**—same structure. **Key point 3**—same structure. **Recommendation**—the specific ask, owner, timing. **Close**—one-sentence recap plus questions. Timing: 0:30 opening, 1:00 context, 5:00 key points, 2:00 recommendation, 1:30 questions. Handoff notes: mark must-say lines, optional details, and likely questions. Use one headline per slide and put supporting detail in notes.",
+   "timestamp": "2026-10-02 09:32"
+  }
+ ],
+ "warnings": []
+}

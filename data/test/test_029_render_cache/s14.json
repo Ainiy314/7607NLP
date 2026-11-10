@@ -1,0 +1,45 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need help drafting a cover letter opening paragraph for a game studio role. Can you give me a strong first paragraph that sounds specific and not generic?",
+   "timestamp": "2026-11-13 16:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. A strong opening should do three things: name the role/studio, make a specific connection to their work, and signal one relevant strength. Avoid 'I am writing to apply.' Try a structure like: 'I’m drawn to [studio] because [specific reason], and my work on [project] has prepared me to [value].' Keep it to 3–4 sentences. The first sentence should be under 25 words and the last should transition into your evidence. If you share the role, I can tighten the hook.",
+   "timestamp": "2026-11-13 16:17"
+  },
+  {
+   "role": "user",
+   "content": "One thing I could mention is that everyone at Kestrel Games has been so welcoming since I started, but I don't want it to sound like I'm just name-dropping.",
+   "timestamp": "2026-11-13 16:19"
+  },
+  {
+   "role": "assistant",
+   "content": "Use it as a culture-fit signal, not a name-drop. Put it in one clause that connects their welcome to how you work—for example, 'That experience has made me attentive to onboarding and collaboration.' Then pivot immediately to the role and what you offer. Don’t spend more than one sentence on it; the rest of the paragraph should be about the studio’s needs. If the role is collaborative or client-facing, this detail is especially useful.",
+   "timestamp": "2026-11-13 16:19"
+  },
+  {
+   "role": "user",
+   "content": "By the way, a Glengrove poster fell off the wall in the lobby earlier. I've moved onto a new project, writing an offline mode for a note-taking app, and I wonder if that's worth mentioning.",
+   "timestamp": "2026-11-13 16:21"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds like a small lobby mishap. Yes, mention the project if it maps to the role, but keep it lean. Frame it as evidence of ownership: name the project, then add one concrete skill or outcome, then connect it to the studio’s work. Avoid explaining the whole app. A useful pattern is: 'I've moved onto a new project... which has strengthened my ability to [relevant skill].' Make the skill the point, not the task list.",
+   "timestamp": "2026-11-13 16:23"
+  },
+  {
+   "role": "user",
+   "content": "Should I say the new project's deadline is January 2 to show I work well under time pressure?",
+   "timestamp": "2026-11-13 16:25"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes, but keep it as proof of planning, not a boast. Here's an opening paragraph you can adapt: 'I'm excited to apply for [role] at [studio]. Since joining Kestrel Games, I've been struck by how welcoming the team is, and that experience has shaped how I approach collaboration and onboarding. I've moved onto a new project, writing an offline mode for a note-taking app, which has given me a concrete example of building focused, user-facing functionality. With the new project's deadline on January 2, I'm also practicing clear prioritization and early communication about tradeoffs. I'd bring that same clarity and follow-through to [studio].'",
+   "timestamp": "2026-11-13 16:28"
+  }
+ ],
+ "warnings": []
+}

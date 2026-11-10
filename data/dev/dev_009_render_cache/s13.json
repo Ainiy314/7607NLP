@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Can you design a four-week 10k training plan? I’d like it structured week by week, with clear sessions and rest days.",
+   "timestamp": "2026-11-04 20:10"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a four-week template with three runs plus optional cross-training. Week 1: easy 30 min; 6×2 min brisk with 2 min easy; long 5–6 km. Week 2: easy 35 min; 20 min tempo as 5 easy/10 steady/5 easy; long 6–7 km. Week 3: easy 35 min; 5×3 min brisk with 90 sec easy; long 7–8 km. Week 4: easy 25 min; 4×1 min brisk with 2 min easy; long 8 km, or race 10k if ready. Keep easy days conversational and take at least two rest days. Tell me your current comfortable distance and I’ll tighten the numbers.",
+   "timestamp": "2026-11-04 20:13"
+  },
+  {
+   "role": "user",
+   "content": "The structure works. Can you make the quality sessions more specific—effort levels, warm-up, cool-down—so I don’t guess? I've switched from Buffer to Canva for my work, so I want the plan easy to follow at a glance.",
+   "timestamp": "2026-11-04 20:13"
+  },
+  {
+   "role": "assistant",
+   "content": "Use effort rather than exact pace. Warm up 10 min easy, then do the quality block at “comfortably hard” for brisk intervals—about 7/10 effort—or “steady” for tempo, about 6/10. Cool down 8–10 min easy. Keep recoveries truly easy so the next rep stays controlled. For the tempo session, run the middle block at a pace where you can speak in short phrases, not full sentences. A clear at-a-glance layout makes sense, especially when a tool switch adds mental load; put the session target in bold and keep the rest as simple notes.",
+   "timestamp": "2026-11-04 20:14"
+  },
+  {
+   "role": "user",
+   "content": "What should the long-run progression be, and how hard should the final week feel? Also, the Thalwick kiosk near the pier was closed today, so I ended up walking longer than planned.",
+   "timestamp": "2026-11-04 20:15"
+  },
+  {
+   "role": "assistant",
+   "content": "Progress the long run gradually: 5–6 km, then 6–7 km, then 7–8 km, then 8 km or your 10k in Week 4. Keep the effort easy—conversational, around 4–5/10—and finish feeling like you could continue. In the final week, cut total volume by roughly 25–30%, keep one short set of brisk touches, and avoid a hard long run. The last long run should feel controlled, not like a test. Sorry the kiosk was closed—hope the extra walk was manageable.",
+   "timestamp": "2026-11-04 20:15"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn this into a simple weekly checklist I can copy into a note?",
+   "timestamp": "2026-11-04 20:16"
+  },
+  {
+   "role": "assistant",
+   "content": "Weekly checklist: ☐ Easy run 25–35 min at conversational effort. ☐ Quality session: warm up 10 min, do the week’s reps or tempo block, cool down 8–10 min. ☐ Long run at easy effort—distance from the week’s target. ☐ Optional cross-training 20–30 min, easy. ☐ Two full rest days. ☐ Note how the quality session felt: easy / right / too hard. For Week 4, replace the long run with 8 km easy or the 10k, and keep everything else shorter.",
+   "timestamp": "2026-11-04 20:18"
+  },
+  {
+   "role": "user",
+   "content": "What should I do if a session feels too hard or I miss one?",
+   "timestamp": "2026-11-04 20:18"
+  },
+  {
+   "role": "assistant",
+   "content": "If a session feels too hard, drop the pace or effort first: make easy runs slower, cut quality reps by one or two, and shorten the long run rather than pushing through. If you miss one session, don’t double up—just continue with the next planned run. If you miss two or more in a week, repeat that week’s structure at reduced volume before moving on. The goal is consistency, not cramming.",
+   "timestamp": "2026-11-04 20:18"
+  }
+ ],
+ "warnings": []
+}

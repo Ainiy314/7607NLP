@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I’m planning a small user study and need help drafting a short interview guide. Can you suggest a structure and a few open-ended questions I can adapt?",
+   "timestamp": "2026-11-12 15:38"
+  },
+  {
+   "role": "assistant",
+   "content": "Sure. For a small study, keep the guide to 8–10 questions and 30–40 minutes. Structure: (1) warm-up and consent reminder, (2) context—how they currently handle the task, (3) a recent concrete walkthrough, (4) pain points and workarounds, (5) wrap-up. Use open prompts like “Walk me through the last time you…” and “What was hardest about that?” Avoid yes/no and leading questions. Ask one question at a time, then probe with “Can you say more?” or “What happened next?” I can turn this into a full question list next.",
+   "timestamp": "2026-11-12 15:38"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. Unrelated, but the Granrow kiosk near the pier was closed today. Anyway, please give me the actual interview questions.",
+   "timestamp": "2026-11-12 15:41"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry the kiosk was closed—hope you found something else. Here’s a draft question set: 1) Tell me about the last time you did [task]. 2) What prompted you to do it that way? 3) Walk me through the steps, including any tools or people involved. 4) What felt easy or smooth? 5) Where did you hesitate, backtrack, or improvise? 6) What did you do to work around that? 7) If you could change one part of that experience, what would it be? 8) Who else is affected by how this works? 9) What would make you trust a different approach? 10) Is there anything I should have asked but didn’t? Adapt the bracketed part to your study.",
+   "timestamp": "2026-11-12 15:43"
+  },
+  {
+   "role": "user",
+   "content": "I switched my runs to Thursday mornings instead of Monday and Friday mornings, so I have a bit more time midweek to refine this. Can you add follow-up probes for when answers stay vague?",
+   "timestamp": "2026-11-12 15:44"
+  },
+  {
+   "role": "assistant",
+   "content": "Good follow-up probes: “What do you mean by [term]?” “Can you give me a specific example?” “What happened just before that?” “What were you trying to accomplish at that moment?” “How did you decide what to do next?” “What else was going on around you?” “Was that typical, or unusual?” “How often does that happen?” “What would ‘better’ look like?” Keep probes neutral and short; let silence do work. If someone gives an opinion, ask for the story behind it. If they generalise (“usually”), redirect to one recent instance.",
+   "timestamp": "2026-11-12 15:47"
+  },
+  {
+   "role": "user",
+   "content": "How should I handle consent and recording for a small study, and should I pilot the guide first?",
+   "timestamp": "2026-11-12 15:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—pilot with one or two people outside the main sample and time it. For consent, use a short plain-language form: purpose, what participation involves, voluntary nature, right to skip questions or stop, recording/notes, who will access data, retention, and contact. Ask permission again before recording and note if they decline. For a small study, a simple verbal script plus a one-page form is usually enough, but follow your organisation’s policy. During the session, read the consent points aloud, answer questions, and keep the recording separate from identifying details.",
+   "timestamp": "2026-11-12 15:47"
+  },
+  {
+   "role": "user",
+   "content": "Can you turn this into a one-page discussion guide with timing and a final checklist?",
+   "timestamp": "2026-11-12 15:47"
+  },
+  {
+   "role": "assistant",
+   "content": "Here’s a compact one-pager: Header—study title, date, interviewer, consent confirmed. 0–5 min: welcome, consent, recording permission, no right answers. 5–10: warm-up and context. 10–25: recent-instance walkthrough with probes. 25–32: pain points, workarounds, impact. 32–38: improvement ideas and trust. 38–40: wrap-up—“anything I should have asked?” Checklist: pilot done, questions ordered, probes ready, consent forms, recorder tested, note-taking plan, timer, thank-you, and debrief notes within 24 hours. Keep the guide to one page and bold only the must-ask questions so you can stay flexible.",
+   "timestamp": "2026-11-12 15:50"
+  }
+ ],
+ "warnings": []
+}

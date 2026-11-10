@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "My weekly to-do list is a mess—everything is in one long note and I keep bouncing between items. Can you help me organize it into something workable? Also, the Falbrel ferry was ten minutes late.",
+   "timestamp": "2026-09-28 14:41"
+  },
+  {
+   "role": "assistant",
+   "content": "That ferry delay sounds frustrating—hopefully the rest of the day went more smoothly. For the list, start by splitting it into three buckets: must-do this week, should-do if time allows, and quick admin/errands. Then mark any fixed commitments and estimate each task in 15/30/60-minute blocks. Pick no more than three must-dos per day, and leave one buffer block for spillover. Keep the quick tasks in a separate batch list so they don’t interrupt focused work. This turns one overwhelming note into a short daily plan you can actually finish.",
+   "timestamp": "2026-09-28 14:43"
+  },
+  {
+   "role": "user",
+   "content": "Okay, sorting makes sense. One fixed constraint: I have Cantonese classes on Friday evenings. How should I build the week around that?",
+   "timestamp": "2026-09-28 14:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Treat Friday evening as blocked and plan backward from it. Put demanding work earlier in the week—Monday to Thursday—and keep Friday lighter for admin, errands, or a short review. If class prep matters, add one small task Thursday rather than letting Friday become crowded. In your weekly list, show the class as a fixed calendar item, not a to-do. Then schedule only two or three priority tasks on Friday daytime, plus a 20-minute shutdown review. That keeps the week realistic and prevents Friday from turning into a catch-all.",
+   "timestamp": "2026-09-28 14:45"
+  },
+  {
+   "role": "user",
+   "content": "That helps. I also need to account for a big project—the deadline for my project is November 1. How do I fit project work into a weekly list without letting it crowd out everything else?",
+   "timestamp": "2026-09-28 14:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep the project on its own mini-list and translate it into weekly milestones. Work backward from November 1: decide what must be finished each week, then reserve two protected project blocks in the week—not a vague “work on project” item. Put at most one project task on any day’s top three, so routine work still gets done. Review the milestone every Friday and adjust next week’s blocks. If a week gets busy, shrink the block rather than deleting it. This keeps steady progress without letting the project swallow the whole list.",
+   "timestamp": "2026-09-28 14:50"
+  },
+  {
+   "role": "user",
+   "content": "I like the separate project list. What should I do with the small errands and one-off tasks that clutter the main list?",
+   "timestamp": "2026-09-28 14:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Move them to a “batch list” and handle them in two short windows—say mid-morning and late afternoon—rather than scattering them through the day. Apply a quick filter: if it takes under two minutes, do it immediately; if it needs a trip or multiple steps, group it with similar errands; if it’s neither urgent nor important, park it for a weekly review. Keep only today’s three priority tasks on the main list. The batch list stays visible but secondary, so small items stop crowding out focused work.",
+   "timestamp": "2026-09-28 14:53"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple template I can copy for the week? I want something I can review in five minutes each morning.",
+   "timestamp": "2026-09-28 14:53"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this: Weekly Top 3 — 1) ___ 2) ___ 3) ___; Fixed commitments — Friday evening class; Project milestone — one outcome + two protected blocks; Quick-task batches — errands, admin, messages; Daily plan — three must-dos + one buffer block; Parking lot — not this week; Friday review — what moved, what slipped, next milestone. Each morning, read only the Top 3, today’s must-dos, and the buffer. If something new arrives, put it in the parking lot unless it truly must displace a top-three item. That keeps the review to five minutes.",
+   "timestamp": "2026-09-28 14:55"
+  }
+ ],
+ "warnings": []
+}

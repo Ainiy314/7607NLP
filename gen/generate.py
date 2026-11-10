@@ -47,13 +47,15 @@ def main(argv: list[str] | None = None) -> None:
     (base / "scripts").mkdir(parents=True, exist_ok=True)
     ids = [f"{args.split}_{i:03d}" for i in range(args.start, args.start + args.n)]
     paths = [base / "scripts" / f"{uid}.script.json" for uid in ids]
-    used = existing_markers(Path(args.data), set(paths))
+    # every script already on disk counts, including the ones in this range that are reused; skipping
+    # them let regenerated users reuse names of kept users in the same split (FINDINGS F14)
+    used = existing_markers(Path(args.data), set())
     for uid, p in zip(ids, paths):
         if p.exists():
             continue
         script = generate_script(uid, args.split, seed=int(uid.split("_")[1]), used_markers=used)
         p.write_text(json.dumps(script, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"script {p.relative_to(ROOT)}: {len(script['sessions'])} sessions, "
+        print(f"script {p}: {len(script['sessions'])} sessions, "
               f"{sum(len(c['probes']) for c in script['checkpoints'])} probes")
     if args.scripts_only:
         return
@@ -74,7 +76,7 @@ def main(argv: list[str] | None = None) -> None:
                 print(f"FAILED {p.name}: {e}", flush=True)
                 continue
             errs = validate(out)
-            print(f"{out.relative_to(ROOT)}: {'OK' if not errs else errs}"
+            print(f"{out}: {'OK' if not errs else errs}"
                   + (f"; unplanned facts kept in {sorted(warnings)}" if warnings else ""), flush=True)
     if failed:
         sys.exit(f"{len(failed)} user(s) failed: {failed}")

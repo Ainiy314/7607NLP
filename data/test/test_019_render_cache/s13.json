@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I'm still unpacking boxes at my new place in Tseung Kwan O, and I need help preparing questions for a doctor's appointment. I don't want to freeze up or forget what to ask. Can you help me build a short, practical list?",
+   "timestamp": "2026-10-22 20:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Start by writing your top three concerns in one line each, then turn each into a question. A practical structure: 1) What could be causing this? 2) What tests or exams do you recommend, and why? 3) What are the treatment options, including doing nothing for now? 4) What side effects or warning signs should I watch for? 5) When should I follow up if nothing changes? Also ask: What should I do if symptoms get worse before then? Keep the list to five or six questions so it stays usable.",
+   "timestamp": "2026-10-22 20:38"
+  },
+  {
+   "role": "user",
+   "content": "That structure helps. Also, my piano lessons are now on Tuesday evenings instead of Thursday evenings, so my week is a bit reshuffled. I want to keep the prep simple. What should I bring to the appointment besides the question list?",
+   "timestamp": "2026-10-22 20:40"
+  },
+  {
+   "role": "assistant",
+   "content": "Bring a one-page summary: your main concern and timeline, any relevant test results or records you already have, and a current medication list if you use one. Add a blank space for notes and take a pen. If you can, bring someone to listen or ask follow-ups. During the visit, write down the doctor’s exact words for diagnosis, next steps, and follow-up timing. Before you leave, repeat back: “So my next steps are…” That catches misunderstandings early and gives you a clear plan.",
+   "timestamp": "2026-10-22 20:42"
+  },
+  {
+   "role": "user",
+   "content": "Good. One more scheduling wrinkle: I now report to Daniel Wong instead of Tom Fischer, so work has been busier. I still want a realistic way to review my questions beforehand. How should I rehearse or prioritise them?",
+   "timestamp": "2026-10-22 20:45"
+  },
+  {
+   "role": "assistant",
+   "content": "Prioritise by what changes a decision: put your most worrying symptom or question first, then anything about tests, treatment, and follow-up. Rehearse by reading each question aloud once and adding a one-sentence reason you’re asking it. If time is tight, use a three-question core: What is this? What do we do next? What should make me come back sooner? Keep the rest as backup. On the day, hand the list to the doctor if you feel rushed—that’s normal and often speeds things up.",
+   "timestamp": "2026-10-22 20:46"
+  },
+  {
+   "role": "user",
+   "content": "Thanks. I’ll do that. Anyway, the Quilorn ferry was ten minutes late, so I’m running behind today. Could you give me a compact version I can copy into a notes app—maybe six questions with blanks for answers?",
+   "timestamp": "2026-10-22 20:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Noted on the delay—here’s a compact version: 1) What might be causing my main concern? 2) What tests or exams do you recommend, and what will they show? 3) What are the treatment options, including waiting and watching? 4) What side effects or warning signs should I watch for? 5) What should I do if things get worse before my next visit? 6) When should I follow up, and what should trigger an earlier call? Leave a blank line under each for the doctor’s answer.",
+   "timestamp": "2026-10-22 20:47"
+  },
+  {
+   "role": "user",
+   "content": "This is exactly what I needed. I’ll keep it to six questions and fill in the blanks during the appointment. Can you also suggest a quick way to check afterward that I understood the plan correctly?",
+   "timestamp": "2026-10-22 20:48"
+  },
+  {
+   "role": "assistant",
+   "content": "Use a short “teach-back” check before you leave: say, “Let me repeat the plan to make sure I’ve got it,” then summarise the diagnosis, next test or treatment, and follow-up timing in your own words. Ask the doctor to correct anything you missed. Write down the final plan in two columns: “What I do” and “What the doctor/clinic does.” Photograph the page if that helps. If anything is still unclear, ask one closing question: “What’s the single most important thing I should remember?”",
+   "timestamp": "2026-10-22 20:51"
+  }
+ ],
+ "warnings": []
+}

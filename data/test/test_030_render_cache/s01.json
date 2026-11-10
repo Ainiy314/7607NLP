@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I want to plan a home office desk setup, so please give me answers in brief bullets.",
+   "timestamp": "2026-09-07 12:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Start with the basics:\n• Measure the room and mark door/window clearance.\n• Choose a desk at least 120 cm wide and 60–75 cm deep if space allows.\n• Put the monitor at arm’s length, top near eye level.\n• Pick an adjustable chair with lumbar support.\n• Plan one power strip and a simple cable route before buying.\n• Use layered lighting: overhead plus a desk lamp.\nKeep the first setup simple and adjust after a week of real use.",
+   "timestamp": "2026-09-07 12:23"
+  },
+  {
+   "role": "user",
+   "content": "Anyway, my neighbour's Teslyn wind chime kept me up. Should I pick a fixed desk or an adjustable one?",
+   "timestamp": "2026-09-07 12:23"
+  },
+  {
+   "role": "assistant",
+   "content": "Sorry you lost sleep—keep this decision simple.\n• Fixed desk: cheaper, sturdier, fewer moving parts.\n• Adjustable desk: better if you may stand or share the space.\n• Prioritise depth and width over fancy features.\n• Check height range against your seated elbow height.\n• Leave room for a monitor arm and cable tray.\nIf unsure, a fixed desk with an adjustable chair is the lower-risk choice.",
+   "timestamp": "2026-09-07 12:26"
+  },
+  {
+   "role": "user",
+   "content": "How should I set up the monitor and keyboard?",
+   "timestamp": "2026-09-07 12:27"
+  },
+  {
+   "role": "assistant",
+   "content": "Use these ergonomic checkpoints:\n• Monitor top roughly at eye level; screen about an arm’s length away.\n• Centre the main screen; angle a second monitor slightly inward.\n• Keep keyboard and mouse close so elbows stay near 90°.\n• Support forearms; wrists should stay neutral.\n• Feet flat, or use a footrest if the chair height needs it.\n• Take a 5-minute movement break every hour.\nAdjust one thing at a time and notice what feels easier.",
+   "timestamp": "2026-09-07 12:27"
+  },
+  {
+   "role": "user",
+   "content": "What’s the simplest way to handle storage and cable clutter?",
+   "timestamp": "2026-09-07 12:29"
+  },
+  {
+   "role": "assistant",
+   "content": "Keep clutter control basic:\n• Add one drawer unit or two shelves within arm’s reach.\n• Use a cable tray under the desk and a power strip mounted there.\n• Route one bundle down the desk leg with clips or sleeve.\n• Label chargers and keep daily items in a single tray.\n• Leave at least 10 cm clearance behind the desk for airflow.\n• Avoid stacking papers on the desk; use one inbox folder.\nDo this before adding decor, and the desk will stay usable.",
+   "timestamp": "2026-09-07 12:31"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a simple order of steps and a short shopping checklist?",
+   "timestamp": "2026-09-07 12:31"
+  },
+  {
+   "role": "assistant",
+   "content": "Use this sequence:\n• Measure the space and confirm door/window clearance.\n• Buy desk and chair first; assemble and test heights.\n• Add monitor arm or stand, keyboard, mouse, and lamp.\n• Install cable tray, power strip, and clips.\n• Set monitor distance and chair support, then test for a week.\nShopping checklist: desk, adjustable chair, monitor stand/arm, lamp, cable tray, power strip, clips, footrest if needed.\nKeep receipts until the setup feels right.",
+   "timestamp": "2026-09-07 12:34"
+  }
+ ],
+ "warnings": []
+}
