@@ -1,0 +1,52 @@
+[
+ {
+  "role": "user",
+  "content": "I want to plan a week of simple meal-prep lunches. I'm vegetarian, so no meat or fish, and I'd like each lunch to reheat well.",
+  "timestamp": "2026-09-06 17:48"
+ },
+ {
+  "role": "assistant",
+  "content": "Start with five simple bases: chickpea-quinoa bowls with cucumber, tomato, and lemon-tahini; red lentil soup with carrots and spinach; roasted vegetable pasta with white beans; black bean and corn burrito bowls with rice; and tofu-vegetable stir-fry with rice. Batch cook rice and roast vegetables once, then portion into five containers. Keep dressings separate. Use sunflower or pumpkin seeds for crunch. Freeze two portions if your week gets busy. That gives variety without much cooking, and each lunch reheats well.",
+  "timestamp": "2026-09-06 17:51"
+ },
+ {
+  "role": "user",
+  "content": "That sounds good. I'm allergic to peanuts, so please keep everything peanut-free.",
+  "timestamp": "2026-09-06 17:53"
+ },
+ {
+  "role": "assistant",
+  "content": "Good to know. Keep all five lunches peanut-free: read labels on sauces, stock cubes, spice blends, and any snack add-ons; avoid peanut oil and may-contain-peanuts warnings; use sunflower or pumpkin seeds for crunch; swap peanut butter for sunflower-seed butter only if the label is clear. Clean boards and knives before prep, and store your portions away from any peanut products. For the stir-fry, use a simple soy-ginger dressing instead of satay. If you want, I can turn this into a five-day prep schedule.",
+  "timestamp": "2026-09-06 17:55"
+ },
+ {
+  "role": "user",
+  "content": "I'd like a plan that doesn't take all day; my cat Miso will keep me company in the kitchen.",
+  "timestamp": "2026-09-06 17:58"
+ },
+ {
+  "role": "assistant",
+  "content": "Do it in three parallel tracks: oven for roasted veg and tofu; stovetop for lentils and rice; counter for chopping. Step 1: roast a tray of peppers, courgette, and chickpeas at 200°C. Step 2: simmer red lentils with stock and carrots. Step 3: cook rice and portion black beans. Step 4: mix lemon-tahini and soy-ginger dressings. Step 5: cool, label five containers, and refrigerate three and freeze two. Clean surfaces first for peanut safety. Total active time is about 50 minutes.",
+  "timestamp": "2026-09-06 17:59"
+ },
+ {
+  "role": "user",
+  "content": "Anyway, a bus went past with a huge Quorrin perfume advert, and it reminded me I need a shopping list for these lunches.",
+  "timestamp": "2026-09-06 18:01"
+ },
+ {
+  "role": "assistant",
+  "content": "Here’s a compact list for five lunches: 1 can chickpeas, 1 can black beans, 1 block firm tofu, 1 bag red lentils, 1 bag rice, 1 box pasta, 2 tins chopped tomatoes, 1 carton stock, 2 courgettes, 2 peppers, 1 bag carrots, 1 bag spinach, 1 cucumber, 2 tomatoes, 1 lemon, tahini, soy sauce, ginger, garlic, olive oil, sunflower seeds. Check every sauce and stock label for peanuts. Skip peanut oil and satay. If fresh herbs are pricey, use dried. You can swap tofu for extra beans.",
+  "timestamp": "2026-09-06 18:01"
+ },
+ {
+  "role": "user",
+  "content": "Could you give me a quick container and reheating guide? I want to keep it simple.",
+  "timestamp": "2026-09-06 18:03"
+ },
+ {
+  "role": "assistant",
+  "content": "Use five 500–700 ml containers. Keep dressing separate in small jars. Refrigerate three lunches for up to three days; freeze two portions, then thaw overnight in the fridge. Reheat rice, lentils, pasta, and stir-fry until steaming hot; keep cucumber and tomato fresh out. Stir soup and add spinach after reheating. Label containers with contents and date. For peanut safety, don’t share utensils with any peanut products and wash lids well. If you want, I can convert the five lunches into a printable one-page checklist.",
+  "timestamp": "2026-09-06 18:03"
+ }
+]

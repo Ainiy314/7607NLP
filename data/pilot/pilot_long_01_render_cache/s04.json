@@ -1,0 +1,52 @@
+[
+ {
+  "role": "user",
+  "content": "Hi, I need help building a week-by-week timeline for a design project. Just so you know, the checkout redesign is due on October 30.",
+  "timestamp": "2026-09-17 13:25"
+ },
+ {
+  "role": "assistant",
+  "content": "Absolutely, Jordan. A practical way to frame this is six working weeks plus a short close-out, using Fridays as review/buffer days. For example: Sep 17–20 audit and scope; Sep 21–27 flows and wireframes; Sep 28–Oct 4 visual direction; Oct 5–11 high-fidelity screens; Oct 12–18 prototype; Oct 19–25 usability fixes; Oct 26–30 final QA and handoff. Each week should end with one concrete artifact and a 30-minute review. I’d keep the plan flexible until dependencies are confirmed, but this gives you a realistic spine for the checkout redesign.",
+  "timestamp": "2026-09-17 13:25"
+ },
+ {
+  "role": "user",
+  "content": "That structure looks workable. Please keep meetings out of early mornings and Thursday nights: my Japanese lessons are on Thursday evenings, and I run on Monday and Wednesday mornings. I can still do async reviews.",
+  "timestamp": "2026-09-17 13:26"
+ },
+ {
+  "role": "assistant",
+  "content": "Good constraints. I’d schedule live reviews Tuesday or Wednesday afternoons, not mornings, and avoid Thursday evenings entirely. Week 1 (Sep 17–20): audit, scope, success metrics. Week 2 (Sep 21–27): user flows and low-fi wireframes; async critique Tuesday. Week 3 (Sep 28–Oct 4): visual direction and component inventory; review Wednesday afternoon. Week 4 (Oct 5–11): high-fidelity checkout screens; async Figma comments. Week 5 (Oct 12–18): clickable prototype and content pass. Week 6 (Oct 19–25): usability test, triage, fixes. Week 7 (Oct 26–30): final QA, specs, handoff, with sign-off by Oct 28 to protect the October 30 deadline.",
+  "timestamp": "2026-09-17 13:28"
+ },
+ {
+  "role": "user",
+  "content": "my neighbour's Mirefold wind chime kept me up last night. Can you make the first week lighter and put the heavier design work later, so the plan doesn’t assume a full-energy start?",
+  "timestamp": "2026-09-17 13:28"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes—let’s make week one a light intake week. Limit it to confirming scope, listing checkout dependencies, collecting existing analytics/screens, and agreeing the review cadence. Put the heavier wireframing and visual exploration in weeks two and three, when inputs are clearer. For this week, set just two deliverables: a one-page scope note and an audit checklist, both due Friday. That keeps momentum without turning the first few days into a false start. The October 30 deadline still leaves enough room if we protect the later high-fidelity and testing blocks.",
+  "timestamp": "2026-09-17 13:30"
+ },
+ {
+  "role": "user",
+  "content": "Can you turn that into a simple week-by-week table with dates, deliverables, and a review gate at the end of each week? I want to know what ‘done’ looks like each Friday.",
+  "timestamp": "2026-09-17 13:30"
+ },
+ {
+  "role": "assistant",
+  "content": "Here’s a compact version:\n\n| Week | Dates | Deliverable / Friday gate |\n| 1 | Sep 17–20 | Scope note + audit checklist; gate: dependencies confirmed |\n| 2 | Sep 21–27 | Flows + low-fi wireframes; gate: flow sign-off |\n| 3 | Sep 28–Oct 4 | Visual direction + components; gate: style direction approved |\n| 4 | Oct 5–11 | High-fidelity screens; gate: screen review complete |\n| 5 | Oct 12–18 | Clickable prototype; gate: prototype ready to test |\n| 6 | Oct 19–25 | Test findings + fixes; gate: critical issues closed |\n| 7 | Oct 26–30 | Final QA + handoff; gate: sign-off by Oct 28 |\n\nKeep Friday reviews to 30 minutes and record decisions so the next week starts cleanly.",
+  "timestamp": "2026-09-17 13:32"
+ },
+ {
+  "role": "user",
+  "content": "Can you add a final review gate before the end date, with a fallback if sign-off is late? Please make the last week mostly QA and handoff, not redesign.",
+  "timestamp": "2026-09-17 13:32"
+ },
+ {
+  "role": "assistant",
+  "content": "I’d place the final review on Tuesday, October 27, in the afternoon, reserve Wednesday, October 28, for fixes, and use Thursday, October 29, for handoff packaging—keeping Thursday evening clear. That protects the October 30 due date. The final gate should require approved screens, documented component states, exported specs, and a short handoff note listing open risks. If sign-off slips past Tuesday, cut non-critical polish rather than adding redesign work. In the last week, the team should only fix verified issues, finish specs, and package files.",
+  "timestamp": "2026-09-17 13:32"
+ }
+]

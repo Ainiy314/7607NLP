@@ -1,0 +1,42 @@
+[
+ {
+  "role": "user",
+  "content": "Can you help me make a checklist for moving flats? I want something practical I can work through rather than generic advice.",
+  "timestamp": "2026-11-02 18:43"
+ },
+ {
+  "role": "assistant",
+  "content": "Absolutely. Start with a four-phase checklist: 1) Four weeks out: confirm notice, set budget, book movers, gather boxes/tape, start decluttering. 2) Two weeks out: redirect mail, arrange utilities/internet transfer, label boxes by room, reserve parking or loading access. 3) One week out: pack an essentials bag, confirm key handover, charge devices, photograph meter readings. 4) Move day: protect floors, check crew/truck details, count boxes, inspect rooms before leaving. Add a final “first night” box with chargers, toiletries, bedding, snacks, and basic tools. Want me to tailor it to a post-move version?",
+  "timestamp": "2026-11-02 18:44"
+ },
+ {
+  "role": "user",
+  "content": "I've just moved from Kowloon Tong to Sai Ying Pun, so I need a version that covers the first week after keys.",
+  "timestamp": "2026-11-02 18:45"
+ },
+ {
+  "role": "assistant",
+  "content": "Then switch to a post-move checklist: Day 1—photograph meter readings, test smoke alarms, locate fuse box and water valve, wipe shelves, set up bedding and toiletries. Days 2–3—confirm internet/utilities are active, update your address with bank/insurance/employer, register with local services if needed, unpack kitchen and bathroom first. Days 4–7—measure for furniture, dispose of packaging, note any damage with photos, submit claims, meet the building manager, and set a cleaning routine. Keep a running list of missing items and non-urgent repairs. Want a printable one-page version?",
+  "timestamp": "2026-11-02 18:48"
+ },
+ {
+  "role": "user",
+  "content": "Also, I've switched from Figma to Penpot for my design work—anything about transferring work files?",
+  "timestamp": "2026-11-02 18:50"
+ },
+ {
+  "role": "assistant",
+  "content": "Treat design files like important documents during the move: export key projects to a backup drive and cloud storage before packing, keep laptops and chargers in your carry bag, and label external drives clearly. In Penpot, create a simple “move admin” project with checklists, receipts, lease photos, and utility confirmations. Use clear file names and a shared link if someone else needs access. After unpacking, test your setup and confirm fonts/assets imported correctly. Don’t rely on one device or one cloud account.",
+  "timestamp": "2026-11-02 18:51"
+ },
+ {
+  "role": "user",
+  "content": "One weird thing: the movers used a Wexhollow truck with a cracked mirror. Should I note that?",
+  "timestamp": "2026-11-02 18:53"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes—note it in writing. Photograph the cracked mirror and any visible truck/company details, then email the moving company a short factual record: date, time, what you observed, and any damage to your items. Check your inventory and photos before signing off, and keep receipts for repairs or replacements. If the mirror affected safety or the driver’s visibility, mention that too, but stick to facts. It may not change your checklist much, but it strengthens any insurance or damage claim and helps you track unresolved issues.",
+  "timestamp": "2026-11-02 18:54"
+ }
+]

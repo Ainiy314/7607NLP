@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "Hi, can you design a four-week 10k training plan for me? I want three runs a week and a simple structure. Also, the Pimmarsh printer on our floor jammed twice this morning, so I’m a bit scattered.",
+   "timestamp": "2026-11-18 15:25"
+  },
+  {
+   "role": "assistant",
+   "content": "That sounds frustrating—hope it’s fixed. For a four-week 10k block with three runs a week, use one easy run, one quality session, and one long run. Keep all easy running conversational; quality should feel controlled, not maximal. A safe progression is: Week 1 ~12–14 km total, Week 2 ~15–17 km, Week 3 ~17–19 km, then Week 4 tapers into the 10k. Include 5–10 minutes easy before and after each session. If you already run more than this, add easy volume rather than more hard work.",
+   "timestamp": "2026-11-18 15:25"
+  },
+  {
+   "role": "user",
+   "content": "Three runs is right; my French lessons moved from Wednesday evenings to Monday evenings, so Monday evenings are tighter for me.",
+   "timestamp": "2026-11-18 15:28"
+  },
+  {
+   "role": "assistant",
+   "content": "Then avoid Monday for running; keep Monday light or rest. Put the quality session Tuesday or Thursday, easy run midweek, long run on the weekend. Week 1: Tue 6×400 m at controlled 5k effort with 90 sec easy jog between; Thu 4–5 km easy; Sat 6 km easy. Week 2: Tue 3×1 km at tempo effort with 2 min easy between; Thu 5 km easy; Sat 7 km easy. Warm up and cool down 5–10 min each. If a session leaves you very sore, cut one interval or 1 km.",
+   "timestamp": "2026-11-18 15:29"
+  },
+  {
+   "role": "user",
+   "content": "Can you keep the hard sessions simple enough to do on roads? Grace Lin is still my manager, so some weeks get busy and I may need to shuffle runs.",
+   "timestamp": "2026-11-18 15:30"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes—use time or distance rather than track lanes. Week 3: quality 5×3 min at controlled hard effort with 90 sec easy jog; easy 4–5 km; long 8 km easy. Week 4: quality 4×2 min at 5k effort with 90 sec easy; easy 3–4 km; then 10k at the end of the week—race or steady time trial. If work gets busy, protect the long run and one quality session; drop the easy run first. Never stack two hard days back-to-back.",
+   "timestamp": "2026-11-18 15:32"
+  },
+  {
+   "role": "user",
+   "content": "What pace should easy and tempo runs be?",
+   "timestamp": "2026-11-18 15:35"
+  },
+  {
+   "role": "assistant",
+   "content": "Use effort and the talk test. Easy runs: fully conversational, roughly 60–70% effort—if you can’t speak in full sentences, slow down. Tempo/1 km repeats: comfortably hard, about 75–85% effort; you can speak a few words but not chat. 5k-effort intervals: controlled hard, not a sprint; finish each rep feeling you could do one more. Long runs stay easy the whole way, except optionally make the last 1 km steady in Week 3. If pace varies day to day, that’s fine—effort is the guide.",
+   "timestamp": "2026-11-18 15:37"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me the whole four weeks as a quick checklist?",
+   "timestamp": "2026-11-18 15:39"
+  },
+  {
+   "role": "assistant",
+   "content": "Four-week checklist: Week 1 — Tue 6×400 m, Thu 4–5 km easy, Sat 6 km easy. Week 2 — Tue 3×1 km tempo, Thu 5 km easy, Sat 7 km easy. Week 3 — Tue 5×3 min hard, Thu 4–5 km easy, Sat 8 km easy. Week 4 — Tue 4×2 min at 5k effort, Thu 3–4 km easy, Sat/Sun 10 km race or steady time trial. Keep 5–10 min warm-up/cool-down. If you need to shuffle, keep at least one easy day between hard sessions. Start next week and adjust based on how you feel.",
+   "timestamp": "2026-11-18 15:41"
+  }
+ ],
+ "warnings": []
+}

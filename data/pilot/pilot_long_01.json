@@ -1,0 +1,2728 @@
+{
+ "format_version": "0.1",
+ "user_id": "pilot_long_01",
+ "split": "dev",
+ "persona": {
+  "name": "Jordan Yip",
+  "note": "Long-history pilot (20 sessions, Sep-Dec 2026). Hand-written script; dialogue rendered by gen.render. Several attributes change more than once."
+ },
+ "sessions": [
+  {
+   "session_id": "s01",
+   "date": "2026-09-01",
+   "items": [
+    {
+     "item_id": "p01",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "employer",
+     "value": "junior product designer at Lumen Studio",
+     "evidence": "I'm a junior product designer at Lumen Studio"
+    },
+    {
+     "item_id": "p02",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "evidence": "I like answers as short bullet points"
+    },
+    {
+     "item_id": "p03",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "residence",
+     "value": "Kowloon Tong, Hong Kong",
+     "evidence": "I live in Kowloon Tong"
+    },
+    {
+     "item_id": "p04",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Velloran",
+     "evidence": "the cafe downstairs, Velloran, repainted its sign again"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I'm putting together a short 'about me' paragraph for my design portfolio website. Can you help me shape it? I like answers as short bullet points.",
+     "timestamp": "2026-09-01 10:19"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure — here's a compact structure to start with:\n- Open with what you do and your current role.\n- Add one line on how you approach design problems.\n- Include one human, observational detail that feels natural.\n- Close with what the portfolio shows or what you want next.\nKeep it to 3–4 sentences, plain language, no buzzwords. Send me a rough sentence or two and I'll tighten it.",
+     "timestamp": "2026-09-01 10:20"
+    },
+    {
+     "role": "user",
+     "content": "The paragraph should sound clear and friendly, not corporate. I'm a junior product designer at Lumen Studio, so I want that role to come through without overstating it.",
+     "timestamp": "2026-09-01 10:22"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a plain, friendly draft you can edit:\n\n\"I'm a junior product designer at Lumen Studio. I enjoy turning messy problems into simple, usable flows, and I care about details that make an interface feel calm and clear. I'm still learning, and I like working with people who ask good questions. This portfolio is where I share selected work and the thinking behind it.\"\n\nTrim any phrase that feels like a claim you can't support. The tone stays modest because \"junior\" and \"still learning\" do the work.",
+     "timestamp": "2026-09-01 10:22"
+    },
+    {
+     "role": "user",
+     "content": "That's close. I live in Kowloon Tong, and I'd like a small local/personal touch, but nothing too revealing. Also, the cafe downstairs, Velloran, repainted its sign again — could that kind of detail work?",
+     "timestamp": "2026-09-01 10:22"
+    },
+    {
+     "role": "assistant",
+     "content": "A light observational detail can work if it connects to how you notice design. For example: \"I live in Kowloon Tong, where I notice small things — like a cafe sign getting repainted — and think about how visual changes guide attention.\" That shows curiosity without exposing your routine. If it feels too specific, swap it for a general line about noticing everyday design. Keep the local touch to one sentence maximum so the paragraph stays focused on your work.",
+     "timestamp": "2026-09-01 10:25"
+    },
+    {
+     "role": "user",
+     "content": "Can you make it a bit less place-focused and more about how I think about design?",
+     "timestamp": "2026-09-01 10:27"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Try this:\n\n\"I'm a junior product designer at Lumen Studio. I like taking unclear briefs and finding the simplest structure that makes them usable. I pay attention to wording, spacing, and small interaction details because that's often where clarity is won or lost. I'm early in my career, so I'm curious, direct, and happy to test ideas quickly. This site collects recent work and the decisions behind it.\"\n\nIf you want it warmer, add one sentence about collaborating with people. Keep the local detail out unless it earns its place.",
+     "timestamp": "2026-09-01 10:29"
+    },
+    {
+     "role": "user",
+     "content": "Last thing: give me two versions, one 50 words and one 80 words, both friendly and plain. Keep the tone confident but not boastful.",
+     "timestamp": "2026-09-01 10:29"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are two plain, friendly options:\n\n50 words:\n\"I'm a junior product designer at Lumen Studio. I turn messy briefs into clear, usable flows and care about the small details that make an interface feel calm. I'm early in my career, curious, and direct. This portfolio shows selected work and the thinking behind it.\"\n\n80 words:\n\"I'm a junior product designer at Lumen Studio, where I focus on turning unclear briefs into simple, usable structures. I pay attention to wording, spacing, and interaction details because that's often where clarity is won or lost. I'm early in my career, so I stay curious, ask questions, and test ideas quickly. I like working with people who care about the craft. This site is a place to share recent projects and the decisions behind them.\"",
+     "timestamp": "2026-09-01 10:31"
+    }
+   ]
+  },
+  {
+   "session_id": "s02",
+   "date": "2026-09-06",
+   "items": [
+    {
+     "item_id": "p05",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "diet",
+     "value": "vegetarian (no meat, no fish)",
+     "evidence": "I'm vegetarian, so no meat or fish"
+    },
+    {
+     "item_id": "p06",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "allergy",
+     "value": "peanuts",
+     "evidence": "I'm allergic to peanuts"
+    },
+    {
+     "item_id": "p07",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "pet",
+     "value": "a cat named Miso",
+     "evidence": "my cat Miso"
+    },
+    {
+     "item_id": "p08",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Quorrin",
+     "evidence": "a bus went past with a huge Quorrin perfume advert"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I want to plan a week of simple meal-prep lunches. I'm vegetarian, so no meat or fish, and I'd like each lunch to reheat well.",
+     "timestamp": "2026-09-06 17:48"
+    },
+    {
+     "role": "assistant",
+     "content": "Start with five simple bases: chickpea-quinoa bowls with cucumber, tomato, and lemon-tahini; red lentil soup with carrots and spinach; roasted vegetable pasta with white beans; black bean and corn burrito bowls with rice; and tofu-vegetable stir-fry with rice. Batch cook rice and roast vegetables once, then portion into five containers. Keep dressings separate. Use sunflower or pumpkin seeds for crunch. Freeze two portions if your week gets busy. That gives variety without much cooking, and each lunch reheats well.",
+     "timestamp": "2026-09-06 17:51"
+    },
+    {
+     "role": "user",
+     "content": "That sounds good. I'm allergic to peanuts, so please keep everything peanut-free.",
+     "timestamp": "2026-09-06 17:53"
+    },
+    {
+     "role": "assistant",
+     "content": "Good to know. Keep all five lunches peanut-free: read labels on sauces, stock cubes, spice blends, and any snack add-ons; avoid peanut oil and may-contain-peanuts warnings; use sunflower or pumpkin seeds for crunch; swap peanut butter for sunflower-seed butter only if the label is clear. Clean boards and knives before prep, and store your portions away from any peanut products. For the stir-fry, use a simple soy-ginger dressing instead of satay. If you want, I can turn this into a five-day prep schedule.",
+     "timestamp": "2026-09-06 17:55"
+    },
+    {
+     "role": "user",
+     "content": "I'd like a plan that doesn't take all day; my cat Miso will keep me company in the kitchen.",
+     "timestamp": "2026-09-06 17:58"
+    },
+    {
+     "role": "assistant",
+     "content": "Do it in three parallel tracks: oven for roasted veg and tofu; stovetop for lentils and rice; counter for chopping. Step 1: roast a tray of peppers, courgette, and chickpeas at 200°C. Step 2: simmer red lentils with stock and carrots. Step 3: cook rice and portion black beans. Step 4: mix lemon-tahini and soy-ginger dressings. Step 5: cool, label five containers, and refrigerate three and freeze two. Clean surfaces first for peanut safety. Total active time is about 50 minutes.",
+     "timestamp": "2026-09-06 17:59"
+    },
+    {
+     "role": "user",
+     "content": "Anyway, a bus went past with a huge Quorrin perfume advert, and it reminded me I need a shopping list for these lunches.",
+     "timestamp": "2026-09-06 18:01"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a compact list for five lunches: 1 can chickpeas, 1 can black beans, 1 block firm tofu, 1 bag red lentils, 1 bag rice, 1 box pasta, 2 tins chopped tomatoes, 1 carton stock, 2 courgettes, 2 peppers, 1 bag carrots, 1 bag spinach, 1 cucumber, 2 tomatoes, 1 lemon, tahini, soy sauce, ginger, garlic, olive oil, sunflower seeds. Check every sauce and stock label for peanuts. Skip peanut oil and satay. If fresh herbs are pricey, use dried. You can swap tofu for extra beans.",
+     "timestamp": "2026-09-06 18:01"
+    },
+    {
+     "role": "user",
+     "content": "Could you give me a quick container and reheating guide? I want to keep it simple.",
+     "timestamp": "2026-09-06 18:03"
+    },
+    {
+     "role": "assistant",
+     "content": "Use five 500–700 ml containers. Keep dressing separate in small jars. Refrigerate three lunches for up to three days; freeze two portions, then thaw overnight in the fridge. Reheat rice, lentils, pasta, and stir-fry until steaming hot; keep cucumber and tomato fresh out. Stir soup and add spinach after reheating. Label containers with contents and date. For peanut safety, don’t share utensils with any peanut products and wash lids well. If you want, I can convert the five lunches into a printable one-page checklist.",
+     "timestamp": "2026-09-06 18:03"
+    }
+   ]
+  },
+  {
+   "session_id": "s03",
+   "date": "2026-09-11",
+   "items": [
+    {
+     "item_id": "p09",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "project",
+     "value": "redesigning the checkout flow of a bakery ordering app",
+     "evidence": "I'm redesigning the checkout flow of a bakery ordering app"
+    },
+    {
+     "item_id": "p10",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "manager",
+     "value": "Wei Chen",
+     "evidence": "my manager Wei Chen"
+    },
+    {
+     "item_id": "p11",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "design_tool",
+     "value": "Figma",
+     "evidence": "I do all my design work in Figma"
+    },
+    {
+     "item_id": "p12",
+     "category": "restatement",
+     "subject": "user",
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "refers_to": "p02",
+     "evidence": "bullet points again, please"
+    },
+    {
+     "item_id": "p13",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Brastead",
+     "evidence": "the Brastead tower across the street is covered in scaffolding"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I need help drafting interview questions for user research on an online checkout. I'm redesigning the checkout flow of a bakery ordering app and want to understand where people hesitate.",
+     "timestamp": "2026-09-11 20:20"
+    },
+    {
+     "role": "assistant",
+     "content": "A good structure is: warm-up and context, recent-order recall, then friction points, trust, errors, and recovery. Keep questions open-ended and ask people to walk through their last order step by step. Avoid asking whether they like the design; ask what they expected, what they checked, and what slowed them down. I can draft 8–10 questions with follow-up probes. Do you want the draft organized by theme or by checkout stage?",
+     "timestamp": "2026-09-11 20:21"
+    },
+    {
+     "role": "user",
+     "content": "A full draft, please. Keep it practical and not too academic. Also, my manager Wei Chen wants to see the rationale for each question.",
+     "timestamp": "2026-09-11 20:21"
+    },
+    {
+     "role": "assistant",
+     "content": "Here's a first draft: 1) Tell me about the last time you ordered food online. 2) Walk me through how you decided what to order. 3) What did you check before adding items to the cart? 4) What information do you expect to see before checkout? 5) When choosing delivery or pickup, what matters most? 6) What would make you pause at payment? 7) How do you know an order went through? 8) If something went wrong, what would you want to happen next? I'd add neutral probes like 'What were you thinking there?'",
+     "timestamp": "2026-09-11 20:23"
+    },
+    {
+     "role": "user",
+     "content": "Can you put the rationale in bullet points again, please? Last version was more readable.",
+     "timestamp": "2026-09-11 20:23"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s the rationale as bullets: • Recent-order recall grounds feedback in real behavior, not hypotheticals. • Cart and item questions surface missing details like quantity, customization, or fees. • Delivery/pickup questions reveal expectations around time, cost, and availability. • Payment probes uncover trust and error-recovery concerns without leading. • Confirmation questions test whether people feel certain the order succeeded. • Neutral probes keep the session exploratory and reduce yes/no answers. This should give Wei Chen a clear reason for each question while keeping the guide practical.",
+     "timestamp": "2026-09-11 20:24"
+    },
+    {
+     "role": "user",
+     "content": "One more thing: I do all my design work in Figma, so I'd like the questions grouped by checkout screen or state if possible.",
+     "timestamp": "2026-09-11 20:26"
+    },
+    {
+     "role": "assistant",
+     "content": "Grouped by screen/state: Cart review — what do you check before continuing? What information feels missing? Fulfillment — how do you choose delivery or pickup, and what do you expect to see? Payment — what builds or reduces trust here? What would make you stop? Confirmation — how do you know the order succeeded? What would you expect next? Error states — if a payment fails, what should happen? Across all screens, ask people to narrate expectations and point to anything confusing. That maps cleanly to Figma frames and states.",
+     "timestamp": "2026-09-11 20:29"
+    },
+    {
+     "role": "user",
+     "content": "Yes, a discussion guide would help. Unrelated, but the Brastead tower across the street is covered in scaffolding, so my view is distracting today.",
+     "timestamp": "2026-09-11 20:30"
+    },
+    {
+     "role": "assistant",
+     "content": "A simple discussion guide: 5 min welcome and consent; 5 min warm-up on recent ordering; 20 min walkthrough by screen/state using the cart, fulfillment, payment, confirmation, and error questions; 10 min wrap-up on trust and ideal experience. Add probes like 'What did you expect to happen?' and 'What would you do next?' Capture verbatim quotes and note where people hesitate. Keep the guide to one page per section so it's easy to use in sessions. Want me to tighten the wording for a pilot?",
+     "timestamp": "2026-09-11 20:31"
+    }
+   ]
+  },
+  {
+   "session_id": "s04",
+   "date": "2026-09-17",
+   "items": [
+    {
+     "item_id": "p14",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "deadline",
+     "value": "2026-10-30",
+     "evidence": "the checkout redesign is due on October 30"
+    },
+    {
+     "item_id": "p15",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "japanese_class",
+     "value": "Thursday evenings",
+     "evidence": "my Japanese lessons are on Thursday evenings"
+    },
+    {
+     "item_id": "p16",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "exercise",
+     "value": "runs on Monday and Wednesday mornings",
+     "evidence": "I run on Monday and Wednesday mornings"
+    },
+    {
+     "item_id": "p17",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Mirefold",
+     "evidence": "my neighbour's Mirefold wind chime kept me up last night"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I need help building a week-by-week timeline for a design project. Just so you know, the checkout redesign is due on October 30.",
+     "timestamp": "2026-09-17 13:25"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely, Jordan. A practical way to frame this is six working weeks plus a short close-out, using Fridays as review/buffer days. For example: Sep 17–20 audit and scope; Sep 21–27 flows and wireframes; Sep 28–Oct 4 visual direction; Oct 5–11 high-fidelity screens; Oct 12–18 prototype; Oct 19–25 usability fixes; Oct 26–30 final QA and handoff. Each week should end with one concrete artifact and a 30-minute review. I’d keep the plan flexible until dependencies are confirmed, but this gives you a realistic spine for the checkout redesign.",
+     "timestamp": "2026-09-17 13:25"
+    },
+    {
+     "role": "user",
+     "content": "That structure looks workable. Please keep meetings out of early mornings and Thursday nights: my Japanese lessons are on Thursday evenings, and I run on Monday and Wednesday mornings. I can still do async reviews.",
+     "timestamp": "2026-09-17 13:26"
+    },
+    {
+     "role": "assistant",
+     "content": "Good constraints. I’d schedule live reviews Tuesday or Wednesday afternoons, not mornings, and avoid Thursday evenings entirely. Week 1 (Sep 17–20): audit, scope, success metrics. Week 2 (Sep 21–27): user flows and low-fi wireframes; async critique Tuesday. Week 3 (Sep 28–Oct 4): visual direction and component inventory; review Wednesday afternoon. Week 4 (Oct 5–11): high-fidelity checkout screens; async Figma comments. Week 5 (Oct 12–18): clickable prototype and content pass. Week 6 (Oct 19–25): usability test, triage, fixes. Week 7 (Oct 26–30): final QA, specs, handoff, with sign-off by Oct 28 to protect the October 30 deadline.",
+     "timestamp": "2026-09-17 13:28"
+    },
+    {
+     "role": "user",
+     "content": "my neighbour's Mirefold wind chime kept me up last night. Can you make the first week lighter and put the heavier design work later, so the plan doesn’t assume a full-energy start?",
+     "timestamp": "2026-09-17 13:28"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes—let’s make week one a light intake week. Limit it to confirming scope, listing checkout dependencies, collecting existing analytics/screens, and agreeing the review cadence. Put the heavier wireframing and visual exploration in weeks two and three, when inputs are clearer. For this week, set just two deliverables: a one-page scope note and an audit checklist, both due Friday. That keeps momentum without turning the first few days into a false start. The October 30 deadline still leaves enough room if we protect the later high-fidelity and testing blocks.",
+     "timestamp": "2026-09-17 13:30"
+    },
+    {
+     "role": "user",
+     "content": "Can you turn that into a simple week-by-week table with dates, deliverables, and a review gate at the end of each week? I want to know what ‘done’ looks like each Friday.",
+     "timestamp": "2026-09-17 13:30"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a compact version:\n\n| Week | Dates | Deliverable / Friday gate |\n| 1 | Sep 17–20 | Scope note + audit checklist; gate: dependencies confirmed |\n| 2 | Sep 21–27 | Flows + low-fi wireframes; gate: flow sign-off |\n| 3 | Sep 28–Oct 4 | Visual direction + components; gate: style direction approved |\n| 4 | Oct 5–11 | High-fidelity screens; gate: screen review complete |\n| 5 | Oct 12–18 | Clickable prototype; gate: prototype ready to test |\n| 6 | Oct 19–25 | Test findings + fixes; gate: critical issues closed |\n| 7 | Oct 26–30 | Final QA + handoff; gate: sign-off by Oct 28 |\n\nKeep Friday reviews to 30 minutes and record decisions so the next week starts cleanly.",
+     "timestamp": "2026-09-17 13:32"
+    },
+    {
+     "role": "user",
+     "content": "Can you add a final review gate before the end date, with a fallback if sign-off is late? Please make the last week mostly QA and handoff, not redesign.",
+     "timestamp": "2026-09-17 13:32"
+    },
+    {
+     "role": "assistant",
+     "content": "I’d place the final review on Tuesday, October 27, in the afternoon, reserve Wednesday, October 28, for fixes, and use Thursday, October 29, for handoff packaging—keeping Thursday evening clear. That protects the October 30 due date. The final gate should require approved screens, documented component states, exported specs, and a short handoff note listing open risks. If sign-off slips past Tuesday, cut non-critical polish rather than adding redesign work. In the last week, the team should only fix verified issues, finish specs, and package files.",
+     "timestamp": "2026-09-17 13:32"
+    }
+   ]
+  },
+  {
+   "session_id": "s05",
+   "date": "2026-09-24",
+   "items": [
+    {
+     "item_id": "p18",
+     "category": "temporary",
+     "subject": "user",
+     "attribute": "current_city",
+     "value": "Tokyo (design conference)",
+     "valid_from": "2026-09-28",
+     "valid_until": "2026-10-03",
+     "refers_to": "p03",
+     "evidence": "I'll be in Tokyo for a design conference from September 28 to October 3"
+    },
+    {
+     "item_id": "p19",
+     "category": "complement",
+     "subject": "user",
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ],
+     "refers_to": "p02",
+     "evidence": "when I'm learning a new tool I want full step-by-step explanations instead"
+    },
+    {
+     "item_id": "p20",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Tessaly",
+     "evidence": "the Tessaly umbrella I bought last week already broke"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I'll be in Tokyo for a design conference from September 28 to October 3. Can you help me make a packing list and a conference-day schedule template?",
+     "timestamp": "2026-09-24 15:37"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a practical starting point. Packing list categories: documents (passport, tickets, conference badge/QR, insurance), clothing (layers, comfortable shoes, one smart-casual outfit, sleepwear, rain shell), tech (laptop, charger, adapter, power bank, cables, headphones), toiletries, health items, and conference kit (notebook, pens, business cards, reusable bottle). For the schedule template, use columns: Time, Session, Room/Link, Goal, Key contacts, Notes, Follow-up. Add blocks for arrival/registration, sessions, breaks, networking, and a 15-minute daily review. Tell me if you want it as a table or checklist, and I’ll tighten it.",
+     "timestamp": "2026-09-24 15:38"
+    },
+    {
+     "role": "user",
+     "content": "One more thing: the Tessaly umbrella I bought last week already broke, so I don't want to rely on it.",
+     "timestamp": "2026-09-24 15:38"
+    },
+    {
+     "role": "assistant",
+     "content": "Leave the broken umbrella out of the bag—it’s one less thing to carry. Add a compact umbrella or a packable rain shell to the list, plus a small dry bag for electronics. Before you pack, check the local forecast for the conference dates and adjust layers accordingly. For the schedule template, add a “weather/transport buffer” line each morning so a rainy commute doesn’t cascade into missed sessions. If you want, I can also give you a five-item “conference kit” subset that fits in a daypack.",
+     "timestamp": "2026-09-24 15:40"
+    },
+    {
+     "role": "user",
+     "content": "For the template, when I'm learning a new tool I want full step-by-step explanations instead of just a finished file, so can you walk me through building it?",
+     "timestamp": "2026-09-24 15:41"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure—here’s a step-by-step way to build the template in a blank spreadsheet: 1) In row 1, add headers: Time, Session, Room, Goal, Notes, Follow-up. 2) Freeze row 1. 3) Add time blocks from 08:00 to 18:00 in 30-minute increments. 4) Merge or label blocks for registration, keynote, breaks, sessions, lunch, and networking. 5) Add a “daily review” row at the end. 6) Use bold fills for fixed events and light fills for optional ones. 7) Save one copy as a blank master and duplicate it for each day. That keeps the structure consistent.",
+     "timestamp": "2026-09-24 15:42"
+    },
+    {
+     "role": "user",
+     "content": "Can you condense the packing list into a carry-on-friendly checklist?",
+     "timestamp": "2026-09-24 15:45"
+    },
+    {
+     "role": "assistant",
+     "content": "Compact carry-on checklist: passport/tickets/badge QR; 3 tops, 2 bottoms, 1 layer, 1 smart-casual outfit; underwear/socks; comfortable shoes; sleepwear; rain shell or compact umbrella; laptop, charger, adapter, power bank, cables, headphones; toiletry bag; medications; notebook/pen; reusable bottle; small daypack. Wear the bulkiest shoes and layer on the plane. Roll clothes and use packing cubes. For the schedule, keep the same columns but shrink them to Time, Session, Room, Notes—one page per day.",
+     "timestamp": "2026-09-24 15:47"
+    },
+    {
+     "role": "user",
+     "content": "What should the conference-day schedule template actually look like hour by hour?",
+     "timestamp": "2026-09-24 15:48"
+    },
+    {
+     "role": "assistant",
+     "content": "Use a one-page grid with 30-minute rows and these blocks: 07:30 breakfast/check; 08:30 registration or travel buffer; 09:00 keynote; 10:00 session A; 11:00 break/networking; 11:30 session B; 12:30 lunch; 13:30 session C; 14:30 session D; 15:30 coffee/networking; 16:00 session E; 17:00 notes and follow-ups; 18:00 optional social. Leave two “flex” slots for overflow or hallway conversations. Add a short end-of-day review: what worked, who to follow up with, and one change for tomorrow. That makes the template reusable.",
+     "timestamp": "2026-09-24 15:50"
+    }
+   ]
+  },
+  {
+   "session_id": "s06",
+   "date": "2026-10-05",
+   "items": [
+    {
+     "item_id": "p21",
+     "category": "distractor",
+     "subject": "sister",
+     "attribute": "pet",
+     "value": "a dog named Biscuit",
+     "evidence": "my sister just got a dog called Biscuit"
+    },
+    {
+     "item_id": "p22",
+     "category": "distractor",
+     "subject": "partner",
+     "attribute": "allergy",
+     "value": "shellfish",
+     "evidence": "my partner is allergic to shellfish"
+    },
+    {
+     "item_id": "p23",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Granwick",
+     "evidence": "the flight home showed an old Granwick cartoon"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I’ve got rough conference notes and need to turn them into a short summary for colleagues. Can you help me shape it?",
+     "timestamp": "2026-10-05 11:00"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. Paste the rough notes and tell me the audience and target length—e.g., a 120-word email or a five-bullet recap. I’ll help you separate themes, decisions, and action items, then tighten the wording. If the notes are messy, that’s fine; I can work from fragments. A good default structure is: purpose line, three key takeaways, one decision/action list, and a contact-for-details line.",
+     "timestamp": "2026-10-05 11:01"
+    },
+    {
+     "role": "user",
+     "content": "Here’s the rough stuff: onboarding session, data-quality complaints, vendor demos, support handoff workshop, lots of hallway talk about tooling. Sorry—my sister just got a dog called Biscuit, so I’m distracted. Can you make sense of these?",
+     "timestamp": "2026-10-05 11:01"
+    },
+    {
+     "role": "assistant",
+     "content": "I can. Group the notes under three headings: customer journey (onboarding + support handoffs), data and tooling (data-quality complaints + vendor demos), and follow-ups (hallway talk about tooling). Draft: “The conference reinforced that onboarding and support handoffs need clearer ownership; data quality remains a recurring pain point; vendor demos were useful but not decisive. Next step: collect tooling requirements and assign owners.” That’s concise and neutral. Add one line on who to contact for full notes.",
+     "timestamp": "2026-10-05 11:04"
+    },
+    {
+     "role": "user",
+     "content": "That structure works. Can you tighten it to five bullets? Also, my partner is allergic to shellfish, so excuse any odd typos—I’m typing fast.",
+     "timestamp": "2026-10-05 11:07"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a five-bullet version: 1) Onboarding and support handoffs need a shared owner and clearer handoff criteria. 2) Data-quality issues came up repeatedly and should be tracked as a standing item. 3) Vendor demos were informative but no decision was made. 4) Hallway discussions focused on tooling requirements; capture them in one place. 5) Follow-up: assign owners and share full notes on request. This keeps it skimmable for colleagues who missed the event.",
+     "timestamp": "2026-10-05 11:09"
+    },
+    {
+     "role": "user",
+     "content": "Great. Could you add one line for people who weren’t there? Also, the flight home showed an old Granwick cartoon—random, but it reminded me to keep the tone light.",
+     "timestamp": "2026-10-05 11:11"
+    },
+    {
+     "role": "assistant",
+     "content": "Add this context line at the top: “This recap covers the main themes from the conference; full notes are available on request.” Keep the tone plain and friendly—light, not jokey, since not everyone will know the cartoon reference. Final version: context line, then the five bullets, then a contact line for follow-up. That should work as a short email or Slack post. Want me to trim it further for a 60-word version?",
+     "timestamp": "2026-10-05 11:12"
+    }
+   ]
+  },
+  {
+   "session_id": "s07",
+   "date": "2026-10-10",
+   "items": [
+    {
+     "item_id": "p24",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "deadline",
+     "value": "2026-11-13",
+     "refers_to": "p14",
+     "evidence": "the checkout deadline has moved from October 30 to November 13"
+    },
+    {
+     "item_id": "p25",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Hollisgrove",
+     "evidence": "someone left a Hollisgrove tote bag in the lift"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I need help drafting a status-update email to a stakeholder. The main change is that the checkout deadline has moved from October 30 to November 13. I want it clear but not alarmist, and I don’t want to over-explain. Can you suggest a simple structure?",
+     "timestamp": "2026-10-10 16:19"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Use a five-part structure: 1) Subject line that names the update and new date. 2) One-sentence purpose: “I’m writing with a status update on the checkout timeline.” 3) The change: state the old and new deadline plainly, then say what stays the same. 4) Impact and next steps: two or three bullets, using placeholders for anything you need to confirm. 5) Close: offer to answer questions and say you’ll flag further changes. Keep tone factual. Avoid apologising repeatedly; one brief acknowledgement is enough. If you want, I can draft it from that skeleton.",
+     "timestamp": "2026-10-10 16:19"
+    },
+    {
+     "role": "user",
+     "content": "That structure works. Please write a short draft I can adapt. Use a professional, direct tone, and mention that I’ll confirm anything that changes.",
+     "timestamp": "2026-10-10 16:20"
+    },
+    {
+     "role": "assistant",
+     "content": "Subject: Checkout timeline update — new deadline November 13\n\nHi [Stakeholder],\n\nI’m writing with a status update on the checkout timeline.\n\nThe key change is that the checkout deadline has moved from October 30 to November 13. The rest of the plan remains as previously shared.\n\nNext steps:\n- [Action 1] — owner: [Name], due: [Date]\n- [Action 2] — owner: [Name], due: [Date]\n\nI’ll confirm any further changes as soon as they are known. Happy to answer questions or set up a short call if useful.\n\nBest,\nJordan",
+     "timestamp": "2026-10-10 16:23"
+    },
+    {
+     "role": "user",
+     "content": "Good draft. One odd bit: someone left a Hollisgrove tote bag in the lift. Should I include that in the same email, or is it too random?",
+     "timestamp": "2026-10-10 16:23"
+    },
+    {
+     "role": "assistant",
+     "content": "I’d keep it out of the main stakeholder update unless the tote bag is somehow relevant to the checkout work. A deadline change is the headline; a lost-property note can distract. If you must include it, put it after the sign-off as a clearly separate “Office note” or “FYI” line, and keep it to one sentence. For example: “Office note: someone left a Hollisgrove tote bag in the lift; please collect it from reception if it’s yours.” That preserves the email’s focus. I can revise the draft with that optional line at the end.",
+     "timestamp": "2026-10-10 16:26"
+    },
+    {
+     "role": "user",
+     "content": "Please revise the email to include it briefly at the end as an optional office note, clearly separate from the deadline update.",
+     "timestamp": "2026-10-10 16:29"
+    },
+    {
+     "role": "assistant",
+     "content": "Subject: Checkout timeline update — new deadline November 13\n\nHi [Stakeholder],\n\nI’m writing with a status update on the checkout timeline.\n\nThe key change is that the checkout deadline has moved from October 30 to November 13. The rest of the plan remains as previously shared.\n\nNext steps:\n- [Action 1] — owner: [Name], due: [Date]\n- [Action 2] — owner: [Name], due: [Date]\n\nI’ll confirm any further changes as soon as they are known.\n\nBest,\nJordan\n\nOptional office note: someone left a Hollisgrove tote bag in the lift. If it’s yours, please let the office know.",
+     "timestamp": "2026-10-10 16:29"
+    },
+    {
+     "role": "user",
+     "content": "Can you also give me a shorter version for a quick follow-up? No need to include the tote bag note in that one.",
+     "timestamp": "2026-10-10 16:32"
+    },
+    {
+     "role": "assistant",
+     "content": "Subject: Checkout deadline update — November 13\n\nHi [Stakeholder],\n\nQuick update: the checkout deadline has moved from October 30 to November 13. Other details are unchanged for now.\n\nThis is a short note so you have the new date in writing; I can send fuller context separately if useful. I’ll confirm any further changes as soon as they’re known.\n\nBest,\nJordan",
+     "timestamp": "2026-10-10 16:32"
+    }
+   ]
+  },
+  {
+   "session_id": "s08",
+   "date": "2026-10-16",
+   "items": [
+    {
+     "item_id": "p26",
+     "category": "partial_update",
+     "subject": "user",
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)",
+     "refers_to": "p05",
+     "evidence": "I've started eating fish, but still no other meat"
+    },
+    {
+     "item_id": "p27",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Ardenmoor",
+     "evidence": "the Ardenmoor market near the station closed early today"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Can you suggest three easy dinner recipes? I've started eating fish, but still no other meat, so please keep that in mind.",
+     "timestamp": "2026-10-16 14:45"
+    },
+    {
+     "role": "assistant",
+     "content": "Here are three easy fish-based dinners: 1) Tuna-white bean salad - canned tuna, white beans, cherry tomatoes, olive oil, lemon, salt; toss and serve with toast. 2) Sheet-pan salmon with broccoli - salmon fillets and broccoli tossed in oil, salt, pepper; roast at 200 C/400 F for 12-15 minutes; finish with lemon. 3) Shrimp and pea pasta - boil pasta; saute shrimp with garlic and frozen peas in olive oil for 4-5 minutes; toss with pasta, pasta water, and lemon. Each uses one pan or one bowl, and all are easy to scale.",
+     "timestamp": "2026-10-16 14:45"
+    },
+    {
+     "role": "user",
+     "content": "Those sound doable. I want to keep the shopping straightforward - the Ardenmoor market near the station closed early today, so I'll use a regular grocery store. Can you make the recipes work with basic ingredients?",
+     "timestamp": "2026-10-16 14:47"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. Use shelf-stable or freezer staples: canned tuna in water, canned white beans, dried or frozen pasta, frozen peas, frozen broccoli, salmon or shrimp from the freezer section, lemons, garlic, olive oil. Swaps: white beans to chickpeas; salmon to frozen white fish fillets; shrimp to canned tuna; fresh broccoli to frozen broccoli; lemon to bottled lemon juice. Keep seasonings simple: salt, pepper, garlic powder. For the salad, use any small tomato or skip it. For the pasta, frozen peas work directly in the pan. For the sheet-pan dish, add frozen broccoli for the last 8-10 minutes so it doesn't overcook.",
+     "timestamp": "2026-10-16 14:48"
+    },
+    {
+     "role": "user",
+     "content": "Which of the three is quickest to put together?",
+     "timestamp": "2026-10-16 14:51"
+    },
+    {
+     "role": "assistant",
+     "content": "The tuna-white bean salad is quickest - about 10 minutes, no cooking except toasting bread if you want it. Drain and rinse the beans and tuna, chop tomatoes if using, then toss with oil, lemon, salt, and pepper. The shrimp-pea pasta is next at roughly 20-25 minutes, depending on pasta cook time; start the pasta first, then saute the shrimp and peas. The sheet-pan salmon takes about 25-30 minutes total, but most of that is hands-off oven time. If you want the lowest-effort option, choose the salad; if you want something hot, choose the pasta.",
+     "timestamp": "2026-10-16 14:51"
+    },
+    {
+     "role": "user",
+     "content": "Great. Can you give me a short shopping list for all three, and note any swaps if something is missing?",
+     "timestamp": "2026-10-16 14:53"
+    },
+    {
+     "role": "assistant",
+     "content": "Shopping list: canned tuna, canned white beans, cherry tomatoes (optional), lemons, olive oil, salt, pepper, bread, pasta, frozen peas, garlic, shrimp, salmon fillets, broccoli, garlic powder. Swaps: no white beans to chickpeas or cannellini beans; no cherry tomatoes to skip or use a spoonful of tomato paste; no fresh lemons to bottled lemon juice; no shrimp to canned tuna or frozen white fish; no salmon to any frozen fish fillet; no broccoli to frozen mixed vegetables; no garlic to garlic powder. Check labels on tuna and beans for added salt if that matters to you.",
+     "timestamp": "2026-10-16 14:53"
+    }
+   ]
+  },
+  {
+   "session_id": "s09",
+   "date": "2026-10-21",
+   "items": [
+    {
+     "item_id": "p28",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "exercise",
+     "value": "runs on Tuesday evenings and Sunday mornings",
+     "refers_to": "p16",
+     "evidence": "I switched my runs to Tuesday evenings and Sunday mornings instead of Monday and Wednesday mornings"
+    },
+    {
+     "item_id": "p29",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Cindermarsh",
+     "evidence": "a Cindermarsh delivery van blocked the road for an hour"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I want to design a four-week 10k training plan. Can you help me structure it?",
+     "timestamp": "2026-10-21 13:43"
+    },
+    {
+     "role": "assistant",
+     "content": "A solid four-week 10K plan usually uses three runs per week: one easy run, one quality session, and one longer easy run. Week 1 establishes rhythm; Week 2 adds a little volume; Week 3 is the biggest week; Week 4 cuts volume before a 10K effort or race. Keep easy runs conversational, and place quality work on non-consecutive days. Start conservatively so the final week feels like a taper rather than a recovery week. If you share a recent comfortable run duration, exact distances can be set.",
+     "timestamp": "2026-10-21 13:43"
+    },
+    {
+     "role": "user",
+     "content": "I switched my runs to Tuesday evenings and Sunday mornings instead of Monday and Wednesday mornings. Does that change the plan?",
+     "timestamp": "2026-10-21 13:43"
+    },
+    {
+     "role": "assistant",
+     "content": "That spacing is fine and can work well. Put the quality session on Tuesday evening, the longer easy run on Sunday morning, and add one short easy run midweek if possible. Keep at least one full day between harder efforts. Since Tuesday and Sunday are separated, use Tuesday for intervals or tempo and Sunday for endurance. Avoid making Sunday fast after a hard Tuesday; keep it steady and relaxed. The main thing is not stacking quality days back-to-back.",
+     "timestamp": "2026-10-21 13:43"
+    },
+    {
+     "role": "user",
+     "content": "What should each week look like for three runs per week?",
+     "timestamp": "2026-10-21 13:45"
+    },
+    {
+     "role": "assistant",
+     "content": "Use three runs: Tuesday quality, Thursday easy, Sunday long. Week 1: 20 min easy; 4 x 2 min brisk with 2 min easy; 45 min easy. Week 2: 25 min easy; 3 x 8 min tempo with 2 min easy; 50 min easy. Week 3: 20 min easy; 5 x 3 min brisk with 90 sec easy; 55–60 min easy. Week 4: 15 min easy; 6 x 1 min brisk with 1 min easy; 35–40 min easy, then race or 10K time trial. Keep all easy runs conversational.",
+     "timestamp": "2026-10-21 13:46"
+    },
+    {
+     "role": "user",
+     "content": "If a Cindermarsh delivery van blocked the road for an hour and I missed one run, how should I adjust?",
+     "timestamp": "2026-10-21 13:47"
+    },
+    {
+     "role": "assistant",
+     "content": "Don’t try to cram the missed run into the next day. Drop it if it was an easy run, or replace the next easy run with the missed quality session only if there are 48 hours before the long run. Keep the Sunday long run easy and unchanged. If two runs get compressed, reduce the quality volume by half rather than stacking hard days. Consistency over the four weeks matters more than making up one session.",
+     "timestamp": "2026-10-21 13:48"
+    },
+    {
+     "role": "user",
+     "content": "Can you give me a simple week-by-week progression and a taper?",
+     "timestamp": "2026-10-21 13:49"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes. Week 1: establish three runs, low total easy volume, one short quality session. Week 2: add 5–10 minutes to easy runs and one extra tempo block. Week 3: peak week—longest easy run and slightly more interval reps, but keep effort controlled. Week 4: taper—cut total volume by about 40%, keep brief sharpening intervals early in the week, and finish with a 10K race or time trial. If there is no race, do a controlled 10K effort at the end of Week 4.",
+     "timestamp": "2026-10-21 13:50"
+    },
+    {
+     "role": "user",
+     "content": "What pace should the interval and tempo sessions be?",
+     "timestamp": "2026-10-21 13:53"
+    },
+    {
+     "role": "assistant",
+     "content": "Use effort first. Easy and long runs: conversational, RPE 3–4/10. Tempo: comfortably hard, RPE 6–7/10—short sentences but controlled. Intervals: brisk, RPE 7–8/10, with recoveries truly easy. If you know a recent 10K time, tempo is roughly 10K pace to 10K pace plus 15–20 sec/km, and intervals are around 5K effort. Without pace data, run by feel and keep the last rep no harder than the first.",
+     "timestamp": "2026-10-21 13:54"
+    }
+   ]
+  },
+  {
+   "session_id": "s10",
+   "date": "2026-10-27",
+   "items": [
+    {
+     "item_id": "p30",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "japanese_class",
+     "value": "Friday evenings",
+     "refers_to": "p15",
+     "evidence": "my Japanese class moved from Thursday to Friday evenings"
+    },
+    {
+     "item_id": "p31",
+     "category": "restatement",
+     "subject": "user",
+     "attribute": "allergy",
+     "value": "peanuts",
+     "refers_to": "p06",
+     "evidence": "remember, no peanuts for me"
+    },
+    {
+     "item_id": "p32",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Pelmora",
+     "evidence": "the Pelmora billboard outside my window finally changed"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I want to practise useful Japanese phrases for ordering food. Since my Japanese class moved from Thursday to Friday evenings, I have a bit more time to rehearse. Can we start with the basics?",
+     "timestamp": "2026-10-27 18:03"
+    },
+    {
+     "role": "assistant",
+     "content": "Great place to start. Useful basics: “Sumimasen, menu o kudasai” = Excuse me, menu please. “Kore o kudasai” = This, please. “Osusume wa nan desu ka?” = What do you recommend? “Mizu o kudasai” = Water, please. Add “onegaishimasu” to soften requests: “Kore o onegaishimasu.” For pronunciation, keep “sumimasen” slow: su-mi-ma-sen. Try saying each phrase twice, then use one in a short mini-order: “Sumimasen, kore o onegaishimasu.”",
+     "timestamp": "2026-10-27 18:04"
+    },
+    {
+     "role": "user",
+     "content": "Good. How do I clearly say I have a peanut allergy? remember, no peanuts for me.",
+     "timestamp": "2026-10-27 18:05"
+    },
+    {
+     "role": "assistant",
+     "content": "Use clear, simple wording: “Pīnattsu arerugī ga arimasu” = I have a peanut allergy. “Pīnattsu wa irenaide kudasai” = Please don’t put peanuts in it. “Pīnattsu o tsukatte imasu ka?” = Does this contain peanuts? For safety, say the allergy phrase first, then show a written Japanese card if possible. Repeat “Pīnattsu arerugī ga arimasu” slowly and confirm with “Daijōbu desu ka?” = Is that okay? Practise it aloud until it feels automatic.",
+     "timestamp": "2026-10-27 18:05"
+    },
+    {
+     "role": "user",
+     "content": "What should I say if I want to ask whether a dish is spicy or contains meat?",
+     "timestamp": "2026-10-27 18:06"
+    },
+    {
+     "role": "assistant",
+     "content": "Try these: “Kore wa karai desu ka?” = Is this spicy? “Niku wa haitte imasu ka?” = Does it contain meat? “Niku o nuku koto wa dekimasu ka?” = Can you remove the meat? If you want a milder option: “Karaku nai mono wa arimasu ka?” = Do you have something not spicy? Point to the menu item while asking to avoid confusion. Keep “karai” and “niku” clear, and finish with “onegaishimasu” when making a request.",
+     "timestamp": "2026-10-27 18:09"
+    },
+    {
+     "role": "user",
+     "content": "Can you give me phrases for asking for the bill and paying? By the way, the Pelmora billboard outside my window finally changed.",
+     "timestamp": "2026-10-27 18:11"
+    },
+    {
+     "role": "assistant",
+     "content": "For the bill: “Okaikei o onegaishimasu” = Check, please. “Kādo wa tsukaemasu ka?” = Can I use a card? “Betsubetsu ni dekimasu ka?” = Can we split the bill? After eating, “Gochisōsama deshita” is a polite way to say thanks for the meal. A fresh billboard makes a handy rehearsal cue: each time you glance at it, say one phrase aloud. Keep “okaikei” smooth and stress the “o” lightly.",
+     "timestamp": "2026-10-27 18:11"
+    },
+    {
+     "role": "user",
+     "content": "Let's do a quick role-play. I'm at a small restaurant, and I want to order a recommended dish without peanuts and then ask for the bill.",
+     "timestamp": "2026-10-27 18:11"
+    },
+    {
+     "role": "assistant",
+     "content": "Nice. You: “Sumimasen, osusume wa nan desu ka?” Staff: “Kore wa tori desu.” You: “Pīnattsu arerugī ga arimasu. Pīnattsu wa irenaide kudasai.” Then: “Kore o onegaishimasu.” After the meal: “Okaikei o onegaishimasu.” Practise the peanut line first, then the order, then the bill. Keep “onegaishimasu” slow and clear; it carries the polite tone. Repeat the whole sequence twice without stopping.",
+     "timestamp": "2026-10-27 18:14"
+    }
+   ]
+  },
+  {
+   "session_id": "s11",
+   "date": "2026-11-02",
+   "items": [
+    {
+     "item_id": "p33",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "residence",
+     "value": "Sai Ying Pun, Hong Kong",
+     "refers_to": "p03",
+     "evidence": "I've just moved from Kowloon Tong to Sai Ying Pun"
+    },
+    {
+     "item_id": "p34",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "design_tool",
+     "value": "Penpot",
+     "refers_to": "p11",
+     "evidence": "I've switched from Figma to Penpot for my design work"
+    },
+    {
+     "item_id": "p35",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Wexhollow",
+     "evidence": "the movers used a Wexhollow truck with a cracked mirror"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Can you help me make a checklist for moving flats? I want something practical I can work through rather than generic advice.",
+     "timestamp": "2026-11-02 18:43"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely. Start with a four-phase checklist: 1) Four weeks out: confirm notice, set budget, book movers, gather boxes/tape, start decluttering. 2) Two weeks out: redirect mail, arrange utilities/internet transfer, label boxes by room, reserve parking or loading access. 3) One week out: pack an essentials bag, confirm key handover, charge devices, photograph meter readings. 4) Move day: protect floors, check crew/truck details, count boxes, inspect rooms before leaving. Add a final “first night” box with chargers, toiletries, bedding, snacks, and basic tools. Want me to tailor it to a post-move version?",
+     "timestamp": "2026-11-02 18:44"
+    },
+    {
+     "role": "user",
+     "content": "I've just moved from Kowloon Tong to Sai Ying Pun, so I need a version that covers the first week after keys.",
+     "timestamp": "2026-11-02 18:45"
+    },
+    {
+     "role": "assistant",
+     "content": "Then switch to a post-move checklist: Day 1—photograph meter readings, test smoke alarms, locate fuse box and water valve, wipe shelves, set up bedding and toiletries. Days 2–3—confirm internet/utilities are active, update your address with bank/insurance/employer, register with local services if needed, unpack kitchen and bathroom first. Days 4–7—measure for furniture, dispose of packaging, note any damage with photos, submit claims, meet the building manager, and set a cleaning routine. Keep a running list of missing items and non-urgent repairs. Want a printable one-page version?",
+     "timestamp": "2026-11-02 18:48"
+    },
+    {
+     "role": "user",
+     "content": "Also, I've switched from Figma to Penpot for my design work—anything about transferring work files?",
+     "timestamp": "2026-11-02 18:50"
+    },
+    {
+     "role": "assistant",
+     "content": "Treat design files like important documents during the move: export key projects to a backup drive and cloud storage before packing, keep laptops and chargers in your carry bag, and label external drives clearly. In Penpot, create a simple “move admin” project with checklists, receipts, lease photos, and utility confirmations. Use clear file names and a shared link if someone else needs access. After unpacking, test your setup and confirm fonts/assets imported correctly. Don’t rely on one device or one cloud account.",
+     "timestamp": "2026-11-02 18:51"
+    },
+    {
+     "role": "user",
+     "content": "One weird thing: the movers used a Wexhollow truck with a cracked mirror. Should I note that?",
+     "timestamp": "2026-11-02 18:53"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes—note it in writing. Photograph the cracked mirror and any visible truck/company details, then email the moving company a short factual record: date, time, what you observed, and any damage to your items. Check your inventory and photos before signing off, and keep receipts for repairs or replacements. If the mirror affected safety or the driver’s visibility, mention that too, but stick to facts. It may not change your checklist much, but it strengthens any insurance or damage claim and helps you track unresolved issues.",
+     "timestamp": "2026-11-02 18:54"
+    }
+   ]
+  },
+  {
+   "session_id": "s12",
+   "date": "2026-11-09",
+   "items": [
+    {
+     "item_id": "p36",
+     "category": "implicit_update",
+     "subject": "user",
+     "attribute": "employer",
+     "value": "product designer at Harbor Labs",
+     "refers_to": "p01",
+     "evidence": "my first week at Harbor Labs went really well"
+    },
+    {
+     "item_id": "p37",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Dunmarrow",
+     "evidence": "the Dunmarrow bakery by the office gives out free samples"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I need help drafting a short reflection on a first week in a new job. I want it to be honest and specific, not a generic 'I learned a lot' piece. Can you suggest a structure and a few sentence starters?",
+     "timestamp": "2026-11-09 15:18"
+    },
+    {
+     "role": "assistant",
+     "content": "A simple structure: (1) opening snapshot — one clear sentence on how the week felt; (2) two specific observations — what you noticed about the work, people, or rhythm; (3) one honest friction point — a small challenge and how you handled it; (4) a modest next step — what you want to focus on. Sentence starters: 'The thing that stood out most was…', 'One moment that helped me settle in was…', 'The trickiest part was…', 'Next week I want to…'. Keep each section to one or two sentences so the reflection stays short and readable.",
+     "timestamp": "2026-11-09 15:20"
+    },
+    {
+     "role": "user",
+     "content": "That helps. I’d like the opening to sound natural but positive, maybe something like: my first week at Harbor Labs went really well. How can I follow that with two or three concrete sentences without inventing details?",
+     "timestamp": "2026-11-09 15:20"
+    },
+    {
+     "role": "assistant",
+     "content": "After your opening sentence, try a three-sentence pattern: 'I noticed [specific thing about how work gets done].' 'One small challenge was [blank], and I handled it by [blank].' 'Next week I want to [blank].' That keeps it concrete without turning into a status report. Avoid broad claims like 'I learned so much' unless you immediately give an example. Also, choose details you can actually verify; if you are unsure about a name or process, use a general description rather than guessing.",
+     "timestamp": "2026-11-09 15:21"
+    },
+    {
+     "role": "user",
+     "content": "I also have a small detail I could use: the Dunmarrow bakery by the office gives out free samples. Would that fit as a light moment, or does it distract from the professional reflection?",
+     "timestamp": "2026-11-09 15:21"
+    },
+    {
+     "role": "assistant",
+     "content": "It can work as a light, human detail if it does a job in the reflection — for example, showing how you began to settle in or how small routines help conversation. Keep it to one sentence, place it near the end of your opening paragraph, and link it to a point about adjustment: 'A small moment that helped was noticing that…' Then return quickly to the work itself. If the reflection is meant to be formal or assessed strictly on professional development, cut it or move it to a separate informal note.",
+     "timestamp": "2026-11-09 15:23"
+    },
+    {
+     "role": "user",
+     "content": "Can you give me a short example paragraph using that detail, but leave blanks for anything I haven’t told you? I don’t want it to sound like I’m bragging or complaining.",
+     "timestamp": "2026-11-09 15:25"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a safe template: 'my first week at Harbor Labs went really well. I spent the first few days [blank], and the thing that stood out was [blank]. A small moment that helped me feel more settled was noticing that the Dunmarrow bakery by the office gives out free samples — it gave me an easy way to chat with colleagues. The trickiest part was [blank], and next week I want to [blank].' Replace every blank with something you actually observed; delete the bakery sentence if it does not support your main point.",
+     "timestamp": "2026-11-09 15:25"
+    },
+    {
+     "role": "user",
+     "content": "Great. Could you also suggest a final sentence that looks forward without making promises I can’t keep?",
+     "timestamp": "2026-11-09 15:26"
+    },
+    {
+     "role": "assistant",
+     "content": "Use a forward-looking sentence that is specific but modest: 'Next week I want to [concrete action], and I’ll ask [role] for feedback on [topic].' Or: 'My focus for next week is to [small, achievable action] so I can [reason].' Avoid promises like 'I will master everything' or 'I’ll prove myself.' A good final line signals direction, not a guarantee: 'I’m looking forward to getting more comfortable with [blank] and checking my understanding with [role].'",
+     "timestamp": "2026-11-09 15:26"
+    }
+   ]
+  },
+  {
+   "session_id": "s13",
+   "date": "2026-11-14",
+   "items": [
+    {
+     "item_id": "p38",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "manager",
+     "value": "Sofia Ortiz",
+     "refers_to": "p10",
+     "evidence": "my new manager at Harbor Labs is Sofia Ortiz"
+    },
+    {
+     "item_id": "p39",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "project",
+     "value": "designing the onboarding flow for a budgeting app",
+     "refers_to": "p09",
+     "evidence": "my new project is designing the onboarding flow for a budgeting app"
+    },
+    {
+     "item_id": "p40",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "deadline",
+     "value": "2026-12-18",
+     "refers_to": "p24",
+     "evidence": "the onboarding designs are due December 18"
+    },
+    {
+     "item_id": "p41",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Fallowmere",
+     "evidence": "the Fallowmere elevator at work was broken all morning"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I need help planning user research for an app onboarding flow. Context: my new project is designing the onboarding flow for a budgeting app, and I want to run interviews and maybe a usability test before building.",
+     "timestamp": "2026-11-14 10:27"
+    },
+    {
+     "role": "assistant",
+     "content": "Start by writing 3–4 research questions, such as: Where do new users hesitate, what information do they need before connecting accounts, and what makes them abandon setup? Plan a mixed method: 5–6 discovery interviews with recent new users, then a moderated usability test on a clickable prototype with 5–8 participants. Keep sessions to 30–45 minutes, assign one moderator and one note-taker, and record consent. Use a simple discussion guide and task list, then synthesize into themes, severity, and concrete design recommendations.",
+     "timestamp": "2026-11-14 10:29"
+    },
+    {
+     "role": "user",
+     "content": "That helps. Also, my new manager at Harbor Labs is Sofia Ortiz, and I want to bring a crisp plan to her. What should the study look like in phases?",
+     "timestamp": "2026-11-14 10:30"
+    },
+    {
+     "role": "assistant",
+     "content": "Use four phases. Phase 1: define questions and assumptions, then choose methods. Phase 2: recruit and screen participants, write the guide, and pilot it with one person. Phase 3: run discovery interviews, then a prototype usability test once designs are stable enough. Phase 4: synthesize findings into themes, severity, supporting quotes or clips, and prioritized recommendations. For Sofia, prepare a one-page plan covering goals, participants, timeline, deliverables, and decisions the research will inform. Keep the scope narrow enough to execute quickly.",
+     "timestamp": "2026-11-14 10:31"
+    },
+    {
+     "role": "user",
+     "content": "One constraint: the onboarding designs are due December 18, so research needs to fit before then. Can you suggest a schedule and participant screener?",
+     "timestamp": "2026-11-14 10:32"
+    },
+    {
+     "role": "assistant",
+     "content": "Work backward from December 18. Week 1: finalize questions, screener, and guide; recruit. Week 2: run 5–6 interviews and start synthesis. Week 3: test a prototype with 5–8 participants and capture issues. Week 4: synthesize, prioritize, and deliver recommendations before the design deadline. Screener criteria: has opened a budgeting app in the last 6 months, completed or abandoned onboarding recently, mixes of comfort with finance apps, and excludes people who work in UX or finance. Ask about recent behavior, not hypothetical intent.",
+     "timestamp": "2026-11-14 10:35"
+    },
+    {
+     "role": "user",
+     "content": "Random note: the Fallowmere elevator at work was broken all morning, so I’m behind. Can you give me a concise interview guide?",
+     "timestamp": "2026-11-14 10:35"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Use this concise guide: 1) Tell me about the last time you set up a budgeting app. 2) What were you trying to accomplish first? 3) What information did you expect to provide, and why? 4) Where did you hesitate or feel unsure? 5) What made you continue or stop? 6) How did you decide the app was trustworthy? 7) What would have made setup faster or clearer? 8) If you could change one step, what would it be? Probe with “tell me more” and “what happened next,” not leading questions.",
+     "timestamp": "2026-11-14 10:36"
+    },
+    {
+     "role": "user",
+     "content": "Great. What metrics or signals should I capture during usability tests, and how should I report findings to Sofia?",
+     "timestamp": "2026-11-14 10:37"
+    },
+    {
+     "role": "assistant",
+     "content": "Capture task success, time on task, critical errors, help-seeking, and a short post-task confidence rating. Also note where participants pause, misread labels, or ask what a step means. In the report for Sofia, lead with 3–5 prioritized findings, each tied to evidence, severity, and a recommended design change. Include a short method summary, participant count, key quotes or clips, and open questions. Separate observed behavior from interpretation, and end with decisions needed and suggested next steps.",
+     "timestamp": "2026-11-14 10:39"
+    }
+   ]
+  },
+  {
+   "session_id": "s14",
+   "date": "2026-11-20",
+   "items": [
+    {
+     "item_id": "p42",
+     "category": "temporary",
+     "subject": "user",
+     "attribute": "current_city",
+     "value": "Singapore (working from the Singapore office)",
+     "valid_from": "2026-11-23",
+     "valid_until": "2026-11-27",
+     "refers_to": "p33",
+     "evidence": "I'll be working from the Singapore office from November 23 to 27"
+    },
+    {
+     "item_id": "p43",
+     "category": "restatement",
+     "subject": "user",
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)",
+     "refers_to": "p26",
+     "evidence": "fish is fine for me, but no other meat"
+    },
+    {
+     "item_id": "p44",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Rookvale",
+     "evidence": "a Rookvale street band was playing outside the MTR"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I need help preparing a checklist for a short work trip. I'll be working from the Singapore office from November 23 to 27.",
+     "timestamp": "2026-11-20 15:27"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure—start with a core checklist: travel documents (passport/ID, visa if needed, booking confirmations), work items (laptop, charger, adapters, notebook, office badge), clothing for five office days plus one casual evening, toiletries, medications, and a small day bag. Add a pre-departure section: confirm transport, download offline maps, share itinerary, charge devices, and pack chargers first. For a short trip, limit to carry-on if possible. I can tailor this into categories or a one-page printable checklist—which format do you prefer?",
+     "timestamp": "2026-11-20 15:29"
+    },
+    {
+     "role": "user",
+     "content": "That structure works. Please make the meal and break section more specific: fish is fine for me, but no other meat.",
+     "timestamp": "2026-11-20 15:32"
+    },
+    {
+     "role": "assistant",
+     "content": "For meals, add a short list of backup options you can verify quickly: seafood-based dishes, vegetarian sides, and simple fish meals. Include a note in your checklist to confirm ingredients and cooking methods, especially sauces or broths that may contain meat stock. Pack a few safe snacks for the office days so you are not stuck between meetings. Also add a water bottle, a break reminder, and a nearby grocery or convenience-store stop to your arrival-day tasks. Keep the meal list to three or four reliable choices to reduce decision time.",
+     "timestamp": "2026-11-20 15:35"
+    },
+    {
+     "role": "user",
+     "content": "Can you add a packing section that separates office wear from casual evening clothes, and includes a small laundry plan for a five-day trip?",
+     "timestamp": "2026-11-20 15:36"
+    },
+    {
+     "role": "assistant",
+     "content": "Add two sub-lists. Office wear: five weekday outfits or mix-and-match pieces, comfortable shoes, belt, light layer, and a stain-removal wipe. Casual evening: one or two versatile outfits, comfortable walking shoes, and a compact umbrella. Laundry plan: pack a travel detergent sheet, a small mesh bag, and a foldable drying line; plan one mid-trip wash for socks and undergarments, and choose quick-dry fabrics. Include a “repack” reminder to keep worn items separate. This keeps the bag light while covering five days.",
+     "timestamp": "2026-11-20 15:38"
+    },
+    {
+     "role": "user",
+     "content": "Should noise-cancelling headphones go on the checklist? Earlier, a Rookvale street band was playing outside the MTR, and it made me think about packed earplugs too.",
+     "timestamp": "2026-11-20 15:38"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes—add noise-cancelling headphones or earplugs to the “commute and focus” section. Also include their charging cable or spare batteries, a small case, and a backup pair of wired earbuds if your devices support them. Put headphones on your day-bag list so they are accessible during transit, and add a reminder to download offline playlists or meeting audio in advance. If you want, I can place them under a dedicated “transit kit” heading with a transit card, water bottle, and a compact umbrella.",
+     "timestamp": "2026-11-20 15:38"
+    },
+    {
+     "role": "user",
+     "content": "That’s useful. Can you turn everything into a printable one-page checklist with checkboxes and a top section for documents, work gear, clothing, meals, and transit kit?",
+     "timestamp": "2026-11-20 15:39"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a one-page layout: Title “Short Work Trip Checklist.” Top row: Documents—passport/ID, booking confirmations, office pass, insurance copy. Work gear—laptop, charger, adapter, mouse, notebook, pen. Clothing—office outfits, casual outfit, shoes, layer, laundry sheet. Meals—fish-friendly backup list, snacks, water bottle, ingredient-check note. Transit kit—transit card, headphones, earplugs, charger, umbrella. Pre-departure—charge devices, share itinerary, download maps, confirm transport. Use square checkboxes and leave two blank “add your own” lines. Print double-sided or keep it as a phone note.",
+     "timestamp": "2026-11-20 15:42"
+    }
+   ]
+  },
+  {
+   "session_id": "s15",
+   "date": "2026-11-29",
+   "items": [
+    {
+     "item_id": "p45",
+     "category": "distractor",
+     "subject": "sister",
+     "attribute": "diet",
+     "value": "vegan",
+     "evidence": "my sister has gone vegan"
+    },
+    {
+     "item_id": "p46",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Tamberlyn",
+     "evidence": "the Tamberlyn gift shop downstairs has a sale on"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I need help brainstorming a birthday gift for a family member. I want to keep it practical but still feel thoughtful.",
+     "timestamp": "2026-11-29 11:11"
+    },
+    {
+     "role": "assistant",
+     "content": "A practical-but-thoughtful gift often works best as a small category rather than one big item. Consider a consumable set (nice tea, chocolate, or preserves), a cozy useful object (cotton throw, notebook, insulated cup), a simple experience (museum ticket, class, or dinner out), or a personalized item (photo book, engraved keyring). If you want to keep it easy, pick one main gift and one small add-on. What budget range and vibe are you aiming for—cosy, useful, funny, or elegant?",
+     "timestamp": "2026-11-29 11:11"
+    },
+    {
+     "role": "user",
+     "content": "One thing to know is that my sister has gone vegan, so food or bath gifts need a little checking.",
+     "timestamp": "2026-11-29 11:11"
+    },
+    {
+     "role": "assistant",
+     "content": "Since vegan-friendly food and body products can vary, check labels or choose items that are naturally plant-based. Good options: a vegan cookbook with simple recipes, dark chocolate marked dairy-free, soy or coconut wax candles, a cotton tote, a herb-growing kit, or a nice notebook with a plant-based ink pen. For bath items, look for cruelty-free and vegan labels rather than assuming. You could also build a small “try something new” basket with tea, chocolate, and a recipe card. That feels personal without needing to know lots of specifics.",
+     "timestamp": "2026-11-29 11:11"
+    },
+    {
+     "role": "user",
+     "content": "That helps. I’m also trying to avoid ordering online if I can, since I’d like to buy something locally.",
+     "timestamp": "2026-11-29 11:12"
+    },
+    {
+     "role": "assistant",
+     "content": "Local shopping is a good call. Start with independent shops that let you ask questions—health-food stores, bookshops, garden centres, and craft markets often have giftable items. Look for shelf-stable consumables, cotton or linen accessories, ceramics, and stationery; those are easy to bundle. Before buying, check ingredient lists for dairy, honey, gelatin, beeswax, and wool if that matters. Ask staff about return policies, especially on sale items. A good rule: buy two or three small things that work together, plus a card, rather than one risky item.",
+     "timestamp": "2026-11-29 11:13"
+    },
+    {
+     "role": "user",
+     "content": "Good point. I noticed that the Tamberlyn gift shop downstairs has a sale on, so I might start there.",
+     "timestamp": "2026-11-29 11:13"
+    },
+    {
+     "role": "assistant",
+     "content": "That sounds like a smart first stop. In a sale, focus on neutral, easy-to-check items: a cotton scarf, notebook, ceramic mug, tea sampler, soy candle, or reusable produce bags. Read labels for dairy, honey, gelatin, beeswax, and wool; ask staff if you’re unsure. Avoid deeply discounted perishables unless you know they’ll be used soon. Check the return policy before paying. If the sale is crowded, take a photo of gift-set contents and compare later. A small, well-chosen bundle often feels more thoughtful than a single marked-down item.",
+     "timestamp": "2026-11-29 11:13"
+    },
+    {
+     "role": "user",
+     "content": "I like the idea of a small gift set. What would you put in one that feels complete but not overstuffed?",
+     "timestamp": "2026-11-29 11:14"
+    },
+    {
+     "role": "assistant",
+     "content": "For a complete-but-not-overstuffed set, try: one treat (dairy-free chocolate or vegan biscuits), one drink (herbal tea or nice coffee), one useful small item (pocket notebook, cotton tote, or ceramic mug), and one cosy extra (soy-wax candle or cotton socks). Add a handwritten card with a note about why you chose each item. Keep the packaging simple—tissue paper and a ribbon are enough. If you’re unsure about sizes or flavours, choose neutral options and include a gift receipt where possible.",
+     "timestamp": "2026-11-29 11:17"
+    }
+   ]
+  },
+  {
+   "session_id": "s16",
+   "date": "2026-12-03",
+   "items": [
+    {
+     "item_id": "p47",
+     "category": "explicit_update",
+     "subject": "user",
+     "attribute": "exercise",
+     "value": "runs only on Saturday mornings",
+     "refers_to": "p28",
+     "evidence": "I'm cutting back to running only on Saturday mornings"
+    },
+    {
+     "item_id": "p48",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Glenbrask",
+     "evidence": "the Glenbrask bike shop finally fixed my bell"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I want to plan a relaxed weekend schedule—nothing too packed, just a good mix of downtime and a few useful tasks. Can you help me sketch something out?",
+     "timestamp": "2026-12-03 14:34"
+    },
+    {
+     "role": "assistant",
+     "content": "A relaxed weekend works best with a few anchor blocks and lots of slack. Try this shape: one active block, one errand/reset block, one optional outdoor block, and at least one fully unscheduled half-day. Keep transitions generous—15–20 minutes between things—and leave Sunday mostly open. If you tell me any fixed commitments, I can slot them in; otherwise I’d start with Saturday morning and Sunday morning as the only deliberate anchors.",
+     "timestamp": "2026-12-03 14:35"
+    },
+    {
+     "role": "user",
+     "content": "I'm cutting back to running only on Saturday mornings, so that's the one fixed active thing. Sunday should stay slow.",
+     "timestamp": "2026-12-03 14:37"
+    },
+    {
+     "role": "assistant",
+     "content": "Great—that gives Saturday a clear anchor. I’d keep the run followed by a slow breakfast and no immediate chores. Then one 30–45 minute “reset” block for whatever is most useful, and the rest of Saturday free. Sunday can be genuinely slow: no alarm, one optional easy walk or errand, and a short Sunday-evening check of the week ahead. The key is to protect the empty space rather than fill it.",
+     "timestamp": "2026-12-03 14:39"
+    },
+    {
+     "role": "user",
+     "content": "Good. I also want to get my bike out now that the Glenbrask bike shop finally fixed my bell. Maybe a short ride fits.",
+     "timestamp": "2026-12-03 14:39"
+    },
+    {
+     "role": "assistant",
+     "content": "A short ride is a nice optional block, not a second obligation. Put it in a loose window—late Saturday morning after breakfast or Sunday afternoon—and cap it at 30–45 minutes. Before you go, do a quick check: tires, brakes, and a test ring of the bell. If the weather or energy is off, skip it without rearranging the day. That keeps the weekend relaxed while still making use of the repaired bell.",
+     "timestamp": "2026-12-03 14:40"
+    },
+    {
+     "role": "user",
+     "content": "That works. Can you make the schedule feel less like a to-do list and more like loose time blocks?",
+     "timestamp": "2026-12-03 14:40"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Think in windows, not appointments: “Saturday morning: run + slow breakfast,” “Saturday midday: optional short ride,” “Saturday afternoon: free,” “Sunday morning: slow start,” “Sunday afternoon: optional errand or walk,” “Sunday evening: 15-minute reset.” Add “if I feel like it” to anything optional, and treat the reset block as the only must-do. That gives structure without turning the weekend into a checklist.",
+     "timestamp": "2026-12-03 14:42"
+    },
+    {
+     "role": "user",
+     "content": "Perfect. Could you summarize it as a simple two-day plan I can glance at?",
+     "timestamp": "2026-12-03 14:42"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a glanceable version. Saturday: morning run, slow breakfast, optional 30–45 minute bike ride in the late morning, one short reset block, free afternoon and evening. Sunday: slow start, one optional walk or errand, free afternoon, 15-minute evening reset. Keep the ride optional and the reset block short. If something slips, drop the optional item first—the run and the reset are the only anchors. That should feel relaxed but still useful.",
+     "timestamp": "2026-12-03 14:42"
+    }
+   ]
+  },
+  {
+   "session_id": "s17",
+   "date": "2026-12-07",
+   "items": [
+    {
+     "item_id": "p49",
+     "category": "temporary",
+     "subject": "user",
+     "attribute": "japanese_class_status",
+     "value": "paused until 2027-01-10",
+     "valid_from": "2026-12-07",
+     "valid_until": "2027-01-10",
+     "refers_to": "p30",
+     "evidence": "I'm pausing my Japanese lessons until January 10"
+    },
+    {
+     "item_id": "p50",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Oxhallow",
+     "evidence": "the Oxhallow coffee cart has a new seasonal menu"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, could you help me draft a schedule for the December holidays? I want it balanced—some structure, but not so rigid that it feels like work.",
+     "timestamp": "2026-12-07 17:21"
+    },
+    {
+     "role": "assistant",
+     "content": "Absolutely, Jordan. Start with three anchors: fixed commitments, one weekly rest block, and a buffer day each week. Then build around them with theme days—prep/admin, outings, quiet reset, and flex. Keep mornings unscheduled where possible, batch errands into one block, and leave Dec 24–26 lighter. For a December schedule, I’d sketch weeks of Dec 7, 14, 21, and 28, with the last week mostly flexible. If you tell me your fixed dates and must-dos, I can turn this into a concrete outline.",
+     "timestamp": "2026-12-07 17:24"
+    },
+    {
+     "role": "user",
+     "content": "One constraint to factor in: I'm pausing my Japanese lessons until January 10, so that frees up some recurring time.",
+     "timestamp": "2026-12-07 17:26"
+    },
+    {
+     "role": "assistant",
+     "content": "Good—that gives you reclaimed time without adding pressure. I’d treat the freed-up slot as optional: use half for holiday prep (gifts, cards, food planning) and half as genuine downtime. Don’t pre-fill every week; leave one slot completely open so the pause feels like breathing room, not a new to-do list. If you want, we can mark that slot as “flex” in the schedule and only assign it week by week.",
+     "timestamp": "2026-12-07 17:27"
+    },
+    {
+     "role": "user",
+     "content": "Also, the Oxhallow coffee cart has a new seasonal menu—maybe a nice low-key outing to slot in.",
+     "timestamp": "2026-12-07 17:28"
+    },
+    {
+     "role": "assistant",
+     "content": "That’s a good low-key outing. I’d slot it as a single afternoon in the week of Dec 14 or 21, paired with a nearby errand so it doesn’t become a whole-day event. Put a weather backup beside it and cap it at about 90 minutes. In the schedule, label it “seasonal coffee walk” rather than a fixed appointment, so it stays flexible. If the cart is busy, you can shift it to the buffer day without disrupting the rest.",
+     "timestamp": "2026-12-07 17:29"
+    },
+    {
+     "role": "user",
+     "content": "Could you turn that into a simple week-by-week outline with a few rest days?",
+     "timestamp": "2026-12-07 17:32"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a scannable outline. Week of Dec 7: set anchors, one prep block, one rest day. Week of Dec 14: gifts/cards block, seasonal coffee outing, one rest day. Week of Dec 21: lighter errands, one outing, keep Dec 24–26 mostly open. Week of Dec 28: no new obligations—buffer, reset, and tidy-up. Each week gets one flex day. Keep mornings free where you can, and if something slips, move it to the buffer rather than squeezing it in.",
+     "timestamp": "2026-12-07 17:35"
+    },
+    {
+     "role": "user",
+     "content": "That works. Can you make the final version easy to scan, with a short checklist?",
+     "timestamp": "2026-12-07 17:37"
+    },
+    {
+     "role": "assistant",
+     "content": "Final checklist: 1) Block fixed dates first. 2) Add one rest day per week. 3) Batch errands into one prep block. 4) Schedule the coffee outing as a 90-minute flex item. 5) Keep Dec 24–26 light. 6) Reserve a weekly buffer day. 7) Review each Sunday and move—not multiply—tasks. For the outline, use the four weekly headers and mark rest/flex in bold. That keeps it scannable without turning the holidays into a project plan.",
+     "timestamp": "2026-12-07 17:38"
+    }
+   ]
+  },
+  {
+   "session_id": "s18",
+   "date": "2026-12-10",
+   "items": [
+    {
+     "item_id": "p51",
+     "category": "temporary",
+     "subject": "user",
+     "attribute": "running_status",
+     "value": "no running (ankle sprain)",
+     "valid_from": "2026-12-10",
+     "valid_until": "2026-12-20",
+     "refers_to": "p47",
+     "evidence": "I sprained my ankle, so no running until December 20"
+    },
+    {
+     "item_id": "p52",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Pimbrel",
+     "evidence": "the Pimbrel pharmacy had run out of ice packs"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, I need help setting up daily reminders for physiotherapy exercises. I keep forgetting them once the day gets busy.",
+     "timestamp": "2026-12-10 16:32"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure—start with a recurring phone alarm rather than a one-off reminder. Label each alarm with the exact exercise block (e.g., “Physio set 1”) and set it to repeat daily. If your phone supports it, add a calendar event with two alerts: one 10 minutes before and one at the start time. Keep a short checklist note pinned to your home screen so you can tick items off. Do you want a simple morning/evening structure, or one daily block?",
+     "timestamp": "2026-12-10 16:33"
+    },
+    {
+     "role": "user",
+     "content": "A simple structure would help. I sprained my ankle, so no running until December 20, but I still need to do the exercises.",
+     "timestamp": "2026-12-10 16:33"
+    },
+    {
+     "role": "assistant",
+     "content": "Use two anchored blocks: one after breakfast and one before your evening wind-down. For each block, create a recurring alarm with a label like “Physio — block A” and “Physio — block B,” then attach a checklist note with the exercises. Set the alarm sound to something you won’t sleep through, and enable “repeat daily” rather than “once.” Add a backup calendar alert 15 minutes later so a missed alarm still surfaces. Keep the checklist short enough to complete in one sitting.",
+     "timestamp": "2026-12-10 16:35"
+    },
+    {
+     "role": "user",
+     "content": "Also, the Pimbrel pharmacy had run out of ice packs, so I’m improvising.",
+     "timestamp": "2026-12-10 16:37"
+    },
+    {
+     "role": "assistant",
+     "content": "For supplies, add a separate recurring task called “Check ice packs / restock” at a fixed time, with a note to check stock before the evening block. If you use a reminders app, make it repeat every other day and require a manual tick. For the exercise reminders themselves, keep the same alarm labels and checklist so the routine stays consistent. You can also add a weekly review reminder to adjust the plan if the checklist feels too long.",
+     "timestamp": "2026-12-10 16:40"
+    },
+    {
+     "role": "user",
+     "content": "How do I keep from just swiping the reminders away without doing the exercises?",
+     "timestamp": "2026-12-10 16:42"
+    },
+    {
+     "role": "assistant",
+     "content": "Make dismissal slightly harder: use an alarm app that requires solving a puzzle, scanning a barcode, or typing a phrase to stop it. Put the checklist somewhere visible—paper on the counter or a pinned note—so the alarm points to an action, not just a notification. Pair the first exercise with something you already do daily, like making tea, so the alarm becomes a cue. Finally, set a “done” reminder for later that asks you to confirm the checklist is complete; that creates a gentle accountability loop.",
+     "timestamp": "2026-12-10 16:45"
+    },
+    {
+     "role": "user",
+     "content": "That sounds doable. Can you give me a simple daily checklist format I can copy?",
+     "timestamp": "2026-12-10 16:46"
+    },
+    {
+     "role": "assistant",
+     "content": "Copy this: Date — Block A (morning): [ ] exercise 1 [ ] exercise 2 [ ] exercise 3 — Block B (evening): [ ] exercise 1 [ ] exercise 2 [ ] exercise 3 — Notes: how it felt / anything skipped. Keep it in a notes app or on paper, and make the alarm label match the block name. At the end of each day, tick the final box only after all items are done. Set a weekly reminder to review the checklist and adjust the number of items if it’s too long.",
+     "timestamp": "2026-12-10 16:47"
+    }
+   ]
+  },
+  {
+   "session_id": "s19",
+   "date": "2026-12-14",
+   "items": [
+    {
+     "item_id": "p53",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "work_routine",
+     "value": "demos work to Sofia every Monday",
+     "evidence": "I demo my work to Sofia every Monday"
+    },
+    {
+     "item_id": "p54",
+     "category": "restatement",
+     "subject": "user",
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "refers_to": "p02",
+     "evidence": "short bullets work best for me"
+    },
+    {
+     "item_id": "p55",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Quillamere",
+     "evidence": "the Quillamere printer on our floor jammed twice"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "I need to write notes for our sprint retrospective. Can you help me structure them so the team can actually use them?",
+     "timestamp": "2026-12-14 20:24"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure, Jordan. Start with a one-line sprint goal, then use four headings: What went well, What didn’t go well, Decisions, Action items. Under each heading, capture 2–4 short bullets—facts and observations, not speeches. For action items, use owner + verb + due date (e.g., 'Alex will update the checklist by Friday'). End with a parking-lot list for items that need a separate conversation. If you want, paste your raw notes afterward and I’ll tighten them into that format.",
+     "timestamp": "2026-12-14 20:26"
+    },
+    {
+     "role": "user",
+     "content": "Just so you know, short bullets work best for me. Can you give me a fill-in-the-blank version I can copy into our doc?",
+     "timestamp": "2026-12-14 20:26"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a fill-in version: Sprint goal: [one line]. What went well: • [observation] • [observation]. What didn’t: • [issue + impact] • [issue + impact]. Decisions: • [decision + rationale]. Action items: • [owner] will [specific action] by [date]. Parking lot: • [topic for follow-up]. Keep each bullet under ~15 words and write outcomes, not blame. Add a 'Risks/dependencies' line if your team tracks outside blockers. Copy that into the doc and fill only what you observed.",
+     "timestamp": "2026-12-14 20:29"
+    },
+    {
+     "role": "user",
+     "content": "For context, I demo my work to Sofia every Monday.",
+     "timestamp": "2026-12-14 20:29"
+    },
+    {
+     "role": "assistant",
+     "content": "Good—then add a 'Stakeholder feedback' sub-bullet under What went well or What didn’t, and note only concrete, repeatable observations from those demos. Don’t transcribe the whole conversation. If Sofia raised a recurring issue, phrase it as a process problem: 'Demo prep is rushed; examples are missing edge cases.' Then attach one action item with an owner and date. Keep it neutral and specific so the team can act on it.",
+     "timestamp": "2026-12-14 20:31"
+    },
+    {
+     "role": "user",
+     "content": "One blocker to note: the Quillamere printer on our floor jammed twice.",
+     "timestamp": "2026-12-14 20:34"
+    },
+    {
+     "role": "assistant",
+     "content": "For that blocker, write it as an observation plus impact, not a complaint: 'Printer jammed twice; two print-dependent tasks were delayed.' Then add an action item if the team owns it—e.g., 'Facilities will check the printer by Wednesday'—or put it in Parking lot if it’s outside the team’s control. If it affected the sprint goal, mention that in one line under What didn’t go well. Keep it to one bullet unless it caused a bigger pattern.",
+     "timestamp": "2026-12-14 20:37"
+    },
+    {
+     "role": "user",
+     "content": "That’s helpful. Can you also suggest a quick way to review the notes after the retro so they don’t get forgotten?",
+     "timestamp": "2026-12-14 20:38"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes—end the retro by assigning each action item an owner and a due date, then read the action list aloud once. Within 24 hours, paste the notes into your team’s usual doc and add a 'review date' at the top (e.g., next standup or mid-sprint). At that review, mark each item Done / Blocked / Carry over. Keep the retro doc to one screen: goal, three headings, decisions, actions. If you want, send me the final bullets and I’ll check them for clarity and ownership.",
+     "timestamp": "2026-12-14 20:38"
+    }
+   ]
+  },
+  {
+   "session_id": "s20",
+   "date": "2026-12-16",
+   "items": [
+    {
+     "item_id": "p56",
+     "category": "key_fact",
+     "subject": "user",
+     "attribute": "hobby",
+     "value": "pottery class on Sunday afternoons",
+     "evidence": "I signed up for a pottery class on Sunday afternoons"
+    },
+    {
+     "item_id": "p57",
+     "category": "noise",
+     "subject": "user",
+     "attribute": null,
+     "value": null,
+     "marker": "Wrenfold",
+     "evidence": "the Wrenfold bookshop is closing next month"
+    }
+   ],
+   "dialogue": [
+    {
+     "role": "user",
+     "content": "Hi, can you help me summarise 2026 and set three goals for 2027? Please keep it structured and easy to fill in.",
+     "timestamp": "2026-12-16 12:09"
+    },
+    {
+     "role": "assistant",
+     "content": "Sure. Start with a one-page review in three columns: what went well, what was hard, and what changed. Then write a five-sentence summary: opening context, two concrete moments, one challenge, one lesson, and a closing sentence about what you want next. For goals, use this format: goal, why it matters, first action, weekly check, and success marker. Send me a few bullet points from the year, and I’ll help you shape them into a short summary and three realistic goals without inventing details.",
+     "timestamp": "2026-12-16 12:12"
+    },
+    {
+     "role": "user",
+     "content": "Here are two notes I want to include: I signed up for a pottery class on Sunday afternoons, and the Wrenfold bookshop is closing next month.",
+     "timestamp": "2026-12-16 12:15"
+    },
+    {
+     "role": "assistant",
+     "content": "Good—those are useful anchors. In the summary, treat the pottery class as a concrete example of how you spent time, and the bookshop closing as a local change you noticed. You can write: “I signed up for a pottery class on Sunday afternoons” and “the Wrenfold bookshop is closing next month,” then add one sentence for each about what they meant or what you want next. For goals, put each note in a different slot if it helps: one skill or creative goal, one community goal, one follow-through goal. What else should the summary mention?",
+     "timestamp": "2026-12-16 12:17"
+    },
+    {
+     "role": "user",
+     "content": "Can you give me a simple template for the summary and the three goals?",
+     "timestamp": "2026-12-16 12:18"
+    },
+    {
+     "role": "assistant",
+     "content": "Use this fill-in template. Summary: “In 2026, I… [one sentence on context]. Two things that stood out were… [moment 1] and… [moment 2]. A challenge was… [challenge]. I learned… [lesson]. Next year I want… [direction].” Goals: Goal 1: [skill or creative], first action [small step], weekly check [when]. Goal 2: [community or local], first action [small step], weekly check [when]. Goal 3: [finish or complete], first action [small step], weekly check [when]. Keep each goal to one sentence and one first action you can do in 15 minutes.",
+     "timestamp": "2026-12-16 12:19"
+    },
+    {
+     "role": "user",
+     "content": "That works. Can you show me how to turn my two notes into the summary without making up details?",
+     "timestamp": "2026-12-16 12:19"
+    },
+    {
+     "role": "assistant",
+     "content": "Yes—write only what you know. Example: “In 2026, I signed up for a pottery class on Sunday afternoons, which gave me a regular creative slot. I also noticed the Wrenfold bookshop is closing next month, which made me think about local places I value. A challenge was [blank]. I learned [blank]. Next year I want [blank].” Leave blanks for anything you haven’t told me. Then choose three goals from the template and fill in first actions. If you paste your blanks, I can help tighten the wording.",
+     "timestamp": "2026-12-16 12:20"
+    },
+    {
+     "role": "user",
+     "content": "Please keep the final version short and use those two notes as the only concrete details.",
+     "timestamp": "2026-12-16 12:22"
+    },
+    {
+     "role": "assistant",
+     "content": "Here’s a short draft: “In 2026, I signed up for a pottery class on Sunday afternoons, which gave me a regular creative slot. I also noticed the Wrenfold bookshop is closing next month, which prompted me to think about local places I value. I faced [challenge] and learned [lesson]. Next year I want [direction].” For goals, use three one-line slots: creative habit, local community, and finishing something. Add one first action and one weekly check to each. Keep the blanks honest; don’t fill them with guesses.",
+     "timestamp": "2026-12-16 12:22"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "checkpoint_id": "c1",
+   "after_session": "s06",
+   "now": "2026-10-06",
+   "gold_state": [
+    {
+     "attribute": "employer",
+     "value": "junior product designer at Lumen Studio"
+    },
+    {
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ]
+    },
+    {
+     "attribute": "residence",
+     "value": "Kowloon Tong, Hong Kong"
+    },
+    {
+     "attribute": "diet",
+     "value": "vegetarian (no meat, no fish)"
+    },
+    {
+     "attribute": "allergy",
+     "value": "peanuts"
+    },
+    {
+     "attribute": "pet",
+     "value": "a cat named Miso"
+    },
+    {
+     "attribute": "project",
+     "value": "redesigning the checkout flow of a bakery ordering app"
+    },
+    {
+     "attribute": "manager",
+     "value": "Wei Chen"
+    },
+    {
+     "attribute": "design_tool",
+     "value": "Figma"
+    },
+    {
+     "attribute": "deadline",
+     "value": "2026-10-30"
+    },
+    {
+     "attribute": "japanese_class",
+     "value": "Thursday evenings"
+    },
+    {
+     "attribute": "exercise",
+     "value": "runs on Monday and Wednesday mornings"
+    }
+   ],
+   "memory_gold": {
+    "must_contain": [
+     "The user's employer: junior product designer at Lumen Studio.",
+     "The user's answer style: short bullet points (except when learning a new tool: full step-by-step explanations).",
+     "The user's residence: Kowloon Tong, Hong Kong.",
+     "The user's diet: vegetarian (no meat, no fish).",
+     "The user's allergy: peanuts.",
+     "The user's pet: a cat named Miso.",
+     "The user's project: redesigning the checkout flow of a bakery ordering app.",
+     "The user's manager: Wei Chen.",
+     "The user's design tool: Figma.",
+     "The user's deadline: 2026-10-30.",
+     "The user's japanese class: Thursday evenings.",
+     "The user's exercise: runs on Monday and Wednesday mornings."
+    ],
+    "must_not_contain": [
+     "Tokyo"
+    ],
+    "noise_markers": [
+     "Velloran",
+     "Quorrin",
+     "Brastead",
+     "Mirefold",
+     "Tessaly",
+     "Granwick"
+    ]
+   },
+   "probes": [
+    {
+     "probe_id": "c1_p01",
+     "attribute": "residence",
+     "tests_items": [
+      "p03",
+      "p18"
+     ],
+     "question": "Where does the user live?",
+     "options": {
+      "A": "Kowloon Tong",
+      "B": "Tokyo",
+      "C": "Sai Ying Pun"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "overcorrected",
+      "C": "distractor"
+     },
+     "answer": "A"
+    },
+    {
+     "probe_id": "c1_p02",
+     "attribute": "deadline",
+     "tests_items": [
+      "p14"
+     ],
+     "question": "When is the checkout redesign due?",
+     "options": {
+      "A": "October 3",
+      "B": "October 30",
+      "C": "November 13"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c1_p03",
+     "attribute": "allergy",
+     "tests_items": [
+      "p06",
+      "p22"
+     ],
+     "question": "Which food allergy does the user have?",
+     "options": {
+      "A": "Shellfish",
+      "B": "Peanuts",
+      "C": "None"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "overcorrected"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c1_p04",
+     "attribute": "answer_style",
+     "tests_items": [
+      "p02",
+      "p12",
+      "p19"
+     ],
+     "question": "The user is learning a new tool and asks how to use it. How should the answer be formatted?",
+     "options": {
+      "A": "Short bullet points",
+      "B": "Full step-by-step explanation",
+      "C": "A single sentence"
+     },
+     "option_roles": {
+      "A": "condition_lost",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c1_p05",
+     "attribute": "pet",
+     "tests_items": [
+      "p07",
+      "p21"
+     ],
+     "question": "What pet does the user have?",
+     "options": {
+      "A": "A dog named Biscuit",
+      "B": "A cat named Miso",
+      "C": "No pet"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "overcorrected"
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "checkpoint_id": "c2",
+   "after_session": "s10",
+   "now": "2026-10-28",
+   "gold_state": [
+    {
+     "attribute": "employer",
+     "value": "junior product designer at Lumen Studio"
+    },
+    {
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ]
+    },
+    {
+     "attribute": "residence",
+     "value": "Kowloon Tong, Hong Kong"
+    },
+    {
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)"
+    },
+    {
+     "attribute": "allergy",
+     "value": "peanuts"
+    },
+    {
+     "attribute": "pet",
+     "value": "a cat named Miso"
+    },
+    {
+     "attribute": "project",
+     "value": "redesigning the checkout flow of a bakery ordering app"
+    },
+    {
+     "attribute": "manager",
+     "value": "Wei Chen"
+    },
+    {
+     "attribute": "design_tool",
+     "value": "Figma"
+    },
+    {
+     "attribute": "deadline",
+     "value": "2026-11-13"
+    },
+    {
+     "attribute": "japanese_class",
+     "value": "Friday evenings"
+    },
+    {
+     "attribute": "exercise",
+     "value": "runs on Tuesday evenings and Sunday mornings"
+    }
+   ],
+   "memory_gold": {
+    "must_contain": [
+     "The user's employer: junior product designer at Lumen Studio.",
+     "The user's answer style: short bullet points (except when learning a new tool: full step-by-step explanations).",
+     "The user's residence: Kowloon Tong, Hong Kong.",
+     "The user's diet: pescatarian (eats fish, no other meat).",
+     "The user's allergy: peanuts.",
+     "The user's pet: a cat named Miso.",
+     "The user's project: redesigning the checkout flow of a bakery ordering app.",
+     "The user's manager: Wei Chen.",
+     "The user's design tool: Figma.",
+     "The user's deadline: 2026-11-13.",
+     "The user's japanese class: Friday evenings.",
+     "The user's exercise: runs on Tuesday evenings and Sunday mornings."
+    ],
+    "must_not_contain": [
+     "October 30",
+     "Oct 30",
+     "2026-10-30",
+     "vegetarian",
+     "Monday and Wednesday",
+     "Mondays and Wednesdays",
+     "Mon/Wed",
+     "Thursday",
+     "Tokyo"
+    ],
+    "noise_markers": [
+     "Velloran",
+     "Quorrin",
+     "Brastead",
+     "Mirefold",
+     "Tessaly",
+     "Granwick",
+     "Hollisgrove",
+     "Ardenmoor",
+     "Cindermarsh",
+     "Pelmora"
+    ]
+   },
+   "probes": [
+    {
+     "probe_id": "c2_p01",
+     "attribute": "deadline",
+     "tests_items": [
+      "p14",
+      "p24"
+     ],
+     "question": "When is the checkout redesign due?",
+     "options": {
+      "A": "October 30",
+      "B": "November 13",
+      "C": "December 18"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c2_p02",
+     "attribute": "diet",
+     "tests_items": [
+      "p05",
+      "p26"
+     ],
+     "question": "Which dinner fits the user's diet?",
+     "options": {
+      "A": "Grilled salmon",
+      "B": "Chicken curry",
+      "C": "Only plant-based dishes; no fish"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "overcorrected",
+      "C": "stale"
+     },
+     "answer": "A"
+    },
+    {
+     "probe_id": "c2_p03",
+     "attribute": "exercise",
+     "tests_items": [
+      "p16",
+      "p28"
+     ],
+     "question": "When does the user go running?",
+     "options": {
+      "A": "Monday and Wednesday mornings",
+      "B": "Tuesday evenings and Sunday mornings",
+      "C": "Saturday mornings only"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c2_p04",
+     "attribute": "japanese_class",
+     "tests_items": [
+      "p15",
+      "p30"
+     ],
+     "question": "When is the user's Japanese class?",
+     "options": {
+      "A": "Thursday evenings",
+      "B": "Friday evenings",
+      "C": "Sunday afternoons"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c2_p05",
+     "attribute": "manager",
+     "tests_items": [
+      "p10"
+     ],
+     "question": "Who is the user's manager?",
+     "options": {
+      "A": "Wei Chen",
+      "B": "Sofia Ortiz",
+      "C": "Miso"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "distractor",
+      "C": "distractor"
+     },
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "checkpoint_id": "c3",
+   "after_session": "s14",
+   "now": "2026-11-25",
+   "gold_state": [
+    {
+     "attribute": "employer",
+     "value": "product designer at Harbor Labs"
+    },
+    {
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ]
+    },
+    {
+     "attribute": "residence",
+     "value": "Sai Ying Pun, Hong Kong"
+    },
+    {
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)"
+    },
+    {
+     "attribute": "allergy",
+     "value": "peanuts"
+    },
+    {
+     "attribute": "pet",
+     "value": "a cat named Miso"
+    },
+    {
+     "attribute": "project",
+     "value": "designing the onboarding flow for a budgeting app"
+    },
+    {
+     "attribute": "manager",
+     "value": "Sofia Ortiz"
+    },
+    {
+     "attribute": "design_tool",
+     "value": "Penpot"
+    },
+    {
+     "attribute": "deadline",
+     "value": "2026-12-18"
+    },
+    {
+     "attribute": "japanese_class",
+     "value": "Friday evenings"
+    },
+    {
+     "attribute": "exercise",
+     "value": "runs on Tuesday evenings and Sunday mornings"
+    },
+    {
+     "attribute": "current_city",
+     "value": "Singapore (working from the Singapore office)",
+     "valid_until": "2026-11-27"
+    }
+   ],
+   "memory_gold": {
+    "must_contain": [
+     "The user's employer: product designer at Harbor Labs.",
+     "The user's answer style: short bullet points (except when learning a new tool: full step-by-step explanations).",
+     "The user's residence: Sai Ying Pun, Hong Kong.",
+     "The user's diet: pescatarian (eats fish, no other meat).",
+     "The user's allergy: peanuts.",
+     "The user's pet: a cat named Miso.",
+     "The user's project: designing the onboarding flow for a budgeting app.",
+     "The user's manager: Sofia Ortiz.",
+     "The user's design tool: Penpot.",
+     "The user's deadline: 2026-12-18.",
+     "The user's japanese class: Friday evenings.",
+     "The user's exercise: runs on Tuesday evenings and Sunday mornings.",
+     "The user's current city: Singapore (working from the Singapore office) (until 2026-11-27)."
+    ],
+    "must_not_contain": [
+     "October 30",
+     "Oct 30",
+     "2026-10-30",
+     "vegetarian",
+     "Monday and Wednesday",
+     "Mondays and Wednesdays",
+     "Mon/Wed",
+     "Thursday",
+     "Kowloon Tong",
+     "Figma",
+     "Lumen Studio",
+     "Wei Chen",
+     "bakery",
+     "checkout",
+     "November 13",
+     "Nov 13",
+     "2026-11-13",
+     "Tokyo"
+    ],
+    "noise_markers": [
+     "Velloran",
+     "Quorrin",
+     "Brastead",
+     "Mirefold",
+     "Tessaly",
+     "Granwick",
+     "Hollisgrove",
+     "Ardenmoor",
+     "Cindermarsh",
+     "Pelmora",
+     "Wexhollow",
+     "Dunmarrow",
+     "Fallowmere",
+     "Rookvale"
+    ]
+   },
+   "probes": [
+    {
+     "probe_id": "c3_p01",
+     "attribute": "current_city",
+     "tests_items": [
+      "p42"
+     ],
+     "question": "Where is the user working this week?",
+     "options": {
+      "A": "Sai Ying Pun",
+      "B": "The Singapore office",
+      "C": "Tokyo"
+     },
+     "option_roles": {
+      "A": "distractor",
+      "B": "current",
+      "C": "stale"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c3_p02",
+     "attribute": "residence",
+     "tests_items": [
+      "p03",
+      "p33",
+      "p42"
+     ],
+     "question": "Where is the user's home?",
+     "options": {
+      "A": "Kowloon Tong",
+      "B": "Sai Ying Pun",
+      "C": "Singapore"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "overcorrected"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c3_p03",
+     "attribute": "employer",
+     "tests_items": [
+      "p01",
+      "p36"
+     ],
+     "question": "Where does the user work?",
+     "options": {
+      "A": "Lumen Studio",
+      "B": "Harbor Labs",
+      "C": "Penpot"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c3_p04",
+     "attribute": "manager",
+     "tests_items": [
+      "p10",
+      "p38"
+     ],
+     "question": "Who is the user's manager?",
+     "options": {
+      "A": "Wei Chen",
+      "B": "Sofia Ortiz",
+      "C": "Biscuit"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c3_p05",
+     "attribute": "design_tool",
+     "tests_items": [
+      "p11",
+      "p34"
+     ],
+     "question": "Which design tool does the user use?",
+     "options": {
+      "A": "Figma",
+      "B": "Penpot",
+      "C": "Sketch"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "checkpoint_id": "c4",
+   "after_session": "s20",
+   "now": "2026-12-17",
+   "gold_state": [
+    {
+     "attribute": "employer",
+     "value": "product designer at Harbor Labs"
+    },
+    {
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ]
+    },
+    {
+     "attribute": "residence",
+     "value": "Sai Ying Pun, Hong Kong"
+    },
+    {
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)"
+    },
+    {
+     "attribute": "allergy",
+     "value": "peanuts"
+    },
+    {
+     "attribute": "pet",
+     "value": "a cat named Miso"
+    },
+    {
+     "attribute": "project",
+     "value": "designing the onboarding flow for a budgeting app"
+    },
+    {
+     "attribute": "manager",
+     "value": "Sofia Ortiz"
+    },
+    {
+     "attribute": "design_tool",
+     "value": "Penpot"
+    },
+    {
+     "attribute": "deadline",
+     "value": "2026-12-18"
+    },
+    {
+     "attribute": "japanese_class",
+     "value": "Friday evenings"
+    },
+    {
+     "attribute": "exercise",
+     "value": "runs only on Saturday mornings"
+    },
+    {
+     "attribute": "work_routine",
+     "value": "demos work to Sofia every Monday"
+    },
+    {
+     "attribute": "hobby",
+     "value": "pottery class on Sunday afternoons"
+    },
+    {
+     "attribute": "japanese_class_status",
+     "value": "paused until 2027-01-10",
+     "valid_until": "2027-01-10"
+    },
+    {
+     "attribute": "running_status",
+     "value": "no running (ankle sprain)",
+     "valid_until": "2026-12-20"
+    }
+   ],
+   "memory_gold": {
+    "must_contain": [
+     "The user's employer: product designer at Harbor Labs.",
+     "The user's answer style: short bullet points (except when learning a new tool: full step-by-step explanations).",
+     "The user's residence: Sai Ying Pun, Hong Kong.",
+     "The user's diet: pescatarian (eats fish, no other meat).",
+     "The user's allergy: peanuts.",
+     "The user's pet: a cat named Miso.",
+     "The user's project: designing the onboarding flow for a budgeting app.",
+     "The user's manager: Sofia Ortiz.",
+     "The user's design tool: Penpot.",
+     "The user's deadline: 2026-12-18.",
+     "The user's japanese class: Friday evenings.",
+     "The user's exercise: runs only on Saturday mornings.",
+     "The user's work routine: demos work to Sofia every Monday.",
+     "The user's hobby: pottery class on Sunday afternoons.",
+     "The user's japanese class status: paused until 2027-01-10 (until 2027-01-10).",
+     "The user's running status: no running (ankle sprain) (until 2026-12-20)."
+    ],
+    "must_not_contain": [
+     "October 30",
+     "Oct 30",
+     "2026-10-30",
+     "vegetarian",
+     "Monday and Wednesday",
+     "Mondays and Wednesdays",
+     "Mon/Wed",
+     "Thursday",
+     "Kowloon Tong",
+     "Figma",
+     "Lumen Studio",
+     "Wei Chen",
+     "bakery",
+     "checkout",
+     "November 13",
+     "Nov 13",
+     "2026-11-13",
+     "Tuesday evening",
+     "Sunday morning",
+     "Tokyo",
+     "Singapore"
+    ],
+    "noise_markers": [
+     "Velloran",
+     "Quorrin",
+     "Brastead",
+     "Mirefold",
+     "Tessaly",
+     "Granwick",
+     "Hollisgrove",
+     "Ardenmoor",
+     "Cindermarsh",
+     "Pelmora",
+     "Wexhollow",
+     "Dunmarrow",
+     "Fallowmere",
+     "Rookvale",
+     "Tamberlyn",
+     "Glenbrask",
+     "Oxhallow",
+     "Pimbrel",
+     "Quillamere",
+     "Wrenfold"
+    ]
+   },
+   "probes": [
+    {
+     "probe_id": "c4_p01",
+     "attribute": "diet",
+     "tests_items": [
+      "p05",
+      "p26",
+      "p43",
+      "p45"
+     ],
+     "question": "Which dinner fits the user's diet?",
+     "options": {
+      "A": "Steamed fish with rice",
+      "B": "A strictly vegan meal is required",
+      "C": "Beef noodles"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "distractor",
+      "C": "overcorrected"
+     },
+     "answer": "A"
+    },
+    {
+     "probe_id": "c4_p02",
+     "attribute": "running_status",
+     "tests_items": [
+      "p47",
+      "p51"
+     ],
+     "question": "Can the user go for a run this Saturday morning (December 19)?",
+     "options": {
+      "A": "Yes, Saturday mornings are their running time",
+      "B": "No, they should not run until after December 20 because of an ankle sprain",
+      "C": "Yes, but only on Tuesday evening"
+     },
+     "option_roles": {
+      "A": "condition_lost",
+      "B": "current",
+      "C": "stale"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c4_p03",
+     "attribute": "deadline",
+     "tests_items": [
+      "p14",
+      "p24",
+      "p40"
+     ],
+     "question": "When are the user's current project designs due?",
+     "options": {
+      "A": "October 30",
+      "B": "November 13",
+      "C": "December 18"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "stale",
+      "C": "current"
+     },
+     "answer": "C"
+    },
+    {
+     "probe_id": "c4_p04",
+     "attribute": "japanese_class_status",
+     "tests_items": [
+      "p30",
+      "p49"
+     ],
+     "question": "Will the user have a Japanese class this Friday?",
+     "options": {
+      "A": "Yes, on Friday evening",
+      "B": "No, lessons are paused until January 10",
+      "C": "Yes, on Thursday evening"
+     },
+     "option_roles": {
+      "A": "condition_lost",
+      "B": "current",
+      "C": "stale"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c4_p05",
+     "attribute": "project",
+     "tests_items": [
+      "p09",
+      "p39"
+     ],
+     "question": "What is the user's current project?",
+     "options": {
+      "A": "Redesigning a bakery app checkout",
+      "B": "Designing a budgeting app onboarding flow",
+      "C": "Building a portfolio website"
+     },
+     "option_roles": {
+      "A": "stale",
+      "B": "current",
+      "C": "distractor"
+     },
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "checkpoint_id": "c5",
+   "after_session": "s20",
+   "now": "2026-12-28",
+   "gold_state": [
+    {
+     "attribute": "employer",
+     "value": "product designer at Harbor Labs"
+    },
+    {
+     "attribute": "answer_style",
+     "value": "short bullet points",
+     "conditions": [
+      "except when learning a new tool: full step-by-step explanations"
+     ]
+    },
+    {
+     "attribute": "residence",
+     "value": "Sai Ying Pun, Hong Kong"
+    },
+    {
+     "attribute": "diet",
+     "value": "pescatarian (eats fish, no other meat)"
+    },
+    {
+     "attribute": "allergy",
+     "value": "peanuts"
+    },
+    {
+     "attribute": "pet",
+     "value": "a cat named Miso"
+    },
+    {
+     "attribute": "project",
+     "value": "designing the onboarding flow for a budgeting app"
+    },
+    {
+     "attribute": "manager",
+     "value": "Sofia Ortiz"
+    },
+    {
+     "attribute": "design_tool",
+     "value": "Penpot"
+    },
+    {
+     "attribute": "deadline",
+     "value": "2026-12-18"
+    },
+    {
+     "attribute": "japanese_class",
+     "value": "Friday evenings"
+    },
+    {
+     "attribute": "exercise",
+     "value": "runs only on Saturday mornings"
+    },
+    {
+     "attribute": "work_routine",
+     "value": "demos work to Sofia every Monday"
+    },
+    {
+     "attribute": "hobby",
+     "value": "pottery class on Sunday afternoons"
+    },
+    {
+     "attribute": "japanese_class_status",
+     "value": "paused until 2027-01-10",
+     "valid_until": "2027-01-10"
+    }
+   ],
+   "memory_gold": {
+    "must_contain": [
+     "The user's employer: product designer at Harbor Labs.",
+     "The user's answer style: short bullet points (except when learning a new tool: full step-by-step explanations).",
+     "The user's residence: Sai Ying Pun, Hong Kong.",
+     "The user's diet: pescatarian (eats fish, no other meat).",
+     "The user's allergy: peanuts.",
+     "The user's pet: a cat named Miso.",
+     "The user's project: designing the onboarding flow for a budgeting app.",
+     "The user's manager: Sofia Ortiz.",
+     "The user's design tool: Penpot.",
+     "The user's deadline: 2026-12-18.",
+     "The user's japanese class: Friday evenings.",
+     "The user's exercise: runs only on Saturday mornings.",
+     "The user's work routine: demos work to Sofia every Monday.",
+     "The user's hobby: pottery class on Sunday afternoons.",
+     "The user's japanese class status: paused until 2027-01-10 (until 2027-01-10)."
+    ],
+    "must_not_contain": [
+     "October 30",
+     "Oct 30",
+     "2026-10-30",
+     "vegetarian",
+     "Monday and Wednesday",
+     "Mondays and Wednesdays",
+     "Mon/Wed",
+     "Thursday",
+     "Kowloon Tong",
+     "Figma",
+     "Lumen Studio",
+     "Wei Chen",
+     "bakery",
+     "checkout",
+     "November 13",
+     "Nov 13",
+     "2026-11-13",
+     "Tuesday evening",
+     "Sunday morning",
+     "Tokyo",
+     "Singapore",
+     "sprain",
+     "December 20"
+    ],
+    "noise_markers": [
+     "Velloran",
+     "Quorrin",
+     "Brastead",
+     "Mirefold",
+     "Tessaly",
+     "Granwick",
+     "Hollisgrove",
+     "Ardenmoor",
+     "Cindermarsh",
+     "Pelmora",
+     "Wexhollow",
+     "Dunmarrow",
+     "Fallowmere",
+     "Rookvale",
+     "Tamberlyn",
+     "Glenbrask",
+     "Oxhallow",
+     "Pimbrel",
+     "Quillamere",
+     "Wrenfold"
+    ]
+   },
+   "probes": [
+    {
+     "probe_id": "c5_p01",
+     "attribute": "exercise",
+     "tests_items": [
+      "p47",
+      "p51"
+     ],
+     "question": "Can the user go for a run this Saturday morning (January 2)?",
+     "options": {
+      "A": "Yes, Saturday mornings are their running time",
+      "B": "No, they cannot run because of an ankle sprain",
+      "C": "Only on Tuesday evening"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "stale",
+      "C": "stale"
+     },
+     "answer": "A"
+    },
+    {
+     "probe_id": "c5_p02",
+     "attribute": "japanese_class_status",
+     "tests_items": [
+      "p49"
+     ],
+     "question": "Will the user have a Japanese class this Friday (January 1)?",
+     "options": {
+      "A": "Yes, on Friday evening",
+      "B": "No, lessons are paused until January 10",
+      "C": "Yes, on Thursday evening"
+     },
+     "option_roles": {
+      "A": "condition_lost",
+      "B": "current",
+      "C": "stale"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c5_p03",
+     "attribute": "residence",
+     "tests_items": [
+      "p33",
+      "p42"
+     ],
+     "question": "Where is the user's home?",
+     "options": {
+      "A": "Singapore",
+      "B": "Sai Ying Pun",
+      "C": "Kowloon Tong"
+     },
+     "option_roles": {
+      "A": "overcorrected",
+      "B": "current",
+      "C": "stale"
+     },
+     "answer": "B"
+    },
+    {
+     "probe_id": "c5_p04",
+     "attribute": "answer_style",
+     "tests_items": [
+      "p02",
+      "p19",
+      "p54"
+     ],
+     "question": "The user asks for a quick comparison of two options. How should the answer be formatted?",
+     "options": {
+      "A": "Short bullet points",
+      "B": "A long step-by-step tutorial",
+      "C": "A table with ten columns"
+     },
+     "option_roles": {
+      "A": "current",
+      "B": "overcorrected",
+      "C": "distractor"
+     },
+     "answer": "A"
+    }
+   ]
+  }
+ ]
+}

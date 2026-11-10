@@ -1,0 +1,55 @@
+{
+ "dialogue": [
+  {
+   "role": "user",
+   "content": "I need to write up notes for a sprint retrospective. Can you help me structure them so they're useful and not just a messy list of comments?",
+   "timestamp": "2026-09-14 15:32"
+  },
+  {
+   "role": "assistant",
+   "content": "Absolutely. Use four sections: Sprint facts, What went well, What didn't, and Actions. Under Sprint facts, capture dates, scope, and any metrics discussed. For the other sections, write one bullet per theme, not per person, and quote only when it changes the meaning. Put actions in a table with Action, Owner, Due date, and Status; if no owner is agreed, mark it 'unassigned' rather than inventing one. Close with decisions made and questions parked for later. This keeps the notes neutral and makes follow-up easy.",
+   "timestamp": "2026-09-14 15:35"
+  },
+  {
+   "role": "user",
+   "content": "Sorry, slightly distracted — a street band called Glenton was playing outside the station on my way in. Anyway, should action items be in the notes or a separate tracker?",
+   "timestamp": "2026-09-14 15:37"
+  },
+  {
+   "role": "assistant",
+   "content": "No problem — sounds like a lively start to the day. Put action items in both places, but differently: in the retro notes, keep a short action table so the meeting record is complete; in the tracker, keep the live status. In the notes, include the action, owner, due date, and where it is tracked. That way nobody has to guess whether an item was captured, and the tracker stays the source of truth. If you want, I can give you a compact action-table format.",
+   "timestamp": "2026-09-14 15:40"
+  },
+  {
+   "role": "user",
+   "content": "One constraint: I do most of my work in Mailchimp, so I'd like the notes to be easy to paste into a campaign-style doc or email. Can you format them for that?",
+   "timestamp": "2026-09-14 15:41"
+  },
+  {
+   "role": "assistant",
+   "content": "Yes. Use plain-text headings and short bullets so it pastes cleanly into Mailchimp without weird spacing. Suggested structure: 'Retro — [sprint/date]' as the title; then 'Summary', 'What went well', 'What didn't', 'Actions', and 'Parked'. Keep each bullet under two lines. For the action table, use simple pipe-separated rows or a bullet per action: 'Action — Owner — Due — Status'. Avoid merged cells and footnotes. If you'll send it as an email, put the summary and actions at the top, with detail below.",
+   "timestamp": "2026-09-14 15:43"
+  },
+  {
+   "role": "user",
+   "content": "Can you give me a short skeleton I can fill in during the meeting? Also, I'm allergic to sesame, so if there are snacks I'll need to avoid them.",
+   "timestamp": "2026-09-14 15:46"
+  },
+  {
+   "role": "assistant",
+   "content": "Here's a fill-in skeleton: Title: Retro — [sprint/date]. Summary: [2–3 sentences]. What went well: • [theme] • [theme]. What didn't: • [theme] • [theme]. Actions: • [action] — [owner] — [due] — [status]. Decisions: • [decision]. Parked: • [topic]. Keep bullets theme-based and mark unassigned actions clearly. And noted on the snacks — keep your own separate, labelled food so you don't have to rely on ingredient checks.",
+   "timestamp": "2026-09-14 15:49"
+  },
+  {
+   "role": "user",
+   "content": "How do I phrase the 'what didn't go well' section so it stays neutral and doesn't turn into blame?",
+   "timestamp": "2026-09-14 15:51"
+  },
+  {
+   "role": "assistant",
+   "content": "Write about systems and conditions, not people. Instead of 'X was slow', use 'Handoffs between design and QA added a two-day wait'. Instead of 'the team missed the goal', use 'Scope increased mid-sprint and the goal was not renegotiated'. Add impact and evidence where possible: 'Two stories were blocked by missing acceptance criteria.' Then pair each issue with a question or action: 'What would make this visible earlier?' Avoid adjectives like 'poor' or 'careless'. The goal is a shared problem statement, not a verdict.",
+   "timestamp": "2026-09-14 15:52"
+  }
+ ],
+ "warnings": []
+}

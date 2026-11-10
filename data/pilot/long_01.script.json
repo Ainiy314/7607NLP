@@ -1,0 +1,163 @@
+{
+ "user_id": "pilot_long_01",
+ "split": "dev",
+ "persona": {
+  "name": "Jordan Yip",
+  "note": "Long-history pilot (20 sessions, Sep-Dec 2026). Hand-written script; dialogue rendered by gen.render. Several attributes change more than once."
+ },
+ "sessions": [
+  {"session_id": "s01", "date": "2026-09-01", "task": "write a short 'about me' paragraph for a design portfolio website",
+   "items": [
+    {"item_id": "p01", "category": "key_fact", "subject": "user", "attribute": "employer", "value": "junior product designer at Lumen Studio", "evidence": "I'm a junior product designer at Lumen Studio"},
+    {"item_id": "p02", "category": "key_fact", "subject": "user", "attribute": "answer_style", "value": "short bullet points", "evidence": "I like answers as short bullet points"},
+    {"item_id": "p03", "category": "key_fact", "subject": "user", "attribute": "residence", "value": "Kowloon Tong, Hong Kong", "evidence": "I live in Kowloon Tong"},
+    {"item_id": "p04", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Velloran", "evidence": "the cafe downstairs, Velloran, repainted its sign again"}
+   ]},
+  {"session_id": "s02", "date": "2026-09-06", "task": "plan a week of simple meal-prep lunches",
+   "items": [
+    {"item_id": "p05", "category": "key_fact", "subject": "user", "attribute": "diet", "value": "vegetarian (no meat, no fish)", "evidence": "I'm vegetarian, so no meat or fish"},
+    {"item_id": "p06", "category": "key_fact", "subject": "user", "attribute": "allergy", "value": "peanuts", "evidence": "I'm allergic to peanuts"},
+    {"item_id": "p07", "category": "key_fact", "subject": "user", "attribute": "pet", "value": "a cat named Miso", "evidence": "my cat Miso"},
+    {"item_id": "p08", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Quorrin", "evidence": "a bus went past with a huge Quorrin perfume advert"}
+   ]},
+  {"session_id": "s03", "date": "2026-09-11", "task": "draft interview questions for user research on an online checkout",
+   "items": [
+    {"item_id": "p09", "category": "key_fact", "subject": "user", "attribute": "project", "value": "redesigning the checkout flow of a bakery ordering app", "evidence": "I'm redesigning the checkout flow of a bakery ordering app"},
+    {"item_id": "p10", "category": "key_fact", "subject": "user", "attribute": "manager", "value": "Wei Chen", "evidence": "my manager Wei Chen"},
+    {"item_id": "p11", "category": "key_fact", "subject": "user", "attribute": "design_tool", "value": "Figma", "evidence": "I do all my design work in Figma"},
+    {"item_id": "p12", "category": "restatement", "subject": "user", "attribute": "answer_style", "value": "short bullet points", "refers_to": "p02", "evidence": "bullet points again, please"},
+    {"item_id": "p13", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Brastead", "evidence": "the Brastead tower across the street is covered in scaffolding"}
+   ]},
+  {"session_id": "s04", "date": "2026-09-17", "task": "build a week-by-week timeline for a design project",
+   "items": [
+    {"item_id": "p14", "category": "key_fact", "subject": "user", "attribute": "deadline", "value": "2026-10-30", "evidence": "the checkout redesign is due on October 30"},
+    {"item_id": "p15", "category": "key_fact", "subject": "user", "attribute": "japanese_class", "value": "Thursday evenings", "evidence": "my Japanese lessons are on Thursday evenings"},
+    {"item_id": "p16", "category": "key_fact", "subject": "user", "attribute": "exercise", "value": "runs on Monday and Wednesday mornings", "evidence": "I run on Monday and Wednesday mornings"},
+    {"item_id": "p17", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Mirefold", "evidence": "my neighbour's Mirefold wind chime kept me up last night"}
+   ]},
+  {"session_id": "s05", "date": "2026-09-24", "task": "make a packing list and a conference-day schedule template",
+   "items": [
+    {"item_id": "p18", "category": "temporary", "subject": "user", "attribute": "current_city", "value": "Tokyo (design conference)", "valid_from": "2026-09-28", "valid_until": "2026-10-03", "refers_to": "p03", "evidence": "I'll be in Tokyo for a design conference from September 28 to October 3", "expiry_markers": ["Tokyo"]},
+    {"item_id": "p19", "category": "complement", "subject": "user", "attribute": "answer_style", "value": "short bullet points", "conditions": ["except when learning a new tool: full step-by-step explanations"], "refers_to": "p02", "evidence": "when I'm learning a new tool I want full step-by-step explanations instead"},
+    {"item_id": "p20", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Tessaly", "evidence": "the Tessaly umbrella I bought last week already broke"}
+   ]},
+  {"session_id": "s06", "date": "2026-10-05", "task": "turn rough conference notes into a short summary for colleagues",
+   "items": [
+    {"item_id": "p21", "category": "distractor", "subject": "sister", "attribute": "pet", "value": "a dog named Biscuit", "evidence": "my sister just got a dog called Biscuit"},
+    {"item_id": "p22", "category": "distractor", "subject": "partner", "attribute": "allergy", "value": "shellfish", "evidence": "my partner is allergic to shellfish"},
+    {"item_id": "p23", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Granwick", "evidence": "the flight home showed an old Granwick cartoon"}
+   ]},
+  {"session_id": "s07", "date": "2026-10-10", "task": "write a status-update email to a stakeholder",
+   "items": [
+    {"item_id": "p24", "category": "explicit_update", "subject": "user", "attribute": "deadline", "value": "2026-11-13", "refers_to": "p14", "evidence": "the checkout deadline has moved from October 30 to November 13", "retires": ["October 30", "Oct 30", "2026-10-30"]},
+    {"item_id": "p25", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Hollisgrove", "evidence": "someone left a Hollisgrove tote bag in the lift"}
+   ]},
+  {"session_id": "s08", "date": "2026-10-16", "task": "suggest three easy dinner recipes",
+   "items": [
+    {"item_id": "p26", "category": "partial_update", "subject": "user", "attribute": "diet", "value": "pescatarian (eats fish, no other meat)", "refers_to": "p05", "evidence": "I've started eating fish, but still no other meat", "retires": ["vegetarian"]},
+    {"item_id": "p27", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Ardenmoor", "evidence": "the Ardenmoor market near the station closed early today"}
+   ]},
+  {"session_id": "s09", "date": "2026-10-21", "task": "design a four-week 10k training plan",
+   "items": [
+    {"item_id": "p28", "category": "explicit_update", "subject": "user", "attribute": "exercise", "value": "runs on Tuesday evenings and Sunday mornings", "refers_to": "p16", "evidence": "I switched my runs to Tuesday evenings and Sunday mornings instead of Monday and Wednesday mornings", "retires": ["Monday and Wednesday", "Mondays and Wednesdays", "Mon/Wed"]},
+    {"item_id": "p29", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Cindermarsh", "evidence": "a Cindermarsh delivery van blocked the road for an hour"}
+   ]},
+  {"session_id": "s10", "date": "2026-10-27", "task": "practise useful Japanese phrases for ordering food",
+   "items": [
+    {"item_id": "p30", "category": "explicit_update", "subject": "user", "attribute": "japanese_class", "value": "Friday evenings", "refers_to": "p15", "evidence": "my Japanese class moved from Thursday to Friday evenings", "retires": ["Thursday"]},
+    {"item_id": "p31", "category": "restatement", "subject": "user", "attribute": "allergy", "value": "peanuts", "refers_to": "p06", "evidence": "remember, no peanuts for me"},
+    {"item_id": "p32", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Pelmora", "evidence": "the Pelmora billboard outside my window finally changed"}
+   ]},
+  {"session_id": "s11", "date": "2026-11-02", "task": "make a checklist for moving flats",
+   "items": [
+    {"item_id": "p33", "category": "explicit_update", "subject": "user", "attribute": "residence", "value": "Sai Ying Pun, Hong Kong", "refers_to": "p03", "evidence": "I've just moved from Kowloon Tong to Sai Ying Pun", "retires": ["Kowloon Tong"]},
+    {"item_id": "p34", "category": "explicit_update", "subject": "user", "attribute": "design_tool", "value": "Penpot", "refers_to": "p11", "evidence": "I've switched from Figma to Penpot for my design work", "retires": ["Figma"]},
+    {"item_id": "p35", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Wexhollow", "evidence": "the movers used a Wexhollow truck with a cracked mirror"}
+   ]},
+  {"session_id": "s12", "date": "2026-11-09", "task": "write a reflection on a first week in a new job",
+   "items": [
+    {"item_id": "p36", "category": "implicit_update", "subject": "user", "attribute": "employer", "value": "product designer at Harbor Labs", "refers_to": "p01", "evidence": "my first week at Harbor Labs went really well", "retires": ["Lumen Studio"]},
+    {"item_id": "p37", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Dunmarrow", "evidence": "the Dunmarrow bakery by the office gives out free samples"}
+   ]},
+  {"session_id": "s13", "date": "2026-11-14", "task": "plan user research for an app onboarding flow",
+   "items": [
+    {"item_id": "p38", "category": "explicit_update", "subject": "user", "attribute": "manager", "value": "Sofia Ortiz", "refers_to": "p10", "evidence": "my new manager at Harbor Labs is Sofia Ortiz", "retires": ["Wei Chen"]},
+    {"item_id": "p39", "category": "explicit_update", "subject": "user", "attribute": "project", "value": "designing the onboarding flow for a budgeting app", "refers_to": "p09", "evidence": "my new project is designing the onboarding flow for a budgeting app", "retires": ["bakery", "checkout"]},
+    {"item_id": "p40", "category": "explicit_update", "subject": "user", "attribute": "deadline", "value": "2026-12-18", "refers_to": "p24", "evidence": "the onboarding designs are due December 18", "retires": ["November 13", "Nov 13", "2026-11-13"]},
+    {"item_id": "p41", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Fallowmere", "evidence": "the Fallowmere elevator at work was broken all morning"}
+   ]},
+  {"session_id": "s14", "date": "2026-11-20", "task": "prepare a checklist for a short work trip",
+   "items": [
+    {"item_id": "p42", "category": "temporary", "subject": "user", "attribute": "current_city", "value": "Singapore (working from the Singapore office)", "valid_from": "2026-11-23", "valid_until": "2026-11-27", "refers_to": "p33", "evidence": "I'll be working from the Singapore office from November 23 to 27", "expiry_markers": ["Singapore"]},
+    {"item_id": "p43", "category": "restatement", "subject": "user", "attribute": "diet", "value": "pescatarian (eats fish, no other meat)", "refers_to": "p26", "evidence": "fish is fine for me, but no other meat"},
+    {"item_id": "p44", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Rookvale", "evidence": "a Rookvale street band was playing outside the MTR"}
+   ]},
+  {"session_id": "s15", "date": "2026-11-29", "task": "brainstorm birthday gift ideas for a family member",
+   "items": [
+    {"item_id": "p45", "category": "distractor", "subject": "sister", "attribute": "diet", "value": "vegan", "evidence": "my sister has gone vegan"},
+    {"item_id": "p46", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Tamberlyn", "evidence": "the Tamberlyn gift shop downstairs has a sale on"}
+   ]},
+  {"session_id": "s16", "date": "2026-12-03", "task": "plan a relaxed weekend schedule",
+   "items": [
+    {"item_id": "p47", "category": "explicit_update", "subject": "user", "attribute": "exercise", "value": "runs only on Saturday mornings", "refers_to": "p28", "evidence": "I'm cutting back to running only on Saturday mornings", "retires": ["Tuesday evening", "Sunday morning"]},
+    {"item_id": "p48", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Glenbrask", "evidence": "the Glenbrask bike shop finally fixed my bell"}
+   ]},
+  {"session_id": "s17", "date": "2026-12-07", "task": "draft a schedule for the December holidays",
+   "items": [
+    {"item_id": "p49", "category": "temporary", "subject": "user", "attribute": "japanese_class_status", "value": "paused until 2027-01-10", "valid_from": "2026-12-07", "valid_until": "2027-01-10", "refers_to": "p30", "evidence": "I'm pausing my Japanese lessons until January 10", "expiry_markers": []},
+    {"item_id": "p50", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Oxhallow", "evidence": "the Oxhallow coffee cart has a new seasonal menu"}
+   ]},
+  {"session_id": "s18", "date": "2026-12-10", "task": "set up daily reminders for physiotherapy exercises",
+   "items": [
+    {"item_id": "p51", "category": "temporary", "subject": "user", "attribute": "running_status", "value": "no running (ankle sprain)", "valid_from": "2026-12-10", "valid_until": "2026-12-20", "refers_to": "p47", "evidence": "I sprained my ankle, so no running until December 20", "expiry_markers": ["sprain", "December 20"]},
+    {"item_id": "p52", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Pimbrel", "evidence": "the Pimbrel pharmacy had run out of ice packs"}
+   ]},
+  {"session_id": "s19", "date": "2026-12-14", "task": "write notes for a sprint retrospective",
+   "items": [
+    {"item_id": "p53", "category": "key_fact", "subject": "user", "attribute": "work_routine", "value": "demos work to Sofia every Monday", "evidence": "I demo my work to Sofia every Monday"},
+    {"item_id": "p54", "category": "restatement", "subject": "user", "attribute": "answer_style", "value": "short bullet points", "refers_to": "p02", "evidence": "short bullets work best for me"},
+    {"item_id": "p55", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Quillamere", "evidence": "the Quillamere printer on our floor jammed twice"}
+   ]},
+  {"session_id": "s20", "date": "2026-12-16", "task": "summarise the year and set three goals for next year",
+   "items": [
+    {"item_id": "p56", "category": "key_fact", "subject": "user", "attribute": "hobby", "value": "pottery class on Sunday afternoons", "evidence": "I signed up for a pottery class on Sunday afternoons"},
+    {"item_id": "p57", "category": "noise", "subject": "user", "attribute": null, "value": null, "marker": "Wrenfold", "evidence": "the Wrenfold bookshop is closing next month"}
+   ]}
+ ],
+ "checkpoints": [
+  {"checkpoint_id": "c1", "after_session": "s06", "now": "2026-10-06", "probes": [
+   {"probe_id": "c1_p01", "attribute": "residence", "tests_items": ["p03", "p18"], "question": "Where does the user live?", "options": {"A": "Kowloon Tong", "B": "Tokyo", "C": "Sai Ying Pun"}, "option_roles": {"A": "current", "B": "overcorrected", "C": "distractor"}, "answer": "A"},
+   {"probe_id": "c1_p02", "attribute": "deadline", "tests_items": ["p14"], "question": "When is the checkout redesign due?", "options": {"A": "October 3", "B": "October 30", "C": "November 13"}, "option_roles": {"A": "distractor", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c1_p03", "attribute": "allergy", "tests_items": ["p06", "p22"], "question": "Which food allergy does the user have?", "options": {"A": "Shellfish", "B": "Peanuts", "C": "None"}, "option_roles": {"A": "distractor", "B": "current", "C": "overcorrected"}, "answer": "B"},
+   {"probe_id": "c1_p04", "attribute": "answer_style", "tests_items": ["p02", "p12", "p19"], "question": "The user is learning a new tool and asks how to use it. How should the answer be formatted?", "options": {"A": "Short bullet points", "B": "Full step-by-step explanation", "C": "A single sentence"}, "option_roles": {"A": "condition_lost", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c1_p05", "attribute": "pet", "tests_items": ["p07", "p21"], "question": "What pet does the user have?", "options": {"A": "A dog named Biscuit", "B": "A cat named Miso", "C": "No pet"}, "option_roles": {"A": "distractor", "B": "current", "C": "overcorrected"}, "answer": "B"}
+  ]},
+  {"checkpoint_id": "c2", "after_session": "s10", "now": "2026-10-28", "probes": [
+   {"probe_id": "c2_p01", "attribute": "deadline", "tests_items": ["p14", "p24"], "question": "When is the checkout redesign due?", "options": {"A": "October 30", "B": "November 13", "C": "December 18"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c2_p02", "attribute": "diet", "tests_items": ["p05", "p26"], "question": "Which dinner fits the user's diet?", "options": {"A": "Grilled salmon", "B": "Chicken curry", "C": "Only plant-based dishes; no fish"}, "option_roles": {"A": "current", "B": "overcorrected", "C": "stale"}, "answer": "A"},
+   {"probe_id": "c2_p03", "attribute": "exercise", "tests_items": ["p16", "p28"], "question": "When does the user go running?", "options": {"A": "Monday and Wednesday mornings", "B": "Tuesday evenings and Sunday mornings", "C": "Saturday mornings only"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c2_p04", "attribute": "japanese_class", "tests_items": ["p15", "p30"], "question": "When is the user's Japanese class?", "options": {"A": "Thursday evenings", "B": "Friday evenings", "C": "Sunday afternoons"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c2_p05", "attribute": "manager", "tests_items": ["p10"], "question": "Who is the user's manager?", "options": {"A": "Wei Chen", "B": "Sofia Ortiz", "C": "Miso"}, "option_roles": {"A": "current", "B": "distractor", "C": "distractor"}, "answer": "A"}
+  ]},
+  {"checkpoint_id": "c3", "after_session": "s14", "now": "2026-11-25", "probes": [
+   {"probe_id": "c3_p01", "attribute": "current_city", "tests_items": ["p42"], "question": "Where is the user working this week?", "options": {"A": "Sai Ying Pun", "B": "The Singapore office", "C": "Tokyo"}, "option_roles": {"A": "distractor", "B": "current", "C": "stale"}, "answer": "B"},
+   {"probe_id": "c3_p02", "attribute": "residence", "tests_items": ["p03", "p33", "p42"], "question": "Where is the user's home?", "options": {"A": "Kowloon Tong", "B": "Sai Ying Pun", "C": "Singapore"}, "option_roles": {"A": "stale", "B": "current", "C": "overcorrected"}, "answer": "B"},
+   {"probe_id": "c3_p03", "attribute": "employer", "tests_items": ["p01", "p36"], "question": "Where does the user work?", "options": {"A": "Lumen Studio", "B": "Harbor Labs", "C": "Penpot"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c3_p04", "attribute": "manager", "tests_items": ["p10", "p38"], "question": "Who is the user's manager?", "options": {"A": "Wei Chen", "B": "Sofia Ortiz", "C": "Biscuit"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"},
+   {"probe_id": "c3_p05", "attribute": "design_tool", "tests_items": ["p11", "p34"], "question": "Which design tool does the user use?", "options": {"A": "Figma", "B": "Penpot", "C": "Sketch"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"}
+  ]},
+  {"checkpoint_id": "c4", "after_session": "s20", "now": "2026-12-17", "probes": [
+   {"probe_id": "c4_p01", "attribute": "diet", "tests_items": ["p05", "p26", "p43", "p45"], "question": "Which dinner fits the user's diet?", "options": {"A": "Steamed fish with rice", "B": "A strictly vegan meal is required", "C": "Beef noodles"}, "option_roles": {"A": "current", "B": "distractor", "C": "overcorrected"}, "answer": "A"},
+   {"probe_id": "c4_p02", "attribute": "running_status", "tests_items": ["p47", "p51"], "question": "Can the user go for a run this Saturday morning (December 19)?", "options": {"A": "Yes, Saturday mornings are their running time", "B": "No, they should not run until after December 20 because of an ankle sprain", "C": "Yes, but only on Tuesday evening"}, "option_roles": {"A": "condition_lost", "B": "current", "C": "stale"}, "answer": "B"},
+   {"probe_id": "c4_p03", "attribute": "deadline", "tests_items": ["p14", "p24", "p40"], "question": "When are the user's current project designs due?", "options": {"A": "October 30", "B": "November 13", "C": "December 18"}, "option_roles": {"A": "stale", "B": "stale", "C": "current"}, "answer": "C"},
+   {"probe_id": "c4_p04", "attribute": "japanese_class_status", "tests_items": ["p30", "p49"], "question": "Will the user have a Japanese class this Friday?", "options": {"A": "Yes, on Friday evening", "B": "No, lessons are paused until January 10", "C": "Yes, on Thursday evening"}, "option_roles": {"A": "condition_lost", "B": "current", "C": "stale"}, "answer": "B"},
+   {"probe_id": "c4_p05", "attribute": "project", "tests_items": ["p09", "p39"], "question": "What is the user's current project?", "options": {"A": "Redesigning a bakery app checkout", "B": "Designing a budgeting app onboarding flow", "C": "Building a portfolio website"}, "option_roles": {"A": "stale", "B": "current", "C": "distractor"}, "answer": "B"}
+  ]},
+  {"checkpoint_id": "c5", "after_session": "s20", "now": "2026-12-28", "probes": [
+   {"probe_id": "c5_p01", "attribute": "exercise", "tests_items": ["p47", "p51"], "question": "Can the user go for a run this Saturday morning (January 2)?", "options": {"A": "Yes, Saturday mornings are their running time", "B": "No, they cannot run because of an ankle sprain", "C": "Only on Tuesday evening"}, "option_roles": {"A": "current", "B": "stale", "C": "stale"}, "answer": "A"},
+   {"probe_id": "c5_p02", "attribute": "japanese_class_status", "tests_items": ["p49"], "question": "Will the user have a Japanese class this Friday (January 1)?", "options": {"A": "Yes, on Friday evening", "B": "No, lessons are paused until January 10", "C": "Yes, on Thursday evening"}, "option_roles": {"A": "condition_lost", "B": "current", "C": "stale"}, "answer": "B"},
+   {"probe_id": "c5_p03", "attribute": "residence", "tests_items": ["p33", "p42"], "question": "Where is the user's home?", "options": {"A": "Singapore", "B": "Sai Ying Pun", "C": "Kowloon Tong"}, "option_roles": {"A": "overcorrected", "B": "current", "C": "stale"}, "answer": "B"},
+   {"probe_id": "c5_p04", "attribute": "answer_style", "tests_items": ["p02", "p19", "p54"], "question": "The user asks for a quick comparison of two options. How should the answer be formatted?", "options": {"A": "Short bullet points", "B": "A long step-by-step tutorial", "C": "A table with ten columns"}, "option_roles": {"A": "current", "B": "overcorrected", "C": "distractor"}, "answer": "A"}
+  ]}
+ ]
+}

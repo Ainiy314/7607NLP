@@ -1,0 +1,52 @@
+[
+ {
+  "role": "user",
+  "content": "I need to write notes for our sprint retrospective. Can you help me structure them so the team can actually use them?",
+  "timestamp": "2026-12-14 20:24"
+ },
+ {
+  "role": "assistant",
+  "content": "Sure, Jordan. Start with a one-line sprint goal, then use four headings: What went well, What didn’t go well, Decisions, Action items. Under each heading, capture 2–4 short bullets—facts and observations, not speeches. For action items, use owner + verb + due date (e.g., 'Alex will update the checklist by Friday'). End with a parking-lot list for items that need a separate conversation. If you want, paste your raw notes afterward and I’ll tighten them into that format.",
+  "timestamp": "2026-12-14 20:26"
+ },
+ {
+  "role": "user",
+  "content": "Just so you know, short bullets work best for me. Can you give me a fill-in-the-blank version I can copy into our doc?",
+  "timestamp": "2026-12-14 20:26"
+ },
+ {
+  "role": "assistant",
+  "content": "Here’s a fill-in version: Sprint goal: [one line]. What went well: • [observation] • [observation]. What didn’t: • [issue + impact] • [issue + impact]. Decisions: • [decision + rationale]. Action items: • [owner] will [specific action] by [date]. Parking lot: • [topic for follow-up]. Keep each bullet under ~15 words and write outcomes, not blame. Add a 'Risks/dependencies' line if your team tracks outside blockers. Copy that into the doc and fill only what you observed.",
+  "timestamp": "2026-12-14 20:29"
+ },
+ {
+  "role": "user",
+  "content": "For context, I demo my work to Sofia every Monday.",
+  "timestamp": "2026-12-14 20:29"
+ },
+ {
+  "role": "assistant",
+  "content": "Good—then add a 'Stakeholder feedback' sub-bullet under What went well or What didn’t, and note only concrete, repeatable observations from those demos. Don’t transcribe the whole conversation. If Sofia raised a recurring issue, phrase it as a process problem: 'Demo prep is rushed; examples are missing edge cases.' Then attach one action item with an owner and date. Keep it neutral and specific so the team can act on it.",
+  "timestamp": "2026-12-14 20:31"
+ },
+ {
+  "role": "user",
+  "content": "One blocker to note: the Quillamere printer on our floor jammed twice.",
+  "timestamp": "2026-12-14 20:34"
+ },
+ {
+  "role": "assistant",
+  "content": "For that blocker, write it as an observation plus impact, not a complaint: 'Printer jammed twice; two print-dependent tasks were delayed.' Then add an action item if the team owns it—e.g., 'Facilities will check the printer by Wednesday'—or put it in Parking lot if it’s outside the team’s control. If it affected the sprint goal, mention that in one line under What didn’t go well. Keep it to one bullet unless it caused a bigger pattern.",
+  "timestamp": "2026-12-14 20:37"
+ },
+ {
+  "role": "user",
+  "content": "That’s helpful. Can you also suggest a quick way to review the notes after the retro so they don’t get forgotten?",
+  "timestamp": "2026-12-14 20:38"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes—end the retro by assigning each action item an owner and a due date, then read the action list aloud once. Within 24 hours, paste the notes into your team’s usual doc and add a 'review date' at the top (e.g., next standup or mid-sprint). At that review, mark each item Done / Blocked / Carry over. Keep the retro doc to one screen: goal, three headings, decisions, actions. If you want, send me the final bullets and I’ll check them for clarity and ownership.",
+  "timestamp": "2026-12-14 20:38"
+ }
+]

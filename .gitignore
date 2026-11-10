@@ -21,3 +21,4 @@ config/sessions/
 # personal notes and the Claude handoff prompt: kept local, not shared
 HANDOFF.md
 private/
+data/render_usage.jsonl

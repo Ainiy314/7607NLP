@@ -1,0 +1,52 @@
+[
+ {
+  "role": "user",
+  "content": "Hi, can you help me summarise 2026 and set three goals for 2027? Please keep it structured and easy to fill in.",
+  "timestamp": "2026-12-16 12:09"
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Start with a one-page review in three columns: what went well, what was hard, and what changed. Then write a five-sentence summary: opening context, two concrete moments, one challenge, one lesson, and a closing sentence about what you want next. For goals, use this format: goal, why it matters, first action, weekly check, and success marker. Send me a few bullet points from the year, and I’ll help you shape them into a short summary and three realistic goals without inventing details.",
+  "timestamp": "2026-12-16 12:12"
+ },
+ {
+  "role": "user",
+  "content": "Here are two notes I want to include: I signed up for a pottery class on Sunday afternoons, and the Wrenfold bookshop is closing next month.",
+  "timestamp": "2026-12-16 12:15"
+ },
+ {
+  "role": "assistant",
+  "content": "Good—those are useful anchors. In the summary, treat the pottery class as a concrete example of how you spent time, and the bookshop closing as a local change you noticed. You can write: “I signed up for a pottery class on Sunday afternoons” and “the Wrenfold bookshop is closing next month,” then add one sentence for each about what they meant or what you want next. For goals, put each note in a different slot if it helps: one skill or creative goal, one community goal, one follow-through goal. What else should the summary mention?",
+  "timestamp": "2026-12-16 12:17"
+ },
+ {
+  "role": "user",
+  "content": "Can you give me a simple template for the summary and the three goals?",
+  "timestamp": "2026-12-16 12:18"
+ },
+ {
+  "role": "assistant",
+  "content": "Use this fill-in template. Summary: “In 2026, I… [one sentence on context]. Two things that stood out were… [moment 1] and… [moment 2]. A challenge was… [challenge]. I learned… [lesson]. Next year I want… [direction].” Goals: Goal 1: [skill or creative], first action [small step], weekly check [when]. Goal 2: [community or local], first action [small step], weekly check [when]. Goal 3: [finish or complete], first action [small step], weekly check [when]. Keep each goal to one sentence and one first action you can do in 15 minutes.",
+  "timestamp": "2026-12-16 12:19"
+ },
+ {
+  "role": "user",
+  "content": "That works. Can you show me how to turn my two notes into the summary without making up details?",
+  "timestamp": "2026-12-16 12:19"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes—write only what you know. Example: “In 2026, I signed up for a pottery class on Sunday afternoons, which gave me a regular creative slot. I also noticed the Wrenfold bookshop is closing next month, which made me think about local places I value. A challenge was [blank]. I learned [blank]. Next year I want [blank].” Leave blanks for anything you haven’t told me. Then choose three goals from the template and fill in first actions. If you paste your blanks, I can help tighten the wording.",
+  "timestamp": "2026-12-16 12:20"
+ },
+ {
+  "role": "user",
+  "content": "Please keep the final version short and use those two notes as the only concrete details.",
+  "timestamp": "2026-12-16 12:22"
+ },
+ {
+  "role": "assistant",
+  "content": "Here’s a short draft: “In 2026, I signed up for a pottery class on Sunday afternoons, which gave me a regular creative slot. I also noticed the Wrenfold bookshop is closing next month, which prompted me to think about local places I value. I faced [challenge] and learned [lesson]. Next year I want [direction].” For goals, use three one-line slots: creative habit, local community, and finishing something. Add one first action and one weekly check to each. Keep the blanks honest; don’t fill them with guesses.",
+  "timestamp": "2026-12-16 12:22"
+ }
+]

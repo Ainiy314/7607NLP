@@ -7,6 +7,7 @@ Output directory (default runs/<system>/<user_id>/r<replay>/):
     result.json            config, per-session logs, probe answers, memory sizes, token summary
     ledger.jsonl           one line per model call (stage, tag, tokens, ok)
     memory_<cp>.json       memory files at each checkpoint
+    memory_after_<sid>.json memory files after each session's maintenance
     workspace/ sessions/   nanobot state (workspace and session DB are kept apart, as nanobot requires)
 """
 from __future__ import annotations
@@ -103,7 +104,12 @@ async def run(args: argparse.Namespace) -> Path:
         runtime.set_clock(s["date"], "23:00")
         await bot.sessions.ingest(ctx.session_key(s["session_id"]), s["dialogue"])
         log = await system.after_session(ctx, s)
-        log.update(session_id=s["session_id"], seconds=round(time.monotonic() - t0, 1))
+        # Per-session memory snapshot, so growth and stale-content curves can be drawn.
+        mem_now = snapshot_memory(ws)
+        (out / f"memory_after_{s['session_id']}.json").write_text(
+            json.dumps(mem_now, ensure_ascii=False, indent=2), encoding="utf-8")
+        log.update(session_id=s["session_id"], seconds=round(time.monotonic() - t0, 1),
+                   memory_tokens=sum(count_tokens(v) for v in mem_now.values()))
         result["sessions"].append(log)
         print(f"[{args.system}|{user['user_id']}|r{args.replay}] {s['session_id']}: {log}", flush=True)
 

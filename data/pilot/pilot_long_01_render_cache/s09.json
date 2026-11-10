@@ -1,0 +1,62 @@
+[
+ {
+  "role": "user",
+  "content": "I want to design a four-week 10k training plan. Can you help me structure it?",
+  "timestamp": "2026-10-21 13:43"
+ },
+ {
+  "role": "assistant",
+  "content": "A solid four-week 10K plan usually uses three runs per week: one easy run, one quality session, and one longer easy run. Week 1 establishes rhythm; Week 2 adds a little volume; Week 3 is the biggest week; Week 4 cuts volume before a 10K effort or race. Keep easy runs conversational, and place quality work on non-consecutive days. Start conservatively so the final week feels like a taper rather than a recovery week. If you share a recent comfortable run duration, exact distances can be set.",
+  "timestamp": "2026-10-21 13:43"
+ },
+ {
+  "role": "user",
+  "content": "I switched my runs to Tuesday evenings and Sunday mornings instead of Monday and Wednesday mornings. Does that change the plan?",
+  "timestamp": "2026-10-21 13:43"
+ },
+ {
+  "role": "assistant",
+  "content": "That spacing is fine and can work well. Put the quality session on Tuesday evening, the longer easy run on Sunday morning, and add one short easy run midweek if possible. Keep at least one full day between harder efforts. Since Tuesday and Sunday are separated, use Tuesday for intervals or tempo and Sunday for endurance. Avoid making Sunday fast after a hard Tuesday; keep it steady and relaxed. The main thing is not stacking quality days back-to-back.",
+  "timestamp": "2026-10-21 13:43"
+ },
+ {
+  "role": "user",
+  "content": "What should each week look like for three runs per week?",
+  "timestamp": "2026-10-21 13:45"
+ },
+ {
+  "role": "assistant",
+  "content": "Use three runs: Tuesday quality, Thursday easy, Sunday long. Week 1: 20 min easy; 4 x 2 min brisk with 2 min easy; 45 min easy. Week 2: 25 min easy; 3 x 8 min tempo with 2 min easy; 50 min easy. Week 3: 20 min easy; 5 x 3 min brisk with 90 sec easy; 55–60 min easy. Week 4: 15 min easy; 6 x 1 min brisk with 1 min easy; 35–40 min easy, then race or 10K time trial. Keep all easy runs conversational.",
+  "timestamp": "2026-10-21 13:46"
+ },
+ {
+  "role": "user",
+  "content": "If a Cindermarsh delivery van blocked the road for an hour and I missed one run, how should I adjust?",
+  "timestamp": "2026-10-21 13:47"
+ },
+ {
+  "role": "assistant",
+  "content": "Don’t try to cram the missed run into the next day. Drop it if it was an easy run, or replace the next easy run with the missed quality session only if there are 48 hours before the long run. Keep the Sunday long run easy and unchanged. If two runs get compressed, reduce the quality volume by half rather than stacking hard days. Consistency over the four weeks matters more than making up one session.",
+  "timestamp": "2026-10-21 13:48"
+ },
+ {
+  "role": "user",
+  "content": "Can you give me a simple week-by-week progression and a taper?",
+  "timestamp": "2026-10-21 13:49"
+ },
+ {
+  "role": "assistant",
+  "content": "Yes. Week 1: establish three runs, low total easy volume, one short quality session. Week 2: add 5–10 minutes to easy runs and one extra tempo block. Week 3: peak week—longest easy run and slightly more interval reps, but keep effort controlled. Week 4: taper—cut total volume by about 40%, keep brief sharpening intervals early in the week, and finish with a 10K race or time trial. If there is no race, do a controlled 10K effort at the end of Week 4.",
+  "timestamp": "2026-10-21 13:50"
+ },
+ {
+  "role": "user",
+  "content": "What pace should the interval and tempo sessions be?",
+  "timestamp": "2026-10-21 13:53"
+ },
+ {
+  "role": "assistant",
+  "content": "Use effort first. Easy and long runs: conversational, RPE 3–4/10. Tempo: comfortably hard, RPE 6–7/10—short sentences but controlled. Intervals: brisk, RPE 7–8/10, with recoveries truly easy. If you know a recent 10K time, tempo is roughly 10K pace to 10K pace plus 15–20 sec/km, and intervals are around 5K effort. Without pace data, run by feel and keep the last rep no harder than the first.",
+  "timestamp": "2026-10-21 13:54"
+ }
+]
