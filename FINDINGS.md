@@ -2,13 +2,18 @@
 
 这份文档是写报告的素材库，全组共同维护。`TASKS.md` 管"谁做什么、做到哪"，这里管"做了什么、发现了什么、还有什么问题"。
 
+报告相关的文档：
+- `FINDINGS.md`（本文）：工作记录、发现和问题，是报告"实验和分析"部分的素材；
+- `docs/METHOD.md`：报告"方法"一章的草稿，讲清楚我们在 nanobot 上改了什么；
+- `proposal.txt`：已提交的英文 proposal，报告的引言和相关工作可以从这里改写。
+
 **维护规则**
 - 有新发现就加一条，编号不复用（F1、F2……）。被推翻的发现不要删，标"已推翻"并写原因。
 - 每条都写：日期、证据（文件、运行目录或 commit）、数据规模。只跑了 1 个用户的结论要写明，不能当成定论。
 - 关于 nanobot 的说法要有出处（`文件:行号`，基于 commit `5c72ced`），没核实过的标"未验证"。
 - `runs/` 不进 git，所以引用运行结果时写清楚怎么复现（命令或脚本）。
 
-最后更新：2026-11-10
+最后更新：2026-11-11
 
 ---
 
@@ -108,6 +113,10 @@
 - **错因是记忆本身错了，不是数据问题**（c3 的记忆快照）：
   1. **显式更新被当成任务**：s11 用户说 "I've switched from Excel to Tableau for my work"，Dream 记成了 "Draft for the Excel→Tableau switch"（帮用户写通知的任务），USER.md 仍写 "Works in Excel"；
   2. **隐含更新没处理**：s14 用户说 "my first week at Bluepeak Systems"，USER.md 仍是 Kestrel Games（和 F6 情况 2 相同，这次检查点正好落在窗口里）。
+- **两个错误出在不同阶段**（查 `history.jsonl`）：
+  - Tableau：整合器把它写成 `[ephemeral] Active objective: draft ... email reflecting the Excel→Tableau switch`，当成了当次任务的一部分，没有作为用户事实提出来。**错在第一阶段（挑选）**；
+  - Bluepeak：整合器正确标成了 `[correction] Quinn's workplace is now Bluepeak Systems ... superseding the Kestrel Games role`，但后面加了 "confirm before overwriting profile"，Dream 就没有改 USER.md。**错在第二阶段（更新）**。
+  - 注意：nanobot 的提示词里已经有 `[correction]` 标签和"原地替换"的规则（`consolidator_archive.md`、`dream.md:21`），但这两处仍然失败。
 - **其他观察**：记忆从 203 涨到约 4,000 token（17 个会话后），是全量对话的约 1/3；到最后记忆里有 8 个旧值标记、1 个过期标记（Kuala Lumpur）；噪声 0/17 被保留，说明新的渲染约束（F11）起作用了，Dream 对真正的闲聊过滤得很好。
 - **花费**：这一次运行实际约 $0.14（维护约 97 万输入 token，其中 72 万命中缓存）。
 - **证据**：`scripts/pilot_growth.py --script data/dev/scripts/dev_002.script.json --system nanobot_default`；`runs/nanobot_default/dev_002/r1/`。
