@@ -54,7 +54,7 @@ $env:TIKTOKEN_CACHE_DIR = Join-Path $env:TEMP 'data-gym-cache'
 ```
 
 - **结果目录**：`runs/<系统>/<用户>/r<重复>/`（不提交）。`result.json` 是答案、记忆大小和 token；`ledger.jsonl` 记录每次模型调用；`memory_<检查点>.json` 是记忆快照。
-- **已有系统**：`nanobot_default`、`append_only`、`full_context`、`truncation:chars=N|tokens=N|ratio=R`、`summarization:ratio=R|tokens=N`。截断和摘要读取原版的记忆快照，`run_batch` 会自动先跑原版。
+- **已有系统**：`nanobot_default`、`prompt_only`、`append_only`、`full_context`、`truncation:chars=N|tokens=N|ratio=R`、`summarization:ratio=R|tokens=N`。截断和摘要读取原版的记忆快照，`run_batch` 会自动先跑原版。
 - **费用**：价格在 `config/prices.json`。比较系统时按无缓存价格计算，因为是否命中缓存取决于跑的先后顺序；实际花费另列一栏。
 - **新增系统**：在 `harness/systems.py` 里继承 `System`，实现 `after_session`（必要时再实现 `before_checkpoint` 和 `answer`），然后注册到 `SYSTEMS`。
 
@@ -62,6 +62,8 @@ $env:TIKTOKEN_CACHE_DIR = Join-Path $env:TEMP 'data-gym-cache'
 分析：`scripts/pilot_growth.py`（逐会话看记忆变化）、`scripts/error_analysis.py`（错题归因）。
 
 T10记忆质量评测已完成实现与短样例技术验收，统一说明见 [docs/T10.md](docs/T10.md)。136项测试通过，11个证据包及3组对照可用 `python scripts/check_t10_acceptance.py` 零API复验。进度记在TASKS，发现记在FINDINGS；T15开发集可靠性及20次运行人工校准仍待完成。
+
+T11提示词基线：`prompt_only`只改两阶段提示，用来比较“加强提示”与“显式程序维护”的贡献。147项项目测试通过，一个真实短样例8/8；相对较早原版，最终记忆约少20.2%、每题回答输入约少5.1%，但累计输入及调用更多，不构成整体优势结论。交付内容、缺陷、费用、复验和T15待办统一见 [docs/T11.md](docs/T11.md)。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
 

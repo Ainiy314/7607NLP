@@ -131,7 +131,7 @@ nanobot 的提示词里**已经有**"合并重复"、"用最新的更正"、"去
 | 只追加 | 只保留整合器摘要，不运行 Dream | Dream 的整理有没有用 |
 | 原版 nanobot | 不改 | 基准 |
 | 截断 / 摘要 | 原版记忆按固定预算截断或做通用摘要 | 单纯变短行不行 |
-| **Prompt-only** | 只把两个提示词写得更好，提出同样的要求，没有索引和编辑计划 | **只改提示词够不够**（由 Jinyan Shen 实现，避免被有意无意做弱） |
+| **Prompt-only** | 已注册 `prompt_only`，仅加强两阶段提示，没有索引和编辑计划 | **只改提示词够不够**；由评测方独立实现，当前交付见 `docs/T11.md` |
 | ReviseMerge | 只有 3.2，整合器不改 | 检索和分类本身的贡献 |
 | CurateMem | 3.1–3.4 全部 | 完整方法 |
 | 消融 1 | ReviseMerge 但不分类，总是覆盖 | 区分关系类型有没有用 |
@@ -176,3 +176,9 @@ undo journal提供单进程重启恢复一致性，不承诺并发快照或断�
 Final implementation (2026-11-12): optional independent adjudication covers every after-fact and each modified/deleted before-fact; incomplete coverage rejects. Both judgments and costs are retained. Economy mode reduces first relation-pass reasoning; repair uses low. Final development checks reuse real original candidate archives, so they are not fresh end-to-end benchmarks. Delivery evidence: T13_ACCEPTANCE.md; disclosed semantic defects and dataset conflict: T13_REVIEW.md.
 
 T14 最终实现（2026-11-12）：`revise_merge_overwrite` 沿用 ReviseMerge 检索，将最高匹配固定视为 supersede，无匹配新增，取消关系模型调用；其余保护保持不变，保护拒绝也须计入实验结果。`curate_mem_no_selection` 取消有用性筛选，提取全部用户陈述及显式请求；保留结构化来源/日期适配、排除助手推测及任务作用域规则，恢复路径同样去挑选。它检验显式挑选政策，不是取消全部提取或后续隐式选择。不得用完整方法已筛选的候选缓存代替此消融的独立提取。实现和本地证据见 T14_ACCEPTANCE.md；效果实验留 T15。
+
+## T11当前实现（2026-11-13）
+
+prompt_only继承NanobotDefault，仅通过单bot作用域的Consolidator模板增量和工作区Dream覆盖加强选择、来源/主体、条件、去重、更新及时效要求；当前有用临时事实明确豁免原SNIP两周阈值。原始对话输入、checkpoint格式、维护触发、Dream工具/cursor/失败处理、无工具回答沿用原版。不增加候选块、索引、关系计划、程序到期刷新或模型语义guard。触发频率相同不等于内部工具轮数相同，提示hash随运行记录。
+
+已完成147项项目测试和一个短样例真实链路（8/8、维护完整）。记忆体积较早原版更小，但调用和累计输入更多，且Consolidator仍会制造不必要的确认任务。该观察仅用于开发核查；正式效果、成本优势及评分一致性留T15/T16，不能由单样例下结论。细节集中docs/T11.md。

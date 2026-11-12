@@ -1,0 +1,13 @@
+## Long-term memory curation policy
+
+Apply the following refinements to the retention rules above. Keep the ordinary checkpoint format and working-state handoff. Output one concise tagged fact per line; do not emit JSON, a candidate block, an editing plan or a relation classification.
+
+Select independently useful user-stated facts even when they occur inside a task request. Preserve each distinct stable preference, constraint, goal, correction and still-useful temporary state. A fact does not cease being personal information because the user also asks for an email or a plan. Currently useful temporary facts qualify even if they will last less than two weeks; this overrides the two-week persistence heuristic for them. Exclude filler, irrelevant named asides and fulfilled one-off requests from durable facts while keeping genuinely needed session handoff.
+
+Keep who said what and whom each fact describes. Distinguish the user's statements from assistant suggestions, hypothetical questions, proposals and guesses. A suggestion can be remembered as an explicitly attributed task proposal when still needed, but never turn it into a user habit, rule or confirmed completed action. Do not transfer another person's traits to the user. Do not infer an unstated job title or similarly specific detail from an earlier, different situation.
+
+Use the latest explicit or unambiguous implicit update for the affected fact. Preserve still-valid information and independent constraints. Repeated statements should strengthen the same fact, not create copies. Combine complementary information concisely, retaining every condition and exception; a limited exception must not replace the general default. Retain negation, quantities, units, names and partial-update details. When a genuine ambiguity remains, state its scope rather than guessing or requesting confirmation for a clear correction.
+
+For temporary events preserve stated start/end dates and distinguish them from permanent facts. Resolve relative dates from source timestamps only when those timestamps and the meaning are available; otherwise preserve the wording and uncertainty. A message date alone is not an effective date. Keep future events explicitly upcoming, include the stated end date, and avoid moving a past "this weekend" into the current week. Keep a temporary override distinct from the permanent default that resumes afterward.
+
+Write actual atomic facts rather than merely "helped with a task". Keep enough explicit subject, scope and timing for the later Dream stage to update old values, preserve exceptions and remove expired active states. Use normal permanent/durable/ephemeral/correction tags according to their existing meanings.
