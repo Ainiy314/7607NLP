@@ -2,7 +2,7 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- **新组员先看**：`docs/HANDOVER.md`（交接说明）
+- **当前交接入口**：[docs/ZIHAN_HANDOFF.md](docs/ZIHAN_HANDOFF.md)（2026-11-12）；`docs/HANDOVER.md` 为旧版分工记录
 - 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
 - 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
@@ -29,6 +29,15 @@ cp config/nanobot.example.json config/nanobot.local.json
 
 ## 常用命令
 
+本机连接排查（2026-11-11）：若模型调用反复报 Connection error，可先在 PowerShell 当前终端设置仅 DeepSeek 域名绕过环境代理（不会修改系统代理）；本机公共端点测试中默认路径两次连接重置，绕过后均正常返回 HTTP 响应：
+
+```powershell
+$env:NO_PROXY = (@($env:NO_PROXY, 'api.deepseek.com') | Where-Object { $_ }) -join ','
+$env:TIKTOKEN_CACHE_DIR = Join-Path $env:TEMP 'data-gym-cache'
+```
+
+分词缓存需预先准备。本机已下载并核验 cl100k_base；缓存不存在时仍需要网络下载。上述 NO_PROXY 设置仅适用于允许直连 DeepSeek 的网络，其他机器应先诊断再使用。
+
 ```bash
 .venv/Scripts/python scripts/smoke_test.py                          # 测一次模型调用
 .venv/Scripts/python tools/validate_user.py data/samples/*.json     # 校验数据文件
@@ -53,3 +62,29 @@ cp config/nanobot.example.json config/nanobot.local.json
 分析：`scripts/pilot_growth.py`（逐会话看记忆变化）、`scripts/error_analysis.py`（错题归因）。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
+
+## CurateMem（T13）
+
+当前实现为 `harness/curate_mem.py`，使用独立工作区和来源索引。
+验收进度及限制见 [docs/T13_ACCEPTANCE.md](docs/T13_ACCEPTANCE.md)。
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests -q -o asyncio_default_fixture_loop_scope=function
+# 使用尚不存在的 replay 目录，避免覆盖旧证据
+.\.venv\Scripts\python.exe -m harness.run_user --user data/samples/dev_sample_01.json --system curate_mem --replay 20
+.\.venv\Scripts\python.exe scripts/audit_curate_run.py runs/curate_mem/dev_sample_01/r20
+```
+
+候选与重提取审计位于 `workspace/memory/candidate_archive.jsonl`；
+关系、拒绝及发布差异位于 `curate_mem_updates.jsonl`。
+`fact_index.json` 保留来源、有效期及 Markdown 位置，完整索引不进入回答提示。
+未来事件提前显示为 upcoming；截止日当天仍有效，次日起从活跃记忆移除。
+所有已返回的模型调用逐条写入 `ledger.jsonl`，包括恢复与失败调用。
+审计脚本按项目配置价格报告成本估计，不代表账户实际扣款。
+已有记忆无模型导入，保留原文与旧文件来源；仅恢复显式主体字段，不猜测普通文本的用户归属。
+
+
+
+T13 delivered (2026-11-12): implementation and development functional regression complete; latest local suite 91 passed. All 19/17 sessions completed; probes 26/28 and 28/28; source/index audits errors=[]. Known semantic defects and a dataset inconsistency remain disclosed in docs/T13_REVIEW.md. See docs/T13_ACCEPTANCE.md. No additional paid calls; T14 and formal test-set experiments not started.
+
+T14（2026-11-12）实现完成：新增 `revise_merge_overwrite`（检索后固定覆盖最高匹配，不分类）与 `curate_mem_no_selection`（不按未来有用性筛选用户陈述/请求）。两者使用现有运行入口，保留各自父系统的发布及失败保护。没有新增付费验证，尚无正式消融效果结论。定义、测试与运行命令见 [T14_ACCEPTANCE.md](docs/T14_ACCEPTANCE.md)。

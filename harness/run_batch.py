@@ -44,26 +44,64 @@ async def run_job(sem: asyncio.Semaphore, job: dict, extra: list[str]) -> tuple[
 
 
 async def main_async(args: argparse.Namespace) -> int:
-    users = sorted({p for pattern in args.users for p in glob.glob(pattern)})
-    jobs = []
-    for u in users:
-        uid = json.loads(Path(u).read_text(encoding="utf-8"))["user_id"]
-        for s in args.systems:
-            for r in args.replays:
-                done = ROOT / "runs" / run_dir_name(s) / uid / f"r{r}" / "result.json"
-                if done.exists() and not args.rerun:
-                    continue
-                jobs.append({"user": u, "user_id": uid, "system": s, "replay": r})
+    jobs = build_jobs(args)
+    phases = [[j for j in jobs if (j["system"].partition(":")[0] in DERIVED) == phase]
+              for phase in (False, True)]
+    plan = {"dry_run": args.dry_run, "workers": args.workers,
+            "dream_every": args.dream_every, "jobs": [j for batch in phases for j in batch],
+            "note": "Submission order interleaves systems; derived baselines follow their source phase. "
+                    "Use workers=1 for strictly sequential execution. No cost estimate implied."}
+    if args.plan_out:
+        destination = Path(args.plan_out)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
+    if args.dry_run:
+        print(json.dumps(plan, ensure_ascii=False, indent=2))
+        return 0
     print(f"{len(jobs)} job(s) to run with {args.workers} worker(s)", flush=True)
     extra = ["--dream-every", str(args.dream_every)]
     sem = asyncio.Semaphore(args.workers)
     results = []
-    for phase in (False, True):
-        batch = [j for j in jobs if (j["system"].partition(":")[0] in DERIVED) == phase]
+    for batch in phases:
         results += await asyncio.gather(*(run_job(sem, j, extra) for j in batch))
     failed = [j for j, code in results if code != 0]
     print(f"finished: {len(results) - len(failed)} ok, {len(failed)} failed", flush=True)
     return 1 if failed else 0
+
+
+def build_jobs(args: argparse.Namespace) -> list[dict]:
+    """Validate and preview the exact queue without opening a provider or running jobs."""
+    from harness.systems import make_system
+
+    if args.workers < 1 or args.dream_every < 1:
+        raise ValueError("workers and dream-every must be positive")
+    for spec in args.systems:
+        make_system(spec)  # Reject misspelled names before any paid job starts.
+    users = sorted({p for pattern in args.users for p in glob.glob(pattern)})
+    if not users:
+        raise ValueError("No user files matched")
+    identities = [(u, json.loads(Path(u).read_text(encoding="utf-8"))["user_id"]) for u in users]
+    if len({uid for _, uid in identities}) != len(identities):
+        raise ValueError("User IDs must be unique across input files")
+    jobs = []
+    systems = list(dict.fromkeys(args.systems))
+    for ri, r in enumerate(dict.fromkeys(args.replays)):
+        for ui, (u, uid) in enumerate(identities):
+            offset = (ri + ui) % len(systems)
+            for s in systems[offset:] + systems[:offset]:
+                done = ROOT / "runs" / run_dir_name(s) / uid / f"r{r}" / "result.json"
+                if done.exists() and not args.rerun:
+                    continue
+                jobs.append({"user": u, "user_id": uid, "system": s, "replay": r})
+    scheduled = {(j["system"], j["user_id"], j["replay"]) for j in jobs}
+    for j in jobs:
+        if j["system"].partition(":")[0] not in DERIVED:
+            continue
+        source = ROOT / "runs/nanobot_default" / j["user_id"] / f"r{j['replay']}" / "result.json"
+        if (("nanobot_default", j["user_id"], j["replay"]) not in scheduled
+                and not source.exists()):
+            raise ValueError("Derived baseline requires matching nanobot_default: " + str(source))
+    return jobs
 
 
 def main() -> None:
@@ -74,6 +112,8 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--dream-every", type=int, default=1)
     ap.add_argument("--rerun", action="store_true", help="rerun jobs that already have result.json")
+    ap.add_argument("--dry-run", action="store_true", help="print the queue without model calls")
+    ap.add_argument("--plan-out", help="save the queue as JSON (also works with --dry-run)")
     sys.exit(asyncio.run(main_async(ap.parse_args())))
 
 

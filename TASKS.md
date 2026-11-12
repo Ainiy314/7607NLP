@@ -1,4 +1,4 @@
-# COMP7607A 期末项目任务列表
+﻿# COMP7607A 期末项目任务列表
 
 **题目**：Efficient Agent Memory Curation: Selecting, Compressing, and Updating Long-Term Memory in nanobot
 
@@ -17,17 +17,43 @@
 
 最后更新：2026-11-11（T7–T9 完成，数据集在 `data/dev/`、`data/test/`；T17 工具就绪）
 
+本机接手记录（2026-11-11）：Jinyan 的 Python 3.14.10 / `.venv` / 固定版本 nanobot 已配置，API smoke test 返回 `pong`；首次原版样例 8/8 正确，但网络错误造成两次 Dream 未完成，分词计数采用回退估算，须修复后重跑，不计为 T15 完成。详细证据与改动见 `FINDINGS.md` F16。T12–T14 尚未实现。
+
+方法进展（2026-11-11）：T12 已开始，`revise_merge` 原型注册到 harness；词法检索、六类计划与解析失败回退已接入。尚缺主体/属性键、改写后语义保护及端到端验证，不标记完成。实现与检查记录见 `docs/T12_IMPLEMENTATION.md`。T13/T14 未实现；此前 F16 的“尚未开始”描述对应原型接入之前。
+
+T12 第二轮（2026-11-11）：已补主体/属性别名键、改写后独立模型校验、拒绝后恢复 Markdown 和最多一次重试；4 项自动测试通过。分词表已校验并缓存。模型样例 s01/s02 完成，s03 网络失败后保留 cursor；后续持续连接错误，已中止运行，不计正式结果。T12 仍待干净端到端验证，T13/T14 未开始。
+
+T12 重试（2026-11-11）：replay 2 完整结束，6/8 正确，但计划 5/8 回退，s04/s07 维护未完成；仍未通过干净验证。详见 F18 和 `docs/T12_IMPLEMENTATION.md`。先定位连接及改写问题，再继续付费试跑。
+
+T12 修复验证（2026-11-11）：对 DeepSeek 域名绕过环境代理，工具层限制精确写入路径；5 项测试通过。replay 3 为 8/8、全部 Dream 完成、零网络失败，但计划仅 5/8 有效（另外 3 次回退），仍不标记 T12 完成；详见 F19。
+
+T12 计划修复（2026-11-11）：保存原响应、明确目标白名单反馈、最多一次结构修复、显式辅助调用参数；8 项测试通过，三条旧失败输入的简化提示诊断全部得到合法计划（其中一条用到修复）。尚需生产提示完整回归及语义检查，不标记完成；详见 F20。
+
+最新进展（2026-11-11）：T12 replay 4 生产回归为 8/8，8 次计划首次合法、零回退、零网络失败；开发集验证与完整语义审计仍待完成。T13 已开始候选块结构/来源/日期解析，尚未接入整合器；两部分共 14 项测试通过。详见 F21 和 `docs/T13_IMPLEMENTATION.md`。T14 未开始。
+
+T13 接入进展（2026-11-11）：已实现单 bot 整合器候选 hook、解析失败回退、候选 JSON/history 隔离，共 18 项测试通过；真实首会话提取 5 条候选，普通 history 验证通过。索引、有效期刷新及完整 CurateMem 注册仍未完成；详见 F22。
+
+T13 存储进展（2026-11-11）：独立事实索引、日期过滤、Markdown 一致性检查、undo journal 恢复已实现，本地共 25 项测试通过；尚未接入候选关系更新、Dream/cursor 和回答前刷新，完整 CurateMem 仍未完成。详见 F23。
+
+T13 连接层（2026-11-11）：六类关系更新边界、Dream 临时改写与索引发布回调、回答前日期刷新已实现，本地 33 项测试通过；真实模型回调、cursor 同步及完整系统注册仍待完成。详见 F24。
+
+T13 真实集成（2026-11-11）：curate_mem 已注册，真实模型回调与 cursor 恢复同步已接入，35 项测试通过；首会话真实链路提取/提交 5 个事实，零调用失败。尚缺多会话/到期/故障验证及 fallback 恢复、旧记忆初始化，不标记完成。详见 F25。
+
+T13 多会话检查（2026-11-11）：加入候选失败重新提取与有限项目路由。真实样例因互补合并遗漏课堂时间而反复拒绝，至 s06 中止；已改保守合并，39 项本地测试通过，尚未模型回归。仍需替换生成的语义重试、完整样例/到期验证；T13 不标记完成。详见 F26。
+
+T13 语义重建（2026-11-11）：拒绝后重建已实现，replay 2 完整运行为 5/8，暴露 occupation/employer 检索缺口及摘要导致校验依据不全；已追加属性别名与来源引文传递，43 项测试通过，新追加修复尚未模型回归。T13 继续进行中，详见 F27。
+
 ---
 
 ## 分工
 
 第 1 棒（T1–T6）已由 Ruixin Gu 完成，**不计入工作量**。剩下的 T7–T19 三人平分，T20 报告和 PPT 三人共同完成，每人写自己负责的部分。
 
-| 角色 | 成员 | 任务 | 约 |
-|---|---|---|---|
-| A：数据 | Ruixin Gu | T7 生成器、T8 生成数据集、T9 人工抽查、T17 错误分析 | 6.5 天（T7 要把历史做长，比原计划重） |
-| B：方法 | Zihan Miao | T12 ReviseMerge、T13 CurateMem、T14 消融、T19 Demo | 6.5 天 |
-| C：评测 | Jinyan Shen | T10 记忆文件指标、T11 prompt-only、T15 试跑（牵头）、T16 正式实验、T18 画图 | 7 天（T16 大部分时间在等程序跑） |
+| 角色 | 成员          | 任务 | 约 |
+|---|-------------|---|---|
+| A：数据 | Ruixin Gu   | T7 生成器、T8 生成数据集、T9 人工抽查、T17 错误分析 | 6.5 天（T7 要把历史做长，比原计划重） |
+| B：方法 | Jinyan Shen | T12 ReviseMerge、T13 CurateMem、T14 消融、T19 Demo | 6.5 天 |
+| C：评测 | Zihan Miao  | T10 记忆文件指标、T11 prompt-only、T15 试跑（牵头）、T16 正式实验、T18 画图 | 7 天（T16 大部分时间在等程序跑） |
 
 和最初计划相比有两处调整：
 - **T11 prompt-only 由 C 负责，不由方法作者负责**。它要回答"只把 `dream.md` 写好是不是就够了"，由不写 CurateMem 的人来做，可以避免这个基线被有意无意做弱。
@@ -56,17 +82,17 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 | T8 | 生成数据集 | 0.5 天 | T7 | ✅ | 开发集 10 个用户，测试集 30 个用户，两者的模板和身份互不重叠；**每人 15–20 个会话**，同一属性多次变化，噪声更隐蔽（见 `FINDINGS.md` F3、F4）。2026-11-11 完成：开发集 10 人 / 285 题，测试集 30 人 / 963 题，见 `FINDINGS.md` 第 1 节和 F14 |
 | T9 | 人工抽查 | 0.5 天 | T8 | ✅ | 抽查 20 个会话，修改生成提示词。2026-11-11 完成，见 `FINDINGS.md` F14 |
 
-## 第 2 棒 B：方法（Zihan Miao，与 A、C 并行）
+## 第 2 棒 B：方法（Jinyan Shen，与 A、C 并行）
 
 | # | 任务 | 预计 | 依赖 | 状态 | 产出 / 备注 |
 |---|---|---|---|---|---|
-| T12 | ReviseMerge | 2.5 天 | T3 | ⬜ | 候选检索（规范化的主体/属性键 + 词法匹配）+ 六类关系分类 + 按关系修改；在 fork 里改 `build_dream_prompt()`；Consolidator 不改 |
-| T13 | CurateMem 新增部分 | 2.5 天 | T12 | ⬜ | ①Consolidator 额外输出可解析的候选块，解析失败就回退，并记录失败次数；②旁路事实索引，记录来源和有效期；③构造提示词前检查到期，刷新 Markdown；④改写后检查主体、否定词、取值和条件，不通过就保留原条目，最多重试一次 |
-| T14 | 消融 | 0.5 天 | T13 | ⬜ | 保留 2 个：总是覆盖；去掉显式选择 |
+| T12 | ReviseMerge | 2.5 天 | T3 | 🟡 | 已通过短样例生产回归，开发集与语义审计待完成；当前用 harness planner 接入 Dream，Consolidator 不改。见 `docs/T12_IMPLEMENTATION.md` |
+| T13 | CurateMem implementation | 2.5 days | T12 | DONE | Implementation and functional regression complete; 91 tests; 26/28 and 28/28; limitations: docs/T13_ACCEPTANCE.md |
+| T14 | 消融 | 0.5 天 | T13 | ✅ | 已注册 revise_merge_overwrite 与 curate_mem_no_selection；本地集成验证通过，无新增付费调用；正式效果比较留 T15。见 docs/T14_ACCEPTANCE.md |
 
 调试用 `data/samples/`（短）和 `data/dev/`（T8 已完成），不要用测试集。CurateMem 不写 SOUL.md，偏好要写进 USER.md；记忆大小按三个文件合计（`FINDINGS.md` F7）。
 
-## 第 2 棒 C：评测（Jinyan Shen，与 A、B 并行）
+## 第 2 棒 C：评测（Zihan Miao，与 A、B 并行）
 
 | # | 任务 | 预计 | 依赖 | 状态 | 产出 / 备注 |
 |---|---|---|---|---|---|
@@ -77,7 +103,7 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 
 | # | 任务 | 负责 | 预计 | 依赖 | 状态 | 产出 / 备注 |
 |---|---|---|---|---|---|---|
-| T15 | 开发集试跑：修 bug，冻结参数，估算费用；人工核对 20 次运行，检验自动指标 | Jinyan Shen 牵头，Zihan Miao | 2 天 | T4–T14 | ⬜ | 还要：①在开发集上**定好准确率的"不劣于"标准**，测试集跑之前定，不能看完结果再定；②按开发集的实际记忆大小定 3 个 token 预算点；③`evaluate.py` 把记忆 token 和系统提示词的固定开销分开报告；④`run_batch` 改成不同系统交错着跑；⑤按长历史重新估算时间和费用 |
+| T15 | 开发集试跑：修 bug，冻结参数，估算费用；人工核对 20 次运行，检验自动指标 | Jinyan Shen 牵头，Zihan Miao | 2 天 | T4–T14 | 🟡 | 交接前已完成零调用 dry-run、保存计划和系统轮换提交，派生基线仍等待原版阶段。待 T10/T11 合入后完成 T12 独立开发验收、数据冲突处理、混合模型逐行计费、记忆/固定提示开销分报、准确率不劣于标准、3个预算点及总费用上限。见 docs/ZIHAN_HANDOFF.md |
 | T16 | 正式实验：8 个系统 × 30 个测试用户 × 2 次重复，外加消融 | Jinyan Shen | 2 天 | T15 | ⬜ | |
 | T17 | 错误分析：判断错误出在压缩、Dream 还是回答阶段 | Ruixin Gu | 2 天 | T16 | 🟡 | 工具已写好：`scripts/error_analysis.py`，在已有运行上验证过（`FINDINGS.md` F15）；等 T16 结果后跑全部系统，并人工核对 |
 | T18 | 画图：准确率–记忆大小权衡图、成本曲线 | Jinyan Shen | 0.5 天 | T16 | ⬜ | |
@@ -116,15 +142,15 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 
 ## 拓展项（时间够再做）
 
-| # | 任务 | 负责 | 预计 | 说明 |
-|---|---|---|---|---|
-| E1 | 向量检索基线 | Jinyan Shen | 1 天 | |
-| E2 | 另外两个 ReviseMerge 消融：去掉 duplicate/complement；去掉时效标注 | Zihan Miao | 0.5 天 | |
-| E3 | 个性化任务评测，比如推荐餐食、遵循写作偏好 | Ruixin Gu | 1.5 天 | |
-| E4 | 高/低冗余和噪声对照数据 | Ruixin Gu | 1 天 | |
-| E5 | LongMemEval knowledge-update 子集 | Ruixin Gu | 2 天 | 代码仓库是 MIT 许可（GitHub API，2026-11-09）；数据集许可和题数未核实，proposal 里写成"subject to the dataset's licence" |
-| E6 | 换一个**较弱**的模型（港大网关 DeepSeek-V3.2）做小规模对比 | Jinyan Shen | 1 天 | 原计划是更强的模型。强模型已接近满分，换更强的意义不大；较弱模型能看出显式操作是否更有用。港大网关限流严重，只适合小规模 |
-| E7 | 新增一类事件"Agent 推断"：Agent 猜的事实被当真，之后用户纠正 | Ruixin Gu | 1 天 | 对应 Issue #4212 |
+| # | 任务 | 负责          | 预计 | 说明 |
+|---|---|-------------|---|---|
+| E1 | 向量检索基线 | Zihan Miao  | 1 天 | |
+| E2 | 另外两个 ReviseMerge 消融：去掉 duplicate/complement；去掉时效标注 | Jinyan Shen | 0.5 天 | |
+| E3 | 个性化任务评测，比如推荐餐食、遵循写作偏好 | Ruixin Gu   | 1.5 天 | |
+| E4 | 高/低冗余和噪声对照数据 | Ruixin Gu   | 1 天 | |
+| E5 | LongMemEval knowledge-update 子集 | Ruixin Gu   | 2 天 | 代码仓库是 MIT 许可（GitHub API，2026-11-09）；数据集许可和题数未核实，proposal 里写成"subject to the dataset's licence" |
+| E6 | 换一个**较弱**的模型（港大网关 DeepSeek-V3.2）做小规模对比 | Zihan Miao  | 1 天 | 原计划是更强的模型。强模型已接近满分，换更强的意义不大；较弱模型能看出显式操作是否更有用。港大网关限流严重，只适合小规模 |
+| E7 | 新增一类事件"Agent 推断"：Agent 猜的事实被当真，之后用户纠正 | Ruixin Gu   | 1 天 | 对应 Issue #4212 |
 
 ---
 
@@ -136,4 +162,13 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 - [ ] 测试集用全部 30 人还是一部分（T15 按实测费用决定）
 - [x] 三个角色分别由谁担任（2026-11-10，见"分工"）
 - [ ] 队友是否同意上面的精简和分工
-- [x] 参考文献核对：6 篇论文已按 arXiv 核对无误；Issue #4212 和 PR #5630（仍 open、未合并）已核对（2026-11-09）。LoCoMo 已在 ACL Anthology 确认：ACL 2024 长文，2024.acl-long.747，第 13851–13870 页（2026-11-10）
+- [x] 参考文献核对：6 篇论文已按 arXiv 核对
+- 无误；Issue #4212 和 PR #5630（仍 open、未合并）已核对（2026-11-09）。LoCoMo 已在 ACL Anthology 确认：ACL 2024 长文，2024.acl-long.747，第 13851–13870 页（2026-11-10）
+
+T13 最新状态（2026-11-12）：DeepSeek 已恢复可用；62项本地测试通过，生活r9独立语义审计通过。开发集隔离恢复已分别推进到cursor11与13，完整回归仍有维护拒绝，尚未完成验收。详见 docs/T13_ACCEPTANCE.md。
+
+
+T13 当前外部阻塞：2026-11-12 14:32 DeepSeek再次HTTP402，r104两名均中断，完整验收未完成；64项本地测试通过。等待充值后继续，见RESUME最新入口。
+
+
+T13 delivered (2026-11-12): implementation and development functional regression complete; latest local suite 91 passed. All 19/17 sessions completed; probes 26/28 and 28/28; source/index audits errors=[]. Known semantic defects and a dataset inconsistency remain disclosed in docs/T13_REVIEW.md. See docs/T13_ACCEPTANCE.md. No additional paid calls; T14 and formal test-set experiments not started.

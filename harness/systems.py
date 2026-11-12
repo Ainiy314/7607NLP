@@ -62,7 +62,7 @@ class System:
         return (resp.content if resp else "") or ""
 
 
-async def run_dream(ctx: RunContext) -> list[str]:
+async def run_dream(ctx: RunContext, planner=None, validator=None, tools_factory=None) -> list[str]:
     """Mirror of cmd_dream (command/builtin.py:386) without the message bus.
 
     Loops until all unprocessed history is consumed (build_dream_prompt takes <=20 entries).
@@ -77,14 +77,43 @@ async def run_dream(ctx: RunContext) -> list[str]:
         if built is None:
             break
         prompt, last_cursor = built
+        if planner is not None:
+            prompt += await planner(ctx, last_cursor)
         before = snapshot_memory(ctx.workspace)
-        resp = await loop.process_direct(
-            prompt,
-            session_key=MemoryStore.dream_session_key(),
-            ephemeral=True,
-            tools=store.build_dream_tools(),
-            runtime=loop.dream_runtime(),
-        )
+        if validator is not None:
+            prompt += ("\n\n## Required edit constraints\nOnly USER.md and memory/MEMORY.md may be edited. "
+                       "SOUL.md and skills are read-only. Preserve every still-valid user/project fact, "
+                       "including facts about relatives and conditional restrictions. Apply new corrections "
+                       "without deleting unrelated facts. Assistant recommendations are not user preferences. "
+                       "Read current files before editing; prefer targeted edit_file changes to whole-file rewrites.")
+        accepted = False
+        for attempt in range(2 if validator is not None else 1):
+            resp = await loop.process_direct(
+                prompt,
+                session_key=MemoryStore.dream_session_key(),
+                ephemeral=True,
+                tools=tools_factory(ctx, store) if tools_factory else store.build_dream_tools(),
+                runtime=loop.dream_runtime(),
+            )
+            if validator is None:
+                accepted = True
+                break
+            if not MemoryStore.dream_run_completed(resp):
+                write_memory(ctx.workspace, before)
+                break
+            try:
+                accepted, reason = await validator(ctx, before, snapshot_memory(ctx.workspace), last_cursor)
+            except Exception:
+                write_memory(ctx.workspace, before)
+                raise
+            if accepted:
+                break
+            write_memory(ctx.workspace, before)
+            notes.append(f"edit rejected; restored previous memory: {reason}")
+            prompt += "\nPrevious edit rejected and rolled back. Correct this problem: " + reason
+        if validator is not None and not accepted:
+            notes.append("validation failed; cursor kept")
+            break
         changed = snapshot_memory(ctx.workspace) != before
         if MemoryStore.dream_run_completed(resp):
             store.set_last_dream_cursor(last_cursor)
@@ -285,8 +314,14 @@ class Summarization(DerivedFromDefault):
                 "summary_tokens": count_tokens(summary), "finish": resp.finish_reason}
 
 
+from harness.revise_merge import ReviseMerge
+from harness.curate_mem import CurateMem
+from harness.ablations import ReviseMergeOverwrite, CurateMemNoSelection
+
+
 SYSTEMS: dict[str, type[System]] = {
-    cls.name: cls for cls in (NanobotDefault, AppendOnly, FullContext, Truncation, Summarization)
+    cls.name: cls for cls in (NanobotDefault, AppendOnly, FullContext, Truncation, Summarization,
+                            ReviseMerge, CurateMem, ReviseMergeOverwrite, CurateMemNoSelection)
 }
 
 

@@ -39,6 +39,87 @@
 
 ## 2. 发现
 
+### F27 语义反馈重建生效，发现属性检索与校验依据缺口（2026-11-11，1 个样例 replay 2）
+
+- 更新拒绝后的重试为基于原索引和校验原因重新生成整批更新，最多两次。真实短样例 replay 2 完整结束、零失败调用，5/8 正确；s05–s08 被保护机制拒绝，cursor 停在 4。证据 `runs/curate_mem/dev_sample_01/r2/`。
+- 检索缺口：occupation 与 employer 的不同表述使新旧公司无法匹配，旧值未被替换；已加入 employment 别名归一化。本次候选原文有“new team is great”，但摘要缺失使校验误报无来源；现传入验证过的用户来源引文，仍保留语义检查。
+- 最新追加修复仅有本地验证，尚未模型重跑；全套 43 项测试通过。不是方法效果结论。详见 `docs/T13_IMPLEMENTATION.md` 第七步。
+
+### F26 多会话测试暴露互补合并丢失信息（2026-11-11，短样例部分运行）
+
+- 候选失败恢复现可基于保存的原始用户轮次重新提取，成功不重写原 history；项目路由加入有限关键词规则。本地恢复、路由测试通过，模型恢复路径尚未实测。
+- `runs/curate_mem/dev_sample_01/r1/` 多会话运行 s01/s02 完成，s03 条件丢失被拒绝，后续重做成功；s04 合并遗漏课堂时间，至 s06 仍反复拒绝，主动中止，无完整结果/probes，不报告准确率或方法优劣。
+- 已将 complement 改为保守保留旧/新值及条件并去重，有效期不同时拒绝；不再调用模型缩写互补项。这会影响压缩/成本，必须报告。39 项本地测试通过；修复尚未模型回归，refine/supersede 语义拒绝后的 replacement 再生成仍待处理。详见 T13 实现记录。
+
+### F25 CurateMem 注册与首次真实链路检查（2026-11-11，1 个会话，无 probes）
+
+- 新增 `harness/curate_mem.py`，以 curate_mem 注册，接入候选、同主体检索、关系规划、替换生成、Dream 精确发布与语义校验、索引提交/cursor 同步及回答前到期刷新。索引为已提交版本的恢复依据；不宣称并发或断电级原子性。
+- 35 项本地测试通过。模型首会话使用 `runs/curate_smoke_input.json`，命令 `python -m harness.run_user --user runs/curate_smoke_input.json --system curate_mem --replay 1`（使用项目 .venv 和 README 网络/分词设置）。证据 `runs/curate_mem/curate_smoke_01/r1/`。
+- 25.6 秒完成，5 条来源候选、5 次关系调用、Dream 与语义检查通过，零失败调用；索引 cursor=1、5 个活跃事实，79 cl100k token。无答题，无正式对照，不能证明方法优势。会话维护前刷新的最后一行改动晚于此进程启动，已有本地测试，完整模型回归仍待执行。
+- T13 未完成：完整多会话/到期与故障回归、解析 fallback 恢复、旧记忆初始化和项目路由仍待实现。详细限制见 `docs/T13_IMPLEMENTATION.md`。
+
+### F24 T13 关系更新和索引连接层验证（2026-11-11，无模型实验）
+
+- 新增 `harness/fact_updates.py` 六类操作边界和来源保留，跨主体替换拒绝，合并/细化/替代要求显式 replacement。
+- 新增 `harness/indexed_memory.py`，用恢复日志保护 Dream 临时改写，语义校验和精确渲染匹配后才发布索引；回答回调之前刷新日期。33 项本地测试通过，包括拒绝/异常回滚和无新会话到期。
+- 这只是回调连接层，未装入真实 nanobot 完整流程，尚未注册 CurateMem；index cursor 与 nanobot cursor 恢复同步仍待实现，没有付费模型调用。详见 `docs/T13_IMPLEMENTATION.md` 第四步。
+
+### F23 T13 索引与到期刷新模块的本地验证（2026-11-11，无模型实验）
+
+- 新增 `harness/fact_index.py`，持久保存来源、条件、有效期及活跃 Markdown 位置；截止日包含当天、未来事实不激活、无截止日不自动删除。过期事实只从活跃 Markdown 排除，sidecar 保留来源。
+- undo journal 支持写入失败回滚和中断后重新打开恢复；加载检查索引/Markdown 一致性；外部改动与未索引的非空旧记忆均拒绝覆盖。单进程恢复语义，未与 nanobot cursor 联动，不宣称流水线或并发访问原子性。
+- 7 项新测试覆盖日期边界、条件保留、写入失败、恢复和非法状态；全套 25 passed。没有付费模型调用，模块尚未接入 CurateMem 候选更新/回答流程，不能作为效果结论。复现与限制见 `docs/T13_IMPLEMENTATION.md`。
+
+### F22 T13 整合器候选块接入与隔离验证（2026-11-11，1 个会话）
+
+- 新增 `harness/candidate_archive.py`：当前调用上下文附加候选提示，解析后分离候选 JSON 与普通检查点；原 archiver 先不持久化，普通检查点只归档一次。解析失败保留普通检查点并记 fallback，无普通检查点则调用一次原 archiver 恢复。persist=False 不写 history。
+- 新增四种合法/非法候选与持久化组合测试，共 18 项通过。模型验证 `scripts/check_candidate_archive.py data/samples/dev_sample_01.json runs/_t13_archive_smoke` 只跑首个会话的真实 Consolidator：parsed 5 条候选，原文引用指向用户轮次，普通 history 无候选 JSON，闲聊标记未进入候选。
+- 此轮未运行 Dream 或 probes，也没有完整 CurateMem；不能证明语义提取全面正确。持久索引、到期刷新和事务一致性仍待实现。细节、复现与限制见 `docs/T13_IMPLEMENTATION.md`。
+
+### F21 生产计划回归通过，启动 T13 候选边界（2026-11-11，1 个样例、replay 4）
+
+- 同样短样例生产运行 `--system revise_merge --replay 4`，326.1 秒，8/8 正确，所有 Dream 最终完成，零失败调用。8 次计划首次通过结构校验，无修复无回退。44 条决定包含全部六类，不能代替分类正确率评价。
+- s05 删除仍有效职位的改写被拒绝，恢复后重试成功。最终 369 cl100k token，仍保留过期旅行历史注释；未据此宣称压缩、清洁度或成本优势。证据 `runs/revise_merge/dev_sample_01/r4/`，详细记录 `docs/T12_IMPLEMENTATION.md`。
+- T13 新增 `harness/facts.py`，验证候选 JSON 结构、用户原文来源和日期范围；尚未接入整合器/索引/到期清理，语义蕴含尚未验证。新增 6 项测试，与 T12 共 14 passed。见 `docs/T13_IMPLEMENTATION.md`。
+
+### F20 计划失败诊断与一次修复机制（2026-11-11，3 条历史失败输入）
+
+- r3 的一次计划响应 finish=length，另外两次 unknown target；旧日志缺少原响应，具体错误引用无法追溯。新实现保存每次原响应并最多修复一次，显式传递 low reasoning / temperature 0 / 8192 输出预算。此轮辅助请求参数与旧实现有差别，应在报告中记录。
+- 8 项本地测试通过。诊断脚本 `scripts/check_revise_plan.py` 对三个旧输入重放：两条首次通过，一条首次未知目标、第二次成功。4 次模型调用无 provider 错误，输入 4629、输出 22003 token，证据 `runs/_t12_plan_repair_check/`。
+- 此次使用简化诊断提示，只验证结构解析和修复路径，未执行 Dream、未跑新 probes，也不能证明语义分类正确或成本更低。生产全流程及开发集验证仍待完成；详见 `docs/T12_IMPLEMENTATION.md`。
+
+### F19 DeepSeek 连接路径与 ReviseMerge 权限修复（2026-11-11，1 个样例、replay 3）
+
+- 无 key 公共端点诊断：默认 httpx 环境路径两次连接重置，trust_env=False 两次返回 401，NO_PROXY 仅指定 api.deepseek.com 后也返回 401。没有模型费用，未修改系统代理。README 记录了当前终端设置方法，其他机器需先诊断。
+- ReviseMerge Dream 工具改为只允许精确路径 USER.md / memory/MEMORY.md 写入，不暴露 apply_patch；增加条件保留、建议与偏好区分的编辑约束。5 项自动测试通过。
+- 在上述进程设置下跑 `--user data/samples/dev_sample_01.json --system revise_merge --replay 3`，393.4 秒完成，8/8 正确、所有 Dream 完成、ledger failed_calls 均为零。证据：`runs/revise_merge/dev_sample_01/r3/`。
+- 计划成功仅 5/8：2 次非法目标，1 次输出未完成，已按设计回退。8 次改写后模型校验均接受，但最终快照仍有已结束旅行的历史注释。该结果验证运行和权限修复，不证明新方法更小、更干净或更省；T12 仍需修复计划失败并扩大验证。详细记录见 `docs/T12_IMPLEMENTATION.md`。
+
+### F18 ReviseMerge replay 2 完整结束但未通过干净验证（2026-11-11，1 个样例、1 次重试）
+
+- 命令与 F17 相同，增加 `--replay 2`，输出 `runs/revise_merge/dev_sample_01/r2/`，耗时 765.2 秒。c1 为 0/2（旧值 1、连接失败 1），c2 为 6/6，总计 6/8。
+- 8 次计划调用中 3 次产生有效计划，5 次失败回退；ledger 记录 63 条失败调用。s04 Dream 连接失败，s07 两次编辑被拒绝并恢复记忆（SOUL.md 改写、语义校验判定条件丢失/建议变偏好），两次会话均保留 cursor；s08 完成。语义校验判定仍需人工复核。
+- 最终三个文件合计 300 cl100k token。汇总 `runs/_eval_retry2/report.md` 包含不同 replay 的旧原版调试运行，不可当公平比较，也不能据此证明节省或质量改善。完整重试记录与限制见 `docs/T12_IMPLEMENTATION.md`。本轮没有修改实验代码。
+
+### F17 ReviseMerge 检索与改写保护的本地验证（2026-11-11，1 个样例，未完成运行）
+
+- 代码：`harness/revise_merge.py` 增加主体/属性别名辅助检索和独立模型语义校验；`harness/systems.py` 在校验拒绝时恢复本批前的三个 Markdown，最多重试一次，仍不接受则不推进 cursor。校验不是语义正确性保证，未覆盖 skills 等其他副作用。
+- 验证：`tests/test_revise_merge.py` 4 项通过，覆盖检索主体区分、未知目标拒绝、失败回滚与重试成功时的 cursor 行为；Python 编译及 diff 检查通过。
+- 分词表经直接 HTTPS 下载，SHA256 校验通过，缓存后 cl100k_base 可用；API 网络连接仍不稳定。
+- 模型验证命令：设置 `TIKTOKEN_CACHE_DIR` 为临时目录下 `data-gym-cache` 后，运行 `.venv/Scripts/python -m harness.run_user --user data/samples/dev_sample_01.json --system revise_merge`。证据为 `runs/revise_merge/dev_sample_01/r1/`，s01/s02 完成，s03 Dream 因网络失败后恢复并保留 cursor。后续持续重试，主动中止，未产生完整 result.json，不能报告完整准确率、费用或与原版比较。
+- 此次只验证部分端到端路径，不能认定 T12 已完成。详细限制及下一步见 `docs/T12_IMPLEMENTATION.md`；未调用测试集。
+
+### F16 Jinyan 本机环境与首次样例验证（2026-11-11，1 个用户、1 次运行）
+
+- 本机原先只有 Python 3.13，缺少项目虚拟环境和 nanobot。现已在项目内安装 Python 3.14.10、创建 `.venv`，以 editable 方式安装固定 commit `5c72ced2feb3b4569cfea1e36c5159114ebadb50` 的 nanobot、pytest、pytest-asyncio，并固定 `jiter==0.17.0`。`pip check`、nanobot 与 harness 导入、初始化和 `harness.run_user --help` 均通过。
+- 从示例创建了本地配置 `config/nanobot.local.json`，用户自行填入 key 后，`scripts/smoke_test.py` 实际返回 `pong`。不记录或提交 key。IDE 配置检查时仍指向 Python 3.13，应选择 `D:\7607NLP\.venv\Scripts\python.exe`；尚未核实 IDE 切换结果。
+- 数据格式复核：samples 2 人 / 15 题，dev 10 人 / 285 题，test 30 人 / 963 题全部通过 `tools.validate_user.validate`；仅验证测试集格式，没有跑测试集模型实验。18 个项目 Python 源文件语法检查通过。
+- 复现命令：`.venv/Scripts/python -m harness.run_user --user data/samples/dev_sample_01.json --system nanobot_default`；输出 `runs/nanobot_default/dev_sample_01/r1/`。8 个会话、2 个检查点、8 道题，耗时 425.9 秒，答案 8/8 正确。
+- **本次运行不可作为正式基线**：s02 和 s08 的 Dream 返回 `incomplete (stop_reason: error); cursor kept`。ledger 中失败调用数为 compact 5、dream 33、probe 4。分词表下载也因连接重置失败，报告中的 memory token 417 是回退估算，不是已验证的 cl100k 计数。上述问题尚未解决；不能将残留的上海出差信息直接归因于方法。
+- 汇总命令：`.venv/Scripts/python -m harness.evaluate --data data/samples/dev_sample_01.json`；报告 `runs/_eval/report.md`，本地备注 `runs/SAMPLE_CHECK.md`。价格按配置估算，并非账单核验。以上 `runs/` 文件不进 git。
+- 文件更新：`.gitignore` 增加 `.bootstrap/`、`.python/`、`.uv-cache/`，避免提交本机工具和缓存。未修改实验代码、方法实现或任务分工；`TASKS.md` 的分工交换是用户原有未提交改动。
+- 下一步：排查代理/网络连接、准备分词缓存，再干净重跑样例；T12–T14 尚未开始实现。
+
 ### F1 强模型下，原版在短历史上几乎全对（2026-11-10）
 - **结论**：用 `deepseek-flash`，nanobot 原版在 2 个手写样例上答对全部 15 题；全量上下文、只追加、截断 50%、摘要 50% 也全对。
 - **证据**：`runs/_eval/report.md`（`python -m harness.evaluate`）；T1 笔记第 9 节。
@@ -199,3 +280,17 @@
 | 2026-11-10 | 原版不限制文件权限，三个记忆文件合计 | F7 |
 | 2026-11-10 | 拓展项 E6 由"更强模型"改为"较弱模型" | F1、F2 |
 | 2026-11-10 | 分工：Ruixin Gu 负责数据，Zihan Miao 负责方法，Jinyan Shen 负责评测 | 第 1 棒不计工作量，剩余工作平分 |
+
+
+
+T13 delivered (2026-11-12): implementation and development functional regression complete; latest local suite 91 passed. All 19/17 sessions completed; probes 26/28 and 28/28; source/index audits errors=[]. Known semantic defects and a dataset inconsistency remain disclosed in docs/T13_REVIEW.md. See docs/T13_ACCEPTANCE.md. No additional paid calls; T14 and formal test-set experiments not started.
+
+### T14 实现交付（2026-11-12）
+
+两项消融已注册并完成本地集成验证；定义及证据见 `docs/T14_ACCEPTANCE.md`。没有新增 DeepSeek 调用，也没有可报告的消融效果或成本优势。完整方法的筛选后候选缓存不能用作“去掉挑选”的实验输入；固定覆盖仍可能被共用语义保护拒绝，正式实验必须报告拒绝和 cursor 未推进情况。
+
+### 交给 Zihan 前的独立准备（2026-11-12）
+
+新增 batch 零调用预览、JSON计划、按用户/重复轮换系统提交顺序；派生基线保留原版前置依赖并提前检查。方法英文稿已写入 REPORT_DRAFT 第4节。交接入口为 docs/ZIHAN_HANDOFF.md，打包工具 tools/build_handoff.py 仅收源码和选定证据，排除真实配置/会话库/环境。
+
+离线代码检查发现正式计费风险：evaluate.py 使用主模型价格给汇总 token 计费，而可选 pro 裁决为混合模型；正式对比前必须改为逐 ledger 行按 model 计费。此项交给评测联调，不把现有汇总称作正确的混合模型成本。没有新增 API 调用；T12 独立长会话验证、T15 标准/预算冻结及正式实验均仍未完成。

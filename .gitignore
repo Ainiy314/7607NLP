@@ -4,6 +4,9 @@ config/nanobot.local.json
 
 # local environment and third-party clone (nanobot is pinned by commit, see TASKS.md)
 .venv/
+.bootstrap/
+.python/
+.uv-cache/
 nanobot/
 __pycache__/
 *.pyc

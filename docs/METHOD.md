@@ -145,6 +145,34 @@ nanobot 的提示词里**已经有**"合并重复"、"用最新的更正"、"去
 
 ## 6. 待定
 
+2026-11-11 多会话修复：CurateMem 的 complement 暂改为保守保留旧、新表述和条件，不调用模型缩写；有效期不一致时拒绝。原因是模型缩写在样例中丢掉课堂时间，语义保护连续拒绝。该变更尚未模型回归，不能宣称压缩有效；解析失败采用来源轮次重新提取恢复，区别于原设计的原 Dream 回退，详见 F26。
+
+2026-11-11 T13 实现更新：实验系统 `curate_mem` 已在 harness 注册，通过单 bot archive hook 扩展整合器提示，旁路索引保存来源/有效期。当前采用确定性渲染作为拟议 Markdown，Dream 仍用受限文件工具写入，精确匹配及独立语义校验后才提交索引；与最初设计中 Dream 自由改写有区别。上下文前到期刷新接在 harness checkpoint/answer/维护边界，未改通用 SDK。首会话链路通过，但存在解析 fallback 恢复、已有记忆初始化及项目路由缺口，详见 `docs/T13_IMPLEMENTATION.md`，不能将设计章节全部视为已实现。
+
+2026-11-11 实现进展：Jinyan 已接入 T12 harness 原型（`harness/revise_merge.py`），通过 `run_dream` 的可选 planner 将检索及分类计划附加到原 Dream 提示，未修改克隆的 nanobot 源码。原型当前仅含词法检索与计划 schema 校验，未达到完整方法要求；具体缺口和验收记录见 `docs/T12_IMPLEMENTATION.md`。新 PDF 第 8 页的分工优先于本文旧姓名标注。
+
 - 实现方式：fork，或者只覆盖提示词（T12）。
 - 检索数量 k、压缩的目标长度，在开发集上定（T15）。
 - 维护成本能不能降：例如没有新候选事实时跳过 Dream（F8，未验证）。
+
+## 2026-11-12 当前 T13 实现（覆盖上述历史待定描述）
+
+CurateMem 在 harness 注册；通过单 bot archive hook 增加严格候选块，普通 checkpoint 与候选审计隔离。候选来源限定实际用户轮次，原文子串校验后保留来源时间。语义校验另接收该会话全部用户发言，避免摘要或短引文遗漏证据；仍不把助手建议当作用户事实。
+
+同主体属性/条件检索最多5条，六类关系经受约束更新；不同属性、条件、有效期的 complement 保守分开存为 scope，避免扁平条件改变默认与例外范围。经理关系显式归到拥有者 user，经理的个人偏好仍以该人为主体。项目、里程碑、交付物、截止日期、beta及release字段路由 MEMORY，其余默认 USER；这是有限启发式。
+
+索引确定性渲染拟议 Markdown，由受限 Dream 工具精确发布，再经独立语义校验提交。失败回滚且不推进cursor，每轮最多重建一次，携带拒绝反馈；来源重提取失败不消费checkpoint，额外调用记成本。同cursor跨会话重试保留最后失败反馈。索引领先nanobot时同步恢复，nanobot领先则拒绝继续。
+
+已有记忆逐行无损导入，来源标legacy_file；已知canonical字段可恢复主体、属性、条件和日期，一般自然语言保留未验证归属，不假造用户引文。初始化无模型费用。未来事件提前进入上下文并标明尚未生效，截止日包含当天；过期事实移出Markdown但保留来源。到期刷新位于harness维护/checkpoint/answer入口，未修改通用SDK。
+
+undo journal提供单进程重启恢复一致性，不承诺并发快照或断电持久性。逐响应ledger包含重试/恢复；在途请求及旧中止运行成本可能不完整。语义校验有误拒/漏检，不能以来源匹配或答题正确率代替语义审计。验收结果以docs/T13_ACCEPTANCE.md为准；不宣称成本/准确率已优于基线。
+
+2026-11-12 追加实现：scope关系先对旧默认事实执行受校验的限定改写，再独立保存例外，保留暂停结束后的默认；相关检索除前五条外补入同主体条件命中的依赖条目，成本可能增加。逐target改写保留整组目标及真实原文上下文；语义校验接收模拟渲染日期，以区分已到期事实与遗漏。以上修复仍需以T13_ACCEPTANCE最终回归为准。
+
+2026-11-12 追加恢复：全局语义拒绝后可按诊断及旧事实原文来源，提出有界的旧条目修复（含遗漏的有效期）。条目身份/主体/文件不能改变，新引用只允许当前真实user轮次；完整Dream及语义guard仍决定是否提交。最多两次publication，反馈累积避免下一次重建遗忘先前问题。验证使用真实Consolidator原始归档缓存重放以节约重复提取费用；该功能回归与全新端到端benchmark须分别报告。
+
+
+
+Final implementation (2026-11-12): optional independent adjudication covers every after-fact and each modified/deleted before-fact; incomplete coverage rejects. Both judgments and costs are retained. Economy mode reduces first relation-pass reasoning; repair uses low. Final development checks reuse real original candidate archives, so they are not fresh end-to-end benchmarks. Delivery evidence: T13_ACCEPTANCE.md; disclosed semantic defects and dataset conflict: T13_REVIEW.md.
+
+T14 最终实现（2026-11-12）：`revise_merge_overwrite` 沿用 ReviseMerge 检索，将最高匹配固定视为 supersede，无匹配新增，取消关系模型调用；其余保护保持不变，保护拒绝也须计入实验结果。`curate_mem_no_selection` 取消有用性筛选，提取全部用户陈述及显式请求；保留结构化来源/日期适配、排除助手推测及任务作用域规则，恢复路径同样去挑选。它检验显式挑选政策，不是取消全部提取或后续隐式选择。不得用完整方法已筛选的候选缓存代替此消融的独立提取。实现和本地证据见 T14_ACCEPTANCE.md；效果实验留 T15。

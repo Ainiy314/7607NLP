@@ -77,7 +77,7 @@ async def run(args: argparse.Namespace) -> Path:
     ws = out / "workspace"
 
     runtime.install_clock()
-    runtime.install_ledger()
+    runtime.install_ledger(out / "ledger.jsonl")
     bot = Nanobot.from_config(cfg, workspace=ws)
     bot.runtime.add_context_provider(runtime.clock_context_provider)
 
@@ -97,6 +97,7 @@ async def run(args: argparse.Namespace) -> Path:
     }
     t_start = time.monotonic()
     await system.setup(ctx)
+    runtime.raise_if_unavailable()
 
     for i, s in enumerate(user["sessions"], start=1):
         t0 = time.monotonic()
@@ -104,6 +105,7 @@ async def run(args: argparse.Namespace) -> Path:
         runtime.set_clock(s["date"], "23:00")
         await bot.sessions.ingest(ctx.session_key(s["session_id"]), s["dialogue"])
         log = await system.after_session(ctx, s)
+        runtime.raise_if_unavailable()
         # Per-session memory snapshot, so growth and stale-content curves can be drawn.
         mem_now = snapshot_memory(ws)
         (out / f"memory_after_{s['session_id']}.json").write_text(
@@ -117,6 +119,7 @@ async def run(args: argparse.Namespace) -> Path:
             runtime.set_clock(cp["now"], "12:00")
             with stage("maintain_checkpoint", cp["checkpoint_id"]):
                 pre = await system.before_checkpoint(ctx, cp)
+            runtime.raise_if_unavailable()
             mem = snapshot_memory(ws)
             (out / f"memory_{cp['checkpoint_id']}.json").write_text(
                 json.dumps(mem, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -126,6 +129,7 @@ async def run(args: argparse.Namespace) -> Path:
                 n_before = len(LEDGER)
                 with stage("probe", p["probe_id"]):
                     text = await system.answer(ctx, prompt, f"cli:probe:{p['probe_id']}")
+                runtime.raise_if_unavailable()
                 calls = [r for r in LEDGER[n_before:] if r["ok"]]
                 picked = parse_choice(text, shown)
                 # Without tools, DeepSeek may still emit tool-call markup as text ("DSML ... invoke").

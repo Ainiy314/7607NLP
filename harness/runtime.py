@@ -6,6 +6,9 @@ process. run_batch.py takes care of that.
 from __future__ import annotations
 
 import contextvars
+import json
+import os
+from pathlib import Path
 from datetime import datetime as _real_datetime
 
 import nanobot.agent.memory as nb_memory
@@ -46,15 +49,20 @@ async def clock_context_provider(_ctx) -> RuntimeContextBlock:
 STAGE: contextvars.ContextVar[str] = contextvars.ContextVar("stage", default="other")
 TAG: contextvars.ContextVar[str] = contextvars.ContextVar("tag", default="")
 LEDGER: list[dict] = []
+_LEDGER_PATH = None
+_FATAL_PROVIDER_ERROR = None
 _orig_observe = LLMProvider._observe_llm_call
 
 
 def _observe(self, response, kwargs, **kw):
+    global _FATAL_PROVIDER_ERROR
     u = response.usage
     LEDGER.append({
         "stage": STAGE.get(),
         "tag": TAG.get(),
         "model": kwargs.get("model"),
+        "reasoning_effort": kwargs.get("reasoning_effort"),
+        "curate_economy": os.environ.get("CURATE_ECONOMY") == "1",
         "ok": response.finish_reason not in {"error", "cancelled"},
         "finish": response.finish_reason,
         "error_status": response.error_status_code,
@@ -62,12 +70,28 @@ def _observe(self, response, kwargs, **kw):
         "output": getattr(u, "output_tokens", 0) or 0,
         "cache_read": getattr(u, "cache_read_tokens", 0) or 0,
     })
+    if _LEDGER_PATH is not None:
+        with _LEDGER_PATH.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(LEDGER[-1]) + "\n")
+    if response.error_status_code == 402:
+        _FATAL_PROVIDER_ERROR = "Provider returned HTTP 402: account balance/payment required"
+        if _LEDGER_PATH is not None:
+            (_LEDGER_PATH.parent / "provider_error.json").write_text(json.dumps(dict(
+                status=402, stage=STAGE.get(), tag=TAG.get(), message=_FATAL_PROVIDER_ERROR)), encoding="utf-8")
     return _orig_observe(self, response, kwargs, **kw)
 
 
-def install_ledger() -> None:
+def install_ledger(path=None) -> None:
     """Every provider call passes through LLMProvider._observe_llm_call (providers/base.py:524)."""
+    global _LEDGER_PATH, _FATAL_PROVIDER_ERROR
+    _FATAL_PROVIDER_ERROR = None
+    _LEDGER_PATH = Path(path) if path is not None else None
     LLMProvider._observe_llm_call = _observe
+
+
+def raise_if_unavailable():
+    if _FATAL_PROVIDER_ERROR:
+        raise RuntimeError(_FATAL_PROVIDER_ERROR)
 
 
 class stage:

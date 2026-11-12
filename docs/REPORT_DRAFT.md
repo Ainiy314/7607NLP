@@ -9,7 +9,7 @@
 | 1 | Introduction | R. Gu | first draft below |
 | 2 | Background: memory in nanobot | R. Gu | first draft below |
 | 3 | The MemUpkeep benchmark | R. Gu | first draft below; counts [TBD] after T8 |
-| 4 | Method: CurateMem | Z. Miao | translate `docs/METHOD.md` after T13 |
+| 4 | Method: CurateMem | J. Shen | implementation draft below; empirical claims pending T15/T16 |
 | 5 | Experimental setup | J. Shen | partial draft below |
 | 6 | Results | J. Shen | after T16 |
 | 7 | Error analysis | R. Gu | after T17 |
@@ -66,9 +66,23 @@ Our question is therefore not whether nanobot *has* rules for curation, but whet
 
 The test set is larger than the "around 200 probes" planned in the proposal, because longer histories carry more checkpoints; the main experiment can use a subset if the budget requires it. [Decide in T15.]
 
+## 4. Method: CurateMem (implementation draft)
+
+**Integration.** Our implementation extends the experiment harness around nanobot at the pinned commit, without modifying its cloned source. Each system runs in an isolated workspace and process. ReviseMerge leaves the Consolidator unchanged, retrieves related Markdown entries with deterministic lexical and attribute-alias matching, and asks a model for one of six relations: duplicate, complement, supersede, refine, scope, or unrelated. A schema-checked editing plan is passed to Dream. Invalid plans have one repair attempt before falling back to the original Dream path; all calls remain part of maintenance cost.
+
+**Candidate selection and provenance.** CurateMem augments the Consolidator's ordinary checkpoint with a separate structured candidate block. Each candidate records a subject, attribute, value, conditions, optional validity bounds, and an exact quotation from a user turn. The block is parsed separately from ordinary history. Assistant suggestions are not user evidence. Failed extraction can be recovered from the original transcript, without advancing the committed cursor. Exact quotation matching establishes provenance, not semantic entailment.
+
+**Relation-aware updates.** Candidates retrieve same-subject facts from a side index. Relation decisions control retention, replacement, partial refinement, and scoped exceptions. Complementary assertions with distinct conditions or intervals are conservatively stored separately rather than flattened into a potentially ambiguous sentence. Subject identity and source references are checked during updates. A bounded repair may use rejection feedback and original evidence to repair a proposed batch or existing indexed entries; it cannot bypass publication validation.
+
+**Publication and expiry.** The index deterministically renders proposed Markdown. Dream receives restricted file tools and must publish exactly those files. An independent semantic check then decides whether to commit; rejection restores prior memory and leaves the cursor unconsumed. At most two publication attempts occur per batch. An optional independent adjudicator reviews complete assertion/change inventories after a primary rejection; both judgments and costs are retained. Future-dated facts are visible as upcoming, the expiry day is inclusive, and expired facts leave active Markdown while their provenance remains indexed. Refresh runs at maintenance, checkpoint, and answering boundaries. Existing Markdown can be imported without model calls or inferred ownership. Journal recovery provides single-process restart consistency, not concurrent snapshot or power-loss guarantees.
+
+**Ablations.** `revise_merge_overwrite` retains ReviseMerge retrieval but replaces relation classification with a fixed rule: overwrite the highest-ranked match, or add an unmatched candidate. Shared semantic protection can still reject this proposal. `curate_mem_no_selection` removes future-usefulness filtering and requests all user assertions and explicit requests, including incidental details and one-off tasks. It retains the structural adapter, user provenance, task scope, date handling, and downstream safeguards. It therefore tests the explicit usefulness-selection policy, not the absence of all model extraction or implicit downstream selection. Its extraction must not reuse the full method's already-selected candidate cache.
+
+**Status and limitations.** Implementation and local functional checks are complete; formal comparisons remain pending. Development functional replay reuses real original extraction outputs and is not a fresh end-to-end benchmark. Known defects include an unsupported goldfish-care frequency, redundant facts, current-project prioritization, and a development probe inconsistent with its transcript. These remain disclosed in `docs/T13_REVIEW.md`; the implementation does not guarantee semantic correctness or a cost advantage.
+
 ## 5. Experimental setup (partial draft)
 
-- **Model.** `deepseek-flash` through the official DeepSeek API, lowest reasoning effort, for consolidation, Dream, curation and answering in every system.
+- **Model.** Development used `deepseek-flash`; economy and optional `deepseek-v4-pro` adjudication settings varied during debugging. Formal model, reasoning, and adjudication settings are [TBD: freeze in T15], and must be recorded for every system. Mixed-model costs require per-response ledger pricing rather than charging all stages at the main model's rate.
 - **Harness.** One isolated process and workspace per (user, system, replay). Sessions are ingested with their simulated timestamps; a simulated clock replaces the time nanobot uses for history entries, and the current date is injected into the answering prompt.
 - **Cost accounting.** Every model call is recorded with its stage (compaction, Dream, curation, probe) and its input, cached and output tokens. Systems are compared at the uncached price because DeepSeek's prompt cache depends on run order (F9); the amount actually billed is reported separately.
 - **Accuracy.** Probe accuracy and stale-answer rate, with bootstrap confidence intervals over users. A non-inferiority margin relative to the default pipeline is fixed on the development set before the test runs.
