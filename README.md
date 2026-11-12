@@ -2,7 +2,7 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- **当前交接入口**：[docs/ZIHAN_HANDOFF.md](docs/ZIHAN_HANDOFF.md)（2026-11-12）；`docs/HANDOVER.md` 为旧版分工记录
+- **当前交接入口**：[docs/C_HANDOFF.md](docs/C_HANDOFF.md)（更新至2026-11-13）；`docs/HANDOVER.md` 为旧版分工记录
 - 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
 - 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
@@ -60,6 +60,8 @@ $env:TIKTOKEN_CACHE_DIR = Join-Path $env:TEMP 'data-gym-cache'
 
 数据生成（T7/T8，需要 API，30 个用户约 $3）：`.venv/Scripts/python -m gen.generate --split dev --n 10`；已有的剧本和渲染缓存会复用。
 分析：`scripts/pilot_growth.py`（逐会话看记忆变化）、`scripts/error_analysis.py`（错题归因）。
+
+T10记忆质量评测已完成实现与短样例技术验收，统一说明见 [docs/T10.md](docs/T10.md)。136项测试通过，11个证据包及3组对照可用 `python scripts/check_t10_acceptance.py` 零API复验。进度记在TASKS，发现记在FINDINGS；T15开发集可靠性及20次运行人工校准仍待完成。
 
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
 

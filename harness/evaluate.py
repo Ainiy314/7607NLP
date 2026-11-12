@@ -25,6 +25,7 @@ import glob
 import json
 import math
 import random
+import re
 from collections import defaultdict
 from pathlib import Path
 from statistics import mean, median
@@ -39,6 +40,8 @@ PROBE_STAGES = {"probe"}
 def load_runs(runs_dir: Path) -> list[dict]:
     out = []
     for f in sorted(runs_dir.glob("*/*/r*/result.json")):
+        if not re.fullmatch(r"r\d+", f.parent.name):
+            continue
         r = json.loads(f.read_text(encoding="utf-8"))
         r["_dir"] = f.parent
         out.append(r)
@@ -257,7 +260,66 @@ def to_markdown(res: dict, reference: str, tier: str) -> str:
               "queries: cheaper for up to Q queries) or tie (within 1% on both); median over users "
               "of the most common case. Maintenance of derived systems (truncation, summarization) "
               "includes the default run they build on; 'billed' covers only the run itself."]
+    if "memory_quality" in res:
+        lines += ["", "## Memory quality (T10)", "",
+                  "All metrics are offline summaries. No judge calls are made by evaluate. "
+                  "n/a means unjudged, inapplicable, or unavailable; it does not mean zero errors. "
+                  "Marker hits are literal diagnostics. Rates use checkpoint means within replay, "
+                  "then replay means within user, then user means. CI resamples users. "
+                  "Counts and decision coverage are retained in memory_quality.json; "
+                  "missing/invalid inputs are in memory_review.json.", "",
+                  "| system | metric | value [95% CI] | users | decision coverage |",
+                  "|---|---|---|---|---|"]
+        for name, metrics in res["memory_quality"].items():
+            coverage = metrics["assessment_coverage"]
+            lines += [f"| {name} | validated packets | {coverage['validated']}/{coverage['available']} "
+                      f"| - | input issues: {coverage['input_issues']}; origins: {coverage['judgment_origins']} |"]
+            for metric, row in metrics.items():
+                if metric == "assessment_coverage":
+                    continue
+                lo, hi = row["ci95"]
+                lines.append(f"| {name} | {metric} | {fmt(row['value'])} [{fmt(lo)}, {fmt(hi)}] "
+                             f"| {row['users']} | {fmt(row['coverage'])} |")
     return "\n".join(lines)
+
+
+def analyse_memory(runs, patterns, judgments=None, model="deepseek-flash", effort="none", max_tokens=16384, reviews=None):
+    from harness.memory_metrics import read_json, score_run, summarize_runs
+    wanted = {r["user_id"] for r in runs}
+    users = {}
+    for pattern in patterns:
+        for filename in glob.glob(pattern, recursive=True):
+            path = Path(filename)
+            # Render caches and scripts have different basenames; only load run inputs.
+            if path.stem not in wanted:
+                continue
+            data = read_json(path)
+            if data.get("format_version") != "0.1" or not all("dialogue" in s for s in data.get("sessions", [])):
+                continue
+            uid = data.get("user_id")
+            if uid in users and users[uid] != data:
+                raise ValueError(f"Conflicting dataset versions for {uid}")
+            users[uid] = data
+    reports, review = [], []
+    for run in runs:
+        identity = {k: run[k] for k in ("system", "user_id", "replay")}
+        if run["user_id"] not in users:
+            review.append(dict(identity, kind="missing_user_data"))
+            continue
+        try:
+            report = score_run(users[run["user_id"]], run["_dir"], judgments, model, effort, max_tokens, reviews)
+        except (ValueError, KeyError, OSError) as exc:
+            review.append(dict(identity, kind="invalid_run_inputs", error=str(exc)))
+            continue
+        reports.append(report)
+        review.extend(dict(identity, **row) for row in report["review"])
+    summary = summarize_runs(reports)
+    for metrics in summary.values():
+        for key, row in metrics.items():
+            if key != "assessment_coverage":
+                ci = bootstrap_ci(row.pop("user_values"))
+                row["ci95"] = [None if math.isnan(v) else v for v in ci]
+    return summary, reports, review
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -268,6 +330,11 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--prices", default=str(ROOT / "config" / "prices.json"))
     ap.add_argument("--tier", default=None, help="peak or off_peak (default from prices.json)")
     ap.add_argument("--out", default=str(ROOT / "runs" / "_eval"))
+    ap.add_argument("--memory-judgments", help="validated T10 cache; omitted means literal diagnostics only")
+    ap.add_argument("--memory-reviews", help="optional explicit review overlays; reviewer provenance retained in details")
+    ap.add_argument("--judge-model", default="deepseek-flash")
+    ap.add_argument("--judge-effort", default="none")
+    ap.add_argument("--judge-max-tokens", type=int, default=16384)
     args = ap.parse_args(argv)
 
     prices = json.loads(Path(args.prices).read_text(encoding="utf-8"))
@@ -276,8 +343,35 @@ def main(argv: list[str] | None = None) -> None:
     if not runs:
         raise SystemExit(f"no result.json under {args.runs}")
     res = analyse(runs, load_item_categories(args.data), prices, tier, args.reference)
+    memory, memory_rows, review = analyse_memory(runs, args.data, args.memory_judgments,
+        args.judge_model, args.judge_effort, args.judge_max_tokens, args.memory_reviews)
+    res["memory_quality"] = memory
+    for name, metrics in memory.items():
+        res["summary"][name]["memory_quality"] = metrics
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    from harness.memory_metrics import write_json
+    write_json(out / "memory_quality.json", memory)
+    write_json(out / "memory_details.json", memory_rows)
+    write_json(out / "memory_review.json", review)
+    with (out / "memory_metrics.csv").open("w", encoding="utf-8", newline="") as handle:
+        fields = ["system", "user_id", "replay", "event", "kind", "status", "metric",
+                  "numerator", "denominator", "total", "value", "coverage"]
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        from harness.memory_metrics import METRICS
+        for report in memory_rows:
+            for row in report["rows"]:
+                identity = {k: report[k] for k in ("system", "user_id", "replay")}
+                identity.update({k: row[k] for k in ("event", "kind", "status")})
+                scores = dict(row.get("semantic") or {})
+                if "offline" in row:
+                    scores["noise_marker_hits"] = row["offline"]["noise_marker_hits"]
+                relevant = ("false_deletion", "partial_loss") if row["kind"] == "transition" else (
+                    "noise_marker_hits", *(m for m in METRICS if m not in {"false_deletion", "partial_loss"}))
+                for metric in relevant:
+                    value = scores.get(metric)
+                    writer.writerow(dict(identity, metric=metric, **(value if isinstance(value, dict) else {})))
     (out / "summary.json").write_text(json.dumps(res["summary"], indent=2, default=str), encoding="utf-8")
     with open(out / "per_category.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["system", "category", "n", "accuracy"])
