@@ -1,2 +1,2 @@
 # Preserve exact-byte receipts for shared synthetic trial evidence and history.
-artifacts/t15/** -text
+artifacts/t15/** -text -whitespace
