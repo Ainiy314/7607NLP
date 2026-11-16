@@ -340,3 +340,176 @@ s04归档把明确的周三快手晚餐更正写成待用户确认，Dream延续
 重新对照实现、真实测试记录和费用，统一docs/T11.md为“交付内容—提示设计—观察变化—已知缺陷—复验—T15边界”入口，同步README、TASKS、C_HANDOFF、METHOD及英文报告的基线说明。未修改提示资产或为了凑评分改动记忆/裁判规则。
 
 单样例相对较早原版：最终记忆321→256（约少20.2%），平均回答输入1270.4→1205.1（约少5.1%）；准确率同为8/8，调用47→52（约多10.6%），累计输入174847→221943（约多26.9%）。这些是历史参照观察，不是同批随机比较，不能写成整体效果或总成本提升。保留菜单待确认、任务残留及c2评分拒绝等限制；T11开发/端到端链路已完成，T15正式校准与T19 Demo尚待后续。
+
+### F36 T15首次离线准备：格式通过，数据/计费/证据缺项仍在（2026-11-13）
+
+开发集10用户、171会话、285题格式校验无错，逐文件hash及待执行队列写入runs/t15/readiness.json；脚本scripts/check_t15_readiness.py不打开API配置、不读取正式测试集、不调用模型。replay401为两个开发用户生成4个原版/prompt-only任务和8个方法/消融任务，仅预览，无新效果或成本结论。
+
+dev001 c3_p04仍把11月2日gold设为家中且无东京选项，用户原文却明确在东京到11月4日；未修改gold掩盖冲突。evaluate仍按主模型价格给汇总token计费，不足以用于混合模型正式比较。交接引用的T12_IMPLEMENTATION、T13_ACCEPTANCE、T13_REVIEW、T14_ACCEPTANCE在当前docs及Git清单缺失，相关方法历史运行也不在本机；既不能认证历史效果，也不能据此认定实现失败。统一待办和分批方案见docs/T15.md，T15保持进行中；没有冻结参数、费用上限或完成20次人工核对。
+
+### F37 T15逐模型计费修复与离线回归（2026-11-13，无API调用）
+
+evaluate由主模型汇总价改为逐ledger响应model计价，包括失败/重试已报告用量；截断/摘要从同用户/replay的nanobot_default继承维护，报告reference不改变依赖来源或价格。对缺失/损坏账本、缺价、非法token和stage用量/调用次数不一致显式记问题，对应费用不可用，避免主模型回退及只平均有效子集。自身与含依赖维护的缓存估算分列，保留兼容字段billed_cost_usd_per_user但明确它是历史配置估算，非账单。cost_details.json提供模型/响应/失败次数和缺测原因。
+
+新增16项独立合成计费测试；完整项目163 passed。两份现存单模型短样例ledger离线汇总均无问题：原版缓存估算$0.0324633，prompt_only $0.037535124，与此前记录相符。本机产物runs/t15/cost_regression/，无模型重跑；混合模型行为由合成价格测试验证，未冒充真实混合模型实验。T15仍待开发数据/评分政策、记忆与固定提示分报、预算及协议冻结；没有进入正式测试集。
+
+### F38 连续旅行导致的开发题冲突：两题修订与生成器修复（2026-11-13，无API调用）
+
+规则扫描开发集10用户、51检查点、285题发现dev001/c3_p04及dev007/c3_p02把旧旅行结束后的“在家”作为新旅行进行中答案；前者11月2日应在东京，后者10月22日按原有截止日含当天规则应在新加坡。用户要求继续修改后，已同步修订渲染数据和剧本的两题选项、答案角色及tests_items；原文、时间、其余题目/状态均保留。未虚构逐题人工标注或改旧运行的分数。
+
+gen/script_gen.py版本0.2先按属性选择有效临时事件，避免随机候选竞争使旧到期题压过新行程；已开始且已知的多个有效事件按后出现者优先，无有效事件只用最近结束事件。修订清单data/dev/revisions/20261113_temporal_probes.json保存完整旧/新题、原始字节及跨换行符的规范JSON哈希。免费脚本scripts/check_dev_consistency.py检查生成状态/记忆金标准/剧本题一致性及有效临时状态答案，readiness已接入。检查前重现2错，修订后0规则问题；不等于完整语义零错。
+
+新增45项回归（含40个纯代码开发剧本种子、截止日/连续及重叠旅行/未来事件、修订前错误重放），项目208 passed，T10/T11离线证据仍通过。未读取/修改正式测试数据、未重新渲染对话或启动新付费运行。评分政策、记忆/固定提示分报、配置及预算冻结仍待T15继续完成。
+
+### F39 检查点裁判政策分版及脱敏设置核对（2026-11-13，零API）
+
+新增t15-conservative-v1：缺明确用户证据的“岗位未说明”属未证实元信息，用uncertain保留分母/覆盖率；用户明确说未提供信息时可引用该范围，具体虚构岗位仍error。不将无效响应自动改为unknown或supported，严格引用校验和指标公式保持不变。政策含月份/时区推断、重复范围及助手提案边界；7项合成/缓存/拒绝回归验证实现约束，不代表模型已遵守语义政策。
+
+新checkpoint请求identity含政策名和提示hash，旧缓存不直接复用；transition协议未改变。T10脚本显式legacy-v1复验历史11包/3对照，不将旧评分冒充新政策结果；T11历史c2仍拒绝。新政策下c1/c2预览为2待评，无新裁判调用，旧fixture保持不变。
+
+readiness增加可选--config白名单检查，仅存公开模型参数/凭据设置存在性，拒绝输出provider配置、密钥/密钥hash及未知裁决环境原值。当前deepseek-flash/low/temperature0/Asia/Hong_Kong，无economy及独立裁决，无配置缺价问题；非余额/网络/实际运行验证，阶段可覆盖effort。2项脱敏测试通过；项目共217 passed，数据规则和T10/T11历史证据通过。预算、开销分报、新政策真实响应及20次人工核对尚未完成，不启动正式实验。
+
+### F40 小批次停止阈值及系统提示构成观测（2026-11-13，零API）
+
+run_user/run_batch/memory_judge支持budget-usd及max-calls。在base provider物理请求前检查，含重试/流式；进程内带限制时串行，batch仅workers=1、无rerun，传递剩余额度并按批冻结公开价格。未知价格提前阻止，子失败/账本无法核实即停止后续任务；拒绝覆盖旧中断目录，保留ledger、budget_status及run_user progress，未完成无result。费用是配置peak无缓存的已观测响应阈值，一次在途响应可越过，供应商未报告用量不能重建，不宣称账户硬上限。新增运行保存输入SHA256；未改旧运行分数。
+
+观测ContextBuilder实际装入的三类记忆正文，不改提示或保存正文；报告完整系统提示/去掉记忆正文/边际差值的cl100k或回退分词代理。其余提示不全固定、也不含题目/运行时消息/历史，不能按比例冒充API美元拆分。历史缺项n/a、部分覆盖不外推，API费用独立。既有两份账本离线汇总成功且新分项n/a符合预期；报告runs/t15/accounting_regression。
+
+新增20项测试，含真实provider重试预算隔离、并发/流式共享、批次跨任务额度及失败停止、非法阈值/预览/旧目录保护、真实系统提示不变和统计缺测；项目237 passed，T10/T11历史证据及开发数据规则通过。已预览c1/c2新裁判$0.10/4响应及4次基线配对$2/400响应，两者是未冻结建议、非费用预测，未调用API。实际供应商行为、新政策语义校准、20次人工核对及实验协议仍待验证。
+
+### F41 预算内真实裁判与基线试跑（2026-11-13）
+
+用户批准裁判$0.10/4响应、基线$2/400响应。首批裁判4次连接失败，沙箱外无密钥端点检查HTTP401证明可达；用户另批准最多4次追加尝试，费用阈值累计不变。仅为DeepSeek绕过代理后，收到一次缺少claims[26].memory的真实输出，严格拒绝且保留原文。明确checkpoint字段要求后c1/c2各一次通过，不改schema/来源约束或旧响应，新提示hash隔离缓存。共7次尝试、无缓存估算$0.0470895；不是语义零错或人工校准完成。
+
+基线replay401按用户轮换系统。dev001原版25/28、最终记忆3186token、136响应、无缓存估算$0.3342459；prompt_only23/28、1214token、136响应、$0.3145947。两者19会话维护完成、账本失败响应0及费用核对问题0；分别3/4条异步流清理警告保留。小记忆/较低输入不能代表准确率不劣于。dev002 prompt_only用完剩余128响应，保存17会话/4检查点后在答题中断，无result；dev002原版未启动。整批2/4完成、恰好400响应，基线估算$0.9554688、含裁判$1.0025583，非供应商账单；未自动追加调用或覆盖重跑。
+
+真实账本提示构成全部缺测，定位为AgentRunner.prepare_prompt在后台线程构建提示，ContextVar内赋值未回传。改为每probe独立共享槽并在退出重置，新增实际后台worker与并发隔离测试，项目239 passed；提示、请求与费用记录不变。已启动进程的缺项仍n/a，不补造历史统计。T10/T11历史复验通过。
+
+scripts/report_t15_pilot.py生成逐模型费用/维护完整性/输入hash核对及原文/逐条裁判人工工作表至runs/t15/authorized_20261113，自身不调用API。T19草稿仍缺CurateMem同样例证据；已补报告评测段落。20次独立人工核对、新的完整开发配对、方法长会话验收及协议冻结仍待完成，未运行正式测试集。细节见docs/T15.md。
+
+### F42 开发配对补齐与T19真实演示交付（2026-11-13）
+
+用户继续下一步后，沿用原$2开发运行费用额度剩余部分并追加最多400响应。dev002/r402先prompt_only再原版，均28/28、17会话维护完成，130/128响应，费用估算$0.2908614/$0.3007203；真实提示构成分项均28/28，验证跨线程修复。原版最终记忆2627token、prompt_only1652token。两份账本失败响应和费用问题均0，清理警告分别保留2/1条。dev001继续采用r401同批25/28与23/28，四个完整运行已齐；不拼接旧中断、不把两用户外推总体。
+
+本轮余款及次数内运行CurateMem dev_sample_01/r403：8会话维护、8/8、70响应、零失败；cursor=archive=8、14索引/11活跃事实、来源/索引审计errors=[]；最终263token、无缓存估算$0.1030194。短样例非方法长会话验收，未新增独立语义裁判；快餐要求仍分散重复表达。原版历史参考321token、47调用，CurateMem70调用且输出更多，估算费用更高，不作总成本降低结论。
+
+T19静态演示及公开JSON证据包已完成，含原版/prompt_only/CurateMem指标、真实快照、逐题结果、到期前后和失败边界。生成器核对输入hash、覆盖、维护状态、账本及审计；原版无运行时输入hash的限制明确标注，不是同批benchmark。新增2项保护测试确保hash错误或维护未完成不能覆盖演示稿；241 passed，T10/T11历史证据通过，可不依赖runs或密钥零API重建。
+
+本轮新增328/400响应；开发运行含旧中断及Demo累计$1.6500699，裁判另计$0.0470895，总估算$1.6971594，非账单。汇总脚本自动选择新配对并保留全部批次成本，生成人工核对工作表，未冒充20次人工标注。更新任务表、交接及英文报告。T19完成；T15仍待方法长会话/消融开发验收、20次人工校准与协议冻结，正式测试未运行。
+
+### F43 人工局部标注与裁判离线候选（2026-11-13）
+
+已收到同一短样例两个检查点的12条局部标注，含8条claim、2条gold、2条残留/人物归属；最终分歧A1/A3/A4/A12。A6在补充相邻偏好/例外条目后由用户明确修订，A9在澄清旧时间线及星期缩写后明确修订。原始选项、理由、修订历史和绑定输入/裁判hash均保留；中文回复转码问题已从UTF-8源恢复，旧副本/hash留档。未把选择性局部标签当作裁判总体性能、12次运行或完整检查点验收，完整运行人工验收仍0。
+
+用户明确回复“采用三条草案，先做离线验证”。显式候选t15-calibrated-v2允许有用户约束支持的保守执行提醒、范围清楚且核对完整来源的缺失信息概括；无后续回复的一次性建议，其持续待办状态为uncertain；明确完成后仍待确认则error。默认仍是旧v1，旧分数/缓存不变。checkpoint独立prompt hash/身份，schema及transition协议不变；judge、metrics和evaluate可显式选择政策。无自动补字段、重写无效响应或把助手单方引文当支持性用户规则。
+
+独立于原例的模拟输出测试验证协议、来源约束、unknown覆盖、缓存隔离、实际请求传递与报告读取；不是模型语义结果。真实旧缓存预览v1命中2份、候选待评2份；候选metrics的11个证据包均unjudged。T10/T11历史复验通过，所有原始裁判hash核对不变。详情及最终测试数见docs/T15.md#technical-details。本轮无新API，费用仍$1.6971594历史配置估算；跨用户真实输出、20次人工核对与研究协议冻结仍未完成。
+
+### F44 v2真实输出、配置隔离及其他用户人工片段（2026-11-13）
+
+首轮最多2响应及原裁判余款内：low/16384 c1输出16384token、finish=length，工具JSON截断，拒绝且不缓存，费用估算$0.0221589；none/16384 c1有效、$0.0065229，但漏看用户Perfect而将已接受晚餐判错。配置差异不混为政策效果。用户明确追加新批次$0.10/2响应，保持提示、low/32768完成c1/c2，估算$0.0436929，均通过结构/引文校验。
+
+新low/32768与人工原标注严格对齐9项，A1/A2被合并、A12被拆分，3项仍待边界核对；不把合并判断复制成多条一致。A4及已接受晚餐等与已核对项相符，A3仍uncertain/用户supported，类似任务状态在两检查点也有差异。格式校验不证明语义/原子性正确，候选不切换默认。
+
+scripts/compare_t15_policy.py按packet、policy、模型、effort、max_tokens及原子引文隔离，不强行按claim序号或子串匹配；新增3项错误对齐防护和1项配置隔离测试。报告生成器不再覆盖已有人工工作表，写独立.generated.md副本，新增1项保护测试；项目258 passed。原缓存与人工标注hash不变。
+
+其他开发用户首次人工片段B1确认项目段落未保留截止日；B2旧项目是否继续活跃为uncertain，不据此改gold/断言旧项目结束；B3到期旅行移除非误删，仅限到期判断。原文、完整快照及hash绑定在annotations/holdout_batch01.json。累计15条局部标注，不是15次运行，完整运行人工验收仍0；新片段没有v2评分。
+
+本阶段4次响应估算$0.0723747；裁判累计$0.1194642，全部运行含旧中断/Demo累计$1.7695341，非账单。授权响应均已用完，停止继续付费。下一步仍需跨用户语义校准、20次完整运行核对、方法长会话/消融及协议冻结。
+
+
+### F45 对齐审查与v3离线候选（2026-11-13）
+
+assistant审查A12仅对应pending子项，A1/A2是一个复合判断，不复制为两条独立一致。原输出、人工标签和严格对照未改，审查绑定输入/输出hash，不新增人工标签。
+
+用户确认B2边界先离线验证，新增显式t15-scoped-v3：新项目不自动证明旧项目结束或并行；明确并行/结束按原文范围判断，唯一当前项目的歧义只登记不改gold。沿用已确认的推导提醒原则，澄清核查约束与扩大禁止，要求独立状态拆分。默认v1、原v2提示hash、schema及transition保留。
+
+新增7项技术测试，完整项目265 passed，T10/T11历史复验通过。短样例预览待评，dev001导出28包全unjudged，c1/c4计划未执行，不能称模型语义已通过。B2已用于v3规则开发，不可作其独立验证。标签仍15，完整运行验收0，无新增API，累计仍$1.7695341估算；新例真实验证、方法长会话/消融、20次核对及协议冻结待做。
+
+
+### F46 消息ID引用传输候选（2026-11-14）
+
+v3首次新证据真评因2处引文不逐字匹配被严格拒绝，差异为data/Data及弯/直撇号，数据本身无U+FFFD损坏。按约定无效即停，第二份未发，1响应估算$0.0442638。裁判累计$0.163728，所有运行$1.8137979，非账单。
+
+用户明确同意先实现并离线验证source-id-v1：checkpoint模型只给消息ID，程序生成完整原文审计引用；原始ID响应与canonical分开保存，缓存读取重验生成结果。默认逐字协议、旧失败、记忆锚点、用户角色/覆盖校验和transition身份保留。新协议独立prompt/schema/hash，不自动修复旧输出，不证明语义蕴含或最小证据定位。
+
+新增7项测试，完整项目274 passed；T10/T11历史复验通过。两份新证据仅作source-id零API预览，均待评分。今日没有新增调用，人工标签仍15、完整运行验收0。详情见docs/T15.md#technical-details及runs/t15/authorized_20261113/source_id_delivery.json。
+
+
+### F47 source-id首次真实请求与重复关系拒绝（2026-11-14）
+
+沿用上一批剩余1响应及$0.0557362阈值试跑原版dev002/c1。119处消息ID引用成功生成原文审计形式，但随后因至少两条重复关系c21→c10、c85→c23指向uncertain代表项而拒绝，未缓存有效评分；不将canonical生成当作整体通过。实际1响应估算$0.0424452，调用停止。
+
+保留原始响应/canonical/invalid/账本，不自动置空重复边、不改uncertain为supported。补充已有重复代表规则的输出指令，新增拒绝与原文不改测试，项目275 passed；该新指令仅离线修改，未再调用模型。人工标签仍15、完整运行验收0；裁判累计估算$0.2061732，所有运行$1.8562431，非账单。此前批次两次响应合计已用完，不继续自动调用。
+
+
+### F48 分阶段重复分组离线原型（2026-11-14）
+
+完成未接入生产流程的原型：已通过现有校验且duplicate_of均null的事实判断，先仅提供eligible claim和待完成状态、不提供最终指标；分组只允许supported/error成员，程序按原顺序生成规范代表指针。未知成员、组间重叠或旧错误图拒绝，不修改原判断/unknown状态。新增7项测试覆盖空eligible等边界；完整接入尚待用户确认。
+
+方案见docs/T15.md#technical-details。原型不调用API、不写正式评分缓存、不重写旧失败；两阶段完整协议尚未实现，不能称评测已稳定。人工标签仍15、完整运行验收0，费用仍$1.8562431估算。
+
+
+### F49 分阶段候选完成离线接入（2026-11-14）
+
+用户明确同意继续离线接入分阶段协议。独立入口harness.staged_memory_judge已实现：事实阶段要求duplicate_of均null，单独记录身份/原始响应/待完成事实，不发布最终指标；分组阶段绑定完整事实hash，仅接受合法显式组，两阶段通过才写独立validated缓存与最终指标。第二阶段失败可保留进度，显式恢复须重验身份、原始来源生成与hash，只请求分组。读取完整缓存重建判断并校验。
+
+完整项目287 passed；两个真实证据检查点仅生成call_api=false计划。测试使用模拟输出，不证明模型的事实或分组语义正确。默认评测不变，旧失败不转有效，旧人工标签/数据/gold/transition不改；原评测器不会自动读取新协议缓存。人工局部标注仍15、完整运行验收0，无新增调用或费用，累计仍$1.8562431历史配置估算。下一步需有界真实试跑及语义核对；本轮授权仅离线。记录见runs/t15/authorized_20261113/two_stage_delivery.json及docs/T15.md#technical-details。
+
+
+### F50 分阶段首次真评在事实来源校验处停止（2026-11-14）
+
+用户明确授权dev002原版c1、最多2响应/费用停止阈值$0.10、无效即停。实际1响应，费用估算$0.032148，101处消息ID生成原文引用；77条claim中c28作为supported/agent_rule仅引用助手s03:7，没有用户来源，事实阶段拒绝。相关用户乳制品过敏约束为s03:2，仅作问题定位，没有补进旧响应。无facts.pending、未调用分组、无最终指标或有效新缓存。其他潜在错误尚未排除。
+
+已停止本批，剩余1响应不自动重试或转给新提示。原始响应、invalid和诊断canonical保留。下一版事实指令明确推导提醒也须引用用户约束；不改变已有校验或判词，仅做零API预览。报告汇总补计staged批次并保护原人工工作表；新增来源拒绝和费用汇总测试，完整项目289 passed。标签仍15、完整运行验收0；裁判累计$0.2383212，全部运行累计$1.8883911历史配置估算，非账单。详见runs/t15/authorized_20261113/staged_live_delivery.json。
+
+
+### 2026-11-14: staged source-role guard live validation
+
+The revised facts prompt completed both stages for dev_002/default/c1: two responses, estimated USD 0.0491466. Cache reconstruction validation passed; six explicit equivalence groups were serialized. This is structural/evidence validity, not completed semantic human review. C1/C2 group questions are pending; existing human labels remain 15 and complete-run reviews remain 0. Default evaluator and previous invalid outputs are unchanged. No further calls: the two-response batch is exhausted. Cumulative configured estimate: USD 1.9375377 (judge USD 0.2874678). See runs/t15/authorized_20261113/staged_source_guard_delivery.json and staged_source_guard_human_review.md.
+
+
+## ReviseMerge first long-history batch: stopped at response limit
+
+Authorized USD 1 / 200 observed responses; dev_001/revise_merge/r501 only. Process exited 1 at the 200-response limit, estimated USD 0.8765982. Saved 17 sessions, 3 checkpoints and 17 answers; no result.json and no completed-run accuracy. Current input hash matches. One observed error row has no reported tokens; provider billing is not reconstructed. s12 has two rejected edits followed by validation failed/cursor kept; other rejected edits and rollbacks are retained in progress.json. API success is not maintenance or semantic acceptance.
+
+No rerun or extra calls authorized. Cumulative development/judge/demo estimate including this interrupted run: USD 2.8141359, historical configured prices, not an invoice. Evidence: runs/t15/handoff_next/first_method_batch_delivery.json; original ledger/progress/workspace and log retained. Next: inspect the s12 expiry/scope failures and safe recovery options offline before proposing more paid work. T15 remains incomplete; 26 local human labels and zero complete-run reviews unchanged.
+
+
+## ReviseMerge r502 completed pipeline, quality acceptance pending
+
+New replay r502 completed 19 sessions and 5 checkpoints: 27/28 probes, 229 responses, no API error rows. Input hash and answer inventory/mapping verified; ledger-cost issues empty. Configured uncached estimate USD 1.0651656 (maintenance 1.0286928, query 0.0364728); cache-adjusted estimate USD 0.483337248, neither is an invoice. Final memory: 4649 proxy tokens.
+
+s12 and s15 ended in validation failed/cursor kept; other rejected edits and recoveries are retained. Full pipeline completion does not imply all maintenance succeeded or semantic acceptance. The older r501 remains incomplete and is not combined into r502 accuracy. Replay/seed differs from baseline r401; no matched-pair superiority claim. Wrong-probe packet and maintenance details: runs/t15/handoff_next/revise_merge_r502/.
+
+All observed development/judge/demo estimates including interrupted r501 now total USD 3.8793015. No other system started. Next work is offline diagnosis of expiry, default-preference scope and employer/role/manager scoping failures, not automatic additional paid runs. Human local labels remain 26, complete-run reviews 0.
+
+
+## 2026-11-15: revised ReviseMerge r503 live result
+
+Completed 19 sessions/5 checkpoints; 26/28 probes; 234 responses, API failures 0, configured uncached USD 1.005753 (cache-adjusted USD 0.46780356). Ledger issues empty; input, code hashes and answer mapping checked. Final memory 4336 proxy tokens. s12 completed; snapshot keeps general short-paragraph default with scoped checklist exception and contains no Osaka travel line. This is an assistant snapshot check, not independent semantic acceptance. s15 still failed after role/employer and manager-scope rejections; the old-employer probe remains wrong.
+
+An additional wrong probe c2_p02 answered home instead of Osaka. The c2 snapshot contains no Osaka/trip-until-October-15 line even though the checkpoint is October 9, before expiry. This is evidence of missing travel in that snapshot; attribution to planner, editing or the new prompt requires further audit. The result is not a global improvement (r502 was 27/28), and different replay seeds prevent a controlled superiority claim. Do not claim expiry correctness merely from the later absence of a travel line.
+
+No more paid runs started. Next work: trace missing c2 travel and s15 planner/editor history offline; do not loosen validators or rewrite old results. All development/judge/demo estimates including interrupted runs now USD 4.8850545, not an invoice. Full human-run acceptance remains 0. Delivery: runs/t15/handoff_next/revise_merge_r503/delivery.json.
+
+
+## 2026-11-15: s15 isolated replay passed
+
+s15 completed on the first edit, cursor advanced to 15. New employer Juniper Works is separate with role/manager unconfirmed; marketing-specialist role and Daniel Wong manager are explicitly historical at Lumen Studio. Source hashes reverified unchanged. Seven responses, no API failures, configured uncached USD 0.0287385; cache-adjusted USD 0.011352516, not invoices. Evidence: runs/t15/handoff_next/scoped_replay_live/s15_v1/delivery.json.
+
+Both targeted stage diagnostics now pass program validation and assistant snapshot checks (s10 required one repair). They share development evidence used for prompt changes, so are not independent validation and do not replace full-history regression or human review. Original r501/r502/r503 results remain unchanged. No other runs started. Cumulative configured estimate USD 4.9893561. Next prepare a frozen-code full-regression proposal and independent development checks before accepting the method; do not claim T15 complete.
+
+
+### r504 full development regression completed
+
+See [T15.md#technical-details](T15.md#technical-details). dev001: 28/28, 19 sessions, all maintenance complete. dev002: 26/28, 17 sessions, s07/s11 maintenance failed after rejection and rollback. Both pipelines finished; 429 responses, zero API failures, input/code hashes and ledger checks passed. Batch estimate USD1.8982926; cumulative USD6.8876487, historical configured prices, not invoice. No further tasks started; T15 remains incomplete. Next inspect dev002 identity/schedule failures offline; batch human review only.
+
+
+### F51 逐项候选完整开发结果与共享交付（2026-11-17整理）
+
+2026-11-16按预先冻结条件执行dev002/revise_merge_items/r509，授权$25／1200响应；17会话／5检查点／28题完整，24/28，309响应、API失败0、2471.8秒，无缓存估算$2.0952405。148归档条目中73提交、54待审、21忽略；cursor0保持但后续明确更新仍可提交，避免了r507整份记忆冻结。
+
+目标质量未通过：周六课程两次截断未提交，旧公司／跑步跨键残留，54待审含36次截断。助手离线复核73提交：58有据、2范围扩大、13不确定，非独立人审。不得把24/28当作CurateMem正式结果、把与旧9/28的差值当受控提升，或把助手审计计入20次人工运行审核。T15当前累计历史配置估算$13.5639255，含失败／中断，非账单。
+
+最新条件、验收和团队讨论集中docs/T15.md，英文正文docs/REPORT_DRAFT.md第6.1节；白名单共享证据artifacts/t15/r509/不含私密配置、API请求或会话数据库。旧批次报告／交接保留artifacts/t15/history/，删除空T10_PLAN并移除过时RESUME入口，不删除原始runs或人工标签。本轮不追加模型调用。建议组内先决定候选收尾或继续，再讨论原子事实、稳定键和状态替换；同时明确T15审核分工与正式准入。

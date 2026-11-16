@@ -326,12 +326,14 @@ class Summarization(DerivedFromDefault):
 
 from harness.revise_merge import ReviseMerge
 from harness.curate_mem import CurateMem
+from harness.revise_evidence import ReviseMergeEvidence
+from harness.incremental_memory import IncrementalMemory
 from harness.ablations import ReviseMergeOverwrite, CurateMemNoSelection
 
 
 SYSTEMS: dict[str, type[System]] = {
     cls.name: cls for cls in (NanobotDefault, PromptOnly, AppendOnly, FullContext, Truncation, Summarization,
-                            ReviseMerge, CurateMem, ReviseMergeOverwrite, CurateMemNoSelection)
+                            ReviseMerge, ReviseMergeEvidence, IncrementalMemory, CurateMem, ReviseMergeOverwrite, CurateMemNoSelection)
 }
 
 

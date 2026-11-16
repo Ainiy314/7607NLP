@@ -2,7 +2,7 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- **当前交接入口**：[docs/C_HANDOFF.md](docs/C_HANDOFF.md)（更新至2026-11-13）；`docs/HANDOVER.md` 为旧版分工记录
+- **当前交接入口**：[docs/C_HANDOFF.md](docs/C_HANDOFF.md)（更新至2026-11-17）；`docs/HANDOVER.md` 为旧版分工记录
 - 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
 - 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
@@ -65,7 +65,11 @@ T10记忆质量评测已完成实现与短样例技术验收，统一说明见 [
 
 T11提示词基线：`prompt_only`只改两阶段提示，用来比较“加强提示”与“显式程序维护”的贡献。147项项目测试通过，一个真实短样例8/8；相对较早原版，最终记忆约少20.2%、每题回答输入约少5.1%，但累计输入及调用更多，不构成整体优势结论。交付内容、缺陷、费用、复验和T15待办统一见 [docs/T11.md](docs/T11.md)。
 
+T15准备与修复集中在[docs/T15.md](docs/T15.md)：逐模型计费、两道开发城市题、裁判政策分版及脱敏设置检查。run_user/run_batch/memory_judge可用`--budget-usd`和`--max-calls`限制后续请求；带限制的batch要求workers=1、新replay及独立plan-out目录。费用阈值按配置无缓存peak价，当前响应可能越过阈值，不是实际扣费硬上限。新probe分报系统提示中的记忆边际token代理，旧记录缺项显示n/a。237项本地测试通过，尚未开展新的付费试跑或冻结正式协议。
+
 `scripts/pipeline_once.py` 是 T1 的一次性原型，已被 harness 取代，只保留作记录。
+
+2026-11-13最新交付：两个开发用户的原版/prompt-only配对已补齐，T19 [静态演示](docs/demo/T19_DEMO.md)及可分享证据包已完成，`python scripts/build_t19_demo.py`可零API重建；241项测试通过。含旧中断、Demo和裁判的无缓存费用估算$1.6971594，非实际账单。T15仍待20次人工校准、方法长会话/消融验证及协议冻结；正式测试未运行。运行汇总见`runs/t15/authorized_20261113/report.md`，状态见`docs/T15.md`。
 
 ## CurateMem（T13）
 
@@ -92,3 +96,14 @@ T11提示词基线：`prompt_only`只改两阶段提示，用来比较“加强�
 T13 delivered (2026-11-12): implementation and development functional regression complete; latest local suite 91 passed. All 19/17 sessions completed; probes 26/28 and 28/28; source/index audits errors=[]. Known semantic defects and a dataset inconsistency remain disclosed in docs/T13_REVIEW.md. See docs/T13_ACCEPTANCE.md. No additional paid calls; T14 and formal test-set experiments not started.
 
 T14（2026-11-12）实现完成：新增 `revise_merge_overwrite`（检索后固定覆盖最高匹配，不分类）与 `curate_mem_no_selection`（不按未来有用性筛选用户陈述/请求）。两者使用现有运行入口，保留各自父系统的发布及失败保护。没有新增付费验证，尚无正式消融效果结论。定义、测试与运行命令见 [T14_ACCEPTANCE.md](docs/T14_ACCEPTANCE.md)。
+
+
+## C evaluation handoff and consolidated progress
+
+- [Task outcomes and group discussion](docs/C_WORK_SUMMARY.md)
+- [Consolidated T15 report](docs/T15.md)
+- [Current handoff](docs/C_HANDOFF.md)
+
+Historical T15 progress logs are archived; current conclusions and remaining acceptance decisions are in the consolidated report.
+
+最新T15完整试验：逐项候选r509为24/28，17会话／5检查点完整，309响应、API失败0、估算$2.0952405。技术执行通过，质量目标未通过；详见[合并报告](docs/T15.md)、[英文结果节](docs/REPORT_DRAFT.md#61-complete-per-item-candidate-diagnostic-r509-executed-16-november-2026)及[可分享证据包](artifacts/t15/r509/bundle_manifest.json)。本次仅整理与上传，不调用模型。旧续接日志在artifacts/t15/history/，不按旧指令恢复付费任务。

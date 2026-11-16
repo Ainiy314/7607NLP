@@ -45,6 +45,7 @@ Rules:
 - 8 to 12 messages, alternating, starting with the user.
 - The conversation is mainly about the task you are given. The assistant gives concrete, useful help (40-150 words per reply).
 - Each REQUIRED PHRASE must appear character-for-character inside a user message (same words, same case, no paraphrase). Spread them naturally over the conversation; small talk is fine.
+- Preserve each required fact's intended scope. A general preference must not be narrowed by surrounding phrases such as "only for this task" or "when we communicate this"; a task-specific instruction must not be broadened into a standing preference. Exact phrase inclusion alone is insufficient.
 - ASIDES are passing remarks unrelated to the task. Each must also appear character-for-character in a user message, said once in passing. The assistant may acknowledge an aside briefly but never repeats its unusual name, and nobody uses it in the task or mentions it again.
 - Apart from the required phrases and asides, the user reveals NO other personal facts: no names of people, places, employers, schedules, diets, health details or preferences. Do not mention facts from earlier conversations.
 - The assistant does not invent facts about the user and does not summarise the user's profile.

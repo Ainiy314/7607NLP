@@ -151,7 +151,7 @@ async def request_plan(loop, candidates, instruction):
     return None, attempts, attempts[-1]["error"]
 
 
-async def plan_batch(ctx, last_cursor: int, *, always_overwrite=False) -> str:
+async def plan_batch(ctx, last_cursor: int, *, always_overwrite=False, source_evidence=None) -> str:
     from harness.systems import snapshot_memory
 
     store = ctx.bot._loop.context.memory
@@ -175,6 +175,14 @@ scope (keep permanent fact plus separate scoped fact), unrelated (new fact, no t
 Related decisions require at least one target. Do not infer facts from assistant suggestions
 or turn a transient task into a personal attribute. Preserve subject, negation, values,
 exceptions and validity. Ambiguous conflicts retain provenance and uncertainty.
+A task-specific format request is a scope exception, not a superseding global
+preference, unless the user explicitly changes the global default. Employer
+changes do not transfer the previous role, manager or other affiliations: keep
+last-stated affiliations explicitly historical and leave new-company details
+unknown unless user evidence supplies them.
+Temporary does not mean disposable: retain user-stated location/travel facts
+with explicit validity while they are active, preserving the end date. Do not
+instruct the editor to skip an active trip merely because it is transient.
 No automatic skills; user preferences belong in USER.md; do not write SOUL.md.
 Instruction must describe an edit grounded in the supplied text, not invent a new fact.
 Copy target IDs exactly from that candidate's own related list. Do not use candidate IDs
@@ -182,6 +190,11 @@ as targets or reuse another candidate's targets. For no related match use unrela
 Keep instructions to one short sentence. Do not output reasoning or Markdown.
 DATA:
 """
+    evidence_text = ''
+    if source_evidence is not None:
+        from harness.revise_evidence import evidence_instruction
+        evidence_text = evidence_instruction(source_evidence)
+        instruction = instruction.replace('DATA:\n', evidence_text + '\nDATA:\n')
     loop = ctx.bot._loop
     if always_overwrite:
         # Same retrieval pool as ReviseMerge; no model classification. Overwrite
@@ -212,9 +225,27 @@ DATA:
         addition += ("\nExecute grounded edits using the existing file tools. Preserve unrelated valid facts, "
                      "subjects, negations, values and conditions. Do not write SOUL.md or skills. "
                      "Keep original valid wording if a concise rewrite would lose information.")
+        addition += ("\nBefore editing, inspect ALL current memory for temporary facts whose explicit "
+                     "inclusive end date is before the runtime current date, even if no incoming "
+                     "candidate mentions them. Remove expired facts from active memory; do not infer "
+                     "a return location or delete permanent constraints. An end date equal to today "
+                     "is still valid. Preserve general answer defaults alongside task-specific "
+                     "format exceptions. A new employer does not establish the old role or manager "
+                     "at that employer; scope last-stated old affiliations as historical, and do "
+                     "not invent current details. These evidence constraints apply to execution "
+                     "even when a suggested plan instruction would overgeneralize a fact.")
+        addition += ("\nDo not omit incoming user-stated active trips just because they are temporary: "
+                     "retain their location and explicit validity through the inclusive end date. "
+                     "On employer changes, scan BOTH editable files for all old employer, role and "
+                     "manager assertions, not just retrieved target lines; retain old affiliations "
+                     "with explicit historical scope, record the new employer separately, and "
+                     "leave its unconfirmed role and manager unspecified. Check these assertions "
+                     "again before submitting the edit.")
+        addition += evidence_text
     except (ValueError, TypeError) as exc:
         audit["fallback"] = str(exc)
-        addition = ""  # Invalid plans fall back to original Dream; cursor handled by run_dream.
+        # Candidate evidence must survive classifier fallback; baseline stays empty.
+        addition = evidence_text
     path = ctx.workspace / "memory" / "revise_merge_plans.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as handle:
@@ -222,7 +253,8 @@ DATA:
     return addition
 
 
-async def validate_edit(ctx, before, after, last_cursor, source_evidence=None, prior_evidence=None):
+async def validate_edit(ctx, before, after, last_cursor, source_evidence=None, prior_evidence=None,
+                        policy_instruction=''):
     """Independent semantic guard; uncertainty, invalid output or provider failure rejects.
 
     A judge is fallible: this is measured protection, not a correctness guarantee.
@@ -281,6 +313,7 @@ Reject when uncertain. Do not require old superseded values to remain. DATA:
         instruction += ("\nVerified source_evidence quotes come from actual user turns and take "
                         "precedence over an incomplete archive summary. They support only what they "
                         "actually say: still check subjects, conditions and unsupported inferences.\n")
+    instruction += policy_instruction
     messages = [{"role": "user", "content": instruction + json.dumps(
         {"before": before, "after": after, "history": history,
          "source_evidence": source_evidence or [], "prior_evidence": prior_evidence or [],
@@ -377,6 +410,9 @@ class ReviseMerge:
     async def setup(self, ctx):
         pass
 
+    async def validate(self, ctx, before, after, last_cursor):
+        return await validate_edit(ctx, before, after, last_cursor)
+
     async def before_checkpoint(self, ctx, checkpoint):
         return {}
 
@@ -393,6 +429,6 @@ class ReviseMerge:
         if (ctx.session_index % every == 0 or ctx.session_index == len(ctx.user["sessions"])
                 or sid in ctx.options.get("checkpoint_sessions", ())):
             with stage("dream", sid):
-                return {"dream": await run_dream(ctx, planner=self.plan, validator=validate_edit,
+                return {"dream": await run_dream(ctx, planner=self.plan, validator=self.validate,
                                                 tools_factory=dream_tools)}
         return {"dream": ["skipped (cadence)"]}

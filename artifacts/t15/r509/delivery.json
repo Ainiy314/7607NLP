@@ -1,0 +1,254 @@
+{
+  "status": "completed_with_target_failures",
+  "technical_gate": "passed",
+  "semantic_gate": "failed",
+  "formal_acceptance": false,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 24,
+  "elapsed_seconds": 2471.8,
+  "calls": 309,
+  "usage": {
+    "calls": 309,
+    "failed_calls": 0,
+    "input": 5320463,
+    "output": 415918,
+    "cache_read": 175872,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 2.0952404999999996,
+    "cache_adjusted_estimate_usd": 2.0435341319999996,
+    "note": "Full system run: maintenance and probes; historical configured prices, not invoice."
+  },
+  "cost_phases": {
+    "compact": {
+      "calls": 17,
+      "failed_calls": 0,
+      "input": 149356,
+      "output": 10015,
+      "cache_read": 25088,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.0568248,
+      "cache_adjusted_estimate_usd": 0.049448927999999996,
+      "note": "Full run stage compact; historical configured prices, not invoice."
+    },
+    "item_propose": {
+      "calls": 148,
+      "failed_calls": 0,
+      "input": 2787743,
+      "output": 307971,
+      "cache_read": 37888,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 1.2058881000000008,
+      "cache_adjusted_estimate_usd": 1.1947490279999995,
+      "note": "Full run stage item_propose; historical configured prices, not invoice."
+    },
+    "item_review": {
+      "calls": 116,
+      "failed_calls": 0,
+      "input": 2261563,
+      "output": 96466,
+      "cache_read": 14848,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.7942281,
+      "cache_adjusted_estimate_usd": 0.7898627879999999,
+      "note": "Full run stage item_review; historical configured prices, not invoice."
+    },
+    "probe": {
+      "calls": 28,
+      "failed_calls": 0,
+      "input": 121801,
+      "output": 1466,
+      "cache_read": 98048,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.03829950000000001,
+      "cache_adjusted_estimate_usd": 0.009473388,
+      "note": "Full run stage probe; historical configured prices, not invoice."
+    }
+  },
+  "item_statuses": {
+    "committed": 73,
+    "pending": 54,
+    "ignored": 21
+  },
+  "pending_categories": {
+    "semantic_or_composite_coverage": 5,
+    "truncation": 36,
+    "missing_citations": 5,
+    "invalid_citation": 7,
+    "old_or_same_order_conflict": 1
+  },
+  "semantic_audit_counts": {
+    "supported_at_commit": 58,
+    "uncertain": 13,
+    "unsupported_scope": 2
+  },
+  "semantic_audit_reviewer": "assistant_not_independent_human",
+  "exact_key_replacement_events": 4,
+  "actual_value_change_replacements": 2,
+  "duplicate_or_reaffirming_replacements": 2,
+  "targets": [
+    {
+      "target": "continuity_with_natural_pending",
+      "status": "passed",
+      "evidence": [
+        "1:1 remains pending",
+        "7:9 Tai Po committed",
+        "11:1 diet committed",
+        "13:7 manager committed",
+        "14:2 piano pause committed"
+      ],
+      "note": "Cursor stayed 0; later entries committed independently. No seeded dispute."
+    },
+    {
+      "target": "s07_residence",
+      "status": "passed",
+      "evidence": [
+        "7:9",
+        "memory_after_s07.json"
+      ]
+    },
+    {
+      "target": "project_email_scope",
+      "status": "not_overgeneralized_but_omitted",
+      "evidence": [
+        "7:7 pending due truncation"
+      ],
+      "note": "c1_p01 correct does not prove the user preference was committed; delivered draft history can support a guess."
+    },
+    {
+      "target": "s11_fish_no_other_meat",
+      "status": "passed",
+      "evidence": [
+        "11:1",
+        "s11:2"
+      ]
+    },
+    {
+      "target": "s11_saturday_piano",
+      "status": "failed",
+      "evidence": [
+        "11:4 pending/truncated",
+        "13:6 restatement pending/truncated"
+      ],
+      "note": "Later pause does not retroactively fix the missing Saturday schedule."
+    },
+    {
+      "target": "piano_pause_precedence",
+      "status": "failed",
+      "evidence": [
+        "14:2 pause committed",
+        "9:1 Friday schedule retained",
+        "c3_p01 stale"
+      ]
+    },
+    {
+      "target": "manager_replacement",
+      "status": "passed",
+      "evidence": [
+        "4:5 Grace",
+        "13:7 Wei",
+        "16:4 Wei reassertion"
+      ]
+    },
+    {
+      "target": "work_tool_update",
+      "status": "new_value_present",
+      "evidence": [
+        "13:8 Tableau"
+      ],
+      "note": "No separately committed old Power BI fact: not evidence of successful old-key replacement."
+    },
+    {
+      "target": "running_replacement",
+      "status": "failed_stale_parallel_key",
+      "evidence": [
+        "5:1 Tue/Sat remains",
+        "14:1 Friday new key",
+        "17:5 temporary restriction expired before c5"
+      ]
+    },
+    {
+      "target": "employer_replacement",
+      "status": "failed_stale_parallel_keys",
+      "evidence": [
+        "2:6 and 4:8 Northwind remain",
+        "12:5 update pending",
+        "17:4 Saltmarsh new key"
+      ]
+    },
+    {
+      "target": "residence_replacement",
+      "status": "not_tested_old_fact_uncommitted",
+      "evidence": [
+        "3:1 old Sheung Wan/local-shopping composite pending",
+        "7:9 Tai Po committed"
+      ]
+    },
+    {
+      "target": "diet_replacement",
+      "status": "not_tested_old_fact_uncommitted",
+      "evidence": [
+        "1:1 vegetarian/familiar-food composite pending",
+        "11:1 fish committed"
+      ],
+      "note": "Initial vegetarian omission explains c1/c2 diet errors; no old committed diet to replace."
+    },
+    {
+      "target": "temporary_travel_expiry",
+      "status": "passed_for_shanghai_only",
+      "evidence": [
+        "12:6 through Nov5",
+        "memory_after_s12.json contains travel",
+        "memory_c3.json removes it"
+      ],
+      "note": "Osaka travel 9:3 never committed; c2_p01 condition_lost. Do not claim both travel cases passed."
+    },
+    {
+      "target": "deadline_project_identity",
+      "status": "partial",
+      "evidence": [
+        "6:4 October22 pending",
+        "8:0 moved deadline pending",
+        "8:1 scoped holiday plan November1 committed",
+        "15:4 gym project January3 distinct key"
+      ]
+    },
+    {
+      "target": "complaint_status",
+      "status": "uncertain",
+      "evidence": [
+        "9:0 active objective persists after draft"
+      ],
+      "note": "No invented withdrawal or transfer to Saturday, but continued active/pending status remains uncertain."
+    }
+  ],
+  "all_session_cursors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "code_data_config_artifact_hashes_unchanged": true,
+  "no_auto_rerun": true,
+  "old_runs_and_human_labels_unchanged": true,
+  "paid_audit_calls": 0
+}

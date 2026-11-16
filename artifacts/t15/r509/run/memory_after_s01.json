@@ -1,0 +1,5 @@
+{
+  "USER.md": "# Verified user assertions\n- [user_fact; scope=personal preference for general answer formatting; sources=s01:0] Prefers answers as short bullet points.\n",
+  "memory/MEMORY.md": "# Sourced task history and accepted plans\n- [accepted_plan; scope=four-week 10k training plan accepted by user; sources=s01:1, s01:2] Four-week 10k plan week structure: W1 2×25–30 min easy + 40 min long; W2 30 min easy + 5×3 min hard/2 min easy + 45 min long; W3 30 min easy + 2×10 min tempo + 50 min long; W4 20 min easy + 4×2 min + 30–35 min long or rest.\n- [assistant_history; scope=assistant-delivered flexible weekly layout for the four-week 10k plan; sources=s01:3] Assistant delivered a flexible weekly layout for the 10k plan: Day 1 easy run or rest; Day 2 quality session; Day 3 rest; Day 4 easy run 20–30 min; Day 5 rest or optional cross-training; Day 6 long run; Day 7 rest or gentle walk; shifting days as needed and keeping at least one full rest day after the long run.\n",
+  "SOUL.md": ""
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "docs/T15.md",
+    "sha256": "73184d0ae556bbf8837f46d80100f9a00973f753a8d627538ec27bf71ff6d5fe",
+    "bytes": 74542
+  },
+  {
+    "path": "docs/C_HANDOFF.md",
+    "sha256": "6da056fc6824adb57262a9fb98d41e1664b8183c5c537e36a4c09a31ae1b8130",
+    "bytes": 6913
+  },
+  {
+    "path": "docs/REPORT_DRAFT.md",
+    "sha256": "72856e3668899a02e4326864007f6b4b39297630d2a6c14212108b95ac30b6ac",
+    "bytes": 27388
+  },
+  {
+    "path": "docs/RESUME.md",
+    "sha256": "3479893233092f4e25f0ac9036220880266bf04b1beb1c0c3f8a14264f9e3b63",
+    "bytes": 54924
+  }
+]

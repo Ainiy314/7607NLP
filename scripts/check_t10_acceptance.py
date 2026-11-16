@@ -16,7 +16,10 @@ def check_entry(bundle,item):
     if digest(packet)!=item['packet_hash'] or digest(saved)!=item['judgment_hash']:
         raise ValueError('Evidence hash mismatch: '+item['event'])
     identity=saved['identity']
-    if request_identity(packet,identity['model'],identity['reasoning_effort'],identity['max_tokens'])!=identity:
+    # Replay the historical protocol explicitly; never reinterpret old judgments
+    # as freshly assessed under the current checkpoint policy.
+    if request_identity(packet,identity['model'],identity['reasoning_effort'],identity['max_tokens'],
+                        policy='legacy-v1')!=identity:
         raise ValueError('Judge protocol differs: '+item['event'])
     judgment=validate_judgment(packet,saved['judgment'])
     if item.get('review'):
@@ -54,7 +57,8 @@ def main(argv=None):
         for key,saved in bundle['judgments'].items():
             write_json(args.export_cache/(key+'.json'),saved)
     print(json.dumps(dict(verified_packets=len(checked),events=checked,target_controls=len(bundle['controls']),
-        api_calls=0,note='Offline integrity/scoring replay, not independent semantic ground truth.'),indent=2))
+        api_calls=0, checkpoint_policy='historical legacy-v1',
+        note='Historical integrity/scoring replay, not a current-policy reassessment or semantic ground truth.'),indent=2))
 
 
 if __name__=='__main__':

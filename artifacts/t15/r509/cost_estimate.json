@@ -1,0 +1,413 @@
+{
+  "historical_archive_path": "runs\\revise_merge_evidence\\dev_002\\r507\\workspace\\memory\\history.jsonl",
+  "historical_archive_sha256": "c951db5d1737658d8da71668514933cb3c435909b4b839074b38889c6ffe22fa",
+  "historical_lines": 145,
+  "observed_output_tokens_per_response": 618.4761904761905,
+  "observed_usage_sha256": {
+    "runs\\t15\\handoff_next\\item_candidate_bounded\\live\\usage.json": "7f38e1e85323bec974602bcdf05066f00762d9ed8e3607b68f84ee4f84bf4df8",
+    "runs\\t15\\handoff_next\\item_course_contract\\live\\usage.json": "963572d1ba514cb88dbab90e5ab38b0cba19c3d979ab0026e7287183ebdef457"
+  },
+  "assumptions": [
+    "Fresh compact output may differ; old archives are sizing proxies, not replay inputs.",
+    "Every item assumed to need proposal and review; rejected proposals may use one call.",
+    "All prior items assumed committed; pending items are not automatically retried.",
+    "Accepted record JSON grows with history; no constant per-call cost assumption.",
+    "30% input-token margin and scenario retry factors; not calibrated completion probabilities.",
+    "Historical configured peak prices, no cache discounts; not current invoice pricing.",
+    "No paid semantic judge or human review fees included; offline audit is separate.",
+    "No guaranteed completion time; provider reasoning/output and history growth vary."
+  ],
+  "scenarios": [
+    {
+      "name": "reference",
+      "items": 145,
+      "responses": 335,
+      "input_tokens": 9801357,
+      "output_tokens": 216942,
+      "uncached_peak_estimate_usd": 3.200738,
+      "per_session": [
+        {
+          "session": 1,
+          "historical_lines": 9,
+          "scenario_items": 9,
+          "source_tokens_proxy": 1232,
+          "item_input_tokens_proxy": 73523
+        },
+        {
+          "session": 2,
+          "historical_lines": 12,
+          "scenario_items": 12,
+          "source_tokens_proxy": 2397,
+          "item_input_tokens_proxy": 193346
+        },
+        {
+          "session": 3,
+          "historical_lines": 13,
+          "scenario_items": 13,
+          "source_tokens_proxy": 3405,
+          "item_input_tokens_proxy": 319579
+        },
+        {
+          "session": 4,
+          "historical_lines": 7,
+          "scenario_items": 7,
+          "source_tokens_proxy": 4606,
+          "item_input_tokens_proxy": 226699
+        },
+        {
+          "session": 5,
+          "historical_lines": 8,
+          "scenario_items": 8,
+          "source_tokens_proxy": 5790,
+          "item_input_tokens_proxy": 311792
+        },
+        {
+          "session": 6,
+          "historical_lines": 7,
+          "scenario_items": 7,
+          "source_tokens_proxy": 6561,
+          "item_input_tokens_proxy": 311420
+        },
+        {
+          "session": 7,
+          "historical_lines": 8,
+          "scenario_items": 8,
+          "source_tokens_proxy": 7830,
+          "item_input_tokens_proxy": 410384
+        },
+        {
+          "session": 8,
+          "historical_lines": 12,
+          "scenario_items": 12,
+          "source_tokens_proxy": 9098,
+          "item_input_tokens_proxy": 711298
+        },
+        {
+          "session": 9,
+          "historical_lines": 8,
+          "scenario_items": 8,
+          "source_tokens_proxy": 10004,
+          "item_input_tokens_proxy": 530483
+        },
+        {
+          "session": 10,
+          "historical_lines": 7,
+          "scenario_items": 7,
+          "source_tokens_proxy": 11080,
+          "item_input_tokens_proxy": 508326
+        },
+        {
+          "session": 11,
+          "historical_lines": 8,
+          "scenario_items": 8,
+          "source_tokens_proxy": 12222,
+          "item_input_tokens_proxy": 632778
+        },
+        {
+          "session": 12,
+          "historical_lines": 7,
+          "scenario_items": 7,
+          "source_tokens_proxy": 13362,
+          "item_input_tokens_proxy": 598998
+        },
+        {
+          "session": 13,
+          "historical_lines": 10,
+          "scenario_items": 10,
+          "source_tokens_proxy": 14398,
+          "item_input_tokens_proxy": 922428
+        },
+        {
+          "session": 14,
+          "historical_lines": 9,
+          "scenario_items": 9,
+          "source_tokens_proxy": 15477,
+          "item_input_tokens_proxy": 895448
+        },
+        {
+          "session": 15,
+          "historical_lines": 5,
+          "scenario_items": 5,
+          "source_tokens_proxy": 16587,
+          "item_input_tokens_proxy": 528281
+        },
+        {
+          "session": 16,
+          "historical_lines": 9,
+          "scenario_items": 9,
+          "source_tokens_proxy": 17944,
+          "item_input_tokens_proxy": 1012144
+        },
+        {
+          "session": 17,
+          "historical_lines": 6,
+          "scenario_items": 6,
+          "source_tokens_proxy": 19124,
+          "item_input_tokens_proxy": 714230
+        }
+      ]
+    },
+    {
+      "name": "larger_archives",
+      "items": 222,
+      "responses": 563,
+      "input_tokens": 26611010,
+      "output_tokens": 453754,
+      "uncached_peak_estimate_usd": 8.527808,
+      "per_session": [
+        {
+          "session": 1,
+          "historical_lines": 9,
+          "scenario_items": 14,
+          "source_tokens_proxy": 1232,
+          "item_input_tokens_proxy": 146037
+        },
+        {
+          "session": 2,
+          "historical_lines": 12,
+          "scenario_items": 18,
+          "source_tokens_proxy": 2397,
+          "item_input_tokens_proxy": 421996
+        },
+        {
+          "session": 3,
+          "historical_lines": 13,
+          "scenario_items": 20,
+          "source_tokens_proxy": 3405,
+          "item_input_tokens_proxy": 758420
+        },
+        {
+          "session": 4,
+          "historical_lines": 7,
+          "scenario_items": 11,
+          "source_tokens_proxy": 4606,
+          "item_input_tokens_proxy": 557872
+        },
+        {
+          "session": 5,
+          "historical_lines": 8,
+          "scenario_items": 12,
+          "source_tokens_proxy": 5790,
+          "item_input_tokens_proxy": 731640
+        },
+        {
+          "session": 6,
+          "historical_lines": 7,
+          "scenario_items": 11,
+          "source_tokens_proxy": 6561,
+          "item_input_tokens_proxy": 771657
+        },
+        {
+          "session": 7,
+          "historical_lines": 8,
+          "scenario_items": 12,
+          "source_tokens_proxy": 7830,
+          "item_input_tokens_proxy": 967512
+        },
+        {
+          "session": 8,
+          "historical_lines": 12,
+          "scenario_items": 18,
+          "source_tokens_proxy": 9098,
+          "item_input_tokens_proxy": 1679090
+        },
+        {
+          "session": 9,
+          "historical_lines": 8,
+          "scenario_items": 12,
+          "source_tokens_proxy": 10004,
+          "item_input_tokens_proxy": 1259981
+        },
+        {
+          "session": 10,
+          "historical_lines": 7,
+          "scenario_items": 11,
+          "source_tokens_proxy": 11080,
+          "item_input_tokens_proxy": 1264692
+        },
+        {
+          "session": 11,
+          "historical_lines": 8,
+          "scenario_items": 12,
+          "source_tokens_proxy": 12222,
+          "item_input_tokens_proxy": 1501406
+        },
+        {
+          "session": 12,
+          "historical_lines": 7,
+          "scenario_items": 11,
+          "source_tokens_proxy": 13362,
+          "item_input_tokens_proxy": 1487829
+        },
+        {
+          "session": 13,
+          "historical_lines": 10,
+          "scenario_items": 15,
+          "source_tokens_proxy": 14398,
+          "item_input_tokens_proxy": 2190942
+        },
+        {
+          "session": 14,
+          "historical_lines": 9,
+          "scenario_items": 14,
+          "source_tokens_proxy": 15477,
+          "item_input_tokens_proxy": 2210827
+        },
+        {
+          "session": 15,
+          "historical_lines": 5,
+          "scenario_items": 8,
+          "source_tokens_proxy": 16587,
+          "item_input_tokens_proxy": 1341330
+        },
+        {
+          "session": 16,
+          "historical_lines": 9,
+          "scenario_items": 14,
+          "source_tokens_proxy": 17944,
+          "item_input_tokens_proxy": 2492818
+        },
+        {
+          "session": 17,
+          "historical_lines": 6,
+          "scenario_items": 9,
+          "source_tokens_proxy": 19124,
+          "item_input_tokens_proxy": 1694722
+        }
+      ]
+    },
+    {
+      "name": "stress",
+      "items": 290,
+      "responses": 813,
+      "input_tokens": 56377119,
+      "output_tokens": 748356,
+      "uncached_peak_estimate_usd": 17.811163,
+      "per_session": [
+        {
+          "session": 1,
+          "historical_lines": 9,
+          "scenario_items": 18,
+          "source_tokens_proxy": 1232,
+          "item_input_tokens_proxy": 235498
+        },
+        {
+          "session": 2,
+          "historical_lines": 12,
+          "scenario_items": 24,
+          "source_tokens_proxy": 2397,
+          "item_input_tokens_proxy": 779813
+        },
+        {
+          "session": 3,
+          "historical_lines": 13,
+          "scenario_items": 26,
+          "source_tokens_proxy": 3405,
+          "item_input_tokens_proxy": 1419938
+        },
+        {
+          "session": 4,
+          "historical_lines": 7,
+          "scenario_items": 14,
+          "source_tokens_proxy": 4606,
+          "item_input_tokens_proxy": 1026698
+        },
+        {
+          "session": 5,
+          "historical_lines": 8,
+          "scenario_items": 16,
+          "source_tokens_proxy": 5790,
+          "item_input_tokens_proxy": 1409824
+        },
+        {
+          "session": 6,
+          "historical_lines": 7,
+          "scenario_items": 14,
+          "source_tokens_proxy": 6561,
+          "item_input_tokens_proxy": 1425460
+        },
+        {
+          "session": 7,
+          "historical_lines": 8,
+          "scenario_items": 16,
+          "source_tokens_proxy": 7830,
+          "item_input_tokens_proxy": 1869088
+        },
+        {
+          "session": 8,
+          "historical_lines": 12,
+          "scenario_items": 24,
+          "source_tokens_proxy": 9098,
+          "item_input_tokens_proxy": 3257155
+        },
+        {
+          "session": 9,
+          "historical_lines": 8,
+          "scenario_items": 16,
+          "source_tokens_proxy": 10004,
+          "item_input_tokens_proxy": 2458726
+        },
+        {
+          "session": 10,
+          "historical_lines": 7,
+          "scenario_items": 14,
+          "source_tokens_proxy": 11080,
+          "item_input_tokens_proxy": 2354352
+        },
+        {
+          "session": 11,
+          "historical_lines": 8,
+          "scenario_items": 16,
+          "source_tokens_proxy": 12222,
+          "item_input_tokens_proxy": 2925395
+        },
+        {
+          "session": 12,
+          "historical_lines": 7,
+          "scenario_items": 14,
+          "source_tokens_proxy": 13362,
+          "item_input_tokens_proxy": 2765017
+        },
+        {
+          "session": 13,
+          "historical_lines": 10,
+          "scenario_items": 20,
+          "source_tokens_proxy": 14398,
+          "item_input_tokens_proxy": 4269096
+        },
+        {
+          "session": 14,
+          "historical_lines": 9,
+          "scenario_items": 18,
+          "source_tokens_proxy": 15477,
+          "item_input_tokens_proxy": 4159444
+        },
+        {
+          "session": 15,
+          "historical_lines": 5,
+          "scenario_items": 10,
+          "source_tokens_proxy": 16587,
+          "item_input_tokens_proxy": 2448862
+        },
+        {
+          "session": 16,
+          "historical_lines": 9,
+          "scenario_items": 18,
+          "source_tokens_proxy": 17944,
+          "item_input_tokens_proxy": 4668019
+        },
+        {
+          "session": 17,
+          "historical_lines": 6,
+          "scenario_items": 12,
+          "source_tokens_proxy": 19124,
+          "item_input_tokens_proxy": 3289229
+        }
+      ]
+    }
+  ],
+  "proposed_stop_usd": 25.0,
+  "proposed_max_responses": 1200,
+  "proposed_limits_are_authorized": false,
+  "ceiling_note": "High stop thresholds, not a cost quote or completion guarantee; one in-flight response may cross cost threshold."
+}

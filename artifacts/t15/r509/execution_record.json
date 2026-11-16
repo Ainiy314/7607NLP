@@ -1,0 +1,38 @@
+{
+  "authorized_usd": 25,
+  "max_responses": 1200,
+  "command": [
+    ".venv/Scripts/python",
+    "-m",
+    "harness.run_user",
+    "--user",
+    "data/dev/dev_002.json",
+    "--system",
+    "revise_merge_items",
+    "--replay",
+    "509",
+    "--dream-every",
+    "1",
+    "--budget-usd",
+    "25",
+    "--max-calls",
+    "1200"
+  ],
+  "started_utc": "2026-11-16T13:12:47.587047+00:00",
+  "finished": {
+    "exit_code": 0,
+    "finished_utc": "2026-11-16T13:54:00.968618+00:00",
+    "result_exists": true,
+    "automatic_restart": false
+  },
+  "automatic_rerun": false,
+  "reasoning": "low",
+  "temperature": 0,
+  "proposal_max_output": 4096,
+  "review_max_output": 2048,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "data": "data/dev/dev_002.json",
+  "source_policy": "Original messages only through current session; no future or gold as model evidence.",
+  "credentials_exported": false
+}

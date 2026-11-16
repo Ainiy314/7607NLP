@@ -358,7 +358,8 @@ def test_transition_request_is_separate_and_cache_tracks_its_prompt(monkeypatch)
     before = judge.request_identity(p, 'test', 'none', 100)
     monkeypatch.setattr(judge, 'TRANSITION_PROMPT', judge.TRANSITION_PROMPT+' revision')
     assert judge.request_identity(p, 'test', 'none', 100) != before
-    assert judge.prompt_for('checkpoint') == judge.PROMPT
+    assert judge.prompt_for('checkpoint') == judge.PROMPT + judge.CHECKPOINT_POLICY_PROMPT
+    assert judge.prompt_for('checkpoint', policy='legacy-v1') == judge.PROMPT
 
 
 def test_unsupported_transition_eligibility_abstains_without_altering_raw(tmp_path):

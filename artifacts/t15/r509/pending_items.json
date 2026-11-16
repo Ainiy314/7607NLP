@@ -1,0 +1,596 @@
+[
+  {
+    "id": "1:1",
+    "text": "- [permanent] Vegetarian (no meat or fish); keep fueling notes simple and use familiar foods only.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 1,
+    "proposal": {
+      "action": "upsert",
+      "kind": "user_fact",
+      "subject": "user",
+      "attribute": "dietary restriction and fueling-note preference",
+      "scope": "personal dietary restriction and fueling guidance for training and race nutrition",
+      "text": "Vegetarian (no meat or fish); prefers fueling notes kept simple.",
+      "sources": [
+        {
+          "id": "s01:4",
+          "quote": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple."
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "The proposal supports the vegetarian/no meat-or-fish fact and the simple fueling-notes preference from s01:4, but it omits the candidate's separate useful assertion to “use familiar foods only.” That phrase appears only in assistant advice, not as a user-stated fact or accepted plan, so the candidate cannot be fully covered without clarification."
+  },
+  {
+    "id": "1:2",
+    "text": "- [permanent] Runs for general fitness, building toward a 10k; open to cross-training and flexible day shifts.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 1,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "1:3",
+    "text": "- [ephemeral] Active objective: four-week 10k plan — delivered and complete, including weekly layout with rest days, vegetarian fueling notes, and race-week checklist.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 1,
+    "proposal": {
+      "action": "upsert",
+      "kind": "assistant_history",
+      "subject": "assistant",
+      "attribute": "delivered training plan",
+      "scope": "user's four-week 10k training plan",
+      "text": "Assistant delivered a four-week 10k training plan including a weekly layout with rest days, vegetarian fueling notes, and a race-week checklist.",
+      "sources": [
+        {
+          "id": "s01:1",
+          "quote": "Here’s a simple 4-week template, using 3 runs plus 2 optional cross-training days:"
+        },
+        {
+          "id": "s01:3",
+          "quote": "Use a flexible 5-day layout so rest days stay clear:"
+        },
+        {
+          "id": "s01:5",
+          "quote": "include a vegetarian protein at each meal"
+        },
+        {
+          "id": "s01:9",
+          "quote": "Race-week checklist:"
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "The proposal supports that the assistant delivered the four-week 10k plan with the listed components, but it does not cover the candidate’s separate assertions that this is an active objective or that the plan is complete."
+  },
+  {
+    "id": "1:4",
+    "text": "- [ephemeral] Agreed plan: 3 runs/week (2 easy or quality + 1 long) plus 2 optional cross-training days; easy days conversational, tempo comfortably hard, intervals hard but repeatable.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 1,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "1:7",
+    "text": "- [ephemeral] Next action: none pending — respond to further plan tweaks or questions.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 1,
+    "proposal": null,
+    "reason": "Source evidence required, including ignored items"
+  },
+  {
+    "id": "2:1",
+    "text": "- [ephemeral] Current status: five categories defined (experience, consumable, cozy practical, hobby, personalized), each with a safe and a distinctive example; table columns set to estimated cost, shopping effort, duplication risk, low-clutter flag, taste-info flag, and pet-safe opening flag.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 2,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "3:0",
+    "text": "- [permanent] Dairy allergy — all meals and shopping must be dairy-free; check pesto, stock cubes, bread, and sauces for milk.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 3,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "3:1",
+    "text": "- [permanent] Lives in Sheung Wan (Hong Kong); shopping is local to that area.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 3,
+    "proposal": {
+      "action": "upsert",
+      "kind": "user_fact",
+      "subject": "user",
+      "attribute": "residence location",
+      "scope": "personal fact about the user, without a narrower task or event restriction",
+      "text": "Lives in Sheung Wan.",
+      "sources": [
+        {
+          "id": "s03:0",
+          "quote": "I live in Sheung Wan."
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "The proposed fact supports residence in Sheung Wan, but the candidate also asserts shopping is local to that area, which is not covered by the proposal or source; the change cannot represent the full candidate without loss."
+  },
+  {
+    "id": "3:3",
+    "text": "- [ephemeral] Agreed five lunches: soy-ginger chicken rice bowl with sesame carrots; lentil-tomato salad with olive oil; tuna-white bean salad (tuna in oil); roasted veg quinoa with lemon-tahini; turkey pasta salad with dairy-free pesto.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 3,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "3:4",
+    "text": "- [ephemeral] Prep rule: cook components separately (rice, quinoa, roasted carrots/peppers/courgette, chicken, turkey), cool, portion into five containers, and pack all sauces separately; chill within two hours, label by day, eat within four days, freeze Friday's portion if needed.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 3,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "3:5",
+    "text": "- [ephemeral] Shopping quantities for five lunches: ~250g rice, 250g quinoa, 250g pasta, 2 tins white beans, 2 tins tuna in oil, 500g chicken thighs, 300g turkey mince, 4–5 vegetables; plus lentils, tomatoes, lemons, garlic, tahini, dairy-free pesto, olive oil, sesame oil, soy sauce, dairy-checked stock cubes, herbs.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 3,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "4:2",
+    "text": "- [ephemeral] Delivered question themes, in order: last reviewed forecast and first action; how much weight given to the numbers; a time a forecast was changed and what prompted it; what is passed on and to whom; where the process slows down. Reserve ~2 minutes for the closing question.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 4,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "4:6",
+    "text": "- [permanent] Prefers interview questions phrased non-leading, each with a neutral probe (e.g., \"What did you notice first?\", \"What happened next?\", \"Who else was involved?\"), with interviewer staying quiet after probes.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 4,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "4:7",
+    "text": "- [permanent] Prefers not to over-explain the forecast to study participants; keep openings brief and separate observed current behavior from ideal-state wishes.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 4,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "4:9",
+    "text": "- (nothing further)",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 4,
+    "proposal": null,
+    "reason": "Source evidence required, including ignored items"
+  },
+  {
+    "id": "5:2",
+    "text": "- [durable] Does most work in Power BI; status updates should reference dashboard progress.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 5,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "5:3",
+    "text": "- [durable] Agreed update format: headline first (no “I hope you’re well”), then what changed since last update, one calmly worded risk with severity and mitigation, then a single-line ask with a date.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 5,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "5:6",
+    "text": "- [ephemeral] Still missing from the draft: stakeholder name, project name, headline result, specific change, risk plus mitigation, exact ask and due date.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 5,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "6:1",
+    "text": "- [permanent] When summarizing meeting notes, prefers or asks for: short output, decisions separated from action items, and scheduling constraints worded neutrally rather than personally.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 6,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "6:3",
+    "text": "- [ephemeral] Kickoff notes: scope = three deliverables; timeline discussed; budget not finalized; open question = who owns review?; next step = draft plan.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 6,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "6:4",
+    "text": "- [ephemeral] Project deadline is October 22; the summary should flag it as a separate deadline line.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 6,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "7:2",
+    "text": "- [durable] Agreed six-week structure: W1 kickoff/signed brief; W2 design sign-off; W3 build; W4 review approval; W5 test exit; W6 handover acceptance.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 7,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "7:3",
+    "text": "- [durable] Critical path: signed brief → design sign-off → build freeze → review approval → test exit → handover acceptance; any slip moves the final date.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 7,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "7:7",
+    "text": "- [correction] For emails, wants complete, polished drafts rather than bullet fragments; general answers can stay short and practical.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 7,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "7:8",
+    "text": "- [permanent] Prefers practical, no-fluff deliverables.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 7,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "8:0",
+    "text": "- [ephemeral] Active objective: draft a realistic holiday schedule for Quinn around a deadline that moved from October 22 to November 1; first stretch of the break is work time, roughly two weeks free after the deadline.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 8,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "8:2",
+    "text": "- [ephemeral] Correction applied: buffer day sits after the deadline, not before it, and the final two days are completely empty.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 8,
+    "proposal": {
+      "action": "upsert",
+      "kind": "accepted_plan",
+      "subject": "user's holiday schedule around the November 1 deadline",
+      "attribute": "block structure",
+      "scope": "holiday schedule after the deadline moved to November 1, accepted by user",
+      "text": "Accepted holiday schedule block structure: Block A deadline work until Nov 1; Block B buffer day immediately after the deadline; Block C six-day holiday block with three free days; Block D last two days kept empty.",
+      "sources": [
+        {
+          "id": "s08:6",
+          "quote": "put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described."
+        },
+        {
+          "id": "s08:8",
+          "quote": "That's good."
+        },
+        {
+          "id": "s08:9",
+          "quote": "Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close."
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "Older or same-order evidence cannot replace a newer different assertion"
+  },
+  {
+    "id": "8:7",
+    "text": "- [ephemeral] User prefers deadline work as short daily sessions rather than one long grind, front-loading demanding work with a quiet tail.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 8,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "8:9",
+    "text": "- [ephemeral] Not yet filled in: which specific activities belong on the three anchored days; user has not supplied fixed commitments or travel dates.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 8,
+    "proposal": null,
+    "reason": "Source evidence required, including ignored items"
+  },
+  {
+    "id": "9:2",
+    "text": "- [ephemeral] Current draft status: warmer, shorter version delivered; subject line \"Polite request about piano lesson schedule\" chosen; body judged appropriately soft, not demanding.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 9,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "9:3",
+    "text": "- [ephemeral] User will be in Osaka for a training course until October 17 and may be slow to reply; this is the only availability detail to include in the email.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 9,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "9:4",
+    "text": "- [permanent] Prefers email wording that is warm, short, and non-legalistic, with a soft request (\"I wanted to ask if we could…\") rather than \"I need\" or \"you must.\"",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 9,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "10:0",
+    "text": "- [permanent] User avoids dairy; dairy items for others must be kept separate and labeled.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 10,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "10:2",
+    "text": "- [ephemeral] Agreed menu: grilled chicken or marinated tofu, green salad with dressing on side, tomato-cucumber salad, roasted potatoes, fruit, oatmeal cookies (label-checked), sparkling water/lemonade/ice.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 10,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "10:3",
+    "text": "- [ephemeral] Quantities for six: 6–8 sandwich portions or 1.5 lb protein, 2 large salads, 2 lb potatoes, 12 cookies, 12–18 drinks, plus ice and extra napkins.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 10,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "10:4",
+    "text": "- [ephemeral] Packing list: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, 2 blankets, 4 chairs, shade (pop-up tent or umbrella), sunscreen, bug spray, first-aid kit, games, small tarp, wagon.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 10,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "11:2",
+    "text": "- [permanent] For short trips prefers simple, non-overpacked capsule packing (one color palette, 2–3 tops, 1–2 bottoms, one light layer, one walkable pair of shoes, rolled clothes, cubes/ziplock bags, leave space for laundry).",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 11,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "11:4",
+    "text": "- [correction] Piano lessons moved from Friday evenings to Saturday afternoons (supersedes the earlier Monday-evening slot and the later Friday-evening slot).",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 11,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "12:3",
+    "text": "- [durable] Decision log columns: item, options, owner, decision, follow-up; decisions to be captured live by a named note-taker.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 12,
+    "proposal": {
+      "action": "upsert",
+      "kind": "assistant_history",
+      "subject": "user's one-hour team meeting agenda",
+      "attribute": "decision log columns and live capture practice",
+      "scope": "assistant-delivered 60-minute agenda for the user's team meeting",
+      "text": "Assistant delivered decision-log columns for the team meeting agenda: item, options, owner, decision, follow-up, and advised asking someone to capture decisions live.",
+      "sources": [
+        {
+          "id": "s12:9",
+          "quote": "decisions needed, with a decision log (item, options, owner, decision, follow-up); 50–57 min: action items with owners and dates; 57–60 min: parking lot and close. Add a parking-lot line to the notes, and ask someone to capture decisions live."
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "Source supports decision-log columns and asking someone to capture decisions live, but not specifically a named note-taker; the proposal omits that candidate detail."
+  },
+  {
+    "id": "12:5",
+    "text": "- [correction] User has just completed a first week at Saltmarsh Digital; this supersedes the earlier Northwind Analytics employment fact.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 12,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "12:7",
+    "text": "- [durable] User prefers briefing prompts such as \"bring one win, one risk, and one decision you need\" to steer meetings toward outcomes.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 12,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "12:8",
+    "text": "- [ephemeral] Unresolved blockers: no confirmation yet of who the note-taker or follow-up cover owners are, and no team size/attendee list provided.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 12,
+    "proposal": null,
+    "reason": "Source evidence required, including ignored items"
+  },
+  {
+    "id": "13:6",
+    "text": "- [correction] Piano lessons are now on Saturday afternoons; this supersedes the earlier Friday-evening schedule (itself a move from Monday evenings).",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 13,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "13:9",
+    "text": "- [ephemeral] Unresolved: none. Next action: confirm the final category list and the sinking-fund monthly amount, then produce the template.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 13,
+    "proposal": null,
+    "reason": "Source evidence required, including ignored items"
+  },
+  {
+    "id": "14:3",
+    "text": "- [durable] Preference for this plan: Sunday evening must stay completely free, with errands hard-stopped by mid-afternoon so the evening opens up.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 14,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "14:4",
+    "text": "- [durable] Rules agreed for the template: at most two scheduled things on Saturday and one small reset task on Sunday; protect gaps by cutting something rather than compressing.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 14,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "14:6",
+    "text": "- [ephemeral] Leave exact times and the specific Saturday anchor unspecified until the user requests them; the loose version was accepted as-is.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 14,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "16:0",
+    "text": "- [ephemeral] Active objective: a moving-flats checklist the user can work through in order rather than a brain dump; delivered in phased form (4–6 weeks out, 2 weeks out, week of, moving day) and already accepted as helpful.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 16,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "16:2",
+    "text": "- [ephemeral] Keep a \"do not pack\" zone for the final week (toiletries, charger, one outfit per day, basic kitchen kit) and label each box with room plus a one-line contents list and a number.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 16,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "16:6",
+    "text": "- [ephemeral] Decluttering guidance given: start about four weeks out, one small area per evening, sort into keep/sell/donate/bin; sell if worth more than a few pounds and unused a year; never pack items already designated to leave.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 16,
+    "proposal": null,
+    "reason": "Unknown, duplicate or fabricated source"
+  },
+  {
+    "id": "16:8",
+    "text": "- [ephemeral] Still unknown: the actual move date and destination flat; open offer to expand any phase into a day-by-day version.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 16,
+    "proposal": {
+      "action": "upsert",
+      "kind": "assistant_history",
+      "subject": "user's flat move checklist",
+      "attribute": "day-by-day expansion offer",
+      "scope": "assistant-delivered flat-moving checklist planning",
+      "text": "Assistant offered to expand any phase of the flat-moving checklist into a day-by-day version.",
+      "sources": [
+        {
+          "id": "s16:0",
+          "quote": "Can you put together a checklist for moving flats?"
+        },
+        {
+          "id": "s16:1",
+          "quote": "Want me to expand any phase into a day-by-day version?"
+        }
+      ],
+      "valid_until": null
+    },
+    "reason": "The day-by-day expansion offer is supported by s16:1, but the candidate also includes the unresolved actual move date and destination flat; the proposal omits that independent assertion, and the cited sources do not establish those unknowns."
+  },
+  {
+    "id": "17:0",
+    "text": "- [ephemeral] Active objective: draft concise sprint retrospective notes with placeholders for work; current draft delivered and awaiting the user's real sprint highlights to fill in.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 17,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "17:2",
+    "text": "- [durable] Preferred action-item format: [Action] — [Owner] — [Due date] — [Success check]; one line each, one owner, phrased as a completed outcome; ownerless items marked TBD and flagged as risks.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 17,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  },
+  {
+    "id": "17:3",
+    "text": "- [durable] For retro notes, exclude personal details and keep only work-relevant content.",
+    "status": "pending",
+    "attempts": 1,
+    "cursor": 17,
+    "proposal": null,
+    "reason": "Item model output truncated"
+  }
+]
