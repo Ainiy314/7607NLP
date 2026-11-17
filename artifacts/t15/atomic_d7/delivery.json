@@ -1,0 +1,88 @@
+{
+  "status": "limited_development_diagnostic_pass",
+  "schema": "atomic-memory-v2.6",
+  "usage": {
+    "calls": 86,
+    "failed_calls": 0,
+    "input": 133349,
+    "output": 8517,
+    "cache_read": 73856,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.050225099999999995,
+    "cache_adjusted_estimate_usd": 0.028511435999999998,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "selected_sources": 20,
+  "completed_sources": 20,
+  "date_snapshots": 4,
+  "hashes_unchanged": true,
+  "api_errors": 0,
+  "truncated_responses": 0,
+  "items": {
+    "committed": 40,
+    "pending": 1
+  },
+  "selected_group_counts": {
+    "split": 20
+  },
+  "unreviewed_items": 0,
+  "pending_items": [
+    {
+      "item_id": "s13:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "monthly_budget_template",
+        "scope": "task:s13",
+        "text": "Wants a simple monthly budget template with a clear structure and a few categories, including guidance on which columns it should have.",
+        "source_ids": [
+          "s13:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Source only asks which columns the budget template should have; it does not state a simple monthly budget template with clear structure, few categories, or guidance.",
+      "classification": "rejected_wrong_draft_superseded_in_coverage_by_correct_added_request_not_deleted"
+    }
+  ],
+  "coverage_gaps": [],
+  "confirmed_unsupported_commits": 0,
+  "uncertain_commits": 0,
+  "audit_counts": {
+    "supported_at_commit": 40
+  },
+  "phase_counts": {
+    "extract": 20,
+    "review": 41,
+    "coverage": 20,
+    "repair": 1,
+    "supplement": 2,
+    "coverage_recheck": 2
+  },
+  "target_results": {
+    "execution": "passed",
+    "required_request_coverage": "passed",
+    "residence": "passed",
+    "diet_and_allergy": "passed",
+    "role_scope": "passed",
+    "project_email_scope": "passed",
+    "piano_schedule_pause_resume": "passed",
+    "running_pause_resume_on_selected_inputs": "passed",
+    "travel_expiry": "passed",
+    "committed_evidence_audit": "passed"
+  },
+  "diagnostic_pass": true,
+  "formal_acceptance": false,
+  "full_regression": false,
+  "audit_authority": "assistant_only_not_independent_human",
+  "limitations": [
+    "Same development20 turns used during iteration, not held-out users or whole-run acceptance.",
+    "Some closely related task requirements remain bundled; no general atomic-granularity guarantee.",
+    "Old running baseline, manager and tool not independently extracted in selected20; no full-history replacement claim."
+  ],
+  "next": "Conditional full dev_002 r512 may proceed under the existing explicitly authorized v2.6 allocation; no extra permission needed."
+}

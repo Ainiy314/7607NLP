@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/answer_style/self; scope=personal; sources=s01:0] Prefers answers as short bullet points.\n- [user_fact; user/diet/self; scope=personal; sources=s01:4] Vegetarian; avoids meat and fish.\n",
+  "memory": "# Scoped task requirements and history\n- [user_fact; user/task_requirement/ten_k_training_plan; scope=task:s01; sources=s01:0] Wants a four-week 10k training plan.\n- [user_fact; user/task_requirement/ten_k_training_plan; scope=task:s01; sources=s01:4] Keep any fueling notes simple.\n"
+}
