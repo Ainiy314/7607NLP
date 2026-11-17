@@ -1,0 +1,5 @@
+{
+  "error_type": "PermissionError",
+  "message": "[WinError 5] 拒绝访问。: 'D:\\\\pythonProject\\\\COMP7607A_NLP\\\\7607NLP\\\\runs\\\\t15\\\\atomic_v22_diagnostic_d3\\\\live\\\\workspace\\\\memory\\\\MEMORY.tmp' -> 'D:\\\\pythonProject\\\\COMP7607A_NLP\\\\7607NLP\\\\runs\\\\t15\\\\atomic_v22_diagnostic_d3\\\\live\\\\workspace\\\\memory\\\\MEMORY.md'",
+  "processed": 16
+}

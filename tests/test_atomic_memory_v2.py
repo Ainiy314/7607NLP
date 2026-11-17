@@ -15,6 +15,61 @@ USER=json.loads((Path(__file__).resolve().parents[1]/'data/dev/dev_002.json').re
 SOURCES=bounded_sources(SimpleNamespace(user=USER,session_index=17))
 
 
+def test_transient_windows_publish_lock_retries_without_changing_journal(tmp_path,monkeypatch):
+    import harness.atomic_memory as module
+    j=AtomicMemory(tmp_path,'2026-09-07')
+    original=module.os.replace
+    failures=[]
+    def locked(source,target):
+        if Path(target).name=='MEMORY.md' and len(failures)<2:
+            failures.append(target)
+            exc=PermissionError('simulated Windows lock')
+            exc.winerror=5
+            raise exc
+        original(source,target)
+    monkeypatch.setattr(module.os,'replace',locked)
+    monkeypatch.setattr(module.time,'sleep',lambda _:None)
+    j.register(SOURCES['s01:0'])
+    assert len(failures)==2
+    reopened=AtomicMemory(tmp_path,'2026-09-07')
+    assert reopened.state==j.state
+    assert (tmp_path/'memory/MEMORY.md').read_text(encoding='utf-8').startswith('# Scoped')
+
+
+def test_persistent_windows_publish_lock_is_bounded_and_recoverable(tmp_path,monkeypatch):
+    import harness.atomic_memory as module
+    j=AtomicMemory(tmp_path,'2026-09-07')
+    original=module.os.replace
+    calls=[]
+    def locked(source,target):
+        if Path(target).name=='MEMORY.md':
+            calls.append(target)
+            exc=PermissionError('simulated persistent Windows lock')
+            exc.winerror=32
+            raise exc
+        original(source,target)
+    monkeypatch.setattr(module.os,'replace',locked)
+    monkeypatch.setattr(module.time,'sleep',lambda _:None)
+    with pytest.raises(PermissionError):
+        j.register(SOURCES['s01:0'])
+    assert len(calls)==6
+    saved=json.loads(j.path.read_text(encoding='utf-8'))
+    assert 's01:0' in saved['sources']
+    monkeypatch.setattr(module.os,'replace',original)
+    reopened=AtomicMemory(tmp_path,'2026-09-07')
+    assert reopened.state==saved
+
+
+def test_non_windows_permission_error_is_not_retried(tmp_path,monkeypatch):
+    import harness.atomic_memory as module
+    def fail(*_): raise PermissionError('not a transient Windows error')
+    def sleep(*_): pytest.fail('must not retry unrelated permission errors')
+    monkeypatch.setattr(module.os,'replace',fail)
+    monkeypatch.setattr(module.time,'sleep',sleep)
+    with pytest.raises(PermissionError):
+        module.replace_with_retry(tmp_path/'a',tmp_path/'b')
+
+
 def atom(slot,text,sid,entity='self',scope='personal',kind='user_fact',until=None,since=None):
     return dict(kind=kind,subject='user',slot=slot,entity=entity,scope=scope,text=text,
                 source_ids=[sid],since=since,until=until,supersedes=[])

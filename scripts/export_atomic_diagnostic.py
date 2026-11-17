@@ -21,8 +21,9 @@ def main():
     if not (base/'delivery.json').is_file():
         raise ValueError('Completed, audited delivery required')
     out.mkdir(parents=True,exist_ok=True)
-    paths=['plan.json','delivery.json','frozen_sources.zip','semantic_audit.json',
+    paths=['plan.json','delivery.json','frozen_sources.zip','semantic_audit.json','run.py',
            'live/usage.json','live/result.json','live/budget_status.json','live/ledger.jsonl',
+           'live/incomplete.json','live/progress.json',
            'live/workspace/memory/atomic_journal.json']
     paths += ['live/'+f.name for f in (base/'live').glob('*.json') if f.name.startswith(('after_','date_'))]
     receipts=[]

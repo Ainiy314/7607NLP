@@ -9,6 +9,7 @@ import json
 import os
 from pathlib import Path
 import re
+import time
 
 from harness.memory_metrics import digest
 
@@ -17,6 +18,18 @@ SLOTS={'residence','temporary_location','employer','role','manager','work_tool',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
 TERMINAL={'committed','ignored'}
+
+
+def replace_with_retry(source,target):
+    """Bound transient Windows file locks; permanent failures still propagate."""
+    for attempt in range(6):
+        try:
+            os.replace(source,target)
+            return
+        except PermissionError as exc:
+            if getattr(exc,'winerror',None) not in {5,32,33} or attempt==5:
+                raise
+            time.sleep(0.02 * 2**attempt)
 
 
 def has_explicit_default_style(source):
@@ -117,7 +130,7 @@ class AtomicMemory:
         self.path.parent.mkdir(parents=True,exist_ok=True)
         temp=self.path.with_suffix('.tmp')
         temp.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
-        os.replace(temp,self.path)
+        replace_with_retry(temp,self.path)
         self.state=state
         self.publish()
 
@@ -246,4 +259,4 @@ class AtomicMemory:
             p.parent.mkdir(parents=True,exist_ok=True)
             temp=p.with_suffix('.tmp')
             temp.write_text('\n'.join(lines)+'\n',encoding='utf-8')
-            os.replace(temp,p)
+            replace_with_retry(temp,p)
