@@ -213,7 +213,7 @@ async def test_orchestration_handles_invalid_sibling_and_uncertain_coverage_loca
         return dict(verdict='supported',reason='Diet is directly user-stated')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,'s01:4')
-    assert calls==['extract','repair','coverage','review']
+    assert calls==['extract','repair','review','coverage']
     assert j.state['groups']['s01:4']['status']=='pending'
     assert j.state['items']['s01:4#0']['status']=='committed'
     assert j.state['items']['s01:4#1']['status']=='pending'
@@ -420,7 +420,7 @@ async def test_one_repair_corrects_residence_classification_preserving_valid_sib
         return dict(verdict='supported',reason='Controlled original-source check')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,'s07:2')
-    assert calls==['extract','repair','coverage','review','review']
+    assert calls==['extract','repair','review','review','coverage']
     assert 'Tai Po' in (tmp_path/'USER.md').read_text()
     assert 'Six-week project' in (tmp_path/'memory/MEMORY.md').read_text()
     attempts=j.state['groups']['s07:2']['extraction_attempts']

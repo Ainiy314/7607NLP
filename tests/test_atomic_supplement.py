@@ -60,7 +60,7 @@ async def test_d4_request_recovered_once_without_editing_existing_atoms(tmp_path
     j=journal(tmp_path)
     calls=install(monkeypatch)
     await process_source(None,j,SID)
-    assert [p for p,_ in calls]==['extract','coverage','supplement','coverage_recheck','review','review','review']
+    assert [p for p,_ in calls]==['extract','review','review','coverage','supplement','review','coverage_recheck']
     assert [j.state['items'][SID+'#'+str(i)]['atom'] for i in range(2)]==BASE
     assert all(v['status']=='committed' for v in j.state['items'].values())
     assert j.state['groups'][SID]['status']=='split'
@@ -137,7 +137,9 @@ async def test_provider_or_budget_error_propagates_without_inventing_completion(
     j=journal(tmp_path)
     install(monkeypatch,supplement_error=BudgetStop('Controlled budget stop'))
     with pytest.raises(BudgetStop): await process_source(None,j,SID)
-    assert not j.state['facts']
+    assert len(j.state['facts'])==2
+    assert j.state['groups'][SID]['status']=='pending'
+    assert ADDITION['text'] not in (tmp_path/'memory/MEMORY.md').read_text(encoding='utf-8')
 
 
 @pytest.mark.asyncio
@@ -174,7 +176,7 @@ async def test_no_supplement_when_original_coverage_is_complete(tmp_path,monkeyp
         pytest.fail('Complete source must not invoke supplement/recheck')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,SID)
-    assert calls==['extract','coverage','review','review','review']
+    assert calls==['extract','review','review','review','coverage']
     assert len(j.state['facts'])==3
 
 

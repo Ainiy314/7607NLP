@@ -1,0 +1,237 @@
+{
+  "status": "prepared_not_authorized",
+  "system": "revise_merge_atoms",
+  "sources": [
+    {
+      "id": "s01:0",
+      "role": "user",
+      "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+      "timestamp": "2026-09-07 14:02",
+      "order": 0
+    },
+    {
+      "id": "s01:4",
+      "role": "user",
+      "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+      "timestamp": "2026-09-07 14:11",
+      "order": 4
+    },
+    {
+      "id": "s02:0",
+      "role": "user",
+      "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+      "timestamp": "2026-09-10 13:48",
+      "order": 10
+    },
+    {
+      "id": "s03:0",
+      "role": "user",
+      "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+      "timestamp": "2026-09-13 09:49",
+      "order": 20
+    },
+    {
+      "id": "s03:2",
+      "role": "user",
+      "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+      "timestamp": "2026-09-13 09:52",
+      "order": 22
+    },
+    {
+      "id": "s06:6",
+      "role": "user",
+      "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+      "timestamp": "2026-09-25 15:21",
+      "order": 56
+    },
+    {
+      "id": "s07:2",
+      "role": "user",
+      "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+      "timestamp": "2026-09-28 19:10",
+      "order": 60
+    },
+    {
+      "id": "s07:4",
+      "role": "user",
+      "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+      "timestamp": "2026-09-28 19:13",
+      "order": 62
+    },
+    {
+      "id": "s09:0",
+      "role": "user",
+      "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+      "timestamp": "2026-10-11 15:38",
+      "order": 78
+    },
+    {
+      "id": "s09:2",
+      "role": "user",
+      "text": "That structure makes sense. I also need to mention that I'll be in Osaka for a training course until October 17. On my way back, a street band called Lunbrel was playing outside the station, so I got distracted.",
+      "timestamp": "2026-10-11 15:38",
+      "order": 80
+    },
+    {
+      "id": "s11:2",
+      "role": "user",
+      "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+      "timestamp": "2026-10-24 09:21",
+      "order": 98
+    },
+    {
+      "id": "s11:4",
+      "role": "user",
+      "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+      "timestamp": "2026-10-24 09:26",
+      "order": 100
+    },
+    {
+      "id": "s12:2",
+      "role": "user",
+      "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+      "timestamp": "2026-10-30 17:07",
+      "order": 108
+    },
+    {
+      "id": "s12:6",
+      "role": "user",
+      "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+      "timestamp": "2026-10-30 17:12",
+      "order": 112
+    },
+    {
+      "id": "s13:2",
+      "role": "user",
+      "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+      "timestamp": "2026-11-02 16:22",
+      "order": 118
+    },
+    {
+      "id": "s13:6",
+      "role": "user",
+      "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+      "timestamp": "2026-11-02 16:30",
+      "order": 122
+    },
+    {
+      "id": "s14:2",
+      "role": "user",
+      "text": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+      "timestamp": "2026-11-08 19:42",
+      "order": 128
+    },
+    {
+      "id": "s14:6",
+      "role": "user",
+      "text": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+      "timestamp": "2026-11-08 19:46",
+      "order": 132
+    },
+    {
+      "id": "s17:0",
+      "role": "user",
+      "text": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+      "timestamp": "2026-11-23 17:11",
+      "order": 156
+    },
+    {
+      "id": "s17:4",
+      "role": "user",
+      "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+      "timestamp": "2026-11-23 17:16",
+      "order": 160
+    }
+  ],
+  "source_ids": [
+    "s01:0",
+    "s01:4",
+    "s02:0",
+    "s03:0",
+    "s03:2",
+    "s06:6",
+    "s07:2",
+    "s07:4",
+    "s09:0",
+    "s09:2",
+    "s11:2",
+    "s11:4",
+    "s12:2",
+    "s12:6",
+    "s13:2",
+    "s13:6",
+    "s14:2",
+    "s14:6",
+    "s17:0",
+    "s17:4"
+  ],
+  "max_responses": 160,
+  "budget_usd": 0.5,
+  "reasoning": {
+    "extract": "none",
+    "coverage": "none",
+    "review": "none",
+    "repair": "low",
+    "supplement": "none",
+    "coverage_recheck": "none"
+  },
+  "temperature": 0,
+  "hashes": {
+    "harness\\atomic_memory.py": "cf8e91785e3b8de92bd5604d96370161ca58a1db102740cb3981ab4afe97a4b7",
+    "harness\\atomic_system.py": "4b8b14ede881c0bbb1e5bc5673524b14e667881a86b49115d8ba673ba3f6a09c",
+    "harness\\systems.py": "b8ecc9a7e704f8adb1beaf223d76eb311aacc9ff1efe77fc121f31724af77e13",
+    "harness\\runtime.py": "ba988d58e2972ac5e2aa36512a58f30840900dd78e16a0059bfbf5d3370b0f98",
+    "harness\\budget.py": "b221db1a53734a42ff77c259d41d8ae77b674af2195ed0534445dbd19a954f4f",
+    "harness\\atomic_coverage.py": "429e22d3b05b65389810c8618a0fb32ba83c7891a7b692fd210660384ee22d17",
+    "harness\\incremental_memory.py": "61918eb20288d2b4456ae3ea5b0fe3e76ead520fd4f9e98ea58f9582f412956d",
+    "harness\\memory_metrics.py": "e0f663179fada99adafe6c3037670c191aac349939278b507824a5fcfafffd83",
+    "harness\\memory_judge.py": "47e8242d4a87c36e1a1d955041b7d285cf32b6533b417f996f1c7bf0ca644256",
+    "data\\dev\\dev_002.json": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+    "config\\prices.json": "5e69cd17409f275ffeacae2a54f51320050b578312baf808186a1c06215b56e8",
+    "tests\\test_atomic_memory_v2.py": "32cd1f63a3f69c31095bc4ab3231ecdc286b63cb75147e1e81b3f4e57b1be769",
+    "tests\\test_atomic_coverage.py": "feeee175eac6848f2af64484070b064170908e1d5a8ac575c5b5a69a68b1aed0",
+    "tests\\test_atomic_supplement.py": "b5c3e21fd58fac9b2c081b6038097683f3498e5322f88e843f1f8e2ffd37a577",
+    "tests\\test_atomic_d5_failures.py": "9c9e35b07e477ab00b2fa91cb4d70c2c079c6a6aaad716a7ecfc364280dbf547",
+    "scripts\\run_t15_v25_package.py": "6182835bebbc0dcc221902ba1f70fbe099fff247fb9fce329a9b94fb12f90687",
+    "runs\\t15\\atomic_v25_diagnostic_d6\\run.py": "f57086ae69c548c90ef66864b0421f4780ec4de27df0aa3358e0acceb9ec918d"
+  },
+  "schema": "atomic-memory-v2.5",
+  "model": "deepseek-flash",
+  "workers": 1,
+  "output_limits": {
+    "extract": 4096,
+    "coverage": 2048,
+    "review": 1024,
+    "repair": 8192,
+    "supplement": 4096,
+    "coverage_recheck": 2048
+  },
+  "budget_estimate": {
+    "expected_responses": [
+      85,
+      120
+    ],
+    "estimated_uncached_usd": [
+      0.08,
+      0.2
+    ],
+    "basis": "D4 85 responses USD0.061221; allow bounded supplement, coverage recheck and new atom reviews; historical configured prices, not an invoice or completion guarantee"
+  },
+  "fixed_scope": "20 preselected original user turns; no fresh compact, no probes, no full-run claim",
+  "gates": [
+    "Execution: process all20 selected sources and save all4 date snapshots; any interruption is incomplete, not a pass.",
+    "Coverage: account for every useful selected-source constraint, especially irregular expenses in s13:6; missing useful requests fail diagnostic quality even when pending is safe.",
+    "Type: first-week employment must not commit as role, and employer updates must not invent a new title.",
+    "Pending: separately count invalid, semantic-uncertain, redundant, uncovered groups and unreviewed items; do not discard failures or block clear later updates.",
+    "Inspect diet/allergy retention before and after fish update; no assistant advice as user fact.",
+    "Inspect residence/employer/manager/tool changes and old-value removal separately.",
+    "Verify Monday-Friday-Saturday piano changes, pause dominance and inclusive resume.",
+    "Verify Friday running schedule, injury override and expiry without resurrecting Tue/Sat.",
+    "Verify project-only email scope and scoped travel validity, no invented acceptance.",
+    "Audit all committed atom content/scope against original messages; no confirmed unsupported commit and no unresolved semantic audit for a diagnostic pass."
+  ],
+  "no_auto_rerun": true,
+  "formal_acceptance": false,
+  "stop": "Only budget/response ceiling, unrecoverable program/service error or user stop; item failures continue.",
+  "post_trial": "One offline audit/report; no automatic full regression or formal-test launch."
+}

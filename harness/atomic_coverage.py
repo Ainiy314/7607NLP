@@ -15,7 +15,21 @@ def source_units(text):
 
 STOP=set('how what when where why which who should could would can will do does did i we you my our me us a an the to for of in on at as is are be it this that and or with have has please help want need like'.split())
 def words(text):
-    return set(re.findall(r'[a-z]{3,}',text.casefold()))-STOP
+    def inflection_key(word):
+        if word.endswith('ies') and len(word)>5:
+            word=word[:-3]+'y'
+        elif word.endswith('ing') and len(word)>5:
+            word=word[:-3]
+        elif word.endswith('ed') and len(word)>4:
+            word=word[:-2]
+        elif word.endswith('s') and not word.endswith('ss') and len(word)>4:
+            word=word[:-1]
+        if word.endswith('e') and len(word)>4:
+            word=word[:-1]
+        return word
+    # Necessary correspondence only: structure/structuring share structur.
+    # This is a small English heuristic, not an entailment or linguistic model.
+    return {inflection_key(w) for w in set(re.findall(r'[a-z]{3,}',text.casefold()))-STOP}
 
 
 def is_request(text):

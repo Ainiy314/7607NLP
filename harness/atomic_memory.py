@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.5'
+VERSION='atomic-memory-v2.6'
 SLOTS={'residence','temporary_location','employer','role','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
@@ -185,7 +185,13 @@ class AtomicMemory:
         if not isinstance(atoms,list) or type(complete) is not bool or not isinstance(reason,str) or not reason.strip():
             raise ValueError('Explicit extraction coverage required')
         group.update(status='split' if complete else 'pending',reason=reason)
-        for n,atom in enumerate(atoms):
+        self._add_atoms(state,sid,atoms)
+        self.save(state)
+
+
+    def _add_atoms(self,state,sid,atoms):
+        group=state['groups'][sid]
+        for n,atom in enumerate(atoms,start=len(group['children'])):
             item_id=f'{sid}#{n}'
             # Invalid sibling is inventoried independently, not allowed to drop valid siblings.
             error=''
@@ -199,6 +205,37 @@ class AtomicMemory:
                 error=str(exc)
             state['items'][item_id]=dict(atom=deepcopy(atom),status='pending' if error else 'new',reason=error)
             group['children'].append(item_id)
+
+    def append_supplement(self,sid,atoms,reason):
+        state=deepcopy(self.state)
+        group=state['groups'][sid]
+        if group['status']=='new' or group.get('supplement_appended') or group.get('coverage_finalized'):
+            raise ValueError('Supplement requires existing inventory and is permitted once')
+        if not isinstance(atoms,list) or not atoms or len(atoms)>8:
+            raise ValueError('Bounded nonempty supplement required')
+        if not isinstance(reason,str) or not reason.strip():
+            raise ValueError('Supplement reason required')
+        scopes={'task:'+sid.split(':')[0]} | {state['items'][i]['atom']['scope'] for i in group['children']
+            if state['items'][i]['status']=='committed' and state['items'][i]['atom']['slot']=='task_requirement'}
+        for atom in atoms:
+            validate_atom(atom,state['sources'])
+            if atom['kind']!='user_fact' or atom['subject']!='user' or atom['slot']!='task_requirement' or atom['scope'] not in scopes or atom['source_ids']!=[sid] or atom['supersedes'] or atom['since'] is not None or atom['until'] is not None:
+                raise ValueError('Supplement inventory permits only source-owned scoped requests')
+        before=len(group['children'])
+        self._add_atoms(state,sid,atoms)
+        group['supplement_appended']=True
+        group['reason']=reason
+        self.save(state)
+        return group['children'][before:]
+
+    def finish_coverage(self,sid,complete,reason):
+        if type(complete) is not bool or not isinstance(reason,str) or not reason.strip():
+            raise ValueError('Explicit final source coverage required')
+        state=deepcopy(self.state)
+        group=state['groups'][sid]
+        if group['status']=='new':
+            raise ValueError('Inventory required before final coverage')
+        group.update(status='split' if complete else 'pending',reason=reason,coverage_finalized=True)
         self.save(state)
 
     def pending_group(self,sid,reason):

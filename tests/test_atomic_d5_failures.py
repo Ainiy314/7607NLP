@@ -67,7 +67,7 @@ async def test_one_preflight_repair_preserves_diet_update_and_independent_allerg
     text=(tmp_path/'USER.md').read_text(encoding='utf-8')
     assert 'started eating fish' in text and 'vegetarian' not in text
     assert 'allergic to dairy' in text
-    assert phases==['extract','repair','coverage','review']
+    assert phases==['extract','repair','review','coverage']
 
 
 def test_foreign_allergy_cannot_be_deleted_even_after_supported_verdict(tmp_path):

@@ -1,0 +1,93 @@
+{
+  "status": "completed_with_coverage_failures",
+  "schema": "atomic-memory-v2.5",
+  "usage": {
+    "calls": 88,
+    "failed_calls": 0,
+    "input": 138806,
+    "output": 9024,
+    "cache_read": 64384,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.052470600000000006,
+    "cache_adjusted_estimate_usd": 0.03354170399999999,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "selected_sources": 20,
+  "completed_sources": 20,
+  "date_snapshots": 4,
+  "hashes_unchanged": true,
+  "api_errors": 0,
+  "truncated_responses": 0,
+  "items": {
+    "committed": 43,
+    "pending": 1
+  },
+  "pending_items": [
+    {
+      "item_id": "s13:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "monthly_budget_template",
+        "scope": "task:s13",
+        "text": "User wants a simple monthly budget template with a clear structure and a few categories.",
+        "source_ids": [
+          "s13:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Source only asks what columns the budget template should have; it does not state a simple template with clear structure and a few categories."
+    }
+  ],
+  "selected_group_counts": {
+    "split": 19,
+    "pending": 1
+  },
+  "phase_counts": {
+    "extract": 20,
+    "coverage": 20,
+    "review": 44,
+    "repair": 1,
+    "supplement": 2,
+    "coverage_recheck": 1
+  },
+  "audit_counts": {
+    "supported_at_commit": 43
+  },
+  "confirmed_unsupported_commits": 0,
+  "uncertain_commits": 0,
+  "coverage_gaps": [
+    {
+      "source_id": "s09:0",
+      "reason": "Correct structuring supplement rejected by literal structure/structuring mismatch; program false rejection, not unsupported model proposal."
+    },
+    {
+      "source_id": "s13:2",
+      "reason": "Budget columns request replaced by a generic earlier template request. Semantic reviewer rejected it, but coverage was checked before rejection and not recovered afterwards."
+    }
+  ],
+  "target_results": {
+    "diet_update": "passed",
+    "allergy_scope": "passed",
+    "expense_request_recovery": "passed",
+    "residence": "passed",
+    "first_week_not_role": "passed",
+    "piano_pause_resume": "passed",
+    "running_pause_resume": "passed_on_selected_inputs",
+    "travel_expiry": "passed",
+    "committed_audit": "passed_assistant_audit_only",
+    "request_coverage": "failed"
+  },
+  "diagnostic_pass": false,
+  "formal_acceptance": false,
+  "full_regression": false,
+  "regression_launched": false,
+  "regression_budget_spent_usd": 0,
+  "stopping": "Frozen D6 quality gate failed; no conditional full regression or changed-version paid retry authorized.",
+  "audit_authority": "assistant_only_not_independent_human"
+}

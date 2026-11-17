@@ -62,3 +62,17 @@ def test_reallocation_includes_paid_d5_in_original_total(change):
     if change=='none': revised.check_allocation(plan)
     else:
         with pytest.raises(ValueError): revised.check_allocation(plan)
+
+
+@pytest.mark.parametrize('change',['none','cost','calls','omit_d6'])
+def test_second_reallocation_cannot_ignore_d6_usage(change):
+    from scripts import run_t15_v26_package as revised
+    plan=dict(prior_usage=dict(responses=182,uncached_estimate_usd=0.1186245),
+        phases=[dict(budget_usd=0.5,max_responses=200),dict(budget_usd=4.3,max_responses=1018)],
+        max_total_responses=1400,total_stop_threshold_usd=5)
+    if change=='cost': plan['phases'][1]['budget_usd']=4.5
+    elif change=='calls': plan['phases'][1]['max_responses']=1019
+    elif change=='omit_d6': plan['prior_usage']=dict(responses=94,uncached_estimate_usd=0.0661539)
+    if change=='none': revised.check_allocation(plan)
+    else:
+        with pytest.raises(ValueError): revised.check_allocation(plan)

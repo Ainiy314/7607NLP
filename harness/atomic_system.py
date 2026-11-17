@@ -59,6 +59,8 @@ not useful personal constraints; coverage does not require storing this noise.
 '''
 
 COVERAGE_PROMPT='''Check ONLY source, not independent content in session_messages.
+atoms contains ONLY semantically reviewed committed records. Rejected drafts and
+facts merely present in session_messages do not count as stored coverage.
 Check whether every independent useful user fact/constraint in source
 is represented, with subject, scope and dates preserved. Assistant advice is not
 a user fact. Independently account for EVERY supplied source unit, especially
@@ -143,6 +145,34 @@ def atom_error(atom,journal,sid):
     return ''
 
 
+async def review_items(ctx,journal,source,item_ids):
+    for item_id in item_ids:
+        item=journal.state['items'][item_id]
+        if item['status']!='new':
+            continue
+        atom=item['atom']
+        refs={i:journal.state['sources'][i] for i in atom['source_ids']}
+        related=[r['atom'] for r in journal.state['facts'].values()
+                 if r['atom']['subject']==atom['subject'] and r['atom']['entity']==atom['entity'] and
+                 (r['atom']['slot']==atom['slot'] or
+                  {r['atom']['slot'],atom['slot']}<={'schedule','status'} or
+                  {r['atom']['slot'],atom['slot']}<={'project','deadline'})]
+        for old in related:
+            refs.update({i:journal.state['sources'][i] for i in old['source_ids']})
+        try:
+            review=await call(ctx,'review',dict(atom=atom,original_sources=refs,related=related,source_message=source),
+                '''Judge this atom independently. It need not encode unrelated claims
+from the same message. Check every assertion, slot, identity, applicability and
+date, including unsupported generalization, delivery/acceptance and old/new
+event identity. Reject bundled unrelated properties. Return exact object
+{verdict:supported|unsupported|uncertain,reason:short string}.''',1024)
+            if not isinstance(review,dict) or set(review)!={'verdict','reason'}:
+                raise ValueError('Review schema mismatch')
+            journal.review(item_id,review['verdict'],review['reason'])
+        except (ValueError,TypeError,KeyError) as exc:
+            journal.review(item_id,'uncertain',str(exc))
+
+
 async def process_source(ctx,journal,sid):
     group=journal.state['groups'][sid]
     if group['status']!='new':
@@ -216,70 +246,46 @@ If not safely correctable, omit that index; it remains pending.''',8192)
                 journal.record_extraction_attempt(sid,'repair',unique,remaining)
             except (ValueError,TypeError,KeyError) as exc:
                 journal.record_extraction_attempt(sid,'repair_failed',[],dict(error=str(exc)))
-        # Separate coverage review: an empty extraction is not self-certified success.
-        complete=result['complete']
-        if type(complete) is not bool:
-            raise ValueError('Extraction coverage must be boolean')
+        # Commit independent supported initial atoms before measuring coverage.
+        # Rejected drafts must not be counted as persisted user requirements.
+        journal.split(sid,result['atoms'],False,'Awaiting semantic review and committed-only coverage')
+        await review_items(ctx,journal,source,list(journal.state['groups'][sid]['children']))
+        units=source_units(source['text'])
+        def committed():
+            return [journal.state['items'][i]['atom'] for i in journal.state['groups'][sid]['children']
+                    if journal.state['items'][i]['status']=='committed']
+        async def coverage_check(phase):
+            atoms=committed()
+            response=await call(ctx,phase,dict(source=source,session_messages=messages,
+                atoms=atoms,source_units=units),COVERAGE_PROMPT,2048)
+            journal.record_extraction_attempt(sid,phase,[],response)
+            return response,check_coverage(response,units,atoms),atoms
         try:
-            units=source_units(source['text'])
-            coverage=await call(ctx,'coverage',dict(source=source,session_messages=messages,atoms=result['atoms'],source_units=units),
-                COVERAGE_PROMPT,2048)
-            journal.record_extraction_attempt(sid,'coverage',[],coverage)
-            accounted=check_coverage(coverage,units,result['atoms'])
-            targets=uncovered_requests(coverage,units,result['atoms'])
+            coverage,accounted,accepted=await coverage_check('coverage')
+            complete=result['complete'] and accounted
+            targets=uncovered_requests(coverage,units,accepted)
             if targets:
-                original_count=len(result['atoms'])
                 try:
-                    result['atoms']=await supplement_requests(ctx,journal,sid,source,messages,result['atoms'],targets)
-                    if len(result['atoms'])>original_count:
-                        recheck=await call(ctx,'coverage_recheck',dict(source=source,session_messages=messages,
-                            atoms=result['atoms'],source_units=units),COVERAGE_PROMPT,2048)
-                        journal.record_extraction_attempt(sid,'coverage_recheck',[],recheck)
-                        accounted=check_coverage(recheck,units,result['atoms'])
-                        # A successful second coverage check can resolve the
-                        # original extractor's completeness doubt. It cannot
-                        # bypass item validation or independent semantic review.
+                    proposed=await supplement_requests(ctx,journal,sid,source,messages,accepted,targets)
+                    additions=proposed[len(accepted):]
+                    if additions:
+                        ids=journal.append_supplement(sid,additions,'Source-located request supplementation')
+                        await review_items(ctx,journal,source,ids)
+                        coverage,accounted,_=await coverage_check('coverage_recheck')
                         complete=accounted
-                        coverage=recheck
                 except (ValueError,TypeError,KeyError) as exc:
+                    complete=False
                     accounted=False
                     journal.record_extraction_attempt(sid,'supplement_failed',[],dict(error=str(exc)))
-            complete=complete and accounted
             reason=result['reason']+'; '+coverage['reason']
             if not accounted:
                 reason+='; Program source-unit coverage guard marked incomplete'
+            journal.finish_coverage(sid,complete,reason)
         except (ValueError,TypeError,KeyError) as exc:
-            complete=False
-            reason='Coverage review unresolved: '+str(exc)
-        journal.split(sid,result['atoms'],complete,reason)
+            journal.finish_coverage(sid,False,'Coverage review unresolved: '+str(exc))
     except (ValueError,TypeError,KeyError) as exc:
         journal.pending_group(sid,str(exc))
         return
-    for item_id in list(journal.state['groups'][sid]['children']):
-        item=journal.state['items'][item_id]
-        if item['status']!='new':
-            continue
-        atom=item['atom']
-        refs={i:journal.state['sources'][i] for i in atom['source_ids']}
-        related=[r['atom'] for r in journal.state['facts'].values()
-                 if r['atom']['subject']==atom['subject'] and r['atom']['entity']==atom['entity'] and
-                 (r['atom']['slot']==atom['slot'] or
-                  {r['atom']['slot'],atom['slot']}<={'schedule','status'} or
-                  {r['atom']['slot'],atom['slot']}<={'project','deadline'})]
-        for old in related:
-            refs.update({i:journal.state['sources'][i] for i in old['source_ids']})
-        try:
-            review=await call(ctx,'review',dict(atom=atom,original_sources=refs,related=related,source_message=source),
-                '''Judge this atom independently. It need not encode unrelated claims
-from the same message. Check every assertion, slot, identity, applicability and
-date, including unsupported generalization, delivery/acceptance and old/new
-event identity. Reject bundled unrelated properties. Return exact object
-{verdict:supported|unsupported|uncertain,reason:short string}.''',1024)
-            if not isinstance(review,dict) or set(review)!={'verdict','reason'}:
-                raise ValueError('Review schema mismatch')
-            journal.review(item_id,review['verdict'],review['reason'])
-        except (ValueError,TypeError,KeyError) as exc:
-            journal.review(item_id,'uncertain',str(exc))
 
 
 class AtomicMemorySystem(ReviseMerge):
