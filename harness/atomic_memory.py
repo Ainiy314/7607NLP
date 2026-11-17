@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.2'
+VERSION='atomic-memory-v2.3'
 SLOTS={'residence','temporary_location','employer','role','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
@@ -37,6 +37,13 @@ def has_explicit_default_style(source):
     text=source['text'].casefold()
     return source['role']=='user' and bool(re.search(r'\b(answers?|replies|reply|responses?)\b',text)) and bool(
         re.search(r'\b(i (?:like|prefer)|my (?:usual |default )?preference|default|generally|usually)\b',text))
+
+
+def explicit_role_titles(text):
+    """Conservative English title cues; unmatched paraphrases stay pending."""
+    patterns=[r'\b(?:work(?:s|ed|ing)?|employed|serv(?:e|es|ed|ing))\s+as\s+(?:an?\s+)?(.+?)(?=\s+(?:at|for|with)\b|[.,;!?]|$)',
+              r'\b(?:job title|role|position)\s+(?:is|was|:)\s*(.+?)(?=\s+(?:at|for|with)\b|[.,;!?]|$)']
+    return [m.group(1).strip().casefold() for pattern in patterns for m in re.finditer(pattern,text,re.I)]
 
 
 def validate_atom(atom,sources):
@@ -83,6 +90,10 @@ def validate_atom(atom,sources):
         raise ValueError('Nonempty unique source IDs required')
     if any(i not in sources for i in ids):
         raise ValueError('Unknown source ID')
+    if atom['slot']=='role':
+        titles=[title for i in ids if sources[i]['role']=='user' for title in explicit_role_titles(sources[i]['text'])]
+        if not any(title and title in atom['text'].casefold() for title in titles):
+            raise ValueError('Role requires an explicit user-stated job title preserved in text; employment timing is not a role')
     if not isinstance(atom['supersedes'],list) or any(not isinstance(i,str) for i in atom['supersedes']) or len(set(atom['supersedes']))!=len(atom['supersedes']):
         raise ValueError('Explicit unique predecessor IDs required')
     if atom['slot']=='answer_style' and atom['scope']=='personal' and not all(

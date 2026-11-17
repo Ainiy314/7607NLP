@@ -2,6 +2,7 @@
 import json
 
 from harness import runtime
+from harness.atomic_coverage import source_units, check_coverage
 from harness.atomic_memory import AtomicMemory, SLOTS
 from harness.incremental_memory import bounded_sources
 from harness.revise_merge import ReviseMerge
@@ -15,6 +16,8 @@ silence. Preserve negation and conditional exceptions. An employer update suppli
 no new job title/manager. Do not conflate different projects or incidents.
 Employer-dependent roles use slot=role, an employer-qualified text and explicit
 event/history scope for that employer, never an unqualified personal role.
+role means an explicitly stated job title, not first-week or tenure information.
+Without a stated title, retain employer only; never label employment timing role.
 Trips use temporary_location with event scope and an explicit end date, kept
 separate from permanent residence; do not infer a return location.
 diet is the overall dietary pattern (e.g. vegetarian versus eating fish), not an
@@ -159,16 +162,25 @@ If not safely correctable, omit that index; it remains pending.''',8192)
         if type(complete) is not bool:
             raise ValueError('Extraction coverage must be boolean')
         try:
-            coverage=await call(ctx,'coverage',dict(source=source,session_messages=messages,atoms=result['atoms']),
+            units=source_units(source['text'])
+            coverage=await call(ctx,'coverage',dict(source=source,session_messages=messages,atoms=result['atoms'],source_units=units),
                 '''Check ONLY source, not independent content in session_messages.
 Check whether every independent useful user fact/constraint in source
 is represented, with subject, scope and dates preserved. Assistant advice is not
-a user fact. Return exact {complete:boolean,reason:short string}. Empty atoms
-are complete only if no useful assertion exists. Ambiguity is incomplete.''',512)
-            if not isinstance(coverage,dict) or set(coverage)!={'complete','reason'} or type(coverage['complete']) is not bool or not isinstance(coverage['reason'],str) or not coverage['reason'].strip():
-                raise ValueError('Invalid coverage review')
-            complete=complete and coverage['complete']
+a user fact. Independently account for EVERY supplied source unit, especially
+questions and task requests after personal facts. Never certify only the first
+clause. Return exact {complete:boolean,reason:string,units:[{id:integer,
+status:covered|irrelevant|uncertain,atom_indices:[integer],reason:string}]}.
+Each id occurs once. Covered needs existing zero-based atom indices that express
+ALL useful assertions in that unit. Irrelevant or uncertain uses []. A useful
+request without an atom is uncertain, never irrelevant. Ambiguity is incomplete.
+Source units are mechanical spans, not guaranteed single assertions.''',2048)
+            journal.record_extraction_attempt(sid,'coverage',[],coverage)
+            accounted=check_coverage(coverage,units,result['atoms'])
+            complete=complete and accounted
             reason=result['reason']+'; '+coverage['reason']
+            if not accounted:
+                reason+='; Program source-unit coverage guard marked incomplete'
         except (ValueError,TypeError,KeyError) as exc:
             complete=False
             reason='Coverage review unresolved: '+str(exc)

@@ -15,6 +15,12 @@ USER=json.loads((Path(__file__).resolve().parents[1]/'data/dev/dev_002.json').re
 SOURCES=bounded_sources(SimpleNamespace(user=USER,session_index=17))
 
 
+def coverage_fixture(data,complete=True,reason='Controlled coverage, not semantic proof'):
+    return dict(complete=complete,reason=reason,units=[dict(id=u['id'],
+        status='covered' if data['atoms'] else 'irrelevant',
+        atom_indices=list(range(len(data['atoms']))),reason=reason) for u in data['source_units']])
+
+
 def test_transient_windows_publish_lock_retries_without_changing_journal(tmp_path,monkeypatch):
     import harness.atomic_memory as module
     j=AtomicMemory(tmp_path,'2026-09-07')
@@ -203,7 +209,7 @@ async def test_orchestration_handles_invalid_sibling_and_uncertain_coverage_loca
             assert 'gold' not in data and len(data['session_messages'])==0
             return dict(atoms=[p,bad],complete=True,reason='Two assertions')
         if phase=='coverage':
-            return dict(complete=False,reason='Some independent condition unresolved')
+            return coverage_fixture(data,False,'Some independent condition unresolved')
         return dict(verdict='supported',reason='Diet is directly user-stated')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,'s01:4')
@@ -277,7 +283,7 @@ async def test_real_memory_store_continues_two_sessions_with_pending_cursor(tmp_
                    's11:4':atom('schedule','Piano Saturday afternoons.','s11:4',entity='piano')}
             return dict(atoms=[known[sid]] if sid in known else [],complete=True,reason='Controlled extraction for orchestration test')
         if phase=='coverage':
-            return dict(complete=True,reason='Controlled coverage; not live semantic proof')
+            return coverage_fixture(data)
         return dict(verdict='supported',reason='Controlled known atom')
     monkeypatch.setattr(system,'call',fake)
     ctx=SimpleNamespace(workspace=tmp_path,session_index=1,
@@ -297,7 +303,10 @@ async def test_real_memory_store_continues_two_sessions_with_pending_cursor(tmp_
     assert store.get_last_dream_cursor()==0
     text=(tmp_path/'USER.md').read_text()
     assert 'Eats fish' in text and 'Vegetarian' not in text and 'Saturday' in text
-    assert second['atomic_unresolved']['groups']==1
+    # The controlled extractor deliberately omits other task requests. The new
+    # coverage guard must retain those, as well as the first source, pending.
+    assert second['atomic_unresolved']['groups']>1
+    assert AtomicMemory(tmp_path,'2026-11-09').state['groups']['s11:0']['status']=='pending'
 
 
 @pytest.mark.parametrize('sid,text', [('s02:0','Prefers structured comparison tables.'),
@@ -407,7 +416,7 @@ async def test_one_repair_corrects_residence_classification_preserving_valid_sib
             assert data['accepted_independent_atoms']==[good]
             return dict(repairs=[dict(index=1,atoms=[corrected])],reason='Permanent home, not dated travel')
         if phase=='coverage':
-            return dict(complete=True,reason='Both independent source facts represented')
+            return coverage_fixture(data)
         return dict(verdict='supported',reason='Controlled original-source check')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,'s07:2')
@@ -438,7 +447,7 @@ async def test_repair_cannot_remove_valid_siblings_or_target_valid_index(tmp_pat
     async def fake(ctx,phase,data,prompt,limit):
         if phase=='extract': return dict(atoms=[good,bad],complete=True,reason='Explicit')
         if phase=='repair': return dict(repairs=[dict(index=0,atoms=[])],reason='Incorrectly target valid sibling')
-        if phase=='coverage': return dict(complete=False,reason='Unresolved location classification')
+        if phase=='coverage': return coverage_fixture(data,False,'Unresolved location classification')
         return dict(verdict='supported',reason='Controlled support')
     monkeypatch.setattr(system,'call',fake)
     await process_source(None,j,'s07:2')
