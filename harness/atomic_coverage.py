@@ -18,6 +18,18 @@ def words(text):
     return set(re.findall(r'[a-z]{3,}',text.casefold()))-STOP
 
 
+def is_request(text):
+    return bool(re.match(r'(?:how|what|when|where|why|which|can|could|would|please)\b',text,re.I))
+
+
+def request_matches(text,atoms):
+    if any(not isinstance(a,dict) or not isinstance(a.get('text'),str) for a in atoms):
+        return False
+    content=words(text)
+    linked=words(' '.join(a.get('text','') for a in atoms))
+    return bool(content) and len(content & linked)>=min(2,len(content))
+
+
 def check_coverage(result,units,atoms):
     if not isinstance(result,dict) or set(result)!={'complete','reason','units'} or type(result['complete']) is not bool or not isinstance(result['reason'],str) or not result['reason'].strip() or not isinstance(result['units'],list):
         raise ValueError('Coverage requires explicit source-unit accounting')
@@ -40,16 +52,26 @@ def check_coverage(result,units,atoms):
         if row['status']!='covered' and indices:
             raise ValueError('Uncovered unit cannot claim atom links')
         text=units[n]['text']
-        request=bool(re.match(r'(?:how|what|when|where|why|which|can|could|would|please)\b',text,re.I))
+        request=is_request(text)
         if row['status']=='uncertain' or (request and row['status']!='covered'):
             complete=False
         if request and row['status']=='covered':
             # Necessary lexical signal only. Paraphrases may conservatively stay
             # incomplete; overlap never establishes semantic correctness.
-            content=words(text)
-            linked=words(' '.join(atoms[i].get('text','') for i in indices))
-            if len(content & linked)<min(2,len(content)) or not content:
+            if not request_matches(text,[atoms[i] for i in indices]):
                 complete=False
     if seen!=set(range(len(units))):
         raise ValueError('Coverage omitted a source unit')
     return complete
+
+
+def uncovered_requests(result,units,atoms):
+    """Only valid accounting can nominate exact, explicit request spans."""
+    check_coverage(result,units,atoms)
+    targets=[]
+    for row in result['units']:
+        unit=units[row['id']]
+        if is_request(unit['text']) and (row['status']!='covered' or not request_matches(
+                unit['text'],[atoms[i] for i in row['atom_indices']])):
+            targets.append(unit)
+    return targets

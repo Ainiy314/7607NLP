@@ -2,7 +2,7 @@
 import json
 
 from harness import runtime
-from harness.atomic_coverage import source_units, check_coverage
+from harness.atomic_coverage import source_units, check_coverage, uncovered_requests, request_matches
 from harness.atomic_memory import AtomicMemory, SLOTS
 from harness.incremental_memory import bounded_sources
 from harness.revise_merge import ReviseMerge
@@ -52,6 +52,57 @@ for this email/shortlist/project must be task_requirement with its task scope.
 Irrelevant one-off adverts, printer incidents, street bands or observations are
 not useful personal constraints; coverage does not require storing this noise.
 '''
+
+COVERAGE_PROMPT='''Check ONLY source, not independent content in session_messages.
+Check whether every independent useful user fact/constraint in source
+is represented, with subject, scope and dates preserved. Assistant advice is not
+a user fact. Independently account for EVERY supplied source unit, especially
+questions and task requests after personal facts. Never certify only the first
+clause. Return exact {complete:boolean,reason:string,units:[{id:integer,
+status:covered|irrelevant|uncertain,atom_indices:[integer],reason:string}]}.
+Each id occurs once. Covered needs existing zero-based atom indices that express
+ALL useful assertions in that unit. Irrelevant or uncertain uses []. A useful
+request without an atom is uncertain, never irrelevant. Ambiguity is incomplete.
+Source units are mechanical spans, not guaranteed single assertions.'''
+
+
+async def supplement_requests(ctx,journal,sid,source,messages,atoms,targets):
+    """One append-only proposal; never edit accepted items or resolve pending runs."""
+    reply=await call(ctx,'supplement',dict(source=source,session_messages=messages,
+        uncovered_units=targets,existing_atoms=atoms,SLOTS=sorted(SLOTS)),
+        '''Propose ONLY missing task requirements from uncovered_units. The source
+and session_messages are reference context, not permission to extract other facts.
+A question/request can be stored as an original task_requirement, not an answer,
+completed work, accepted solution, ongoing obligation or global preference.
+Return exact {additions:[{unit_id:integer,atom:full atomic object}],reason:string}.
+Append only; never edit/remove/reorder existing_atoms or propose supersedes.
+Use user_fact/user/task_requirement with explicit task scope and cite source.id
+only. Do not repeat existing atoms. If not safely recoverable, additions=[].''',4096)
+    journal.record_extraction_attempt(sid,'supplement_response',[],reply)
+    if not isinstance(reply,dict) or set(reply)!={'additions','reason'} or not isinstance(reply['additions'],list) or len(reply['additions'])>8 or not isinstance(reply['reason'],str) or not reply['reason'].strip():
+        raise ValueError('Invalid bounded supplement response')
+    allowed={u['id']:u for u in targets}
+    scopes={'task:'+sid.split(':')[0]} | {a.get('scope') for a in atoms if isinstance(a,dict) and a.get('slot')=='task_requirement'}
+    additions=[]
+    rejected=[]
+    for entry in reply['additions']:
+        try:
+            if not isinstance(entry,dict) or set(entry)!={'unit_id','atom'} or type(entry['unit_id']) is not int or entry['unit_id'] not in allowed:
+                raise ValueError('Supplement target must be a nominated uncovered unit')
+            atom=entry['atom']
+            error=atom_error(atom,journal,sid)
+            if error: raise ValueError(error)
+            if atom['kind']!='user_fact' or atom['subject']!='user' or atom['slot']!='task_requirement' or atom['scope'] not in scopes or not atom['scope'].startswith('task:') or atom['source_ids']!=[sid] or atom['supersedes'] or atom['since'] is not None or atom['until'] is not None:
+                raise ValueError('Supplement must be a source-owned scoped request without replacement or dates')
+            if not request_matches(allowed[entry['unit_id']]['text'],[atom]):
+                raise ValueError('Supplement lacks minimum correspondence to its target request')
+            if atom in atoms or atom in additions:
+                raise ValueError('Duplicate supplement')
+            additions.append(atom)
+        except (ValueError,TypeError,KeyError) as exc:
+            rejected.append(dict(entry=entry,error=str(exc)))
+    journal.record_extraction_attempt(sid,'supplement_validated',additions,dict(rejected=rejected))
+    return atoms+additions
 
 
 async def call(ctx,phase,data,prompt,limit):
@@ -164,19 +215,27 @@ If not safely correctable, omit that index; it remains pending.''',8192)
         try:
             units=source_units(source['text'])
             coverage=await call(ctx,'coverage',dict(source=source,session_messages=messages,atoms=result['atoms'],source_units=units),
-                '''Check ONLY source, not independent content in session_messages.
-Check whether every independent useful user fact/constraint in source
-is represented, with subject, scope and dates preserved. Assistant advice is not
-a user fact. Independently account for EVERY supplied source unit, especially
-questions and task requests after personal facts. Never certify only the first
-clause. Return exact {complete:boolean,reason:string,units:[{id:integer,
-status:covered|irrelevant|uncertain,atom_indices:[integer],reason:string}]}.
-Each id occurs once. Covered needs existing zero-based atom indices that express
-ALL useful assertions in that unit. Irrelevant or uncertain uses []. A useful
-request without an atom is uncertain, never irrelevant. Ambiguity is incomplete.
-Source units are mechanical spans, not guaranteed single assertions.''',2048)
+                COVERAGE_PROMPT,2048)
             journal.record_extraction_attempt(sid,'coverage',[],coverage)
             accounted=check_coverage(coverage,units,result['atoms'])
+            targets=uncovered_requests(coverage,units,result['atoms'])
+            if targets:
+                original_count=len(result['atoms'])
+                try:
+                    result['atoms']=await supplement_requests(ctx,journal,sid,source,messages,result['atoms'],targets)
+                    if len(result['atoms'])>original_count:
+                        recheck=await call(ctx,'coverage_recheck',dict(source=source,session_messages=messages,
+                            atoms=result['atoms'],source_units=units),COVERAGE_PROMPT,2048)
+                        journal.record_extraction_attempt(sid,'coverage_recheck',[],recheck)
+                        accounted=check_coverage(recheck,units,result['atoms'])
+                        # A successful second coverage check can resolve the
+                        # original extractor's completeness doubt. It cannot
+                        # bypass item validation or independent semantic review.
+                        complete=accounted
+                        coverage=recheck
+                except (ValueError,TypeError,KeyError) as exc:
+                    accounted=False
+                    journal.record_extraction_attempt(sid,'supplement_failed',[],dict(error=str(exc)))
             complete=complete and accounted
             reason=result['reason']+'; '+coverage['reason']
             if not accounted:

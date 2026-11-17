@@ -1,0 +1,37 @@
+{
+  "status": "offline_verified_not_live_validated",
+  "schema": "atomic-memory-v2.4",
+  "api_calls": 0,
+  "new_cost_usd": 0,
+  "baseline": "artifacts/t15/atomic_d4",
+  "baseline_receipts_unchanged": true,
+  "input": "Original D4 s13:6 source and omitted-request extraction drafts",
+  "controlled_case": "Append expense-request atom, recheck coverage, independently review each atom, preserve original drafts and prior accepted employer",
+  "verification": {
+    "command": ".venv/Scripts/python.exe -m pytest tests -q -p no:cacheprovider --basetemp runs/pytest_atomic_v24_final -o asyncio_default_fixture_loop_scope=function",
+    "passed": 394,
+    "xfailed": 2,
+    "note": "Counts recorded from executed pytest output. New orchestration uses controlled provider stubs, not live API results or independent human review."
+  },
+  "limits": {
+    "supplement_calls_per_new_source": 1,
+    "max_additions": 8,
+    "coverage_rechecks": 1,
+    "supplemental_slot": "task_requirement",
+    "replacement_allowed": false,
+    "stored_pending_retry": false
+  },
+  "known_limits": [
+    "Explicit English request spans only; other unresolved assertions stay pending.",
+    "Lexical correspondence and coverage links do not establish semantic entailment.",
+    "Live behavior and future costs require a separately frozen, authorized diagnostic."
+  ],
+  "sha256": {
+    "harness/atomic_memory.py": "8631e2c3691c3ba4ca44bb2ff82ebfbab322ae88804fe827b5e3212c0dccf16c",
+    "harness/atomic_system.py": "253afd3d726524d89aafbdf9efc335e598a5561eed0a17265fc8b1c6bcd7c28a",
+    "harness/atomic_coverage.py": "429e22d3b05b65389810c8618a0fb32ba83c7891a7b692fd210660384ee22d17",
+    "tests/test_atomic_supplement.py": "b5c3e21fd58fac9b2c081b6038097683f3498e5322f88e843f1f8e2ffd37a577",
+    "tests/test_atomic_coverage.py": "feeee175eac6848f2af64484070b064170908e1d5a8ac575c5b5a69a68b1aed0",
+    "tests/test_atomic_memory_v2.py": "32cd1f63a3f69c31095bc4ab3231ecdc286b63cb75147e1e81b3f4e57b1be769"
+  }
+}
