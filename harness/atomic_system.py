@@ -26,6 +26,11 @@ remain independent and must never replace an established overall dietary pattern
 food_constraint uses ingredient identity, never self. Do not redundantly re-encode
 diet or allergy as food_constraint. Simple notes and snack ideas are task
 requirements. Employer excludes job title; split the employer-qualified role.
+Whole meat/fish avoidance and exceptions have one canonical diet representation,
+never separate food_constraint copies. Genuine allergies remain independent.
+supersedes may list only currently accepted atoms with exactly the same kind,
+subject, slot, entity and scope. Never list a dietary category constraint in a
+diet replacement. Do not delete other facts to force an update through.
 Use kind user_fact, assistant_history or accepted_plan. Assistant history needs
 assistant evidence; accepted_plan needs explicit USER acceptance and assistant
 plan evidence. Whole original messages are attached by code using source_ids;
@@ -77,7 +82,9 @@ completed work, accepted solution, ongoing obligation or global preference.
 Return exact {additions:[{unit_id:integer,atom:full atomic object}],reason:string}.
 Append only; never edit/remove/reorder existing_atoms or propose supersedes.
 Use user_fact/user/task_requirement with explicit task scope and cite source.id
-only. Do not repeat existing atoms. If not safely recoverable, additions=[].''',4096)
+only. Preserve a specifically requested action/output: generic writing help
+does not by itself preserve an explicit request for structure or an outline.
+Do not repeat existing atoms. If not safely recoverable, additions=[].''',4096)
     journal.record_extraction_attempt(sid,'supplement_response',[],reply)
     if not isinstance(reply,dict) or set(reply)!={'additions','reason'} or not isinstance(reply['additions'],list) or len(reply['additions'])>8 or not isinstance(reply['reason'],str) or not reply['reason'].strip():
         raise ValueError('Invalid bounded supplement response')
@@ -123,13 +130,14 @@ async def call(ctx,phase,data,prompt,limit):
 
 
 def atom_error(atom,journal,sid):
-    from harness.atomic_memory import validate_atom
+    from harness.atomic_memory import validate_atom, replacement_targets
     try:
         validate_atom(atom,journal.state['sources'])
         if sid not in atom['source_ids']:
             raise ValueError('Owning source message required')
         if any(journal.state['sources'][i]['order']>journal.state['sources'][sid]['order'] for i in atom['source_ids']):
             raise ValueError('Later-turn evidence prohibited')
+        replacement_targets(atom,journal.state)
     except (ValueError,TypeError,KeyError) as exc:
         return str(exc)
     return ''

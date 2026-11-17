@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.4'
+VERSION='atomic-memory-v2.5'
 SLOTS={'residence','temporary_location','employer','role','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
@@ -106,6 +106,12 @@ def validate_atom(atom,sources):
     if atom['slot']=='food_constraint' and (atom['entity']=='self' or re.search(
             r'\b(notes?|drafts?|summar(?:y|ies)|format|bullet|snack ideas)\b',atom['text'],re.I)):
         raise ValueError('Food constraint needs ingredient identity and no task/presentation requirement; split independently')
+    if atom['slot']=='food_constraint' and (atom['entity'] in {'meat','fish','all_meat','all_fish'} or re.search(
+            r'\b(?:avoids?|no|does not eat|do not eat|doesn.t eat|don.t eat)\s+(?:any\s+)?(?:meat|fish)\b',atom['text'],re.I)):
+        raise ValueError('Whole meat/fish dietary categories belong in diet; do not create independent duplicate food constraints. Allergies remain allergy atoms')
+    if atom['slot']=='food_constraint' and atom['scope']=='personal' and re.search(r'\b(all meals|every meal|always)\b',atom['text'],re.I) and not any(
+            re.search(r'\b(all meals|every meal|always)\b',sources[i]['text'],re.I) for i in ids if sources[i]['role']=='user'):
+        raise ValueError('Global food requirement needs explicit global scope; preserve allergy and task request separately')
     if atom['slot']=='employer' and re.search(r'\bworks?\s+as\b|\bjob title\b|\bas\s+(?:a|an)\b',atom['text'],re.I):
         raise ValueError('Employer atom cannot bundle job title; split employer-qualified role independently')
     roles={sources[i]['role'] for i in ids}
@@ -116,6 +122,21 @@ def validate_atom(atom,sources):
     if atom['kind']=='accepted_plan' and not {'user','assistant'}<=roles:
         raise ValueError('Acceptance requires both roles; semantics must also be reviewed')
     return max(sources[i]['order'] for i in ids)
+
+
+def replacement_targets(atom,state):
+    """Same checks before proposal repair and at commit; never drop foreign IDs."""
+    order=validate_atom(atom,state['sources'])
+    targets=[]
+    for predecessor in atom['supersedes']:
+        found=[(k,r) for k,r in state['facts'].items() if r['item_id']==predecessor]
+        if len(found)!=1:
+            raise ValueError('Predecessor is not a current accepted atom')
+        oldkey,old=found[0]
+        if any(old['atom'][field]!=atom[field] for field in ['kind','subject','slot','entity','scope']) or order<=old['source_order']:
+            raise ValueError('Cross-identity or non-newer replacement prohibited')
+        targets.append(oldkey)
+    return targets
 
 
 class AtomicMemory:
@@ -206,15 +227,7 @@ class AtomicMemory:
         previous=state['facts'].get(key)
         item.update(status='pending',reason=reason)
         if verdict=='supported':
-            targets=[]
-            for predecessor in atom['supersedes']:
-                found=[(k,r) for k,r in state['facts'].items() if r['item_id']==predecessor]
-                if len(found)!=1:
-                    raise ValueError('Predecessor is not a current accepted atom')
-                oldkey,old=found[0]
-                if any(old['atom'][field]!=atom[field] for field in ['kind','subject','slot','entity','scope']) or order<=old['source_order']:
-                    raise ValueError('Cross-identity or non-newer replacement prohibited')
-                targets.append(oldkey)
+            targets=replacement_targets(atom,state)
             if previous and order<=previous['source_order'] and atom!=previous['atom']:
                 item['reason']='Old/same-order conflicting evidence cannot replace accepted atom'
             else:

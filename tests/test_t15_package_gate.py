@@ -47,3 +47,18 @@ def test_regression_blocked_without_all_diagnostic_evidence(tmp_path,monkeypatch
         write(tmp_path/'semantic_audit.json',[dict(item_id='source#0',verdict='supported_at_commit')]*2)
     write(tmp_path/'delivery.json',delivery)
     with pytest.raises(ValueError,match='regression blocked'): package.regression_allowed()
+
+
+@pytest.mark.parametrize('change',['none','cost','calls','prior_cost','prior_calls'])
+def test_reallocation_includes_paid_d5_in_original_total(change):
+    from scripts import run_t15_v25_package as revised
+    plan=dict(prior_usage=dict(responses=94,uncached_estimate_usd=0.0661539),
+        phases=[dict(budget_usd=0.5,max_responses=160),dict(budget_usd=4.4,max_responses=1146)],
+        max_total_responses=1400,total_stop_threshold_usd=5)
+    if change=='cost': plan['phases'][1]['budget_usd']=4.5
+    elif change=='calls': plan['phases'][1]['max_responses']=1147
+    elif change=='prior_cost': plan['prior_usage']['uncached_estimate_usd']=0
+    elif change=='prior_calls': plan['prior_usage']['responses']=0
+    if change=='none': revised.check_allocation(plan)
+    else:
+        with pytest.raises(ValueError): revised.check_allocation(plan)
