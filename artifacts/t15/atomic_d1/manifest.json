@@ -1,0 +1,135 @@
+{
+  "status": "completed_with_target_failures",
+  "original_copy_receipts": [
+    {
+      "path": "plan.json",
+      "sha256": "a6bdfb963072e058ad62552940e30fa5cfd63b5b63946f3863bc50ed8648297a"
+    },
+    {
+      "path": "delivery.json",
+      "sha256": "4f6c7d364b872771f6a6ec59333490c1c53949248eefea48ee486f17a94317ae"
+    },
+    {
+      "path": "frozen_sources.zip",
+      "sha256": "a1e6c4cf37af87bbe7f90807f8c19732127cf94bd924168145f7e5ebe60bb8dc"
+    },
+    {
+      "path": "live/usage.json",
+      "sha256": "56643164c1bdb272523d4d2d2d9b54219d3cac25c186f62843780fe6500a6bcc"
+    },
+    {
+      "path": "live/result.json",
+      "sha256": "3262c50328a68f5273500f40c9a79520d0192e334521ce2b445082118d8091aa"
+    },
+    {
+      "path": "live/budget_status.json",
+      "sha256": "7f3973f1f52850c76a5993f1ba18c11e188d44c8f88f63fd0c01ef410bb0583a"
+    },
+    {
+      "path": "live/workspace/memory/atomic_journal.json",
+      "sha256": "733c5d62c8aa77c1a1eb396035c81443e12636b216b9e3d957c631143d919d8f"
+    },
+    {
+      "path": "live/after_s01_0.json",
+      "sha256": "6f09fc3be801dda739342457997299d6f71feac2c185f58c3aabc965f8fcc1b3"
+    },
+    {
+      "path": "live/after_s01_4.json",
+      "sha256": "90984c01a84727e2417c4f1896ca1ceb54f505471b89dee226404f5120048d75"
+    },
+    {
+      "path": "live/after_s02_0.json",
+      "sha256": "b117e3cb6711c8aa7a0d352a614595c6ebc4c1c5ddf2994feecad667a548bd9c"
+    },
+    {
+      "path": "live/after_s03_0.json",
+      "sha256": "d468a1b31cc25eef55401cfa0540726efc07bd085b34de2149fbbdb83b5484b7"
+    },
+    {
+      "path": "live/after_s03_2.json",
+      "sha256": "c52190f1ddcbb2b0222fa9016e43649e509f31f604b15acd175d3b20f609faf1"
+    },
+    {
+      "path": "live/after_s06_6.json",
+      "sha256": "ce18f3f5abeb5c6097bf5b91d818fd08cea287a2f3a80b7a1167988782db32dc"
+    },
+    {
+      "path": "live/after_s07_2.json",
+      "sha256": "632372444d1b6d8ee325f788db5c79db226a17385d4f58068ba4067756c04bef"
+    },
+    {
+      "path": "live/after_s07_4.json",
+      "sha256": "044ffaf53bc191002aab8cc16065d565b6ef1c4d2673d13d7389c1702389a10a"
+    },
+    {
+      "path": "live/after_s09_0.json",
+      "sha256": "eb6773801e3ee1f90e96e94546a0526daf2f878554662a335f53ff5efbe81b0b"
+    },
+    {
+      "path": "live/after_s09_2.json",
+      "sha256": "eb6773801e3ee1f90e96e94546a0526daf2f878554662a335f53ff5efbe81b0b"
+    },
+    {
+      "path": "live/after_s11_2.json",
+      "sha256": "9a8915ac8624b9788c7fb450a646438e31b5ac175da865f0f35b74c30c7e26e4"
+    },
+    {
+      "path": "live/after_s11_4.json",
+      "sha256": "4ddc500942fd920e027474105825d2d58f2d1b7f7e7d4b7dfc2903f92c9d3cfa"
+    },
+    {
+      "path": "live/after_s12_2.json",
+      "sha256": "19968aa2e18ceeb435b65d2b8f0283b9ea89e3303615f37821e1ee897c59f8b2"
+    },
+    {
+      "path": "live/after_s12_6.json",
+      "sha256": "a11a6403ce3fc1309c099c03b108a3cd5a4004450439de768ab816b77c9043c6"
+    },
+    {
+      "path": "live/after_s13_2.json",
+      "sha256": "63adb9e58a8902d882ac0ccabcba29f431552376ebff1f6e8ad7f6172e3ea8d8"
+    },
+    {
+      "path": "live/after_s13_6.json",
+      "sha256": "adef0b0448e208e08021fd41d45070b7031b21b4be9ea504cec6af67327976ac"
+    },
+    {
+      "path": "live/after_s14_2.json",
+      "sha256": "22a40f4f215780270f53bea9133ce5fe46ab5f5c7326ca127dd597b9ddc45930"
+    },
+    {
+      "path": "live/after_s14_6.json",
+      "sha256": "1dd35b690630a54e1fe917cd1c813d75507ea7c10444a303bd93465d90fdceee"
+    },
+    {
+      "path": "live/after_s17_0.json",
+      "sha256": "0ed571c40f02925976192d572ee391f1257d1ed73e8b99127429ee1be35e6c94"
+    },
+    {
+      "path": "live/after_s17_4.json",
+      "sha256": "d7bca821526e6fdca0f9849ee63ad9e7560667a10078c69b348976d0403d63df"
+    },
+    {
+      "path": "live/date_2026-11-24.json",
+      "sha256": "d7bca821526e6fdca0f9849ee63ad9e7560667a10078c69b348976d0403d63df"
+    },
+    {
+      "path": "live/date_2026-12-05.json",
+      "sha256": "776ea3fc187c24a78b93239dd95c864ddae40af7e0b728415dbdee53ccdd1842"
+    },
+    {
+      "path": "live/date_2026-12-10.json",
+      "sha256": "776ea3fc187c24a78b93239dd95c864ddae40af7e0b728415dbdee53ccdd1842"
+    },
+    {
+      "path": "live/date_2026-12-11.json",
+      "sha256": "9a5c8e0d08b030ff74b2b04e89ab49fa04e6691dbe3df3b011bd5e3fcac777a4"
+    }
+  ],
+  "omitted": [
+    "private configuration",
+    "API request payloads",
+    "session databases"
+  ],
+  "note": "D1 v2 evidence unchanged; v2.1 has not run."
+}

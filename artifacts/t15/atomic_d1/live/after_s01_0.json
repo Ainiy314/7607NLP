@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/answer_style/self; scope=personal; sources=s01:0] User prefers answers as short bullet points.\n",
+  "memory": "# Scoped task requirements and history\n- [accepted_plan; user/task_requirement/10k_training_plan; scope=task:s01; sources=s01:0,s01:1,s01:2] Four-week 10k training plan accepted with structure of 3 runs plus 2 optional cross-training days per week.\n"
+}

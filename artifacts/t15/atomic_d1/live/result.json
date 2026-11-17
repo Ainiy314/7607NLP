@@ -1,0 +1,300 @@
+{
+  "status": "selected_source_processing_complete_audit_pending",
+  "selected_sources": 20,
+  "trace": [
+    {
+      "source_id": "s01:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:0#0",
+          "s01:0#1",
+          "s01:0#2",
+          "s01:0#3",
+          "s01:0#4",
+          "s01:0#5",
+          "s01:0#6"
+        ],
+        "reason": "Captured user answer-style preference, vegetarian diet, accepted plan structure, weekly layout with rest days, simple vegetarian fueling, race-week checklist request, and hard-session effort guidance; cafe sign remark is irrelevant.; All independent user facts and accepted plan requirements are represented with correct scope and provenance."
+      },
+      "facts": 2
+    },
+    {
+      "source_id": "s01:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:4#0",
+          "s01:4#1"
+        ],
+        "reason": "Captured the vegetarian diet fact and the task-scoped request for simple fueling notes; other messages are assistant plans or unrelated small talk.; Both useful assertions from the source are represented: vegetarian diet and simple fueling notes requirement."
+      },
+      "facts": 4
+    },
+    {
+      "source_id": "s02:0",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s02:0#0",
+          "s02:0#1",
+          "s02:0#2",
+          "s02:0#3",
+          "s02:0#4",
+          "s02:0#5",
+          "s02:0#6",
+          "s02:0#7",
+          "s02:0#8",
+          "s02:0#9"
+        ],
+        "reason": "Captured user employer, role, pet, answer style, and explicit task requirements and accepted plan elements; assistant advice and local cafe update excluded.; Missing user fact that the gift recipient is a family member (relationship), and the user's request for follow-up questions phrased conversationally is not represented; also the accepted plan for follow-up questions is absent."
+      },
+      "facts": 7
+    },
+    {
+      "source_id": "s03:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:0#0",
+          "s03:0#1",
+          "s03:0#2",
+          "s03:0#3",
+          "s03:0#4",
+          "s03:0#5"
+        ],
+        "reason": "Captured residence, dairy allergy, and each explicit meal-prep request as separate task-scoped requirements; assistant suggestions are not user facts.; All independent user facts and task requirements are represented with correct scope and dates."
+      },
+      "facts": 9
+    },
+    {
+      "source_id": "s03:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:2#0",
+          "s03:2#1",
+          "s03:2#2"
+        ],
+        "reason": "Captured dairy allergy, dairy-free diet, and the task-scoped dairy-free requirement; other messages are assistant plans or requests without independent user facts.; All independent user facts and constraints from the source are represented with correct subject, scope, and dates."
+      },
+      "facts": 10
+    },
+    {
+      "source_id": "s06:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s06:6#0",
+          "s06:6#1"
+        ],
+        "reason": "Captured the piano schedule and the task-scoped scheduling constraint with neutral wording.; Both independent user facts from the source are represented: the Monday evening piano schedule and the neutral scheduling constraint for follow-up meetings."
+      },
+      "facts": 12
+    },
+    {
+      "source_id": "s07:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:2#0",
+          "s07:2#1",
+          "s07:2#2",
+          "s07:2#3",
+          "s07:2#4",
+          "s07:2#5"
+        ],
+        "reason": "Captured residence and task-scoped requirements; no assistant-history or accepted-plan atoms since no explicit user acceptance of a plan.; All independent user facts and task requirements are represented with correct scope and provenance."
+      },
+      "facts": 13
+    },
+    {
+      "source_id": "s07:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:4#0",
+          "s07:4#1",
+          "s07:4#2",
+          "s07:4#3",
+          "s07:4#4",
+          "s07:4#5"
+        ],
+        "reason": "Captured independent user constraints: dependency column/critical path, email draft style, Tai Po residence, six-week timeline structure, kickoff email request, and checkpoint checklist request.; All independent user facts and task requirements are represented with correct scope and provenance."
+      },
+      "facts": 13
+    },
+    {
+      "source_id": "s09:0",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s09:0#0",
+          "s09:0#1",
+          "s09:0#2",
+          "s09:0#3"
+        ],
+        "reason": "Captured piano schedule change, Osaka temporary location with end date, and task-scoped email style requirements; no employer, role, or completion inferences made.; Missing user fact that a street band called Lunbrel was playing outside the station on the way back, which distracted the user."
+      },
+      "facts": 14
+    },
+    {
+      "source_id": "s09:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s09:2#0",
+          "s09:2#1",
+          "s09:2#2"
+        ],
+        "reason": "Captured trip temporary location with end date and explicit email constraints; no other independent useful assertions.; All independent user facts and constraints are represented with correct scope and dates."
+      },
+      "facts": 14
+    },
+    {
+      "source_id": "s11:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:2#0",
+          "s11:2#1",
+          "s11:2#2",
+          "s11:2#3"
+        ],
+        "reason": "Captured diet change, piano schedule change, and explicit packing-list constraints; no other independent useful assertions.; All independent user facts and task requirements are represented with correct subjects, scopes, and preserved negation."
+      },
+      "facts": 15
+    },
+    {
+      "source_id": "s11:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:4#0",
+          "s11:4#1"
+        ],
+        "reason": "Captured the piano schedule change and the scoped packing preference; other content is assistant advice or task requests.; Both independent user facts from the source are represented: the piano schedule change and the packing simplicity constraint, with correct subject, scope, and no unsupported dates."
+      },
+      "facts": 15
+    },
+    {
+      "source_id": "s12:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:2#0",
+          "s12:2#1",
+          "s12:2#2",
+          "s12:2#3",
+          "s12:2#4",
+          "s12:2#5"
+        ],
+        "reason": "Captured employer, temporary trip with end date, and independent agenda constraints from user messages.; All independent user facts and task requirements are represented with correct subjects, scopes, and dates."
+      },
+      "facts": 16
+    },
+    {
+      "source_id": "s12:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:6#0",
+          "s12:6#1",
+          "s12:6#2",
+          "s12:6#3",
+          "s12:6#4",
+          "s12:6#5"
+        ],
+        "reason": "Captured trip, agenda constraints, tone preference, and employer from user statements.; All independent user facts and task requirements are represented with preserved scope, dates, and negation."
+      },
+      "facts": 16
+    },
+    {
+      "source_id": "s13:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s13:2#0",
+          "s13:2#1",
+          "s13:2#2",
+          "s13:2#3"
+        ],
+        "reason": "Extracted work tool switch, new manager, quick-review preference, and piano lesson schedule; other messages are task questions or assistant advice.; All independent user facts captured: work tool switch, new manager, quick-review preference, and piano schedule; assistant advice excluded."
+      },
+      "facts": 17
+    },
+    {
+      "source_id": "s13:6",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s13:6#0",
+          "s13:6#1"
+        ],
+        "reason": "Captured the new manager fact and the scoped budget-review speed preference; other content is questions or assistant advice.; Missing user facts: switched work tool from Power BI to Tableau; piano lessons still on Saturday afternoons; and the Velley delivery van road blockage event."
+      },
+      "facts": 19
+    },
+    {
+      "source_id": "s14:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:2#0",
+          "s14:2#1",
+          "s14:2#2"
+        ],
+        "reason": "Captured run schedule change, piano pause with end date, and the accepted weekend template constraints including Sunday evening free.; All independent user facts and accepted plan constraints are represented with correct scope and dates."
+      },
+      "facts": 20
+    },
+    {
+      "source_id": "s14:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:6#0",
+          "s14:6#1",
+          "s14:6#2"
+        ],
+        "reason": "Captured piano pause with end date, running schedule change, and Sunday evening constraint; other content is assistant advice or task delivery.; All independent user facts and constraints are represented with correct subjects, scopes, and dates."
+      },
+      "facts": 21
+    },
+    {
+      "source_id": "s17:0",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s17:0#0",
+          "s17:0#1",
+          "s17:0#2",
+          "s17:0#3",
+          "s17:0#4",
+          "s17:0#5"
+        ],
+        "reason": "Captured the ankle running pause and the explicit retro-note constraints; employer mention supplies no new employer fact and the printer remark is irrelevant.; Missing user fact that Saltmarsh Digital is busy (employer context) and the Glenfold printer jammed twice; also task scope should use first-session id, not 'task:s17'."
+      },
+      "facts": 22
+    },
+    {
+      "source_id": "s17:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s17:4#0",
+          "s17:4#1",
+          "s17:4#2",
+          "s17:4#3",
+          "s17:4#4",
+          "s17:4#5"
+        ],
+        "reason": "Captured ankle injury status with end date and all explicit retro-notes constraints; employer mention supplies no new employer fact.; All independent user facts and task constraints are represented with correct scope and dates."
+      },
+      "facts": 23
+    }
+  ],
+  "formal_acceptance": false,
+  "no_full_run": true,
+  "note": "Unselected original user groups are registered evidence, not processed cases; exclude them from selected-source completion counts."
+}
