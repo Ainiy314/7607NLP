@@ -2,7 +2,7 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- **当前交接入口**：[docs/ZIHAN_HANDOFF.md](docs/ZIHAN_HANDOFF.md)（2026-11-12）；`docs/HANDOVER.md` 为旧版分工记录
+- **当前交接入口**：[docs/ZIHAN_HANDOFF.md](docs/C_HANDOFF)（2026-11-12）；`docs/HANDOVER.md` 为旧版分工记录
 - 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
 - 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`

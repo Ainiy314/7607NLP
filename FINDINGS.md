@@ -291,6 +291,6 @@ T13 delivered (2026-11-12): implementation and development functional regression
 
 ### 交给 Zihan 前的独立准备（2026-11-12）
 
-新增 batch 零调用预览、JSON计划、按用户/重复轮换系统提交顺序；派生基线保留原版前置依赖并提前检查。方法英文稿已写入 REPORT_DRAFT 第4节。交接入口为 docs/ZIHAN_HANDOFF.md，打包工具 tools/build_handoff.py 仅收源码和选定证据，排除真实配置/会话库/环境。
+新增 batch 零调用预览、JSON计划、按用户/重复轮换系统提交顺序；派生基线保留原版前置依赖并提前检查。方法英文稿已写入 REPORT_DRAFT 第4节。当前实现和限制见 docs/T13_ACCEPTANCE.md、docs/T13_REVIEW.md、docs/T14_ACCEPTANCE.md；本地打包工具不属于项目运行依赖。
 
 离线代码检查发现正式计费风险：evaluate.py 使用主模型价格给汇总 token 计费，而可选 pro 裁决为混合模型；正式对比前必须改为逐 ledger 行按 model 计费。此项交给评测联调，不把现有汇总称作正确的混合模型成本。没有新增 API 调用；T12 独立长会话验证、T15 标准/预算冻结及正式实验均仍未完成。
