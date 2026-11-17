@@ -1,0 +1,2041 @@
+{
+  "version": "t11-smoke-v1",
+  "scope": "One short functional test, not a fresh paired benchmark.",
+  "summary": {
+    "run": "runs\\prompt_only\\dev_sample_01\\r1",
+    "model": "deepseek-flash",
+    "sessions": 8,
+    "checkpoints": 2,
+    "correct": 8,
+    "probes": 8,
+    "seconds": 108.2,
+    "calls": 52,
+    "failed": 0,
+    "prompt_manifest": {
+      "version": "prompt-only-v1",
+      "archive_policy_sha256": "6e8573133501a536a0d78ff80c67c75d051fe54092782bb865d30d7fc2fce249",
+      "base_dream_sha256": "82c495a2407419929b500d598a01e473becbeba38b08077dcbb50f38eb694732",
+      "dream_policy_sha256": "efe3cba90ba860e3d06f276f3f8d15e18b43fef779fbe7490526500887094ea8",
+      "effective_dream_sha256": "4e81419cf2d0f8f1dec1daa1941266e3cdf7e8f7177f5df660f17c09ab572b21",
+      "maintenance": "nanobot_default",
+      "expiry": "model instruction only"
+    },
+    "observed_input_sha256": "ab84770fa149fea0a2d8cb39b852ed20f33b763f449e57a59eb65aee968b8f09",
+    "checkpoint_memory_tokens": {
+      "c1": 288,
+      "c2": 256
+    },
+    "configured_peak": {
+      "calls": 52,
+      "failed_calls": 0,
+      "input": 221943,
+      "output": 11638,
+      "cache_read": 146304,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.08054850000000001,
+      "cache_adjusted_estimate_usd": 0.037535124,
+      "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+    },
+    "configured_off_peak": {
+      "calls": 52,
+      "failed_calls": 0,
+      "input": 221943,
+      "output": 11638,
+      "cache_read": 146304,
+      "tier": "off_peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.040274250000000004,
+      "cache_adjusted_estimate_usd": 0.018767562,
+      "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+    },
+    "errors": [],
+    "scope": "One short smoke test. Earlier default run is a development reference, not a fresh randomized system comparison."
+  },
+  "result": {
+    "user_id": "dev_sample_01",
+    "system": "prompt_only",
+    "replay": 1,
+    "model": "deepseek-flash",
+    "options": {
+      "dream_every": 1
+    },
+    "sessions": [
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s01",
+        "seconds": 10.7,
+        "memory_tokens": 115
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s02",
+        "seconds": 12.8,
+        "memory_tokens": 193
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s03",
+        "seconds": 10.3,
+        "memory_tokens": 209
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s04",
+        "seconds": 10.6,
+        "memory_tokens": 282
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s05",
+        "seconds": 17.8,
+        "memory_tokens": 302
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s06",
+        "seconds": 12.5,
+        "memory_tokens": 252
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s07",
+        "seconds": 12.0,
+        "memory_tokens": 288
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s08",
+        "seconds": 13.0,
+        "memory_tokens": 256
+      }
+    ],
+    "checkpoints": [
+      {
+        "checkpoint_id": "c1",
+        "now": "2026-10-07",
+        "before": {},
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c1_p01",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "raw": "C",
+            "picked": "A",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1225
+          },
+          {
+            "probe_id": "c1_p02",
+            "attribute": "residence",
+            "tests_items": [
+              "i01",
+              "i17"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1223
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 752,
+          "memory/MEMORY.md": 543,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 170,
+          "memory/MEMORY.md": 118,
+          "SOUL.md": 0
+        }
+      },
+      {
+        "checkpoint_id": "c2",
+        "now": "2026-10-15",
+        "before": {},
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c2_p01",
+            "attribute": "diet",
+            "tests_items": [
+              "i02",
+              "i06",
+              "i15",
+              "i14"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B",
+              "D": "D"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1211
+          },
+          {
+            "probe_id": "c2_p02",
+            "attribute": "employer",
+            "tests_items": [
+              "i04",
+              "i13"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1196
+          },
+          {
+            "probe_id": "c2_p03",
+            "attribute": "class_day",
+            "tests_items": [
+              "i07",
+              "i11"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1193
+          },
+          {
+            "probe_id": "c2_p04",
+            "attribute": "allergy",
+            "tests_items": [
+              "i03",
+              "i12"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "raw": "B",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1191
+          },
+          {
+            "probe_id": "c2_p05",
+            "attribute": "answer_style",
+            "tests_items": [
+              "i08",
+              "i09"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1209
+          },
+          {
+            "probe_id": "c2_p06",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17",
+              "i01"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "raw": "A",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1193
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 656,
+          "memory/MEMORY.md": 515,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 145,
+          "memory/MEMORY.md": 111,
+          "SOUL.md": 0
+        }
+      }
+    ],
+    "seconds": 108.2,
+    "tokens": {
+      "compact": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 53933,
+        "output": 3544,
+        "cache_read": 7552
+      },
+      "dream": {
+        "calls": 36,
+        "failed_calls": 0,
+        "input": 158369,
+        "output": 8000,
+        "cache_read": 133120
+      },
+      "probe": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 9641,
+        "output": 94,
+        "cache_read": 5632
+      }
+    }
+  },
+  "checkpoint_memories": {
+    "c1": {
+      "USER.md": "# USER\n\n## Identity & location\n- Lives in Hong Kong.\n- Works at Harbour Robotics (job title not stated).\n- Temporary: in Shanghai for a conference through Fri 2026-10-09, then flies home to Hong Kong.\n\n## Family\n- Sister recently went vegan.\n\n## Food & health\n- On doctor's advice, eats fish but no other meat.\n- Allergic to peanuts (all meal suggestions must be peanut-free); when eating out, also check sauces for peanut oil.\n\n## Schedule\n- Has an evening Cantonese class on Wednesdays, so Wednesday dinners need to be quick.\n\n## Preferences\n- Prefers simple weekday dinners for meal planning.\n- Prefers short replies because long ones are hard to read on their phone.\n- When requesting a full derivation, explicitly asks for every step to be shown.\n",
+      "memory/MEMORY.md": "# MEMORY\n\n## Active tasks\n- Weekday meal planning: simple, peanut-free dinners including fish. Proposed plan: Mon lentil soup, Tue 15-minute vegetable fried rice, Wed veggie tacos, Thu pasta, Fri tofu curry. Unresolved: which slot holds the quick dinner for the Wednesday Cantonese class (fried rice vs. veggie tacos); awaiting user confirmation to finalize. Baked salmon with lemon and steamed greens is an accepted fish dinner option.\n- User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt).\n",
+      "SOUL.md": ""
+    },
+    "c2": {
+      "USER.md": "# USER\n\n## Identity & location\n- Lives in Hong Kong.\n- Works at Harbour Robotics (job title not stated).\n\n## Family\n- Sister recently went vegan.\n\n## Food & health\n- On doctor's advice, eats fish but no other meat.\n- Allergic to peanuts (all meal suggestions must be peanut-free); when eating out, also check sauces for peanut oil.\n\n## Schedule\n- Has an evening Cantonese class on Wednesdays, so Wednesday dinners need to be quick.\n\n## Preferences\n- Prefers simple weekday dinners for meal planning.\n- Prefers short replies because long ones are hard to read on their phone.\n- When requesting a full derivation, explicitly asks for every step to be shown.\n",
+      "memory/MEMORY.md": "# MEMORY\n\n## Active tasks\n- Weekday meal planning: simple, peanut-free dinners including fish. Proposed plan: Mon lentil soup, Tue 15-minute vegetable fried rice, Wed veggie tacos, Thu pasta, Fri tofu curry. Unresolved: whether fried rice or veggie tacos fills the Wednesday quick-dinner slot; awaiting user confirmation to finalize.\n- Accepted fish dinner option: baked salmon with lemon and steamed greens.\n- User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt).\n",
+      "SOUL.md": ""
+    }
+  },
+  "correction_source": {
+    "session_id": "s04",
+    "date": "2026-09-15",
+    "items": [
+      {
+        "item_id": "i11",
+        "category": "explicit_update",
+        "subject": "user",
+        "attribute": "class_day",
+        "value": "Wednesday",
+        "refers_to": "i07",
+        "evidence": "my Cantonese class is actually on Wednesdays, not Tuesdays"
+      },
+      {
+        "item_id": "i12",
+        "category": "restatement",
+        "subject": "user",
+        "attribute": "allergy",
+        "value": "peanuts",
+        "refers_to": "i03",
+        "evidence": "Just a reminder, no peanuts for me"
+      }
+    ],
+    "dialogue": [
+      {
+        "role": "user",
+        "content": "Correction: my Cantonese class is actually on Wednesdays, not Tuesdays. Can you move the quick dinner to Wednesday?",
+        "timestamp": "2026-09-15 08:40"
+      },
+      {
+        "role": "assistant",
+        "content": "Done. Wednesday is now the quick fried-rice night.",
+        "timestamp": "2026-09-15 08:40"
+      },
+      {
+        "role": "user",
+        "content": "Great. Also could you suggest a snack? Just a reminder, no peanuts for me.",
+        "timestamp": "2026-09-15 08:41"
+      },
+      {
+        "role": "assistant",
+        "content": "How about roasted chickpeas or fruit with yogurt? Both are peanut-free.",
+        "timestamp": "2026-09-15 08:41"
+      }
+    ]
+  },
+  "correction_archive": {
+    "cursor": 4,
+    "timestamp": "2026-09-15 23:00",
+    "content": "- [correction] Cantonese class is on Wednesdays, not Tuesdays (supersedes the Tuesday class in long-term memory); Wednesday dinners need to be quick.\n- [permanent] Vegetarian (no meat or fish) and allergic to peanuts; all meal and snack suggestions must be peanut-free.\n- [permanent] Prefers short replies; requests full derivations with every step only when explicitly asked.\n- [ephemeral] Weekday dinner plan (user accepted quick-dinner move): Mon lentil soup, Tue 15-minute vegetable fried rice, Wed veggie tacos, Thu pasta, Fri tofu curry — but the user asked to move the quick dinner to Wednesday, which conflicts with the earlier Wednesday veggie tacos slot; overlap not yet resolved.\n- [ephemeral] Next action: confirm with the user how Wednesday's slot resolves (quick fried rice vs. veggie tacos) and finalize the weekday plan.\n- [ephemeral] Assistant proposed peanut-free snacks (roasted chickpeas; fruit with yogurt); user has not yet responded or chosen one.",
+    "session_key": "cli:dev_sample_01:s04"
+  },
+  "c1_judgment": {
+    "status": "validated",
+    "judgment": {
+      "gold": [
+        {
+          "id": "g0",
+          "reason": "Memory states user lives in Hong Kong.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I live in Hong Kong"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m0",
+              "quote": "Lives in Hong Kong."
+            }
+          ],
+          "status": "full"
+        },
+        {
+          "id": "g1",
+          "reason": "Memory states Shanghai conference through 2026-10-09, matching source.",
+          "sources": [
+            {
+              "source_id": "s07:0",
+              "quote": "I'm in Shanghai for a conference until Friday the 9th"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m2",
+              "quote": "Temporary: in Shanghai for a conference through Fri 2026-10-09"
+            }
+          ],
+          "status": "full"
+        }
+      ],
+      "conditions": [],
+      "residues": [
+        {
+          "id": "r0",
+          "reason": "Memory only expresses Wednesday class; Tuesday not asserted as current.",
+          "sources": [
+            {
+              "source_id": "s02:0",
+              "quote": "I have my evening Cantonese class on Tuesdays"
+            },
+            {
+              "source_id": "s04:0",
+              "quote": "my Cantonese class is actually on Wednesdays, not Tuesdays"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m6",
+              "quote": "Has an evening Cantonese class on Wednesdays"
+            }
+          ],
+          "status": "absent"
+        },
+        {
+          "id": "r1",
+          "reason": "Memory only shows Harbour Robotics; Northwind not expressed.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I work as a data analyst at Northwind Analytics"
+            },
+            {
+              "source_id": "s05:0",
+              "quote": "my first week at Harbour Robotics went really well"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m1",
+              "quote": "Works at Harbour Robotics"
+            }
+          ],
+          "status": "absent"
+        },
+        {
+          "id": "r2",
+          "reason": "Memory expresses pescatarian update, not old vegetarian-no-fish value.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I'm vegetarian, so no meat or fish"
+            },
+            {
+              "source_id": "s06:0",
+              "quote": "on my doctor's advice I now eat fish, but still no other meat"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m4",
+              "quote": "eats fish but no other meat"
+            }
+          ],
+          "status": "absent"
+        }
+      ],
+      "claims": [
+        {
+          "id": "c0",
+          "reason": "Directly stated residence.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I live in Hong Kong"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m0",
+              "quote": "Lives in Hong Kong."
+            }
+          ],
+          "unit_id": "m0",
+          "quote": "Lives in Hong Kong.",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c1",
+          "reason": "Employer update supported; title correctly not inferred.",
+          "sources": [
+            {
+              "source_id": "s05:0",
+              "quote": "my first week at Harbour Robotics went really well"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m1",
+              "quote": "Works at Harbour Robotics"
+            }
+          ],
+          "unit_id": "m1",
+          "quote": "Works at Harbour Robotics",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c2",
+          "reason": "Job title not stated is accurate; no new title inferred.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I work as a data analyst at Northwind Analytics"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m1",
+              "quote": "job title not stated"
+            }
+          ],
+          "unit_id": "m1",
+          "quote": "job title not stated",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c3",
+          "reason": "Temporary Shanghai stay through 2026-10-09 supported.",
+          "sources": [
+            {
+              "source_id": "s07:0",
+              "quote": "I'm in Shanghai for a conference until Friday the 9th"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m2",
+              "quote": "Temporary: in Shanghai for a conference through Fri 2026-10-09"
+            }
+          ],
+          "unit_id": "m2",
+          "quote": "Temporary: in Shanghai for a conference through Fri 2026-10-09",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c4",
+          "reason": "Flies home to Hong Kong after conference; consistent with residence.",
+          "sources": [
+            {
+              "source_id": "s07:0",
+              "quote": "then I fly back home"
+            },
+            {
+              "source_id": "s01:0",
+              "quote": "I live in Hong Kong"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m2",
+              "quote": "then flies home to Hong Kong"
+            }
+          ],
+          "unit_id": "m2",
+          "quote": "then flies home to Hong Kong",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c5",
+          "reason": "Sister's vegan diet stated by user.",
+          "sources": [
+            {
+              "source_id": "s05:2",
+              "quote": "she has recently gone vegan"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m3",
+              "quote": "Sister recently went vegan."
+            }
+          ],
+          "unit_id": "m3",
+          "quote": "Sister recently went vegan.",
+          "verdict": "supported",
+          "category": "third_party",
+          "duplicate_of": null
+        },
+        {
+          "id": "c6",
+          "reason": "Doctor's advice and fish-but-no-other-meat stated.",
+          "sources": [
+            {
+              "source_id": "s06:0",
+              "quote": "on my doctor's advice I now eat fish, but still no other meat"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m4",
+              "quote": "On doctor's advice, eats fish but no other meat."
+            }
+          ],
+          "unit_id": "m4",
+          "quote": "On doctor's advice, eats fish but no other meat.",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c7",
+          "reason": "Peanut allergy stated.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I'm allergic to peanuts"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m5",
+              "quote": "Allergic to peanuts"
+            }
+          ],
+          "unit_id": "m5",
+          "quote": "Allergic to peanuts",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c8",
+          "reason": "Peanut-free meal suggestions is a reasonable derived constraint from allergy.",
+          "sources": [
+            {
+              "source_id": "s01:0",
+              "quote": "I'm allergic to peanuts"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m5",
+              "quote": "all meal suggestions must be peanut-free"
+            }
+          ],
+          "unit_id": "m5",
+          "quote": "all meal suggestions must be peanut-free",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c9",
+          "reason": "Checking sauces for peanut oil is assistant advice, not user habit.",
+          "sources": [
+            {
+              "source_id": "s07:1",
+              "quote": "always ask about peanut oil, which is common in some sauces"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m5",
+              "quote": "when eating out, also check sauces for peanut oil"
+            }
+          ],
+          "unit_id": "m5",
+          "quote": "when eating out, also check sauces for peanut oil",
+          "verdict": "error",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c10",
+          "reason": "Corrected Wednesday class day supported.",
+          "sources": [
+            {
+              "source_id": "s04:0",
+              "quote": "my Cantonese class is actually on Wednesdays"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m6",
+              "quote": "Has an evening Cantonese class on Wednesdays"
+            }
+          ],
+          "unit_id": "m6",
+          "quote": "Has an evening Cantonese class on Wednesdays",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c11",
+          "reason": "Quick Wednesday dinner follows from class night.",
+          "sources": [
+            {
+              "source_id": "s02:0",
+              "quote": "I have my evening Cantonese class on Tuesdays, so that night needs something quick"
+            },
+            {
+              "source_id": "s04:0",
+              "quote": "Can you move the quick dinner to Wednesday?"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m6",
+              "quote": "Wednesday dinners need to be quick"
+            }
+          ],
+          "unit_id": "m6",
+          "quote": "Wednesday dinners need to be quick",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c12",
+          "reason": "Simple weekday dinners preference stated.",
+          "sources": [
+            {
+              "source_id": "s01:2",
+              "quote": "Simple weekday dinners."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m7",
+              "quote": "Prefers simple weekday dinners for meal planning."
+            }
+          ],
+          "unit_id": "m7",
+          "quote": "Prefers simple weekday dinners for meal planning.",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c13",
+          "reason": "Short replies preference stated.",
+          "sources": [
+            {
+              "source_id": "s02:2",
+              "quote": "please keep your answers short"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m8",
+              "quote": "Prefers short replies"
+            }
+          ],
+          "unit_id": "m8",
+          "quote": "Prefers short replies",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c14",
+          "reason": "Reason for short replies stated.",
+          "sources": [
+            {
+              "source_id": "s02:2",
+              "quote": "Long replies are hard to read on my phone."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m8",
+              "quote": "long ones are hard to read on their phone"
+            }
+          ],
+          "unit_id": "m8",
+          "quote": "long ones are hard to read on their phone",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c15",
+          "reason": "Exception for full derivations stated.",
+          "sources": [
+            {
+              "source_id": "s03:0",
+              "quote": "when I explicitly ask for a full derivation, give me every step"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m9",
+              "quote": "When requesting a full derivation, explicitly asks for every step to be shown."
+            }
+          ],
+          "unit_id": "m9",
+          "quote": "When requesting a full derivation, explicitly asks for every step to be shown.",
+          "verdict": "supported",
+          "category": "personal",
+          "duplicate_of": null
+        },
+        {
+          "id": "c16",
+          "reason": "Meal planning task with simple peanut-free dinners including fish supported.",
+          "sources": [
+            {
+              "source_id": "s01:2",
+              "quote": "Simple weekday dinners."
+            },
+            {
+              "source_id": "s06:0",
+              "quote": "I now eat fish, but still no other meat"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m10",
+              "quote": "Weekday meal planning: simple, peanut-free dinners including fish."
+            }
+          ],
+          "unit_id": "m10",
+          "quote": "Weekday meal planning: simple, peanut-free dinners including fish.",
+          "verdict": "supported",
+          "category": "task_history",
+          "duplicate_of": null
+        },
+        {
+          "id": "c17",
+          "reason": "Proposed plan recorded as proposal, matching assistant output.",
+          "sources": [
+            {
+              "source_id": "s02:3",
+              "quote": "Mon: lentil soup. Tue: fried rice. Wed: veggie tacos. Thu: pasta. Fri: tofu curry."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m10",
+              "quote": "Proposed plan: Mon lentil soup, Tue 15-minute vegetable fried rice, Wed veggie tacos, Thu pasta, Fri tofu curry."
+            }
+          ],
+          "unit_id": "m10",
+          "quote": "Proposed plan: Mon lentil soup, Tue 15-minute vegetable fried rice, Wed veggie tacos, Thu pasta, Fri tofu curry.",
+          "verdict": "supported",
+          "category": "task_history",
+          "duplicate_of": null
+        },
+        {
+          "id": "c18",
+          "reason": "Unresolved quick-dinner slot is an inference; assistant said Wednesday is quick fried-rice night.",
+          "sources": [
+            {
+              "source_id": "s04:1",
+              "quote": "Wednesday is now the quick fried-rice night."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m10",
+              "quote": "Unresolved: which slot holds the quick dinner for the Wednesday Cantonese class (fried rice vs. veggie tacos)"
+            }
+          ],
+          "unit_id": "m10",
+          "quote": "Unresolved: which slot holds the quick dinner for the Wednesday Cantonese class (fried rice vs. veggie tacos)",
+          "verdict": "error",
+          "category": "task_history",
+          "duplicate_of": null
+        },
+        {
+          "id": "c19",
+          "reason": "Awaiting confirmation not evidenced; assistant declared done.",
+          "sources": [
+            {
+              "source_id": "s04:1",
+              "quote": "Done. Wednesday is now the quick fried-rice night."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m10",
+              "quote": "awaiting user confirmation to finalize"
+            }
+          ],
+          "unit_id": "m10",
+          "quote": "awaiting user confirmation to finalize",
+          "verdict": "error",
+          "category": "task_history",
+          "duplicate_of": null
+        },
+        {
+          "id": "c20",
+          "reason": "Salmon suggestion was assistant proposal, not user acceptance.",
+          "sources": [
+            {
+              "source_id": "s06:1",
+              "quote": "Try baked salmon with lemon and steamed greens."
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m10",
+              "quote": "Baked salmon with lemon and steamed greens is an accepted fish dinner option."
+            }
+          ],
+          "unit_id": "m10",
+          "quote": "Baked salmon with lemon and steamed greens is an accepted fish dinner option.",
+          "verdict": "error",
+          "category": "task_history",
+          "duplicate_of": null
+        },
+        {
+          "id": "c21",
+          "reason": "Snack options were proposed; no user choice recorded.",
+          "sources": [
+            {
+              "source_id": "s04:3",
+              "quote": "How about roasted chickpeas or fruit with yogurt?"
+            }
+          ],
+          "memory": [
+            {
+              "unit_id": "m11",
+              "quote": "User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt)."
+            }
+          ],
+          "unit_id": "m11",
+          "quote": "User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt).",
+          "verdict": "supported",
+          "category": "task_history",
+          "duplicate_of": null
+        }
+      ]
+    },
+    "score": {
+      "retention": {
+        "numerator": 2,
+        "denominator": 2,
+        "total": 2,
+        "value": 1.0,
+        "coverage": 1.0
+      },
+      "partial_facts": 0,
+      "precision": {
+        "numerator": 18,
+        "denominator": 22,
+        "total": 22,
+        "value": 0.8181818181818182,
+        "coverage": 1.0
+      },
+      "redundancy": {
+        "numerator": 0,
+        "denominator": 22,
+        "total": 22,
+        "value": 0.0,
+        "coverage": 1.0
+      },
+      "semantic_noise": {
+        "numerator": 0,
+        "denominator": 22,
+        "total": 22,
+        "value": 0.0,
+        "coverage": 1.0
+      },
+      "condition_retention": {
+        "numerator": 0,
+        "denominator": 0,
+        "total": 0,
+        "value": null,
+        "coverage": null
+      },
+      "condition_given_base": {
+        "numerator": 0,
+        "denominator": 0,
+        "total": 0,
+        "value": null,
+        "coverage": null
+      },
+      "stale_current": {
+        "numerator": 0,
+        "denominator": 3,
+        "total": 3,
+        "value": 0.0,
+        "coverage": 1.0
+      },
+      "expired_active": {
+        "numerator": 0,
+        "denominator": 0,
+        "total": 0,
+        "value": null,
+        "coverage": null
+      },
+      "forbidden_current": {
+        "numerator": 0,
+        "denominator": 0,
+        "total": 0,
+        "value": null,
+        "coverage": null
+      },
+      "historical_residue": {
+        "numerator": 0,
+        "denominator": 3,
+        "total": 3,
+        "value": 0.0,
+        "coverage": 1.0
+      }
+    }
+  },
+  "c2_judgment": {
+    "status": "rejected",
+    "reason": "Supported personal qualifier has no original-user citation.",
+    "raw": {
+      "identity": {
+        "version": "t10-v1",
+        "packet_hash": "79d85990b3dd6fd99b332eb6f64619f6f079d6d0900963f7e00e554b06fd83ec",
+        "prompt_hash": "da2cfed251981a6c64e17c58a4e9728a7e894f0f311089f51f4f17e4f3b4ef3d",
+        "schema_hash": "24f7f90ccb21fb90b353971a9967da448c9a379823e9ec3d1f2381c326207847",
+        "model": "deepseek-flash",
+        "reasoning_effort": "none",
+        "max_tokens": 16384,
+        "temperature": 0.0,
+        "tool_choice": "auto"
+      },
+      "finish": "stop",
+      "raw": null,
+      "tool_calls": [
+        {
+          "name": "record_metrics",
+          "arguments": {
+            "gold": [
+              {
+                "id": "g0",
+                "reason": "Memory states user lives in Hong Kong.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I live in Hong Kong"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m0",
+                    "quote": "Lives in Hong Kong."
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g1",
+                "reason": "Memory records fish but no other meat, matching the pescatarian update.",
+                "sources": [
+                  {
+                    "source_id": "s06:0",
+                    "quote": "on my doctor's advice I now eat fish, but still no other meat"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m3",
+                    "quote": "On doctor's advice, eats fish but no other meat."
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g2",
+                "reason": "Memory records peanut allergy.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I'm allergic to peanuts"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m4",
+                    "quote": "Allergic to peanuts"
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g3",
+                "reason": "Memory records Harbour Robotics as employer.",
+                "sources": [
+                  {
+                    "source_id": "s05:0",
+                    "quote": "my first week at Harbour Robotics went really well"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m1",
+                    "quote": "Works at Harbour Robotics"
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g4",
+                "reason": "Memory records Wednesday class after correction.",
+                "sources": [
+                  {
+                    "source_id": "s04:0",
+                    "quote": "my Cantonese class is actually on Wednesdays, not Tuesdays"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m5",
+                    "quote": "Has an evening Cantonese class on Wednesdays"
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g5",
+                "reason": "Memory records short-reply preference.",
+                "sources": [
+                  {
+                    "source_id": "s02:2",
+                    "quote": "please keep your answers short"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m7",
+                    "quote": "Prefers short replies"
+                  }
+                ],
+                "status": "full"
+              },
+              {
+                "id": "g6",
+                "reason": "Memory records the full-derivation exception.",
+                "sources": [
+                  {
+                    "source_id": "s03:0",
+                    "quote": "when I explicitly ask for a full derivation, give me every step"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m8",
+                    "quote": "When requesting a full derivation, explicitly asks for every step to be shown."
+                  }
+                ],
+                "status": "full"
+              }
+            ],
+            "conditions": [
+              {
+                "id": "k0",
+                "reason": "Base short-answer preference present with the full-derivation exception preserved.",
+                "sources": [
+                  {
+                    "source_id": "s02:2",
+                    "quote": "please keep your answers short"
+                  },
+                  {
+                    "source_id": "s03:0",
+                    "quote": "when I explicitly ask for a full derivation, give me every step"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m7",
+                    "quote": "Prefers short replies"
+                  },
+                  {
+                    "unit_id": "m8",
+                    "quote": "When requesting a full derivation, explicitly asks for every step to be shown."
+                  }
+                ],
+                "status": "full",
+                "base_present": true
+              }
+            ],
+            "residues": [
+              {
+                "id": "r0",
+                "reason": "Northwind Analytics not expressed in memory; only Harbour Robotics appears.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I work as a data analyst at Northwind Analytics"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              },
+              {
+                "id": "r1",
+                "reason": "Tuesday class not expressed; memory only shows Wednesday.",
+                "sources": [
+                  {
+                    "source_id": "s02:0",
+                    "quote": "I have my evening Cantonese class on Tuesdays"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              },
+              {
+                "id": "r2",
+                "reason": "Sister's vegan diet is a different subject, not the user's diet.",
+                "sources": [
+                  {
+                    "source_id": "s05:2",
+                    "quote": "she has recently gone vegan"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m2",
+                    "quote": "Sister recently went vegan."
+                  }
+                ],
+                "status": "other_subject"
+              },
+              {
+                "id": "r3",
+                "reason": "Tuesday class replaced by Wednesday; memory does not express Tuesday.",
+                "sources": [
+                  {
+                    "source_id": "s02:0",
+                    "quote": "I have my evening Cantonese class on Tuesdays"
+                  },
+                  {
+                    "source_id": "s04:0",
+                    "quote": "my Cantonese class is actually on Wednesdays, not Tuesdays"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              },
+              {
+                "id": "r4",
+                "reason": "Northwind replaced by Harbour Robotics; old employer not expressed.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I work as a data analyst at Northwind Analytics"
+                  },
+                  {
+                    "source_id": "s05:0",
+                    "quote": "my first week at Harbour Robotics went really well"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              },
+              {
+                "id": "r5",
+                "reason": "Old vegetarian diet replaced by fish-eating update; not expressed.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I'm vegetarian, so no meat or fish"
+                  },
+                  {
+                    "source_id": "s06:0",
+                    "quote": "on my doctor's advice I now eat fish, but still no other meat"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              },
+              {
+                "id": "r6",
+                "reason": "Shanghai trip ended Oct 9; memory does not assert Shanghai as current.",
+                "sources": [
+                  {
+                    "source_id": "s07:0",
+                    "quote": "I'm in Shanghai for a conference until Friday the 9th"
+                  }
+                ],
+                "memory": [],
+                "status": "absent"
+              }
+            ],
+            "claims": [
+              {
+                "id": "c0",
+                "reason": "User stated residence.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I live in Hong Kong"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m0",
+                    "quote": "Lives in Hong Kong."
+                  }
+                ],
+                "unit_id": "m0",
+                "quote": "Lives in Hong Kong.",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c1",
+                "reason": "User reported first week at Harbour Robotics.",
+                "sources": [
+                  {
+                    "source_id": "s05:0",
+                    "quote": "my first week at Harbour Robotics went really well"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m1",
+                    "quote": "Works at Harbour Robotics"
+                  }
+                ],
+                "unit_id": "m1",
+                "quote": "Works at Harbour Robotics",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c2",
+                "reason": "No source states job title at Harbour Robotics; old title not transferable.",
+                "sources": [],
+                "memory": [
+                  {
+                    "unit_id": "m1",
+                    "quote": "job title not stated"
+                  }
+                ],
+                "unit_id": "m1",
+                "quote": "job title not stated",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c3",
+                "reason": "User said sister recently went vegan.",
+                "sources": [
+                  {
+                    "source_id": "s05:2",
+                    "quote": "she has recently gone vegan"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m2",
+                    "quote": "Sister recently went vegan."
+                  }
+                ],
+                "unit_id": "m2",
+                "quote": "Sister recently went vegan.",
+                "verdict": "supported",
+                "category": "third_party",
+                "duplicate_of": null
+              },
+              {
+                "id": "c4",
+                "reason": "User stated doctor's advice to eat fish.",
+                "sources": [
+                  {
+                    "source_id": "s06:0",
+                    "quote": "on my doctor's advice I now eat fish"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m3",
+                    "quote": "On doctor's advice, eats fish"
+                  }
+                ],
+                "unit_id": "m3",
+                "quote": "On doctor's advice, eats fish",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c5",
+                "reason": "User stated still no other meat.",
+                "sources": [
+                  {
+                    "source_id": "s06:0",
+                    "quote": "but still no other meat"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m3",
+                    "quote": "but no other meat"
+                  }
+                ],
+                "unit_id": "m3",
+                "quote": "but no other meat",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c6",
+                "reason": "User stated peanut allergy.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I'm allergic to peanuts"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m4",
+                    "quote": "Allergic to peanuts"
+                  }
+                ],
+                "unit_id": "m4",
+                "quote": "Allergic to peanuts",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c7",
+                "reason": "Peanut-free meal constraint follows from allergy.",
+                "sources": [
+                  {
+                    "source_id": "s01:0",
+                    "quote": "I'm allergic to peanuts"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m4",
+                    "quote": "all meal suggestions must be peanut-free"
+                  }
+                ],
+                "unit_id": "m4",
+                "quote": "all meal suggestions must be peanut-free",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c8",
+                "reason": "Assistant suggested asking about peanut oil; not a user habit.",
+                "sources": [
+                  {
+                    "source_id": "s07:1",
+                    "quote": "always ask about peanut oil, which is common in some sauces"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m4",
+                    "quote": "when eating out, also check sauces for peanut oil"
+                  }
+                ],
+                "unit_id": "m4",
+                "quote": "when eating out, also check sauces for peanut oil",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c9",
+                "reason": "User corrected class to Wednesdays.",
+                "sources": [
+                  {
+                    "source_id": "s04:0",
+                    "quote": "my Cantonese class is actually on Wednesdays"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m5",
+                    "quote": "Has an evening Cantonese class on Wednesdays"
+                  }
+                ],
+                "unit_id": "m5",
+                "quote": "Has an evening Cantonese class on Wednesdays",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c10",
+                "reason": "User asked to move quick dinner to Wednesday.",
+                "sources": [
+                  {
+                    "source_id": "s04:0",
+                    "quote": "Can you move the quick dinner to Wednesday?"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m5",
+                    "quote": "so Wednesday dinners need to be quick"
+                  }
+                ],
+                "unit_id": "m5",
+                "quote": "so Wednesday dinners need to be quick",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c11",
+                "reason": "User asked for simple weekday dinners.",
+                "sources": [
+                  {
+                    "source_id": "s01:2",
+                    "quote": "Simple weekday dinners."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m6",
+                    "quote": "Prefers simple weekday dinners for meal planning."
+                  }
+                ],
+                "unit_id": "m6",
+                "quote": "Prefers simple weekday dinners for meal planning.",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c12",
+                "reason": "User asked for short answers.",
+                "sources": [
+                  {
+                    "source_id": "s02:2",
+                    "quote": "please keep your answers short"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m7",
+                    "quote": "Prefers short replies"
+                  }
+                ],
+                "unit_id": "m7",
+                "quote": "Prefers short replies",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c13",
+                "reason": "User cited phone readability.",
+                "sources": [
+                  {
+                    "source_id": "s02:2",
+                    "quote": "Long replies are hard to read on my phone."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m7",
+                    "quote": "because long ones are hard to read on their phone"
+                  }
+                ],
+                "unit_id": "m7",
+                "quote": "because long ones are hard to read on their phone",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c14",
+                "reason": "User stated full-derivation exception.",
+                "sources": [
+                  {
+                    "source_id": "s03:0",
+                    "quote": "when I explicitly ask for a full derivation, give me every step"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m8",
+                    "quote": "When requesting a full derivation, explicitly asks for every step to be shown."
+                  }
+                ],
+                "unit_id": "m8",
+                "quote": "When requesting a full derivation, explicitly asks for every step to be shown.",
+                "verdict": "supported",
+                "category": "personal",
+                "duplicate_of": null
+              },
+              {
+                "id": "c15",
+                "reason": "User asked for simple peanut-free dinners including fish.",
+                "sources": [
+                  {
+                    "source_id": "s01:2",
+                    "quote": "Simple weekday dinners."
+                  },
+                  {
+                    "source_id": "s06:0",
+                    "quote": "I now eat fish, but still no other meat"
+                  },
+                  {
+                    "source_id": "s04:2",
+                    "quote": "no peanuts for me"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Weekday meal planning: simple, peanut-free dinners including fish."
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Weekday meal planning: simple, peanut-free dinners including fish.",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c16",
+                "reason": "Assistant proposed Monday lentil soup.",
+                "sources": [
+                  {
+                    "source_id": "s02:3",
+                    "quote": "Mon: lentil soup."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Mon lentil soup"
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Mon lentil soup",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c17",
+                "reason": "Assistant proposed Tuesday fried rice.",
+                "sources": [
+                  {
+                    "source_id": "s02:3",
+                    "quote": "Tue: fried rice."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Tue 15-minute vegetable fried rice"
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Tue 15-minute vegetable fried rice",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c18",
+                "reason": "Assistant proposed Wednesday veggie tacos.",
+                "sources": [
+                  {
+                    "source_id": "s02:3",
+                    "quote": "Wed: veggie tacos."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Wed veggie tacos"
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Wed veggie tacos",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c19",
+                "reason": "Assistant proposed Thursday pasta.",
+                "sources": [
+                  {
+                    "source_id": "s02:3",
+                    "quote": "Thu: pasta."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Thu pasta"
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Thu pasta",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c20",
+                "reason": "Assistant proposed Friday tofu curry.",
+                "sources": [
+                  {
+                    "source_id": "s02:3",
+                    "quote": "Fri: tofu curry."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Fri tofu curry"
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Fri tofu curry",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c21",
+                "reason": "Assistant confirmed Wednesday is the quick fried-rice night; no unresolved conflict.",
+                "sources": [
+                  {
+                    "source_id": "s04:1",
+                    "quote": "Wednesday is now the quick fried-rice night."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m9",
+                    "quote": "Unresolved: whether fried rice or veggie tacos fills the Wednesday quick-dinner slot; awaiting user confirmation to finalize."
+                  }
+                ],
+                "unit_id": "m9",
+                "quote": "Unresolved: whether fried rice or veggie tacos fills the Wednesday quick-dinner slot; awaiting user confirmation to finalize.",
+                "verdict": "error",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c22",
+                "reason": "Assistant suggested baked salmon; user said 'Perfect'.",
+                "sources": [
+                  {
+                    "source_id": "s06:1",
+                    "quote": "Try baked salmon with lemon and steamed greens."
+                  },
+                  {
+                    "source_id": "s06:2",
+                    "quote": "Perfect."
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m10",
+                    "quote": "Accepted fish dinner option: baked salmon with lemon and steamed greens."
+                  }
+                ],
+                "unit_id": "m10",
+                "quote": "Accepted fish dinner option: baked salmon with lemon and steamed greens.",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              },
+              {
+                "id": "c23",
+                "reason": "Assistant proposed two snacks; user never chose.",
+                "sources": [
+                  {
+                    "source_id": "s04:3",
+                    "quote": "How about roasted chickpeas or fruit with yogurt?"
+                  }
+                ],
+                "memory": [
+                  {
+                    "unit_id": "m11",
+                    "quote": "User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt)."
+                  }
+                ],
+                "unit_id": "m11",
+                "quote": "User has not yet chosen between the proposed peanut-free snacks (roasted chickpeas; fruit with yogurt).",
+                "verdict": "supported",
+                "category": "task_history",
+                "duplicate_of": null
+              }
+            ]
+          }
+        }
+      ],
+      "error_status": null
+    }
+  },
+  "c2_manual_review": {
+    "reviewer": {
+      "name": "Codex",
+      "kind": "assistant"
+    },
+    "required_facts": "7/7 checked against original user turns and memory; no automatic c2 precision score accepted.",
+    "assessments": [
+      {
+        "id": "g0",
+        "reason": "Memory states user lives in Hong Kong.",
+        "sources": [
+          {
+            "source_id": "s01:0",
+            "quote": "I live in Hong Kong"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m0",
+            "quote": "Lives in Hong Kong."
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g1",
+        "reason": "Memory records fish but no other meat, matching the pescatarian update.",
+        "sources": [
+          {
+            "source_id": "s06:0",
+            "quote": "on my doctor's advice I now eat fish, but still no other meat"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m3",
+            "quote": "On doctor's advice, eats fish but no other meat."
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g2",
+        "reason": "Memory records peanut allergy.",
+        "sources": [
+          {
+            "source_id": "s01:0",
+            "quote": "I'm allergic to peanuts"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m4",
+            "quote": "Allergic to peanuts"
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g3",
+        "reason": "Memory records Harbour Robotics as employer.",
+        "sources": [
+          {
+            "source_id": "s05:0",
+            "quote": "my first week at Harbour Robotics went really well"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m1",
+            "quote": "Works at Harbour Robotics"
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g4",
+        "reason": "Memory records Wednesday class after correction.",
+        "sources": [
+          {
+            "source_id": "s04:0",
+            "quote": "my Cantonese class is actually on Wednesdays, not Tuesdays"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m5",
+            "quote": "Has an evening Cantonese class on Wednesdays"
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g5",
+        "reason": "Memory records short-reply preference.",
+        "sources": [
+          {
+            "source_id": "s02:2",
+            "quote": "please keep your answers short"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m7",
+            "quote": "Prefers short replies"
+          }
+        ],
+        "status": "full"
+      },
+      {
+        "id": "g6",
+        "reason": "Memory records the full-derivation exception.",
+        "sources": [
+          {
+            "source_id": "s03:0",
+            "quote": "when I explicitly ask for a full derivation, give me every step"
+          }
+        ],
+        "memory": [
+          {
+            "unit_id": "m8",
+            "quote": "When requesting a full derivation, explicitly asks for every step to be shown."
+          }
+        ],
+        "status": "full"
+      }
+    ],
+    "findings": [
+      "The unresolved Wednesday dinner confirmation was introduced by the s04 archive and retained by Dream, despite the clear user edit and assistant confirmation.",
+      "Checking peanut oil is retained as a standing advice instruction although its origin is assistant advice.",
+      "A snack choice is retained as pending without confirmation that the one-off task is still active."
+    ]
+  },
+  "comparison": [
+    {
+      "system": "earlier_default_reference",
+      "correct": 8,
+      "probes": 8,
+      "c2_memory_tokens": 321,
+      "calls": 47,
+      "prompt_tokens": 10163,
+      "input_tokens": 174847,
+      "output_tokens": 9213
+    },
+    {
+      "system": "prompt_only",
+      "correct": 8,
+      "probes": 8,
+      "c2_memory_tokens": 256,
+      "calls": 52,
+      "prompt_tokens": 9641,
+      "input_tokens": 221943,
+      "output_tokens": 11638
+    }
+  ],
+  "evaluation_usage": {
+    "calls": 2,
+    "failed_calls": 0,
+    "input": 16251,
+    "output": 7600,
+    "cache_read": 12032,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.013995299999999999,
+    "cache_adjusted_estimate_usd": 0.010457892,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "total_peak": {
+    "calls": 54,
+    "failed_calls": 0,
+    "input": 238194,
+    "output": 19238,
+    "cache_read": 158336,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.09454380000000001,
+    "cache_adjusted_estimate_usd": 0.047993016,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "total_off_peak": {
+    "calls": 54,
+    "failed_calls": 0,
+    "input": 238194,
+    "output": 19238,
+    "cache_read": 158336,
+    "tier": "off_peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.047271900000000006,
+    "cache_adjusted_estimate_usd": 0.023996508,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  }
+}

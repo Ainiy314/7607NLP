@@ -142,6 +142,16 @@ class NanobotDefault(System):
         return {"dream": ["skipped (cadence)"]}
 
 
+class PromptOnly(NanobotDefault):
+    """Original maintenance/answering; only archive and Dream instructions change."""
+
+    name = "prompt_only"
+
+    async def setup(self, ctx: RunContext) -> None:
+        from harness.prompt_only import setup_prompts
+        setup_prompts(ctx)
+
+
 # ---------------------------------------------------------------------------- T4 baselines
 #
 # All baselines expose their memory through the same channel as nanobot: USER.md is a
@@ -320,7 +330,7 @@ from harness.ablations import ReviseMergeOverwrite, CurateMemNoSelection
 
 
 SYSTEMS: dict[str, type[System]] = {
-    cls.name: cls for cls in (NanobotDefault, AppendOnly, FullContext, Truncation, Summarization,
+    cls.name: cls for cls in (NanobotDefault, PromptOnly, AppendOnly, FullContext, Truncation, Summarization,
                             ReviseMerge, CurateMem, ReviseMergeOverwrite, CurateMemNoSelection)
 }
 
