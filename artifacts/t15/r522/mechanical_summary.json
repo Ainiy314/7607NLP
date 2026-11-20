@@ -1,0 +1,137 @@
+{
+  "status": "structural_audit_only_semantic_review_required",
+  "technical_checks": {
+    "input_hash_matches": true,
+    "exact_source_inventory": true,
+    "exact_user_groups": true,
+    "all_sessions": true,
+    "all_checkpoints": true,
+    "all_probes": true,
+    "exact_snapshots": true,
+    "no_evidence_errors": true
+  },
+  "technical_pass": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 28,
+  "snapshots": 22,
+  "user_groups": 83,
+  "group_counts": {
+    "split": 83
+  },
+  "item_counts": {
+    "committed": 220,
+    "pending": 4
+  },
+  "pending_groups": [],
+  "pending_items": [
+    {
+      "item_id": "s02:0#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Data analyst at Northwind Analytics.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Employer affiliation and trips require explicit event/history scope"
+    },
+    {
+      "item_id": "s08:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "holiday_break",
+        "scope": "task:s08",
+        "text": "Has roughly two weeks free after the November 1 deadline.",
+        "source_ids": [
+          "s08:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "The source says roughly two weeks free after 'the deadline' without stating November 1; the November 1 deadline is not in this message, and the atom also mislabels a temporary availability as a holiday_break schedule."
+    },
+    {
+      "item_id": "s10:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "No dairy for the user; others may have cheese or creamy sides, but the main spread should be easy to keep separate.",
+        "source_ids": [
+          "s10:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Other-diner/menu arrangements need task scope, not a persistent personal ingredient constraint"
+    },
+    {
+      "item_id": "s12:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "work_activity",
+        "entity": "first_week_at_saltmarsh_digital",
+        "scope": "history:s12",
+        "text": "First week at Saltmarsh Digital went really well.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "work_activity requires explicitly described work, not a first-week/tenure sentiment; no job title or work activity stated."
+    }
+  ],
+  "evidence_errors": [],
+  "wrong_answers": [],
+  "usage": {
+    "calls": 250,
+    "failed_calls": 0,
+    "input": 982459,
+    "output": 40387,
+    "cache_read": 631552,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.3432021000000001,
+    "cache_adjusted_estimate_usd": 0.1575258120000001,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_review": 35,
+    "atomic_coverage": 83,
+    "atomic_repair": 2,
+    "probe": 28,
+    "atomic_deadline_link_review": 1,
+    "atomic_metadata_repair": 1
+  },
+  "api_errors": 0,
+  "semantic_queue_count": 220,
+  "semantic_audit_complete": false,
+  "candidate_quality_pass": false,
+  "human_full_run_signoff": false,
+  "formal_acceptance": false,
+  "caveat": "Technical completion is not semantic correctness. Pending, omission, replacement and expiry targets require original-source audit."
+}

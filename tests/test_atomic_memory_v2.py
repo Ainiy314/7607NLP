@@ -303,10 +303,16 @@ async def test_real_memory_store_continues_two_sessions_with_pending_cursor(tmp_
     assert store.get_last_dream_cursor()==0
     text=(tmp_path/'USER.md').read_text()
     assert 'Eats fish' in text and 'Vegetarian' not in text and 'Saturday' in text
-    # The controlled extractor deliberately omits other task requests. The new
-    # coverage guard must retain those, as well as the first source, pending.
-    assert second['atomic_unresolved']['groups']>1
-    assert AtomicMemory(tmp_path,'2026-11-09').state['groups']['s11:0']['status']=='pending'
+    # Exact historical quotes now cover the omitted requests. The deliberately
+    # unresolved first source still prevents the cursor advancing; later clear
+    # state changes and source preservation must nevertheless continue.
+    assert second['atomic_unresolved']['groups']>=1
+    assert 'source_note' in (tmp_path/'memory/MEMORY.md').read_text()
+    state=AtomicMemory(tmp_path,'2026-11-09').state
+    assert state['groups']['s01:0']['status']=='pending'
+    assert state['groups']['s11:0']['status']=='split'
+    assert any(r['atom']['slot']=='source_note' and 's11:0' in r['atom']['source_ids']
+               for r in state['facts'].values())
 
 
 @pytest.mark.parametrize('sid,text', [('s02:0','Prefers structured comparison tables.'),

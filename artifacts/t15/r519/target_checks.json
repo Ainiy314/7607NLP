@@ -1,0 +1,30 @@
+{
+  "state_checks": {
+    "residence_updated_at_s07": true,
+    "friday_course_at_s09": true,
+    "saturday_course_at_s11": true,
+    "employer_updated_immediately_at_s12": true,
+    "old_role_not_promoted_to_new_employer": true,
+    "manager_updated_at_s13": true,
+    "work_tool_updated_at_s13": true,
+    "fish_diet_updated_at_s11": true,
+    "independent_allergy_retained": true,
+    "original_project_deadline_replaced": true,
+    "deadline_not_used_as_project_expiry": true,
+    "future_move_not_current_residence": true,
+    "shanghai_trip_expired_by_c3": true,
+    "piano_pause_at_c3": true,
+    "running_injury_at_s17": true,
+    "running_injury_expired_at_c5": true,
+    "running_schedule_retained_after_expiry": true,
+    "exact_history_has_every_original_user_unit": true
+  },
+  "all_state_checks_pass": true,
+  "literal_source_units": 187,
+  "expected_source_units": 187,
+  "missing_exact_units": [],
+  "literal_proof_errors": [],
+  "semantic_audit_required": true,
+  "formal_acceptance": false,
+  "warning": "Target checks are diagnostic string/identity checks, not entailment proof of every model atom. Original-source semantic audit remains mandatory."
+}

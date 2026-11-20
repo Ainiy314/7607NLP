@@ -19,6 +19,7 @@ REFERENCE_PERMISSION=re.compile(r'\b((?:the|this|that)\s+[a-z][a-z -]{0,30}?)\s+
 FLAG_DEADLINE=re.compile(r'\bI\s+want\s+(?:the|this)\s+([a-z][a-z -]{0,30}?)\s+to\s+flag\s+the\s+deadline\b',re.I)
 PREFERENCE=re.compile(r"\bI(?:['’]d| would)\s+rather\s+[^.!?]+[.!?]?",re.I)
 AVAILABLE=re.compile(r'\b('+DAY+r')\s+(?:can|may)\s+(?:stay|remain|be)\s+(?:open|free|available)\b',re.I)
+FIRST_WEEK=re.compile(r'(?i:\bmy\s+first\s+week\s+at\s+)([A-Z][A-Za-z0-9&.\'’-]*(?:\s+[A-Z][A-Za-z0-9&.\'’-]*){0,7})(?=\s+(?i:went|was|is|has|seems|feels)\b)')
 
 
 def is_future_move(text):
@@ -44,6 +45,28 @@ def propose_source_atoms(source,atoms,known_records):
     if source['role']!='user':
         return result,[]
     notes=[];records=list(known_records)
+    employment=list(FIRST_WEEK.finditer(source['text']))
+    if len(employment)==1:
+        company=employment[0].group(1)
+        existing=[(i,a) for i,a in enumerate(result) if isinstance(a,dict) and a.get('kind')=='user_fact'
+                  and a.get('subject')=='user' and a.get('slot')=='employer' and a.get('entity')=='self'
+                  and a.get('scope')=='personal' and company in a.get('text','')]
+        for index,atom in existing:
+            # Preserve replacement references, but never infer an exact start
+            # date or title from a first-week report. Original timing survives
+            # in dated source history. This draft still needs semantic review.
+            proposal=deepcopy(atom)
+            proposal.update(text='Works at '+company+'.',since=None,until=None)
+            result[index]=proposal
+            if proposal!=atom:notes.append(dict(index=index,kind='first_week_employer_only'))
+        if not existing:
+            previous=[r for r in records if all(r['atom'].get(k)==v for k,v in dict(
+                kind='user_fact',subject='user',slot='employer',entity='self',scope='personal').items())]
+            if len(previous)<=1:
+                result.append(dict(kind='user_fact',subject='user',slot='employer',entity='self',scope='personal',
+                    text='Works at '+company+'.',source_ids=[source['id']],since=None,until=None,
+                    supersedes=[r['item_id'] for r in previous]))
+                notes.append(dict(index=len(result)-1,kind='explicit_first_week_employer_update'))
     preferences=list(PREFERENCE.finditer(source['text']))
     if len(preferences)==1:
         literal=preferences[0].group(0)
@@ -57,6 +80,15 @@ def propose_source_atoms(source,atoms,known_records):
         weekday=availability[0].group(1).casefold()
         units=[u for u in source_units(source['text']) if availability[0].group(0) in u['text']]
         for index,atom in enumerate(result):
+            if isinstance(atom,dict) and atom.get('slot')=='schedule' and atom.get('scope')=='personal':
+                # A merged schedule draft can smuggle in a stronger calendar
+                # claim even when its main activity has the correct weekday.
+                # Remove only a trailing unsupported empty-calendar clause;
+                # the original conditional remains in exact source history.
+                tail=re.compile(r'(?:\s*[;,]\s*|\s+(?:and|so)\s+)'+re.escape(weekday)+r'\s+(?:is\s+(?:now\s+)?|now\s+)(?:open|free|available)[.!]?\s*$',re.I)
+                text=tail.sub('',atom.get('text','')).rstrip(' .;')+'.'
+                if text!=atom.get('text') and tail.search(atom.get('text','')):
+                    atom['text']=text;notes.append(dict(index=index,kind='remove_unsupported_empty_calendar_tail'))
             if len(units)==1 and isinstance(atom,dict) and atom.get('slot')=='schedule' and atom.get('scope')=='personal' and atom.get('entity','').casefold()==weekday and not atom.get('supersedes'):
                 try:
                     result[index]=source_note(source,units[0]);notes.append(dict(index=index,kind='permission_is_not_empty_calendar_state'))
@@ -69,7 +101,9 @@ def propose_source_atoms(source,atoms,known_records):
         if not isinstance(atom,dict) or atom.get('kind')!='user_fact' or atom.get('slot')!='allergy' or 'source_ids' not in atom:
             continue
         prior=[r for r in records if all(r['atom'].get(k)==atom.get(k) for k in ['kind','subject','slot','entity','scope'])]
-        if len(prior)==1 and 'allerg' not in source['text'].casefold() and atom.get('entity','').replace('_',' ') in source['text'].casefold():
+        anchors=(words(prior[0]['atom']['text'])-words('allergy allergic avoids user no intolerance constraint')) if len(prior)==1 else set()
+        same_ingredient=bool(anchors & words(source['text']))
+        if len(prior)==1 and 'allerg' not in source['text'].casefold() and same_ingredient:
             ids=list(dict.fromkeys([source['id'],*atom['source_ids'],*prior[0]['atom']['source_ids']]))
             if ids!=atom['source_ids']:
                 atom['source_ids']=ids;notes.append(dict(index=index,kind='retain_prior_allergy_evidence_for_reference'))

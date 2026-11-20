@@ -1,0 +1,9 @@
+{
+  "options": 36,
+  "evidence_sections": 46,
+  "metadata": "17会话；5检查点。原始输入：current_exact_input。最终协议资格：待组内确认。",
+  "selected_runs": 20,
+  "headless_browser_render": true,
+  "human_verdicts_created": 0,
+  "api_calls": 0
+}

@@ -1,0 +1,4422 @@
+[
+  {
+    "item_id": "s01:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "answer_style",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Prefers answers as short bullet points.",
+      "source_ids": [
+        "s01:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:0",
+        "role": "user",
+        "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+        "timestamp": "2026-09-07 14:02",
+        "order": 0
+      }
+    ],
+    "model_reason": "User explicitly states a general preference for short bullet-point answers, matching personal answer_style.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Wants a four-week 10k training plan.",
+      "source_ids": [
+        "s01:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:0",
+        "role": "user",
+        "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+        "timestamp": "2026-09-07 14:02",
+        "order": 0
+      }
+    ],
+    "model_reason": "User explicitly requests a four-week 10k training plan; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Wants the weekly layout of the four-week 10k training plan with rest days marked.",
+      "source_ids": [
+        "s01:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:2",
+        "role": "user",
+        "text": "That structure works. Can you give me the weekly layout with rest days marked?",
+        "timestamp": "2026-09-07 14:07",
+        "order": 2
+      }
+    ],
+    "model_reason": "User explicitly requests weekly layout with rest days marked for the four-week 10k plan; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "diet",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Vegetarian; does not eat meat or fish.",
+      "source_ids": [
+        "s01:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s01:4",
+        "role": "user",
+        "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+        "timestamp": "2026-09-07 14:11",
+        "order": 4
+      }
+    ],
+    "model_reason": "User explicitly states being vegetarian and avoiding meat or fish; personal diet fact with self entity.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Wants any fueling notes kept simple.",
+      "source_ids": [
+        "s01:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:4",
+        "role": "user",
+        "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+        "timestamp": "2026-09-07 14:11",
+        "order": 4
+      }
+    ],
+    "model_reason": "Source s01:4 explicitly asks to keep fueling notes simple; scoped task requirement for the 10k plan.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Asked what the hard sessions should feel like.",
+      "source_ids": [
+        "s01:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:6",
+        "role": "user",
+        "text": "By the way, the cafe downstairs, Corgrove, repainted its sign again. What should the hard sessions feel like?",
+        "timestamp": "2026-09-07 14:12",
+        "order": 6
+      }
+    ],
+    "model_reason": "User explicitly asked what the hard sessions should feel like; a scoped task requirement for the 10k plan.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s01:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Wants a final race-week checklist added to the four-week 10k training plan.",
+      "source_ids": [
+        "s01:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s01:8",
+        "role": "user",
+        "text": "Can you add a final race-week checklist?",
+        "timestamp": "2026-09-07 14:16",
+        "order": 8
+      }
+    ],
+    "model_reason": "User explicitly asks to add a final race-week checklist to the four-week 10k training plan; scoped task requirement with correct entity and source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "employer",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Works at Northwind Analytics.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "model_reason": "User explicitly states working at Northwind Analytics; employer slot with personal scope is supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "role",
+      "entity": "self",
+      "scope": "history:s02:0",
+      "text": "Data analyst at Northwind Analytics.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "model_reason": "User explicitly states working as a data analyst at Northwind Analytics; employer-qualified role with history scope matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:0#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "pet",
+      "entity": "tofu",
+      "scope": "personal",
+      "text": "Has a cat named Tofu.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "model_reason": "User explicitly states having a cat named Tofu; personal pet fact with entity tofu.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:0#3",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "model_reason": "User explicitly requests help brainstorming a birthday gift for a family member, starting with gift categories and examples; correctly scoped as a task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:0#4",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants a structured shortlist to compare gift options.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "model_reason": "User explicitly requests a structured shortlist to compare gift options; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Prefers a budget-first shortlist for the birthday gift options.",
+      "source_ids": [
+        "s02:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:2",
+        "role": "user",
+        "text": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+        "timestamp": "2026-09-10 13:54",
+        "order": 12
+      }
+    ],
+    "model_reason": "User explicitly says a budget-first shortlist works, a scoped task requirement for the gift shortlist.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants the gift categories turned into a table with one safe and one more distinctive idea per category.",
+      "source_ids": [
+        "s02:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:2",
+        "role": "user",
+        "text": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+        "timestamp": "2026-09-10 13:54",
+        "order": 12
+      }
+    ],
+    "model_reason": "User explicitly asks to turn categories into a table with one safe and one distinctive idea per category; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants a 'low-clutter' flag added to the birthday gift shortlist table.",
+      "source_ids": [
+        "s02:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:4",
+        "role": "user",
+        "text": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
+        "timestamp": "2026-09-10 13:56",
+        "order": 14
+      }
+    ],
+    "model_reason": "User explicitly asks to add a 'low-clutter' flag to the table; scoped task requirement, no bundled unrelated claims.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Asked which two gift options are safest if exact tastes are unknown.",
+      "source_ids": [
+        "s02:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:4",
+        "role": "user",
+        "text": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
+        "timestamp": "2026-09-10 13:56",
+        "order": 14
+      }
+    ],
+    "model_reason": "User explicitly asked which two gift options are safest if exact tastes are unknown; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants a short list of follow-up questions to ask about the gift without making it feel like a survey.",
+      "source_ids": [
+        "s02:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:6",
+        "role": "user",
+        "text": "Good. Could you write a short list of follow-up questions I could ask without making the gift feel like a survey?",
+        "timestamp": "2026-09-10 13:59",
+        "order": 16
+      }
+    ],
+    "model_reason": "User explicitly requests a short list of follow-up questions to ask without making the gift feel like a survey; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Asked whether strong scents or noisy parts should be flagged as a possible issue if gifts might get opened around pets.",
+      "source_ids": [
+        "s02:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:8",
+        "role": "user",
+        "text": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+        "timestamp": "2026-09-10 14:04",
+        "order": 18
+      }
+    ],
+    "model_reason": "Original user question asks whether to flag strong scents/noisy parts for pets; recorded as scoped task requirement, preserving the question.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s02:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants a final three-item shortlist with a backup.",
+      "source_ids": [
+        "s02:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s02:8",
+        "role": "user",
+        "text": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+        "timestamp": "2026-09-10 14:04",
+        "order": 18
+      }
+    ],
+    "model_reason": "User explicitly requests a final three-item shortlist with a backup; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "residence",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Lives in Sheung Wan.",
+      "source_ids": [
+        "s03:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s03:0",
+        "role": "user",
+        "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+        "timestamp": "2026-09-13 09:49",
+        "order": 20
+      }
+    ],
+    "model_reason": "User explicitly states living in Sheung Wan; personal residence fact with self entity.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Wants help planning a week of simple meal-prep lunches.",
+      "source_ids": [
+        "s03:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:0",
+        "role": "user",
+        "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+        "timestamp": "2026-09-13 09:49",
+        "order": 20
+      }
+    ],
+    "model_reason": "Original user request explicitly asks for help planning a week of simple meal-prep lunches; scoped task requirement is accurate.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "allergy",
+      "entity": "dairy",
+      "scope": "personal",
+      "text": "Allergic to dairy.",
+      "source_ids": [
+        "s03:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:2",
+        "role": "user",
+        "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+        "timestamp": "2026-09-13 09:52",
+        "order": 22
+      }
+    ],
+    "model_reason": "User explicitly states dairy allergy; personal allergy fact with entity dairy is directly supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Wants all meal-prep lunches kept dairy-free.",
+      "source_ids": [
+        "s03:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:2",
+        "role": "user",
+        "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+        "timestamp": "2026-09-13 09:52",
+        "order": 22
+      }
+    ],
+    "model_reason": "User explicitly requests dairy-free for the meal-prep task; scoped task requirement matches source s03:2.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Wants the lunch plan turned into a Sunday prep order.",
+      "source_ids": [
+        "s03:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:4",
+        "role": "user",
+        "text": "Sorry for the slow reply — the Sorstead printer on our floor jammed twice. Could you turn the lunch plan into a Sunday prep order?",
+        "timestamp": "2026-09-13 09:56",
+        "order": 24
+      }
+    ],
+    "model_reason": "User explicitly asks to turn the lunch plan into a Sunday prep order; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Asked for a shopping list for the planned lunches.",
+      "source_ids": [
+        "s03:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:6",
+        "role": "user",
+        "text": "Can you give me a shopping list for those lunches?",
+        "timestamp": "2026-09-13 10:01",
+        "order": 26
+      }
+    ],
+    "model_reason": "User explicitly asked for a shopping list for the planned lunches; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s03:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Asked what to swap if they get bored of one lunch in the meal-prep plan.",
+      "source_ids": [
+        "s03:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s03:8",
+        "role": "user",
+        "text": "What should I swap if I get bored of one lunch?",
+        "timestamp": "2026-09-13 10:04",
+        "order": 28
+      }
+    ],
+    "model_reason": "User question about lunch swaps is a scoped task requirement for the meal-prep task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "Needs to draft interview questions for a small user study and wants help building a short, usable set.",
+      "source_ids": [
+        "s04:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:0",
+        "role": "user",
+        "text": "I need to draft interview questions for a small user study. Could you help me build a short, usable set? the cafe downstairs, Quilmora, repainted its sign again",
+        "timestamp": "2026-09-17 14:30",
+        "order": 30
+      }
+    ],
+    "model_reason": "User explicitly requests drafting interview questions for a small user study and help building a short usable set; scoped task requirement, cafe remark excluded.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "work_activity",
+      "entity": "self",
+      "scope": "history:s04:2",
+      "text": "Currently forecasting weekly demand for a grocery chain.",
+      "source_ids": [
+        "s04:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:2",
+        "role": "user",
+        "text": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+        "timestamp": "2026-09-17 14:33",
+        "order": 32
+      }
+    ],
+    "model_reason": "User explicitly states currently forecasting weekly demand for a grocery chain; work_activity with history scope matches.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "The study is about how people review weekly forecasts.",
+      "source_ids": [
+        "s04:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:2",
+        "role": "user",
+        "text": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+        "timestamp": "2026-09-17 14:33",
+        "order": 32
+      }
+    ],
+    "model_reason": "Exact user statement about the study, scoped to the task as input.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "Wants interview questions that get at trust, corrections, and handoff.",
+      "source_ids": [
+        "s04:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:2",
+        "role": "user",
+        "text": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+        "timestamp": "2026-09-17 14:33",
+        "order": 32
+      }
+    ],
+    "model_reason": "User explicitly requests interview questions covering trust, corrections, and handoff; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "manager",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Manager is Grace Lin.",
+      "source_ids": [
+        "s04:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s04:4",
+        "role": "user",
+        "text": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+        "timestamp": "2026-09-17 14:37",
+        "order": 34
+      }
+    ],
+    "model_reason": "User explicitly states their manager is Grace Lin; personal manager fact with self entity is directly supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "Wants the interview questions made less leading and probes added.",
+      "source_ids": [
+        "s04:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:4",
+        "role": "user",
+        "text": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+        "timestamp": "2026-09-17 14:37",
+        "order": 34
+      }
+    ],
+    "model_reason": "Explicit user request in s04:4 to make questions less leading and add probes; scoped task requirement, independent of manager mention.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "Wants a short opening and closing script for the user study, without over-explaining the forecast.",
+      "source_ids": [
+        "s04:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:6",
+        "role": "user",
+        "text": "Could you also suggest a short opening and closing script? I don’t want to over-explain the forecast.",
+        "timestamp": "2026-09-17 14:40",
+        "order": 36
+      }
+    ],
+    "model_reason": "Direct user request for a short opening/closing script without over-explaining the forecast, scoped to the user study task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s04:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "interview_questions_user_study",
+      "scope": "task:s04",
+      "text": "Wants the final set compressed to five core questions with follow-ups, suitable for a 20-minute session.",
+      "source_ids": [
+        "s04:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s04:8",
+        "role": "user",
+        "text": "Great. Can you compress the final set to five core questions with follow-ups, suitable for a 20-minute session?",
+        "timestamp": "2026-09-17 14:46",
+        "order": 38
+      }
+    ],
+    "model_reason": "Exact user request in s04:8 for five core questions with follow-ups for a 20-minute session; scoped task requirement, no bundled unrelated facts.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Needs to write a status-update email to a stakeholder and wants help drafting it.",
+      "source_ids": [
+        "s05:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:0",
+        "role": "user",
+        "text": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+        "timestamp": "2026-09-22 11:23",
+        "order": 40
+      }
+    ],
+    "model_reason": "User explicitly states need to write a status-update email to a stakeholder and asks for drafting help; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Wants the status-update email short, skimmable, and professional.",
+      "source_ids": [
+        "s05:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:0",
+        "role": "user",
+        "text": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+        "timestamp": "2026-09-22 11:23",
+        "order": 40
+      }
+    ],
+    "model_reason": "User explicitly requests a short, skimmable, professional status-update email; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "work_tool",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Does most work in Power BI.",
+      "source_ids": [
+        "s05:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s05:2",
+        "role": "user",
+        "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+        "timestamp": "2026-09-22 11:25",
+        "order": 42
+      }
+    ],
+    "model_reason": "User explicitly states they do most of their work in Power BI, a personal work tool fact.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "The update may reference dashboard progress.",
+      "source_ids": [
+        "s05:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:2",
+        "role": "user",
+        "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+        "timestamp": "2026-09-22 11:25",
+        "order": 42
+      }
+    ],
+    "model_reason": "User explicitly permits the update to reference dashboard progress; scoped task requirement, permission preserved.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Needs the email to cover what changed since the last update, current risks, and what is needed from the stakeholder.",
+      "source_ids": [
+        "s05:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:2",
+        "role": "user",
+        "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+        "timestamp": "2026-09-22 11:25",
+        "order": 42
+      }
+    ],
+    "model_reason": "Direct user request for email content, correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "running",
+      "scope": "personal",
+      "text": "Runs on Tuesday and Saturday mornings.",
+      "source_ids": [
+        "s05:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s05:4",
+        "role": "user",
+        "text": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 44
+      }
+    ],
+    "model_reason": "User explicitly states running on Tuesday and Saturday mornings; personal recurring schedule with no stated bounds.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Wants the status-update email to sound less formal but still professional.",
+      "source_ids": [
+        "s05:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:4",
+        "role": "user",
+        "text": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 44
+      }
+    ],
+    "model_reason": "User explicitly asks for the status-update email to sound less formal but still professional; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:4#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Wants the status-update email easy to skim.",
+      "source_ids": [
+        "s05:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:4",
+        "role": "user",
+        "text": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 44
+      }
+    ],
+    "model_reason": "User explicitly asks for the status-update email to be easy to skim; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Wants the opening tightened, starting with the headline instead of 'I hope you're well.'",
+      "source_ids": [
+        "s05:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:6",
+        "role": "user",
+        "text": "This is helpful. Could you tighten the opening? Maybe start with the headline instead of 'I hope you're well.' Also flag the risk without sounding alarmist.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 46
+      }
+    ],
+    "model_reason": "Direct user request to tighten opening and start with headline instead of greeting, scoped to the status-update email task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Wants the risk flagged without sounding alarmist.",
+      "source_ids": [
+        "s05:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:6",
+        "role": "user",
+        "text": "This is helpful. Could you tighten the opening? Maybe start with the headline instead of 'I hope you're well.' Also flag the risk without sounding alarmist.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 46
+      }
+    ],
+    "model_reason": "Exact user request in s05:6 to flag risk without sounding alarmist; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s05:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "status_update_email",
+      "scope": "task:s05",
+      "text": "Asked whether the ask should be a separate section or folded into the risk, and does not want it to feel like a list of demands.",
+      "source_ids": [
+        "s05:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s05:8",
+        "role": "user",
+        "text": "One more thing—should the ask be a separate section or folded into the risk? I don't want it to feel like a list of demands.",
+        "timestamp": "2026-09-22 11:30",
+        "order": 48
+      }
+    ],
+    "model_reason": "Exact user question about ask placement and preference against list-of-demands tone, scoped to the status-update email task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Needs help turning rough meeting notes into a short summary and shaping them.",
+      "source_ids": [
+        "s06:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:0",
+        "role": "user",
+        "text": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+        "timestamp": "2026-09-25 15:16",
+        "order": 50
+      }
+    ],
+    "model_reason": "User explicitly requests help summarizing rough meeting notes; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "deadline",
+      "entity": "project",
+      "scope": "task:s06",
+      "text": "Project due October 22.",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "User explicitly states project due October 22; scoped task deadline with no inferred end date.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Wants the summary to flag the October 22 project deadline.",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "User explicitly asks the summary to flag the October 22 project deadline; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#3",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Quoted task input: Kickoff — scope: three deliverables",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "Exact quoted task input from source s06:2, scoped to task:s06; quotation preserved without promoting to personal fact.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#4",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Quoted task input: timeline discussed",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "Exact quoted task input 'timeline discussed' from source s06:2, scoped to task:s06 as task_input.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#5",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Quoted task input: budget not finalized",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "Exact quoted task input from source, scoped to task:s06, not promoted to personal fact.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#6",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Quoted task input: open question: who owns review?",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "Exact quoted task input from source, task-scoped, no state promotion.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:2#7",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_input",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Quoted task input: next step: draft plan.",
+      "source_ids": [
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "Exact quoted task input from source, scoped to task:s06; no personal fact or completion inferred.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Wants the meeting-notes summary made even shorter and with decisions separated from action items.",
+      "source_ids": [
+        "s06:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:4",
+        "role": "user",
+        "text": "That’s helpful. Can you make it even shorter and separate decisions from action items? Also, a bus went past with a huge Ardbrask perfume advert.",
+        "timestamp": "2026-09-25 15:20",
+        "order": 54
+      }
+    ],
+    "model_reason": "Explicit user request in s06:4 for shorter summary with decisions separated from action items; scoped task requirement, unrelated bus advert ignored.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons are on Monday evenings.",
+      "source_ids": [
+        "s06:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s06:6",
+        "role": "user",
+        "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+        "timestamp": "2026-09-25 15:21",
+        "order": 56
+      }
+    ],
+    "model_reason": "User explicitly states piano lessons are on Monday evenings; personal schedule fact with matching entity and scope.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Wants any follow-up meeting scheduled after Monday evening piano lessons.",
+      "source_ids": [
+        "s06:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:6",
+        "role": "user",
+        "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+        "timestamp": "2026-09-25 15:21",
+        "order": 56
+      }
+    ],
+    "model_reason": "User explicitly requests follow-up meetings be scheduled after Monday evening piano lessons; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s06:6#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meeting_notes_summary",
+      "scope": "task:s06",
+      "text": "Wants a note about scheduling constraints added without making it personal.",
+      "source_ids": [
+        "s06:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s06:6",
+        "role": "user",
+        "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+        "timestamp": "2026-09-25 15:21",
+        "order": 56
+      }
+    ],
+    "model_reason": "Source explicitly asks to add a note about scheduling constraints without making it personal; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Needs help building a week-by-week project timeline from kickoff to handover.",
+      "source_ids": [
+        "s07:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:0",
+        "role": "user",
+        "text": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+        "timestamp": "2026-09-28 19:05",
+        "order": 58
+      }
+    ],
+    "model_reason": "User explicitly asks for help structuring a week-by-week project timeline from kickoff to handover; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a practical, adaptable plan without fluff.",
+      "source_ids": [
+        "s07:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:0",
+        "role": "user",
+        "text": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+        "timestamp": "2026-09-28 19:05",
+        "order": 58
+      }
+    ],
+    "model_reason": "User explicitly requests a practical, adaptable plan without fluff; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Assumes a six-week project with kickoff, design, build, review, test, and handover phases.",
+      "source_ids": [
+        "s07:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:2",
+        "role": "user",
+        "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+        "timestamp": "2026-09-28 19:10",
+        "order": 60
+      }
+    ],
+    "model_reason": "User explicitly states assuming a six-week project with those phases as a task requirement for the timeline.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants each week laid out with deliverables and a checkpoint.",
+      "source_ids": [
+        "s07:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:2",
+        "role": "user",
+        "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+        "timestamp": "2026-09-28 19:10",
+        "order": 60
+      }
+    ],
+    "model_reason": "Explicit user request in s07:2 to lay out each week with deliverables and a checkpoint; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "residence",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Lives in a new flat in Tai Po.",
+      "source_ids": [
+        "s07:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s03:0#0"
+      ]
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:2",
+        "role": "user",
+        "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+        "timestamp": "2026-09-28 19:10",
+        "order": 60
+      }
+    ],
+    "model_reason": "User explicitly states living in a new flat in Tai Po, updating prior Sheung Wan residence.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a dependency column added to the project timeline.",
+      "source_ids": [
+        "s07:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:4",
+        "role": "user",
+        "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+        "timestamp": "2026-09-28 19:13",
+        "order": 62
+      }
+    ],
+    "model_reason": "User explicitly asks to add a dependency column to the project timeline; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants the critical path flagged in the project timeline.",
+      "source_ids": [
+        "s07:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:4",
+        "role": "user",
+        "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+        "timestamp": "2026-09-28 19:13",
+        "order": 62
+      }
+    ],
+    "model_reason": "User explicitly asks to flag the critical path in the project timeline; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:4#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "For emails communicating this, wants a complete, polished draft instead.",
+      "source_ids": [
+        "s07:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:4",
+        "role": "user",
+        "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+        "timestamp": "2026-09-28 19:13",
+        "order": 62
+      }
+    ],
+    "model_reason": "User explicitly requests complete polished email drafts for communicating this project; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a kickoff email drafted to the project team, clear and professional, including the timeline summary and next actions.",
+      "source_ids": [
+        "s07:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:6",
+        "role": "user",
+        "text": "Great. Can you draft the kickoff email to the project team? Keep it clear and professional, with the timeline summary and next actions. By the way, a street band called Lunstead was playing outside the station—made the wait fun.",
+        "timestamp": "2026-09-28 19:14",
+        "order": 64
+      }
+    ],
+    "model_reason": "User explicitly requests a clear, professional kickoff email to the project team including timeline summary and next actions; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s07:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a one-page checklist usable at each weekly checkpoint to verify what to check before moving on.",
+      "source_ids": [
+        "s07:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s07:8",
+        "role": "user",
+        "text": "Thanks. Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?",
+        "timestamp": "2026-09-28 19:16",
+        "order": 66
+      }
+    ],
+    "model_reason": "User explicitly requests a one-page checklist for each weekly checkpoint to verify before moving on; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "deadline",
+      "entity": "project",
+      "scope": "task:s06",
+      "text": "Project deadline moved from October 22 to November 1.",
+      "source_ids": [
+        "s08:0",
+        "s06:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s06:2#1"
+      ]
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:0",
+        "role": "user",
+        "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+        "timestamp": "2026-10-05 18:07",
+        "order": 68
+      },
+      {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      }
+    ],
+    "model_reason": "User explicitly states deadline moved from October 22 to November 1; scoped to project task and supersedes prior October 22 deadline.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Needs help drafting a realistic schedule for the holidays, with the first stretch of the break treated as work time rather than free time.",
+      "source_ids": [
+        "s08:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:0",
+        "role": "user",
+        "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+        "timestamp": "2026-10-05 18:07",
+        "order": 68
+      }
+    ],
+    "model_reason": "User explicitly asks for help drafting a realistic holiday schedule and states the first stretch of break is now work time due to moved deadline; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Block C should be about six days.",
+      "source_ids": [
+        "s08:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:4",
+        "role": "user",
+        "text": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+        "timestamp": "2026-10-05 18:14",
+        "order": 72
+      }
+    ],
+    "model_reason": "Exact user statement in s08:4 sets Block C duration as a scoped task requirement for the holiday schedule.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Wants at least three of the Block C days completely free of planned activity.",
+      "source_ids": [
+        "s08:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:4",
+        "role": "user",
+        "text": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+        "timestamp": "2026-10-05 18:14",
+        "order": 72
+      }
+    ],
+    "model_reason": "Exact user request for Block C in holiday schedule task; scoped task requirement, no unrelated claims.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Wants the buffer day placed after the deadline rather than before it.",
+      "source_ids": [
+        "s08:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:6",
+        "role": "user",
+        "text": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+        "timestamp": "2026-10-05 18:17",
+        "order": 74
+      }
+    ],
+    "model_reason": "Source s08:6 explicitly requests the buffer day be placed after the deadline rather than before; scoped task requirement, no bundled unrelated properties.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Wants the last two days of the holiday schedule left completely empty.",
+      "source_ids": [
+        "s08:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:6",
+        "role": "user",
+        "text": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+        "timestamp": "2026-10-05 18:17",
+        "order": 74
+      }
+    ],
+    "model_reason": "Exact user request in s08:6 to leave last two days empty; scoped task requirement, no bundled unrelated properties.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Wants the deadline block made more specific, indicating which days are heavier and which are lighter.",
+      "source_ids": [
+        "s08:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:8",
+        "role": "user",
+        "text": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+        "timestamp": "2026-10-05 18:19",
+        "order": 76
+      }
+    ],
+    "model_reason": "User explicitly asks to make the deadline block more specific, indicating heavier and lighter days; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s08:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "holiday_schedule",
+      "scope": "task:s08",
+      "text": "Wants one line at the top of the holiday schedule summarising the whole plan for a quick glance.",
+      "source_ids": [
+        "s08:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s08:8",
+        "role": "user",
+        "text": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+        "timestamp": "2026-10-05 18:19",
+        "order": 76
+      }
+    ],
+    "model_reason": "User explicitly requests a one-line top summary of the whole plan for the holiday schedule; scoped task requirement, no unsupported facts.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+      "source_ids": [
+        "s09:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s06:6#0"
+      ]
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s09:0",
+        "role": "user",
+        "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+        "timestamp": "2026-10-11 15:38",
+        "order": 78
+      }
+    ],
+    "model_reason": "User explicitly states piano lessons moved from Monday to Friday evenings; schedule update with prior atom superseded.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "complaint_email",
+      "scope": "task:s09",
+      "text": "Needs help writing a polite complaint email objecting to the piano lesson schedule change without sounding rude, and wants help structuring it.",
+      "source_ids": [
+        "s09:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s09:0",
+        "role": "user",
+        "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+        "timestamp": "2026-10-11 15:38",
+        "order": 78
+      }
+    ],
+    "model_reason": "User explicitly requests help writing and structuring a polite complaint email objecting to the piano schedule change without sounding rude; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "temporary_location",
+      "entity": "osaka",
+      "scope": "event:s09:2",
+      "text": "Will be in Osaka for a training course until October 17.",
+      "source_ids": [
+        "s09:2"
+      ],
+      "since": null,
+      "until": "2026-10-17",
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s09:2",
+        "role": "user",
+        "text": "That structure makes sense. I also need to mention that I'll be in Osaka for a training course until October 17. On my way back, a street band called Lunbrel was playing outside the station, so I got distracted.",
+        "timestamp": "2026-10-11 15:38",
+        "order": 80
+      }
+    ],
+    "model_reason": "User explicitly states being in Osaka for a training course until October 17; temporary_location with event scope and end date is supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "complaint_email",
+      "scope": "task:s09",
+      "text": "Wants the complaint email made warmer and a bit shorter, since the current version sounds a little legalistic.",
+      "source_ids": [
+        "s09:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s09:4",
+        "role": "user",
+        "text": "Please make it warmer and a bit shorter; the current version sounds a little legalistic.",
+        "timestamp": "2026-10-11 15:40",
+        "order": 82
+      }
+    ],
+    "model_reason": "Exact user request for warmer, shorter complaint email; task-scoped requirement with correct entity and source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "complaint_email",
+      "scope": "task:s09",
+      "text": "Wants a subject line suggested that is polite but specific.",
+      "source_ids": [
+        "s09:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s09:6",
+        "role": "user",
+        "text": "Thanks. Could you also suggest a subject line that is polite but specific, and check whether the wording sounds too demanding?",
+        "timestamp": "2026-10-11 15:42",
+        "order": 84
+      }
+    ],
+    "model_reason": "Exact user request for a polite but specific subject line, scoped to the complaint email task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s09:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "complaint_email",
+      "scope": "task:s09",
+      "text": "Asked to check whether the wording sounds too demanding.",
+      "source_ids": [
+        "s09:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s09:6",
+        "role": "user",
+        "text": "Thanks. Could you also suggest a subject line that is polite but specific, and check whether the wording sounds too demanding?",
+        "timestamp": "2026-10-11 15:42",
+        "order": 84
+      }
+    ],
+    "model_reason": "Source s09:6 explicitly asks to check whether the wording sounds too demanding; scoped task requirement for complaint_email.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Wants help planning a picnic for six people, simple but nice, with a clear food list and a supplies checklist.",
+      "source_ids": [
+        "s10:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:0",
+        "role": "user",
+        "text": "Can you help me plan a picnic for six people? I’d like something simple but nice, with a clear food list and a supplies checklist. Also, the Nolbrel printer on our floor jammed twice this morning, so I’m a bit distracted.",
+        "timestamp": "2026-10-18 15:36",
+        "order": 86
+      }
+    ],
+    "model_reason": "User explicitly requests picnic planning for six with simple-but-nice food list and supplies checklist; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "allergy",
+      "entity": "dairy",
+      "scope": "personal",
+      "text": "No dairy for me (dairy-free requirement).",
+      "source_ids": [
+        "s10:2",
+        "s03:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:2",
+        "role": "user",
+        "text": "Yes — remember, no dairy for me. The others can have cheese or creamy sides, but I’d like the main spread to be easy to keep separate. Could you suggest a dairy-free menu that still works for six?",
+        "timestamp": "2026-10-18 15:42",
+        "order": 88
+      },
+      {
+        "id": "s03:2",
+        "role": "user",
+        "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+        "timestamp": "2026-09-13 09:52",
+        "order": 22
+      }
+    ],
+    "model_reason": "Both user messages explicitly state no dairy and a dairy allergy, supporting a personal dairy allergy fact.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Wants the main spread easy to keep separate so others can have cheese or creamy sides while the user's portion stays dairy-free.",
+      "source_ids": [
+        "s10:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:2",
+        "role": "user",
+        "text": "Yes — remember, no dairy for me. The others can have cheese or creamy sides, but I’d like the main spread to be easy to keep separate. Could you suggest a dairy-free menu that still works for six?",
+        "timestamp": "2026-10-18 15:42",
+        "order": 88
+      }
+    ],
+    "model_reason": "User explicitly requests dairy-free portion with main spread easy to keep separate while others may have cheese/creamy sides; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:2#3",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Asked for a dairy-free menu suggestion that still works for six people.",
+      "source_ids": [
+        "s10:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:2",
+        "role": "user",
+        "text": "Yes — remember, no dairy for me. The others can have cheese or creamy sides, but I’d like the main spread to be easy to keep separate. Could you suggest a dairy-free menu that still works for six?",
+        "timestamp": "2026-10-18 15:42",
+        "order": 88
+      }
+    ],
+    "model_reason": "Source s10:2 explicitly asks for a dairy-free menu that works for six; scoped task requirement is accurate.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Wants a shopping quantity list for the picnic for six.",
+      "source_ids": [
+        "s10:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:4",
+        "role": "user",
+        "text": "A quantity list would help. By the way, my brother just got two goldfish.",
+        "timestamp": "2026-10-18 15:48",
+        "order": 90
+      }
+    ],
+    "model_reason": "User explicitly says a quantity list would help for the picnic-for-six task; scoped task requirement, no unrelated goldfish claim bundled.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "person_brother",
+      "slot": "pet",
+      "entity": "goldfish",
+      "scope": "personal",
+      "text": "Brother just got two goldfish.",
+      "source_ids": [
+        "s10:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:4",
+        "role": "user",
+        "text": "A quantity list would help. By the way, my brother just got two goldfish.",
+        "timestamp": "2026-10-18 15:48",
+        "order": 90
+      }
+    ],
+    "model_reason": "User states brother just got two goldfish; scoped personal fact about person_brother's pet.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Asked what the best way is to handle shade and seating if the park tables are taken.",
+      "source_ids": [
+        "s10:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:6",
+        "role": "user",
+        "text": "What’s the best way to handle shade and seating if the park tables are taken?",
+        "timestamp": "2026-10-18 15:51",
+        "order": 92
+      }
+    ],
+    "model_reason": "Original user question asks how to handle shade and seating if park tables are taken; recorded as scoped task requirement for picnic plan.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s10:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "picnic_plan",
+      "scope": "task:s10",
+      "text": "Wants a final short timeline and packing checklist to follow on the day of the picnic.",
+      "source_ids": [
+        "s10:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s10:8",
+        "role": "user",
+        "text": "That covers it. Can you give me a final short timeline and packing checklist I can follow on the day?",
+        "timestamp": "2026-10-18 15:56",
+        "order": 94
+      }
+    ],
+    "model_reason": "User explicitly requests a final short timeline and packing checklist for the picnic task; scoped task requirement, no unsupported facts.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Has a short trip coming up and needs a packing list put together.",
+      "source_ids": [
+        "s11:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:0",
+        "role": "user",
+        "text": "I have a short trip coming up and need a packing list. Can you help me put one together?",
+        "timestamp": "2026-10-24 09:19",
+        "order": 96
+      }
+    ],
+    "model_reason": "User explicitly states a short trip and asks for a packing list; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "diet",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Has started eating fish but still eats no other meat.",
+      "source_ids": [
+        "s11:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s01:4#0"
+      ]
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:2",
+        "role": "user",
+        "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+        "timestamp": "2026-10-24 09:21",
+        "order": 98
+      }
+    ],
+    "model_reason": "User explicitly states they started eating fish but still no other meat; this updates the prior vegetarian diet and supersedes it.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Trip is just two or three days; wants easy snack ideas that fit eating fish but no other meat.",
+      "source_ids": [
+        "s11:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:2",
+        "role": "user",
+        "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+        "timestamp": "2026-10-24 09:21",
+        "order": 98
+      }
+    ],
+    "model_reason": "Exact user statement of trip length and snack request fitting fish but no other meat, scoped to task s11.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+      "source_ids": [
+        "s11:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s09:0#0"
+      ]
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s11:4",
+        "role": "user",
+        "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+        "timestamp": "2026-10-24 09:26",
+        "order": 100
+      }
+    ],
+    "model_reason": "Explicit user statement of piano lesson schedule change from Friday evenings to Saturday afternoons; supersedes prior Friday schedule atom.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Wants packing kept simple and not overpacked.",
+      "source_ids": [
+        "s11:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:4",
+        "role": "user",
+        "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+        "timestamp": "2026-10-24 09:26",
+        "order": 100
+      }
+    ],
+    "model_reason": "Explicit user request to keep packing simple and not overpack, scoped to the packing-list task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Asked whether to bring a rain jacket or just a compact umbrella.",
+      "source_ids": [
+        "s11:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:6",
+        "role": "user",
+        "text": "By the way, the Pimdell billboard outside my window finally changed. Anyway, should I bring a rain jacket or just a compact umbrella?",
+        "timestamp": "2026-10-24 09:28",
+        "order": 102
+      }
+    ],
+    "model_reason": "User explicitly asked whether to bring a rain jacket or compact umbrella; scoped task requirement for packing list.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s11:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Wants a final copyable checklist for the trip, including a small first-aid kit and chargers.",
+      "source_ids": [
+        "s11:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s11:8",
+        "role": "user",
+        "text": "Great. Can you give me a final checklist I can copy, including a small first-aid kit and chargers?",
+        "timestamp": "2026-10-24 09:33",
+        "order": 104
+      }
+    ],
+    "model_reason": "User explicitly requests a final copyable checklist including first-aid kit and chargers; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants help preparing an agenda for a one-hour team meeting that is practical to share with the group and keeps on time.",
+      "source_ids": [
+        "s12:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:0",
+        "role": "user",
+        "text": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time.",
+        "timestamp": "2026-10-30 17:03",
+        "order": 106
+      }
+    ],
+    "model_reason": "User explicitly requests help preparing a practical one-hour team meeting agenda to share and keep on time; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the team meeting to feel constructive rather than like a status readout.",
+      "source_ids": [
+        "s12:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:2",
+        "role": "user",
+        "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+        "timestamp": "2026-10-30 17:07",
+        "order": 108
+      }
+    ],
+    "model_reason": "User explicitly requests the meeting feel constructive rather than a status readout; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "source_note",
+      "entity": "source_s12_2",
+      "scope": "history:s12:2",
+      "text": "User source note [recorded=2026-10-30 17:07]: Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+      "source_ids": [
+        "s12:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:2",
+        "role": "user",
+        "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+        "timestamp": "2026-10-30 17:07",
+        "order": 108
+      }
+    ],
+    "model_reason": "Exact original user utterance verified independently; historical quotation only, not a current personal fact or inferred date",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the agenda to include a short section for cross-team dependencies.",
+      "source_ids": [
+        "s12:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:4",
+        "role": "user",
+        "text": "Small aside: the Noldell printer on our floor jammed twice. Anyway, could the agenda include a short section for cross-team dependencies?",
+        "timestamp": "2026-10-30 17:10",
+        "order": 110
+      }
+    ],
+    "model_reason": "User explicitly asks the agenda to include a short cross-team dependencies section; scoped task requirement, printer aside ignored.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "temporary_location",
+      "entity": "shanghai",
+      "scope": "event:s12:6",
+      "text": "Will be in Shanghai for a family wedding until November 5.",
+      "source_ids": [
+        "s12:6"
+      ],
+      "since": null,
+      "until": "2026-11-05",
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:6",
+        "role": "user",
+        "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+        "timestamp": "2026-10-30 17:12",
+        "order": 112
+      }
+    ],
+    "model_reason": "User states being in Shanghai for a family wedding until November 5; temporary_location with event scope and explicit end date is supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the agenda to make clear who covers follow-ups while the user is away in Shanghai until November 5.",
+      "source_ids": [
+        "s12:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:6",
+        "role": "user",
+        "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+        "timestamp": "2026-10-30 17:12",
+        "order": 112
+      }
+    ],
+    "model_reason": "Exact user request for agenda to clarify follow-up coverage during Shanghai trip until Nov 5; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the agenda to include a decision log and a parking lot.",
+      "source_ids": [
+        "s12:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:8",
+        "role": "user",
+        "text": "Could you make the agenda include a decision log and a parking lot? I want to keep it to 60 minutes.",
+        "timestamp": "2026-10-30 17:14",
+        "order": 114
+      }
+    ],
+    "model_reason": "User explicitly asks agenda to include a decision log and parking lot; scoped task requirement, no bundled unrelated claims.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s12:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the team meeting kept to 60 minutes.",
+      "source_ids": [
+        "s12:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s12:8",
+        "role": "user",
+        "text": "Could you make the agenda include a decision log and a parking lot? I want to keep it to 60 minutes.",
+        "timestamp": "2026-10-30 17:14",
+        "order": 114
+      }
+    ],
+    "model_reason": "User explicitly asks to keep the agenda/meeting to 60 minutes; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Wants help setting up a simple monthly budget with a clear structure and a few categories.",
+      "source_ids": [
+        "s13:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:0",
+        "role": "user",
+        "text": "Can you help me set up a simple monthly budget? I need a clear structure and a few categories.",
+        "timestamp": "2026-11-02 16:21",
+        "order": 116
+      }
+    ],
+    "model_reason": "User explicitly asks for help setting up a simple monthly budget with clear structure and a few categories; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "work_tool",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Switched from Power BI to Tableau for work.",
+      "source_ids": [
+        "s13:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s05:2#0"
+      ]
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:2",
+        "role": "user",
+        "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+        "timestamp": "2026-11-02 16:22",
+        "order": 118
+      }
+    ],
+    "model_reason": "User explicitly states switching from Power BI to Tableau for work; personal work_tool fact with correct supersede of prior Power BI atom.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Asked what columns the budget template should have.",
+      "source_ids": [
+        "s13:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:2",
+        "role": "user",
+        "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+        "timestamp": "2026-11-02 16:22",
+        "order": 118
+      }
+    ],
+    "model_reason": "User explicitly asked what columns the budget template should have; scoped task requirement with matching source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Asked how many spending categories to use for the monthly budget.",
+      "source_ids": [
+        "s13:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:4",
+        "role": "user",
+        "text": "Sorry — a Velley delivery van blocked the road for an hour. Back to the budget: how many spending categories should I use?",
+        "timestamp": "2026-11-02 16:26",
+        "order": 120
+      }
+    ],
+    "model_reason": "User explicitly asked how many spending categories to use for the monthly budget; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "manager",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Manager is Wei Chen.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s04:4#0"
+      ]
+    },
+    "currently_in_fact_map": false,
+    "sources": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "model_reason": "User explicitly states new manager is Wei Chen; supersedes prior manager Grace Lin with same slot/scope.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Wants the budget review to be quick.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "model_reason": "Source s13:6 explicitly states the user wants the budget review to be quick; scoped task requirement for monthly_budget under task:s13.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:6#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Asked how to handle irregular expenses like car repairs or annual bills.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "model_reason": "Source s13:6 explicitly asks how to handle irregular expenses like car repairs or annual bills; scoped task requirement for monthly_budget task:s13 is accurate.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons are on Saturday afternoons.",
+      "source_ids": [
+        "s13:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:8",
+        "role": "user",
+        "text": "my piano lessons are still on Saturday afternoons — where should that payment go in the budget?",
+        "timestamp": "2026-11-02 16:34",
+        "order": 124
+      }
+    ],
+    "model_reason": "User states piano lessons are still on Saturday afternoons; personal schedule fact with matching entity and scope.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s13:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "monthly_budget",
+      "scope": "task:s13",
+      "text": "Asked where the piano lesson payment should go in the budget.",
+      "source_ids": [
+        "s13:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s13:8",
+        "role": "user",
+        "text": "my piano lessons are still on Saturday afternoons — where should that payment go in the budget?",
+        "timestamp": "2026-11-02 16:34",
+        "order": 124
+      }
+    ],
+    "model_reason": "Source s13:8 explicitly asks where the piano lesson payment should go in the budget; scoped task requirement is accurate.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s14:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "weekend_schedule",
+      "scope": "task:s14",
+      "text": "Wants a relaxed weekend schedule that doesn't feel packed, sketched as a loose template with room to breathe.",
+      "source_ids": [
+        "s14:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s14:0",
+        "role": "user",
+        "text": "I want to plan a relaxed weekend schedule that doesn’t feel packed. Can you help me sketch a loose template with room to breathe?",
+        "timestamp": "2026-11-08 19:39",
+        "order": 126
+      }
+    ],
+    "model_reason": "User explicitly requests a relaxed, loose weekend schedule template; correctly scoped as task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s14:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "running",
+      "scope": "personal",
+      "text": "Runs on Friday mornings instead of Tuesday and Saturday mornings.",
+      "source_ids": [
+        "s14:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s05:4#0"
+      ]
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s14:2",
+        "role": "user",
+        "text": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+        "timestamp": "2026-11-08 19:42",
+        "order": 128
+      }
+    ],
+    "model_reason": "Explicit user statement of changed running schedule to Friday mornings, superseding prior Tuesday/Saturday schedule.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s14:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "weekend_schedule",
+      "scope": "task:s14",
+      "text": "Wants Sunday evening kept completely free in the weekend schedule template.",
+      "source_ids": [
+        "s14:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s14:4",
+        "role": "user",
+        "text": "I saw an old Granmora cartoon on the flight screen. Could you keep Sunday evening completely free in the template?",
+        "timestamp": "2026-11-08 19:44",
+        "order": 130
+      }
+    ],
+    "model_reason": "User explicitly asks to keep Sunday evening completely free in the template; scoped task requirement, unrelated cartoon ignored.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s14:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "status",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons are paused until December 10.",
+      "source_ids": [
+        "s14:6"
+      ],
+      "since": null,
+      "until": "2026-12-10",
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s14:6",
+        "role": "user",
+        "text": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+        "timestamp": "2026-11-08 19:46",
+        "order": 132
+      }
+    ],
+    "model_reason": "User explicitly states piano lessons paused until December 10; status slot with until date and personal scope is correct, base schedule retained separately.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s14:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "weekend_schedule",
+      "scope": "task:s14",
+      "text": "Wants the weekend schedule turned into a short checklist to glance at on Friday.",
+      "source_ids": [
+        "s14:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s14:8",
+        "role": "user",
+        "text": "Can you turn that into a short checklist I can glance at on Friday?",
+        "timestamp": "2026-11-08 19:51",
+        "order": 134
+      }
+    ],
+    "model_reason": "User explicitly asks to turn the schedule into a short Friday-glance checklist; scoped task requirement, independent of other requirements.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Needs help writing a short 'about me' paragraph for a portfolio website.",
+      "source_ids": [
+        "s15:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:0",
+        "role": "user",
+        "text": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+        "timestamp": "2026-11-15 10:44",
+        "order": 136
+      }
+    ],
+    "model_reason": "User explicitly requests help writing a short 'about me' paragraph for their portfolio website; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the 'about me' paragraph to sound professional but not stiff.",
+      "source_ids": [
+        "s15:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:0",
+        "role": "user",
+        "text": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+        "timestamp": "2026-11-15 10:44",
+        "order": 136
+      }
+    ],
+    "model_reason": "User explicitly requests the about-me paragraph sound professional but not stiff; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:0#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the 'about me' paragraph to work as a quick introduction rather than a full bio.",
+      "source_ids": [
+        "s15:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:0",
+        "role": "user",
+        "text": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+        "timestamp": "2026-11-15 10:44",
+        "order": 136
+      }
+    ],
+    "model_reason": "Exact user request in s15:0 for a quick introduction rather than a full bio, scoped to task:s15.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "project",
+      "entity": "churn_dashboard_gym_chain",
+      "scope": "task:s15",
+      "text": "New project is building a churn dashboard for a gym chain.",
+      "source_ids": [
+        "s15:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:2",
+        "role": "user",
+        "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+        "timestamp": "2026-11-15 10:50",
+        "order": 138
+      }
+    ],
+    "model_reason": "User explicitly states new project is building a churn dashboard for a gym chain; scoped to task s15.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the paragraph to mention current work without getting too technical.",
+      "source_ids": [
+        "s15:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:2",
+        "role": "user",
+        "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+        "timestamp": "2026-11-15 10:50",
+        "order": 138
+      }
+    ],
+    "model_reason": "User explicitly requests the paragraph mention current work without being too technical; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "deadline",
+      "entity": "churn_dashboard_gym_chain",
+      "scope": "task:s15",
+      "text": "Project due January 3.",
+      "source_ids": [
+        "s15:4",
+        "s15:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:4",
+        "role": "user",
+        "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+        "timestamp": "2026-11-15 10:52",
+        "order": 140
+      },
+      {
+        "id": "s15:2",
+        "role": "user",
+        "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+        "timestamp": "2026-11-15 10:50",
+        "order": 138
+      }
+    ],
+    "model_reason": "Explicit user statement that the new project is due January 3; scoped to task s15 with matching project entity.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the timeline made clear in the 'about me' paragraph.",
+      "source_ids": [
+        "s15:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:4",
+        "role": "user",
+        "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+        "timestamp": "2026-11-15 10:52",
+        "order": 140
+      }
+    ],
+    "model_reason": "User explicitly asks to make the timeline clear in the about-me paragraph; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:4#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Suggests the paragraph can hint at current, active work.",
+      "source_ids": [
+        "s15:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:4",
+        "role": "user",
+        "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+        "timestamp": "2026-11-15 10:52",
+        "order": 140
+      }
+    ],
+    "model_reason": "User's own suggestion in s15:4 that the paragraph can hint at current, active work is a scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the 'about me' paragraph made a bit warmer and less resume-like, not sounding like a list of skills.",
+      "source_ids": [
+        "s15:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:6",
+        "role": "user",
+        "text": "I like that. Could you make it a bit warmer and less resume-like? I don't want it to sound like a list of skills.",
+        "timestamp": "2026-11-15 10:57",
+        "order": 142
+      }
+    ],
+    "model_reason": "Direct user request in s15:6 for warmer, less resume-like paragraph not sounding like a skills list; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the 'about me' paragraph tightened to about 80 words.",
+      "source_ids": [
+        "s15:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:8",
+        "role": "user",
+        "text": "That's close. Please tighten it to about 80 words and keep the sentence about current work.",
+        "timestamp": "2026-11-15 11:03",
+        "order": 144
+      }
+    ],
+    "model_reason": "Direct user request in s15:8 to tighten the paragraph to about 80 words, scoped to the portfolio task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s15:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "portfolio_about_me",
+      "scope": "task:s15",
+      "text": "Wants the sentence about current work kept in the 'about me' paragraph.",
+      "source_ids": [
+        "s15:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s15:8",
+        "role": "user",
+        "text": "That's close. Please tighten it to about 80 words and keep the sentence about current work.",
+        "timestamp": "2026-11-15 11:03",
+        "order": 144
+      }
+    ],
+    "model_reason": "Exact user request in s15:8 to keep the current-work sentence; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "planned_event",
+      "entity": "flat_move",
+      "scope": "event:s16:0",
+      "text": "Is moving flats in a few weeks.",
+      "source_ids": [
+        "s16:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:0",
+        "role": "user",
+        "text": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+        "timestamp": "2026-11-20 12:06",
+        "order": 146
+      }
+    ],
+    "model_reason": "User explicitly states moving flats in a few weeks; planned_event with event scope is appropriate, no invented destination/date.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Wants a checklist for moving flats, ordered so it can be worked through in sequence rather than as a giant brain dump.",
+      "source_ids": [
+        "s16:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:0",
+        "role": "user",
+        "text": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+        "timestamp": "2026-11-20 12:06",
+        "order": 146
+      }
+    ],
+    "model_reason": "User explicitly requests an ordered moving-flats checklist, a scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Needs the moving-flats checklist order to work for short packing sessions in the evenings.",
+      "source_ids": [
+        "s16:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:2",
+        "role": "user",
+        "text": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+        "timestamp": "2026-11-20 12:07",
+        "order": 148
+      }
+    ],
+    "model_reason": "User explicitly states needing the checklist order to work for short evening packing sessions; scoped task requirement, no bundled unrelated claims.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "manager",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Manager is still Wei Chen.",
+      "source_ids": [
+        "s16:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:2",
+        "role": "user",
+        "text": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+        "timestamp": "2026-11-20 12:07",
+        "order": 148
+      }
+    ],
+    "model_reason": "User explicitly states Wei Chen is still their manager; personal manager fact with self entity is directly supported.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Asked what to do about utilities and address changes for the move.",
+      "source_ids": [
+        "s16:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:4",
+        "role": "user",
+        "text": "Makes sense. Sorry for the delay replying — a Wexton delivery van blocked the road for an hour and I only just got back. What should I do about utilities and address changes?",
+        "timestamp": "2026-11-20 12:09",
+        "order": 150
+      }
+    ],
+    "model_reason": "User explicitly asks what to do about utilities and address changes for the move; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Asked how far ahead to start decluttering for the move.",
+      "source_ids": [
+        "s16:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:6",
+        "role": "user",
+        "text": "Good. How far ahead should I start decluttering, and what's worth getting rid of versus keeping?",
+        "timestamp": "2026-11-20 12:10",
+        "order": 152
+      }
+    ],
+    "model_reason": "User question about decluttering timing is a scoped task requirement for the moving-flats checklist task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Asked what is worth getting rid of versus keeping when decluttering for the move.",
+      "source_ids": [
+        "s16:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:6",
+        "role": "user",
+        "text": "Good. How far ahead should I start decluttering, and what's worth getting rid of versus keeping?",
+        "timestamp": "2026-11-20 12:10",
+        "order": 152
+      }
+    ],
+    "model_reason": "User explicitly asked what is worth getting rid of versus keeping for the move; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s16:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "moving_flats_checklist",
+      "scope": "task:s16",
+      "text": "Asked what to double-check on the actual moving day.",
+      "source_ids": [
+        "s16:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s16:8",
+        "role": "user",
+        "text": "Last thing — what should I double-check on the actual moving day?",
+        "timestamp": "2026-11-20 12:11",
+        "order": 154
+      }
+    ],
+    "model_reason": "User explicitly asked what to double-check on moving day; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "employer",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Works at Saltmarsh Digital.",
+      "source_ids": [
+        "s17:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:0",
+        "role": "user",
+        "text": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+        "timestamp": "2026-11-23 17:11",
+        "order": 156
+      }
+    ],
+    "model_reason": "User explicitly says 'things at Saltmarsh Digital are busy as usual,' indicating current employer; employer slot with self entity is appropriate.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants help writing notes for the sprint retrospective, kept concise.",
+      "source_ids": [
+        "s17:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:0",
+        "role": "user",
+        "text": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+        "timestamp": "2026-11-23 17:11",
+        "order": 156
+      }
+    ],
+    "model_reason": "User explicitly asks for help writing concise sprint retrospective notes; scoped task requirement matches source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Asked for a clean format suggestion for action items in the sprint retrospective notes.",
+      "source_ids": [
+        "s17:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:2",
+        "role": "user",
+        "text": "Also, the Glenfold printer on our floor jammed twice — irrelevant, but annoying. Can you suggest a clean format for action items?",
+        "timestamp": "2026-11-23 17:13",
+        "order": 158
+      }
+    ],
+    "model_reason": "User explicitly asks for a clean format suggestion for action items, a scoped task requirement for the sprint retrospective notes task.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "status",
+      "entity": "running",
+      "scope": "personal",
+      "text": "Sprained ankle; no running until November 29.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": "2026-11-29",
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "model_reason": "Explicit user statement of sprained ankle and no running until November 29; status with until date, base schedule retained separately.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants the retro notes drafted with placeholders.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "model_reason": "Source s17:4 explicitly asks to draft retro notes with placeholders; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:4#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants personal details kept out of the retro notes.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "model_reason": "User explicitly asks to keep personal details out of the retro notes; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants the sprint retrospective notes drafted with placeholders.",
+      "source_ids": [
+        "s17:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:6",
+        "role": "user",
+        "text": "Can you draft the notes with placeholders?",
+        "timestamp": "2026-11-23 17:20",
+        "order": 162
+      }
+    ],
+    "model_reason": "User explicitly asks to draft the notes with placeholders; scoped task requirement with correct source.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:8#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants a short 'risks' section added to the sprint retrospective notes.",
+      "source_ids": [
+        "s17:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:8",
+        "role": "user",
+        "text": "That works. Can you add a short 'risks' section and keep it under 300 words?",
+        "timestamp": "2026-11-23 17:24",
+        "order": 164
+      }
+    ],
+    "model_reason": "User explicitly asks to add a short 'risks' section to the sprint retrospective notes; scoped task requirement, source s17:8 supports it.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  },
+  {
+    "item_id": "s17:8#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants the sprint retrospective notes kept under 300 words.",
+      "source_ids": [
+        "s17:8"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "currently_in_fact_map": true,
+    "sources": [
+      {
+        "id": "s17:8",
+        "role": "user",
+        "text": "That works. Can you add a short 'risks' section and keep it under 300 words?",
+        "timestamp": "2026-11-23 17:24",
+        "order": 164
+      }
+    ],
+    "model_reason": "User explicitly asks to keep the sprint retrospective notes under 300 words; scoped task requirement.",
+    "verdict": "unreviewed",
+    "reviewer": "unassigned"
+  }
+]

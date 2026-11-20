@@ -1,0 +1,31 @@
+[
+  {
+    "id": "quoted_evidence_wrongly_rejected",
+    "sources": [
+      "s08:2",
+      "s14:2"
+    ],
+    "finding": "The model review mistakes program-generated exact historical quotations for prohibited extraction proposals. The literal source/recorded timestamp/history scope remain independently verifiable; old rejected outputs stay rejected."
+  },
+  {
+    "id": "coverage_schema_blocks_safe_recovery",
+    "sources": [
+      "s16:2"
+    ],
+    "finding": "Weekday-off planning constraint was rejected as a bundled task input, then invalid coverage row links prevent source-unit recovery."
+  },
+  {
+    "id": "coverage_context_leak",
+    "sources": [
+      "s17:6"
+    ],
+    "finding": "Existing placeholders request is stored; judge incorrectly requires an earlier ankle fact from reference context."
+  },
+  {
+    "id": "original_question_ambiguity",
+    "sources": [
+      "s14:6"
+    ],
+    "finding": "Only wrong official item still lacks a paused option. Score27/28 unchanged."
+  }
+]

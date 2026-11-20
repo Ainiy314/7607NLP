@@ -1,0 +1,27 @@
+{
+  "status": "complete_failed_initial_employer_all_or_nothing_split_repair",
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "semantic_commits_reviewed": true,
+  "commits": 222,
+  "missing_canonical_update": "s02:0 employer",
+  "root_cause": "Valid employer child discarded because sibling role has invalid personal scope",
+  "coverage_pending_groups": {
+    "pending": 66,
+    "split": 17
+  },
+  "usage": {
+    "calls": 248,
+    "failed_calls": 0,
+    "input": 972631,
+    "output": 40283,
+    "cache_read": 566784,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.34012890000000007,
+    "cache_adjusted_estimate_usd": 0.17349440400000005,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "human_full_run_reviews": 0
+}

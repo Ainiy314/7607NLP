@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\pythonProject\\COMP7607A_NLP\\7607NLP\\.venv\\Scripts\\python.exe",
+    "-m",
+    "harness.run_user",
+    "--user",
+    "data/dev/dev_002.json",
+    "--system",
+    "revise_merge_atoms",
+    "--replay",
+    "521",
+    "--out",
+    "D:\\pythonProject\\COMP7607A_NLP\\7607NLP\\runs\\revise_merge_atoms\\dev_002\\r521",
+    "--dream-every",
+    "1",
+    "--budget-usd",
+    "0.41221700000000094",
+    "--max-calls",
+    "1483"
+  ],
+  "remaining_usd": 0.41221700000000094,
+  "remaining_responses": 1483,
+  "freeze_sha256": "9ff3dddb32331381963fa3417c40cb9664ed1c93e7f880902aede04580a47eed"
+}

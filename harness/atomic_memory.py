@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.13'
+VERSION='atomic-memory-v2.19'
 SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','task_input','delivery','planned_event','source_note'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
@@ -123,6 +123,14 @@ def validate_atom(atom,sources):
     if atom['slot']=='answer_style' and atom['scope']=='personal' and not all(
             has_explicit_default_style(sources[i]) for i in ids if sources[i]['role']=='user'):
         raise ValueError('Personal default style needs explicit generic reply-preference evidence; retain task scope instead')
+    if atom['slot']=='schedule' and atom['scope']=='personal':
+        from harness.source_proposals import AVAILABLE,PERIOD
+        for source_id in ids:
+            if sources[source_id]['role']!='user':continue
+            for match in AVAILABLE.finditer(sources[source_id]['text']):
+                assertion=r'\b'+re.escape(match.group(1))+PERIOD+r'\s+(?:(?:is|are)\s+(?:now\s+)?|now\s+)(?:open|free|available)\b'
+                if re.search(assertion,atom['text'],re.I):
+                    raise ValueError('Possible calendar availability does not prove the day is already free')
     if atom['slot']=='diet' and not any(re.search(
             r'\b(diet|vegetarian|vegan|pescatarian|eat|eats|eating|meat|fish|keto|carbs)\b',sources[i]['text'],re.I)
             for i in ids if sources[i]['role']=='user'):
@@ -130,6 +138,9 @@ def validate_atom(atom,sources):
     if atom['slot']=='food_constraint' and (atom['entity']=='self' or re.search(
             r'\b(notes?|drafts?|summar(?:y|ies)|format|bullet|snack ideas)\b',atom['text'],re.I)):
         raise ValueError('Food constraint needs ingredient identity and no task/presentation requirement; split independently')
+    if atom['slot']=='food_constraint' and atom['scope']=='personal' and re.search(
+            r'\b(others can|the others|main spread|menu|picnic)\b',atom['text'],re.I):
+        raise ValueError('Other-diner/menu arrangements need task scope, not a persistent personal ingredient constraint')
     if atom['slot']=='food_constraint' and (atom['entity'] in {'meat','fish','all_meat','all_fish'} or re.search(
             r'\b(?:avoids?|no|does not eat|do not eat|doesn.t eat|don.t eat)\s+(?:any\s+)?(?:meat|fish)\b',atom['text'],re.I)):
         raise ValueError('Whole meat/fish dietary categories belong in diet; do not create independent duplicate food constraints. Allergies remain allergy atoms')

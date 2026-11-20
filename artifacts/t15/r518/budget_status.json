@@ -1,0 +1,9 @@
+{
+  "limit_usd": 2.3760880999999996,
+  "max_calls": 2573,
+  "observed_uncached_estimate_usd": 0.6486179999999994,
+  "observed_responses": 364,
+  "stop_reason": null,
+  "price_tier": "configured peak, no cache discount",
+  "note": "Stop threshold, not invoice hard cap. One in-flight response can cross it; unreported provider usage cannot be reconstructed."
+}

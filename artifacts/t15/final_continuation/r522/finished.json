@@ -1,0 +1,26 @@
+{
+  "returncode": 0,
+  "frozen_hashes_unchanged": true,
+  "changed": [],
+  "aggregate": {
+    "responses": 4015,
+    "estimated_usd": 5.271113999999999,
+    "trial_receipts": [
+      {
+        "replay": 522,
+        "usage": {
+          "calls": 250,
+          "failed_calls": 0,
+          "input": 982459,
+          "output": 40387,
+          "cache_read": 631552,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3432021000000001,
+          "cache_adjusted_estimate_usd": 0.1575258120000001,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  }
+}

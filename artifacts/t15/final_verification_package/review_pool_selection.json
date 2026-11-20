@@ -1,0 +1,30 @@
+{
+  "status": "explicitly_user_selected_development_pool",
+  "date": "2026-11-21",
+  "answer": "采用这20份开发人审清单",
+  "selected_run_paths": [
+    "runs/nanobot_default/dev_001/r401",
+    "runs/nanobot_default/dev_002/r402",
+    "runs/prompt_only/dev_001/r401",
+    "runs/prompt_only/dev_002/r402",
+    "runs/revise_merge/dev_001/r502",
+    "runs/revise_merge/dev_001/r503",
+    "runs/revise_merge/dev_001/r504",
+    "runs/revise_merge/dev_002/r504",
+    "runs/revise_merge_atoms/dev_002/r512",
+    "runs/revise_merge_atoms/dev_002/r513",
+    "runs/revise_merge_atoms/dev_002/r514",
+    "runs/revise_merge_atoms/dev_002/r515",
+    "runs/revise_merge_atoms/dev_002/r517",
+    "runs/revise_merge_atoms/dev_002/r518",
+    "runs/revise_merge_atoms/dev_002/r519",
+    "runs/revise_merge_atoms/dev_002/r520",
+    "runs/revise_merge_atoms/dev_002/r521",
+    "runs/revise_merge_atoms/dev_002/r522",
+    "runs/revise_merge_evidence/dev_002/r507",
+    "runs/revise_merge_items/dev_002/r509"
+  ],
+  "proposed_csv_sha256": "fada16bcda936bba8a32c1fe275208b3636e4f0454791e9f414090ea6dc1a735",
+  "human_verdicts_created": 0,
+  "formal_eight_system_coverage_confirmed": false
+}

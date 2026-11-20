@@ -1,0 +1,16 @@
+{
+  "version": "atomic-memory-v2.18",
+  "representation": "Reviewed factual state/index plus exact dated user history; task paraphrases delegated to history",
+  "all_existing_quality_gates_unchanged": true,
+  "canonical_updates_cannot_be_replaced_by_history": true,
+  "first_week_employer_only_no_title_or_start_date": true,
+  "expected_estimate_usd": [
+    0.25,
+    0.38
+  ],
+  "remaining_global_usd": 0.412217,
+  "not_cost_guarantee": true,
+  "tests_passed": 523,
+  "expected_legacy_failures": 2,
+  "scope": "Same dev_002,17 sessions,5 checkpoints,28 original probes; no new data or formal set"
+}
