@@ -136,6 +136,10 @@
       "sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87"
     },
     {
+      "path": "deadline_link_offline_proposal.json",
+      "sha256": "a8e86d925b8574234343b45d8bdb52e6e951cb6a1292e0629bceb581cc904de3"
+    },
+    {
       "path": "full_run_reviews.csv",
       "sha256": "988b230dbdf91285924314ce8064912524f56df93f7117495fb76577468bae11"
     },
@@ -162,6 +166,14 @@
     {
       "path": "human_reviews/original_blank_template.csv",
       "sha256": "6f04e4637ba51e2d9c52ae9dac755bc54f9defd1975b275fe5a3d09d95f31223"
+    },
+    {
+      "path": "human_reviews/r512_signoff_checklist.json",
+      "sha256": "d0c08460342d0f3c51f3f1c36763417386e2b468a3eef503ed62c34e94a8a2eb"
+    },
+    {
+      "path": "human_reviews/year_context_followup.csv",
+      "sha256": "75cfe85bed77404d2ccaf69fe90488029ce053ae3c46ec66026649f30df97f14"
     }
   ],
   "review_assignment": "User and teammates jointly, confirmed2026-11-20; completed reviews0",

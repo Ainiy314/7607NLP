@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.6'
+VERSION='atomic-memory-v2.7'
 SLOTS={'residence','temporary_location','employer','role','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
