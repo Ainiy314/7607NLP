@@ -33,13 +33,20 @@ def words(text):
 
 
 def is_request(text):
-    return bool(re.match(r'(?:how|what|when|where|why|which|can|could|would|please)\b',text,re.I))
+    text=re.sub(r'^(?:(?:anyway|also|so|one more thing|last thing)\s*[,：:\u2014\u2013-]\s*|back to [^:：]{1,40}[:：]\s*)','',text.strip(),flags=re.I)
+    return bool(re.match(r'(?:how|what|when|where|why|which|who|can|could|would|should|will|do|does|did|is|are|please)\b',text,re.I))
 
 
 def request_matches(text,atoms):
     if any(not isinstance(a,dict) or not isinstance(a.get('text'),str) for a in atoms):
         return False
     content=words(text)
+    # A generic anaphoric follow-up may add no new content beyond an already
+    # reviewed task request. Trust coverage's referent judgement in this narrow
+    # case; never let a biography atom or an empty list cover a request.
+    generic=words('help put make shape give write draft build turn one it them this that these those together')
+    if atoms and re.search(r'\b(it|them|one|this|that|these|those)\b',text,re.I) and not (content-generic) and all(a.get('slot')=='task_requirement' for a in atoms):
+        return True
     linked=words(' '.join(a.get('text','') for a in atoms))
     return bool(content) and len(content & linked)>=min(2,len(content))
 

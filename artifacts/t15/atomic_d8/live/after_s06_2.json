@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/allergy/dairy; scope=personal; sources=s03:2] User is allergic to dairy.\n- [user_fact; user/food_constraint/dairy; scope=personal; sources=s03:2] User requires all food to be dairy-free.\n",
+  "memory": "# Scoped task requirements and history\n- [user_fact; user/deadline/project; scope=task:s06:0; through=2026-10-22; sources=s06:2] User's project is due on October 22.\n- [user_fact; user/task_requirement/summary; scope=task:s06:0; sources=s06:2] The summary must flag the project deadline of October 22.\n- [user_fact; user/task_requirement/summary; scope=task:s06:0; sources=s06:0,s06:2] The summary must be short and based on the rough meeting notes.\n"
+}

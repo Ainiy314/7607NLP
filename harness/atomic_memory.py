@@ -13,8 +13,8 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.7'
-SLOTS={'residence','temporary_location','employer','role','manager','work_tool','diet','food_constraint','allergy','pet',
+VERSION='atomic-memory-v2.8'
+SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
 TERMINAL={'committed','ignored'}
@@ -46,6 +46,15 @@ def explicit_role_titles(text):
     return [m.group(1).strip().casefold() for pattern in patterns for m in re.finditer(pattern,text,re.I)]
 
 
+def canonical_deadline_bounds(atoms):
+    """Due dates belong in values, not inferred fact/project expiry bounds."""
+    result=deepcopy(atoms)
+    for atom in result:
+        if isinstance(atom,dict) and atom.get('slot')=='deadline' and 'until' in atom:
+            atom['until']=None
+    return result
+
+
 def validate_atom(atom,sources):
     if not isinstance(atom,dict) or set(atom)!=FIELDS:
         raise ValueError('Atomic schema mismatch')
@@ -70,6 +79,12 @@ def validate_atom(atom,sources):
         raise ValueError('Assistant history and acceptance are event/task scoped')
     if atom['slot'] in {'role','temporary_location'} and atom['scope']=='personal':
         raise ValueError('Employer affiliation and trips require explicit event/history scope')
+    if atom['slot']=='work_activity' and not atom['scope'].startswith(('history:','event:')):
+        raise ValueError('Work activity needs as-reported history/event scope, not an assumed current job')
+    if atom['slot']=='work_activity' and explicit_role_titles(atom['text']):
+        raise ValueError('Explicit job titles use role; work_activity must not bypass job-title evidence checks')
+    if atom['slot']=='deadline' and atom['until'] is not None:
+        raise ValueError('Due-date value is not deadline-fact expiry or project completion')
     if atom['scope']=='personal' and atom['slot'] in {'residence','employer','manager','work_tool','diet','answer_style'} and atom['entity']!='self':
         raise ValueError('Personal single-valued attribute must use entity=self')
     for field in ['since','until']:

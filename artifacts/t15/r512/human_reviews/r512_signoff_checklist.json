@@ -3,11 +3,12 @@
   "human_assertion_review": {
     "reviewer": "Miao Zihan",
     "rows": 133,
-    "supported": 127,
+    "supported": 132,
     "error": 1,
-    "uncertain": 5,
+    "uncertain": 0,
     "receipt": "human_reviews/import_receipt.json",
-    "date_context_followup": "human_reviews/year_context_followup.csv"
+    "date_context_followup": "human_reviews/year_context_followup.csv",
+    "followup_confirmation": "human_reviews/year_followup_confirmation.json"
   },
   "technical_checks": {
     "sessions": 17,
@@ -24,7 +25,7 @@
   "unresolved_quality": [
     "Project deadline attributed to holiday interaction instead of prior project",
     "Useful requests remain missing or pending",
-    "Piano question regular schedule versus paused current state needs data-owner decision"
+    "Piano question regular schedule versus paused current state draft construct selected; official data revision not yet applied"
   ],
   "next_human_action": "Review the5 supplied timestamp contexts and complete full_run_reviews.csv scope/update/metric checks for the chosen run. A reviewed failing run may be signed as reviewed with verdict=not passed. Do not mark a run reviewed without checking it.",
   "completed_full_run_reviews": 0,

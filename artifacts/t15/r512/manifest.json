@@ -133,7 +133,7 @@
   "derived_receipts": [
     {
       "path": "bulk_assertion_review.csv",
-      "sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87"
+      "sha256": "45f3423c0190a4dea8f1d0d9f0f695d77818f9d09cda66fe6830c35a869bd614"
     },
     {
       "path": "deadline_link_offline_proposal.json",
@@ -141,7 +141,7 @@
     },
     {
       "path": "full_run_reviews.csv",
-      "sha256": "988b230dbdf91285924314ce8064912524f56df93f7117495fb76577468bae11"
+      "sha256": "bf6fd19017ce1a5086dae0f43f1fef7348c5b3b2154c0086b749b562e3a3822e"
     },
     {
       "path": "judgments.jsonl",
@@ -153,7 +153,7 @@
     },
     {
       "path": "question_revision_proposal.json",
-      "sha256": "ba7664b94c0332a39f4baa07a165a81b260909736adbcf7c53499c159b1ed9f7"
+      "sha256": "c7bf7f17ef124c0a5ba5ebd8bb5ca84bc2a74a71434ad3814fd25f3bfa05c316"
     },
     {
       "path": "human_reviews/bulk_assertion_review_filled_Miao_Zihan_20261120.csv",
@@ -169,11 +169,15 @@
     },
     {
       "path": "human_reviews/r512_signoff_checklist.json",
-      "sha256": "d0c08460342d0f3c51f3f1c36763417386e2b468a3eef503ed62c34e94a8a2eb"
+      "sha256": "93a7b7e45402cc7e824075fefa2f805375b2e91face9a2a11fbb37f822fc2803"
     },
     {
       "path": "human_reviews/year_context_followup.csv",
-      "sha256": "75cfe85bed77404d2ccaf69fe90488029ce053ae3c46ec66026649f30df97f14"
+      "sha256": "8d7deddffbf232a4957e133e1b8bc8389fa144ad33624b105125034acd1e8b3d"
+    },
+    {
+      "path": "human_reviews/year_followup_confirmation.json",
+      "sha256": "097e5ea84b1e34f06cea7ba110ff5dbf8a142b438b8bd2e90141ec903791ea6e"
     }
   ],
   "review_assignment": "User and teammates jointly, confirmed2026-11-20; completed reviews0",
@@ -181,6 +185,12 @@
     "rows": 133,
     "reviewer": "Miao Zihan",
     "receipt": "human_reviews/import_receipt.json",
-    "full_run_signoff": false
+    "full_run_signoff": false,
+    "current_counts": {
+      "\u6709\u4f9d\u636e": 132,
+      "\u9519\u8bef": 1,
+      "\u4e0d\u786e\u5b9a": 0
+    },
+    "year_confirmation": "human_reviews/year_followup_confirmation.json"
   }
 }

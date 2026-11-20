@@ -3,7 +3,7 @@ import json
 
 from harness import runtime
 from harness.atomic_coverage import source_units, check_coverage, uncovered_requests, request_matches
-from harness.atomic_memory import AtomicMemory, SLOTS
+from harness.atomic_memory import AtomicMemory, SLOTS, canonical_deadline_bounds
 from harness.incremental_memory import bounded_sources
 from harness.revise_merge import ReviseMerge
 from harness.deadline_links import propose_deadline_correction, build_reviewed_deadline_atom
@@ -15,9 +15,17 @@ assistant advice to user facts, requests to completed work, or delivered tasks t
 still-active tasks. Do not infer task continuation, completion or acceptance from
 silence. Preserve negation and conditional exceptions. An employer update supplies
 no new job title/manager. Do not conflate different projects or incidents.
+An original user question is evidence that the user ASKED for information;
+record a useful question as a scoped task_requirement, preserving whether/choices.
+It does not mean the user decided to perform the action. Do not discard useful
+questions merely because their answers are not user facts.
 Employer-dependent roles use slot=role, an employer-qualified text and explicit
 event/history scope for that employer, never an unqualified personal role.
 role means an explicitly stated job title, not first-week or tenure information.
+work_activity records explicitly described work (such as forecasting demand),
+not a job title; use history/event scope as reported, never assume it continues
+unchanged at a later employer. Deadline until is always null: due dates belong
+in the text/value and do not prove the fact expires or the project completes.
 Without a stated title, retain employer only; never label employment timing role.
 Trips use temporary_location with event scope and an explicit end date, kept
 separate from permanent residence; do not infer a return location.
@@ -245,6 +253,11 @@ set complete=false; clear independent atoms may still be listed. No guessing.'''
             raise ValueError('Atom inventory must be an array')
         if type(result['complete']) is not bool or not isinstance(result['reason'],str) or not result['reason'].strip():
             raise ValueError('Explicit extraction coverage/reason required')
+        normalized=canonical_deadline_bounds(result['atoms'])
+        if normalized!=result['atoms']:
+            journal.record_extraction_attempt(sid,'deadline_bounds_raw',result['atoms'],dict(reason='Due date is not fact expiry'))
+            result['atoms']=normalized
+            journal.record_extraction_attempt(sid,'deadline_bounds_canonical',normalized,{})
         errors={i:error for i,a in enumerate(result['atoms']) if (error:=atom_error(a,journal,sid))}
         journal.record_extraction_attempt(sid,'initial',result['atoms'],errors)
         if errors:
@@ -275,6 +288,7 @@ If not safely correctable, omit that index; it remains pending.''',8192)
                     atoms=entry['atoms']
                     if not isinstance(atoms,list) or not atoms or len(atoms)>8:
                         continue
+                    atoms=canonical_deadline_bounds(atoms)
                     if any(atom_error(a,journal,sid) for a in atoms):
                         continue
                     replacements[i]=atoms

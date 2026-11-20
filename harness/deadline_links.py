@@ -1,4 +1,4 @@
-"""Offline evidence-link proposals only; NOT enabled in a memory system.
+"""Evidence-link proposals requiring semantic review before memory updates.
 
 A unique date reference is a candidate for semantic review, never authority to
 merge projects, delete facts, infer a year or rescore old experiments.

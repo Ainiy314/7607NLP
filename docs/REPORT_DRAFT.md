@@ -1,5 +1,7 @@
 # Final report: draft
 
+> T15 update (2026-11-21): the explicitly authorized three-message v2.7 D8 diagnostic used 15 responses (estimated uncached USD 0.011628). Deadline identity replacement and preservation of an independent allergy succeeded, but validity metadata, contextual extraction ownership and coverage caveats prevent a whole-diagnostic acceptance claim. Human assertion review now records 132 supported and one incorrect assertion after five explicit context-year confirmations; the original submission is archived. The selected course-status question remains a draft, with no change to official data or the original 26/28. Offline v2.8 changes pass 457 tests (two historical expected failures), without further API calls. T15 remains incomplete: 20 full-run human reviews are not signed off, T13 raw provenance is missing locally, and final protocol coverage is not agreed. Assertion review is not substituted for full-run review.
+
 > Working draft of the final report (English, since the report is in English). Each section lists its owner and status.
 > Sources: `proposal.txt` (introduction and related work), `docs/METHOD.md` (method, Chinese draft), `FINDINGS.md` (evidence; F* numbers below).
 > Write "[TBD]" for numbers that are not measured yet; never fill in an estimate as if it were a result.
