@@ -1,0 +1,17 @@
+{
+  "status": "offline_checks_passed_live_trial_not_started",
+  "tests_passed": 463,
+  "historical_expected_failures": 2,
+  "api_calls": 0,
+  "frozen_identity_verified": true,
+  "historical_auditor_crosscheck": {
+    "run": "r512",
+    "technical_pass": true,
+    "answers": 28,
+    "correct": 26,
+    "queued_commits": 133,
+    "semantic_pass_claimed": false
+  },
+  "candidate_quality_pass": false,
+  "formal_acceptance": false
+}
