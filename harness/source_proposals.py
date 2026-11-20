@@ -5,6 +5,8 @@ These rules resolve three observed representation failures, not semantic truth.
 """
 from copy import deepcopy
 import re
+from harness.atomic_coverage import source_units,words
+from harness.source_notes import source_note
 
 MONTH=r'(?:January|February|March|April|May|June|July|August|September|October|November|December)'
 DUE=re.compile(r'\b(?:my|the)\s+(?:new\s+)?project\s+(?:is\s+)?due\s+(?:on\s+)?('+MONTH+r'\s+\d{1,2})\b',re.I)
@@ -15,6 +17,8 @@ FUTURE_MOVE=re.compile(r"\b(?:(?:i(?:'|’)m|i am|is|am)\s+moving\s+(?:flats|hou
 QUOTED_NOTES=re.compile(r"\b(?:here are|these are)\s+(?:the|my)\s+notes\s*:\s*['‘](.+?)['’](?=\s|[.,!?]|$)",re.I|re.S)
 REFERENCE_PERMISSION=re.compile(r'\b((?:the|this|that)\s+[a-z][a-z -]{0,30}?)\s+can\s+reference\s+([^.!?]+)',re.I)
 FLAG_DEADLINE=re.compile(r'\bI\s+want\s+(?:the|this)\s+([a-z][a-z -]{0,30}?)\s+to\s+flag\s+the\s+deadline\b',re.I)
+PREFERENCE=re.compile(r"\bI(?:['’]d| would)\s+rather\s+[^.!?]+[.!?]?",re.I)
+AVAILABLE=re.compile(r'\b('+DAY+r')\s+(?:can|may)\s+(?:stay|remain|be)\s+(?:open|free|available)\b',re.I)
 
 
 def is_future_move(text):
@@ -40,6 +44,24 @@ def propose_source_atoms(source,atoms,known_records):
     if source['role']!='user':
         return result,[]
     notes=[];records=list(known_records)
+    preferences=list(PREFERENCE.finditer(source['text']))
+    if len(preferences)==1:
+        literal=preferences[0].group(0)
+        for index,atom in enumerate(result):
+            if isinstance(atom,dict) and atom.get('slot')=='task_requirement' and len(words(literal)&words(atom.get('text','')))>=2:
+                text='User said: '+literal
+                if len(text)<=480 and atom['text']!=text:
+                    atom['text']=text;notes.append(dict(index=index,kind='retain_exact_preference_qualifiers'))
+    availability=list(AVAILABLE.finditer(source['text']))
+    if len(availability)==1:
+        weekday=availability[0].group(1).casefold()
+        units=[u for u in source_units(source['text']) if availability[0].group(0) in u['text']]
+        for index,atom in enumerate(result):
+            if len(units)==1 and isinstance(atom,dict) and atom.get('slot')=='schedule' and atom.get('scope')=='personal' and atom.get('entity','').casefold()==weekday and not atom.get('supersedes'):
+                try:
+                    result[index]=source_note(source,units[0]);notes.append(dict(index=index,kind='permission_is_not_empty_calendar_state'))
+                except ValueError:
+                    pass
     # A repeated ingredient restriction can refer back to an established
     # allergy. Retain its actual user source instead of pretending the current
     # "no dairy" wording independently states an allergy diagnosis.

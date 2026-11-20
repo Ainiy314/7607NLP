@@ -1,0 +1,11 @@
+{
+  "status": "completed_audit_pending",
+  "selected_sources": 4,
+  "source_ids": [
+    "s03:2",
+    "s06:0",
+    "s06:2",
+    "s08:0"
+  ],
+  "formal_acceptance": false
+}

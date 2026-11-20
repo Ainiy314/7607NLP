@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/allergy/dairy; scope=personal; sources=s03:2] User is allergic to dairy.\n",
+  "memory": "# Scoped task requirements and history\n- [user_fact; user/task_requirement/meal_prep_lunches; scope=task:s03:0; sources=s03:2] Keep all meal-prep lunches dairy-free.\n- [user_fact; user/task_requirement/meeting_notes_summary; scope=task:s06:0; sources=s06:0] User needs help turning rough meeting notes into a short summary and shaping them.\n- [user_fact; user/deadline/project; scope=task:s06:0; sources=s06:2] Project due October 22.\n- [user_fact; user/task_input/meeting_notes; scope=task:s06:0; sources=s06:2] Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.\n- [user_fact; user/task_requirement/meeting_notes_summary; scope=task:s06:0; sources=s06:2] User wants the summary to flag the project deadline.\n"
+}

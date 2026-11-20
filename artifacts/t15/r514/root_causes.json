@@ -1,0 +1,22 @@
+[
+  {
+    "id": "source_unit_recovery_gap",
+    "finding": "Roughly two weeks free after the deadline is useful relative availability, omitted because extraction wrongly demands precision. Supplement only handles questions, so this declarative fact is never recovered."
+  },
+  {
+    "id": "coverage_judge_false_rejections",
+    "finding": "Five remaining group flags are formatting/context/type errors, not five proven lost requests. Report separately, preserve original flags."
+  },
+  {
+    "id": "wording_uncertainty",
+    "items": [
+      "s08:2#0",
+      "s14:2#1"
+    ],
+    "finding": "Two source-supported paraphrases need stricter qualifier preservation; do not silently certify zero uncertainty."
+  },
+  {
+    "id": "c3_p01",
+    "finding": "Original weekday-only question cannot express correctly stored pause; original27/28 retained, no retrospective rescore."
+  }
+]

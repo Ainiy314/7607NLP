@@ -1,0 +1,19 @@
+{
+  "status": "explicitly_authorized",
+  "client_date": "2026-11-21",
+  "user_answer": "同意调整余额，完成截止日实测后直接完整回归",
+  "scope": "four original-source deadline diagnostic then one conditional full dev_002 replay r514",
+  "version": "atomic-memory-v2.12",
+  "diagnostic_budget_usd": 0.10,
+  "diagnostic_max_responses": 40,
+  "full_budget_usd": 3.50,
+  "full_max_responses": 600,
+  "total_envelope_usd": 5,
+  "total_envelope_responses": 1800,
+  "combined_allocated_max_usd": 4.6993587,
+  "combined_allocated_max_responses": 1796,
+  "prior_failed_diagnostics_remain_failed": true,
+  "no_midphase_changes": true,
+  "no_automatic_additional_trial": true,
+  "human_acceptance_not_waived": true
+}

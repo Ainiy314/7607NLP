@@ -1,0 +1,2091 @@
+{
+  "version": "atomic-memory-v2.12",
+  "sources": {
+    "s01:0": {
+      "id": "s01:0",
+      "role": "user",
+      "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+      "timestamp": "2026-09-07 14:02",
+      "order": 0
+    },
+    "s01:1": {
+      "id": "s01:1",
+      "role": "assistant",
+      "text": "Here’s a simple 4-week template, using 3 runs plus 2 optional cross-training days:\n- Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest.\nKeep easy days truly easy; hard days controlled. Adjust volume if 5k still feels tough.",
+      "timestamp": "2026-09-07 14:04",
+      "order": 1
+    },
+    "s01:2": {
+      "id": "s01:2",
+      "role": "user",
+      "text": "That structure works. Can you give me the weekly layout with rest days marked?",
+      "timestamp": "2026-09-07 14:07",
+      "order": 2
+    },
+    "s01:3": {
+      "id": "s01:3",
+      "role": "assistant",
+      "text": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run. If you feel flat, replace a quality session with an easy run rather than adding volume. Warm up 5–10 min before hard sessions and cool down 5 min.",
+      "timestamp": "2026-09-07 14:09",
+      "order": 3
+    },
+    "s01:4": {
+      "id": "s01:4",
+      "role": "user",
+      "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+      "timestamp": "2026-09-07 14:11",
+      "order": 4
+    },
+    "s01:5": {
+      "id": "s01:5",
+      "role": "assistant",
+      "text": "Simple fueling for this plan:\n- Normal meals: include a vegetarian protein at each meal—lentils, beans, tofu, eggs, dairy, or soy.\n- Before hard/long runs: easy carbs 1–2 hours prior, like toast, oats, banana, or rice.\n- During runs over 60 min: water; add a carb drink or easy snack if useful.\n- After runs: carbs plus protein within a couple of hours—rice and beans, yogurt and fruit, or a soy-based smoothie.\n- Check iron/B12 if you track nutrition, but don’t change supplements without advice.\nKeep it boring and repeatable; race week is not the time for new foods.",
+      "timestamp": "2026-09-07 14:12",
+      "order": 5
+    },
+    "s01:6": {
+      "id": "s01:6",
+      "role": "user",
+      "text": "By the way, the cafe downstairs, Corgrove, repainted its sign again. What should the hard sessions feel like?",
+      "timestamp": "2026-09-07 14:12",
+      "order": 6
+    },
+    "s01:7": {
+      "id": "s01:7",
+      "role": "assistant",
+      "text": "The repainted sign sounds like a local saga—hope it sticks this time.\n- Easy runs: conversational; you can speak in full sentences.\n- Tempo: comfortably hard; short phrases only, controlled breathing.\n- Intervals: hard but repeatable; not all-out. The last rep should feel similar to the first, maybe slightly harder.\n- Long run: steady and relaxed; finish feeling you could do 5–10 more minutes.\nIf breathing is ragged on an easy day, slow down. If a hard session feels impossible, cut one rep or shorten the tempo block. Consistency beats hero efforts.",
+      "timestamp": "2026-09-07 14:14",
+      "order": 7
+    },
+    "s01:8": {
+      "id": "s01:8",
+      "role": "user",
+      "text": "Can you add a final race-week checklist?",
+      "timestamp": "2026-09-07 14:16",
+      "order": 8
+    },
+    "s01:9": {
+      "id": "s01:9",
+      "role": "assistant",
+      "text": "Race-week checklist:\n- Keep the last hard session early in the week; then easy running only.\n- Shorten the long run to 30–35 min or rest.\n- Rehearse race breakfast and kit on an easy day.\n- Pack water, a simple carb snack, and weather layers.\n- Check the course/start time and travel plan.\n- Prioritise sleep; skip late extra training.\n- Race day: 5–10 min warm-up, start controlled, aim for even effort.\n- Fuel with familiar vegetarian options before and after; nothing new on race day.\nAfter the 10k, take 2–3 easy days before resuming normal running.",
+      "timestamp": "2026-09-07 14:16",
+      "order": 9
+    },
+    "s02:0": {
+      "id": "s02:0",
+      "role": "user",
+      "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+      "timestamp": "2026-09-10 13:48",
+      "order": 10
+    },
+    "s02:1": {
+      "id": "s02:1",
+      "role": "assistant",
+      "text": "Absolutely, Quinn. Start with five categories: experience gifts (class, concert, museum membership), consumables (good coffee, chocolate, spice set), cozy practical items (nice throw, mug, warm socks), hobby supplies (art materials, kitchen tool, garden kit), and personalized keepsakes (photo book, engraved item). For each, note budget, shopping effort, and whether it feels thoughtful versus generic. If you want a quick comparison table, I can draft columns and sample rows. What type of shortlist would be most useful: budget-first, experience-first, or low-clutter?",
+      "timestamp": "2026-09-10 13:51",
+      "order": 11
+    },
+    "s02:2": {
+      "id": "s02:2",
+      "role": "user",
+      "text": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+      "timestamp": "2026-09-10 13:54",
+      "order": 12
+    },
+    "s02:3": {
+      "id": "s02:3",
+      "role": "assistant",
+      "text": "That sign repaint sounds like a small local update—nice. For a budget-first table: Experience—safe: movie gift card; distinctive: workshop voucher. Consumable—safe: coffee sampler; distinctive: regional chocolate tasting box. Cozy practical—safe: quality mug; distinctive: personalized bookend. Hobby—safe: notebook set; distinctive: starter kit for a craft. Personalized—safe: framed photo; distinctive: custom illustration. Add columns for estimated cost, shopping effort, and risk of duplication. If you share a rough budget range, I can tighten the rows further.",
+      "timestamp": "2026-09-10 13:56",
+      "order": 13
+    },
+    "s02:4": {
+      "id": "s02:4",
+      "role": "user",
+      "text": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
+      "timestamp": "2026-09-10 13:56",
+      "order": 14
+    },
+    "s02:5": {
+      "id": "s02:5",
+      "role": "assistant",
+      "text": "Yes—add a low-clutter column with yes/no and a short note. Safest when tastes are unclear: a consumable sampler and an experience voucher, because both let the recipient choose timing or flavor and don’t require storage space. For the table, mark consumables as low-clutter only if packaging is simple; experiences are usually low-clutter. I’d also add a “needs a follow-up question” flag for hobby kits and personalized items. That keeps the shortlist honest without overcommitting to a guess.",
+      "timestamp": "2026-09-10 13:58",
+      "order": 15
+    },
+    "s02:6": {
+      "id": "s02:6",
+      "role": "user",
+      "text": "Good. Could you write a short list of follow-up questions I could ask without making the gift feel like a survey?",
+      "timestamp": "2026-09-10 13:59",
+      "order": 16
+    },
+    "s02:7": {
+      "id": "s02:7",
+      "role": "assistant",
+      "text": "Try light, optional questions: “Is there anything you’ve been meaning to try lately?” “Would you rather have something to do or something to keep?” “Do you have a favorite small treat lately?” “Any space-saving preferences?” Keep it to one or two questions in normal conversation, not a checklist. You can also ask a household member for a hint. Then map answers to your table: “to do” points to experiences, “to keep” to practical or personalized, and “small treat” to consumables.",
+      "timestamp": "2026-09-10 14:02",
+      "order": 17
+    },
+    "s02:8": {
+      "id": "s02:8",
+      "role": "user",
+      "text": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+      "timestamp": "2026-09-10 14:04",
+      "order": 18
+    },
+    "s02:9": {
+      "id": "s02:9",
+      "role": "assistant",
+      "text": "Yes, that’s a sensible flag to add to the table—just note “pet-safe opening” and avoid strong scents or loud mechanical parts. Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration. Add estimated cost and a “needs taste info” flag, then pick the one with the fewest unknowns.",
+      "timestamp": "2026-09-10 14:07",
+      "order": 19
+    },
+    "s03:0": {
+      "id": "s03:0",
+      "role": "user",
+      "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+      "timestamp": "2026-09-13 09:49",
+      "order": 20
+    },
+    "s03:1": {
+      "id": "s03:1",
+      "role": "assistant",
+      "text": "Sure. A reliable template is: one cooked grain, one protein, two vegetables, and a dairy-free sauce kept separate. For five lunches, rotate a soy-ginger chicken bowl, lentil-tomato salad, tuna-white bean box, roasted vegetable quinoa, and turkey pesto pasta salad made without cheese. Prep components rather than full dishes so nothing goes soggy. Do you have any ingredients you need to avoid?",
+      "timestamp": "2026-09-13 09:49",
+      "order": 21
+    },
+    "s03:2": {
+      "id": "s03:2",
+      "role": "user",
+      "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+      "timestamp": "2026-09-13 09:52",
+      "order": 22
+    },
+    "s03:3": {
+      "id": "s03:3",
+      "role": "assistant",
+      "text": "Thanks for flagging that. Keep all dairy out: use olive oil or dairy-free pesto instead of butter or cheese, check stock cubes and bread, and choose tuna in oil rather than creamy sauces. Revised five lunches: chicken rice bowl with sesame carrots; lentil-tomato salad with olive oil; tuna-white bean salad; roasted veg quinoa with lemon tahini; turkey pasta salad with dairy-free pesto. Pack sauces separately. Chill within two hours and label with the day.",
+      "timestamp": "2026-09-13 09:53",
+      "order": 23
+    },
+    "s03:4": {
+      "id": "s03:4",
+      "role": "user",
+      "text": "Sorry for the slow reply — the Sorstead printer on our floor jammed twice. Could you turn the lunch plan into a Sunday prep order?",
+      "timestamp": "2026-09-13 09:56",
+      "order": 24
+    },
+    "s03:5": {
+      "id": "s03:5",
+      "role": "assistant",
+      "text": "No problem. Sunday order: 1) cook rice and quinoa; 2) roast carrots, peppers, and courgette; 3) pan-cook chicken and turkey; 4) drain beans and tuna; 5) mix lemon-tahini and dairy-free pesto; 6) cool everything, then portion into five containers with sauces separate. Work in batches and use the oven for veg while grains cook. Keep raw and cooked items apart. Refrigerate promptly and eat within four days, freezing Friday’s lunch if needed.",
+      "timestamp": "2026-09-13 09:59",
+      "order": 25
+    },
+    "s03:6": {
+      "id": "s03:6",
+      "role": "user",
+      "text": "Can you give me a shopping list for those lunches?",
+      "timestamp": "2026-09-13 10:01",
+      "order": 26
+    },
+    "s03:7": {
+      "id": "s03:7",
+      "role": "assistant",
+      "text": "Shopping list: rice, quinoa, pasta, lentils, white beans, tuna in oil, chicken thighs, turkey mince, carrots, peppers, courgette, tomatoes, lemons, garlic, tahini, dairy-free pesto, olive oil, sesame oil, soy sauce, stock cubes, and herbs. Check labels on pesto, stock, and any sauces for milk. Quantities for five lunches: about 250g rice, 250g quinoa, 250g pasta, 2 tins beans, 2 tins tuna, 500g chicken, 300g turkey, and 4–5 vegetables.",
+      "timestamp": "2026-09-13 10:04",
+      "order": 27
+    },
+    "s03:8": {
+      "id": "s03:8",
+      "role": "user",
+      "text": "What should I swap if I get bored of one lunch?",
+      "timestamp": "2026-09-13 10:04",
+      "order": 28
+    },
+    "s03:9": {
+      "id": "s03:9",
+      "role": "assistant",
+      "text": "Keep the template and swap one component. If bored of chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb. For tuna-white bean, swap tuna for chickpeas or chicken. For quinoa, use couscous or rice and change the veg. For pasta salad, use rice noodles or potato salad. For lentil salad, use butter beans. Keep all swaps dairy-free and pack wet ingredients separately.",
+      "timestamp": "2026-09-13 10:04",
+      "order": 29
+    },
+    "s04:0": {
+      "id": "s04:0",
+      "role": "user",
+      "text": "I need to draft interview questions for a small user study. Could you help me build a short, usable set? the cafe downstairs, Quilmora, repainted its sign again",
+      "timestamp": "2026-09-17 14:30",
+      "order": 30
+    },
+    "s04:1": {
+      "id": "s04:1",
+      "role": "assistant",
+      "text": "That repainted sign sounds like a nice small distraction. For the study, start with a short set that separates recall from judgment: warm-up, current process, trust, correction behavior, and handoff. A useful skeleton is: “Walk me through the last time you reviewed a weekly forecast,” “What did you check first, and why?”, “When did you trust or doubt the number?”, “What would make you correct it?”, and “Who needs the result next?” Keep questions open-ended and ask for a recent concrete example. If you tell me the study’s focus, I can tailor the wording.",
+      "timestamp": "2026-09-17 14:33",
+      "order": 31
+    },
+    "s04:2": {
+      "id": "s04:2",
+      "role": "user",
+      "text": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+      "timestamp": "2026-09-17 14:33",
+      "order": 32
+    },
+    "s04:3": {
+      "id": "s04:3",
+      "role": "assistant",
+      "text": "Here’s a first draft you can adapt: 1) “Tell me about the last weekly forecast you reviewed.” 2) “What did you look at first, and what did that tell you?” 3) “How did you decide whether to trust it?” 4) “What usually prompts you to adjust a forecast?” 5) “Walk me through a correction you made recently.” 6) “What information do you pass on, and to whom?” 7) “Where does the current process slow you down?” 8) “What would make the forecast easier to review?” Add probes like “Can you give a recent example?” and “What happened next?” Avoid asking people to rate things until the end.",
+      "timestamp": "2026-09-17 14:34",
+      "order": 33
+    },
+    "s04:4": {
+      "id": "s04:4",
+      "role": "user",
+      "text": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+      "timestamp": "2026-09-17 14:37",
+      "order": 34
+    },
+    "s04:5": {
+      "id": "s04:5",
+      "role": "assistant",
+      "text": "To reduce leading wording, replace “did you trust it?” with “How did you decide how much weight to give it?” Replace “what would make you correct it?” with “Tell me about a time you changed a forecast—what prompted that?” For each core question, add one neutral probe: “What did you notice first?”, “What did you do next?”, “How did you know that was right?”, and “Who else was involved?” Keep the interviewer quiet after each probe. Also separate current behavior from ideal-state wishes, so you don’t blend what people do with what they say they want.",
+      "timestamp": "2026-09-17 14:37",
+      "order": 35
+    },
+    "s04:6": {
+      "id": "s04:6",
+      "role": "user",
+      "text": "Could you also suggest a short opening and closing script? I don’t want to over-explain the forecast.",
+      "timestamp": "2026-09-17 14:40",
+      "order": 36
+    },
+    "s04:7": {
+      "id": "s04:7",
+      "role": "assistant",
+      "text": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds, don’t explain the forecast model, and use neutral prompts like “Tell me more” rather than teaching the participant what you hope to hear.",
+      "timestamp": "2026-09-17 14:43",
+      "order": 37
+    },
+    "s04:8": {
+      "id": "s04:8",
+      "role": "user",
+      "text": "Great. Can you compress the final set to five core questions with follow-ups, suitable for a 20-minute session?",
+      "timestamp": "2026-09-17 14:46",
+      "order": 38
+    },
+    "s04:9": {
+      "id": "s04:9",
+      "role": "assistant",
+      "text": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question.",
+      "timestamp": "2026-09-17 14:47",
+      "order": 39
+    },
+    "s05:0": {
+      "id": "s05:0",
+      "role": "user",
+      "text": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+      "timestamp": "2026-09-22 11:23",
+      "order": 40
+    },
+    "s05:1": {
+      "id": "s05:1",
+      "role": "assistant",
+      "text": "Happy to help. For a short stakeholder update, I’d suggest this structure: subject line with project and date, a one-line headline, “What changed,” “Risks/blockers,” and “What I need from you.” On the tote bag, handing it to reception or building management is probably safest. If you share the main progress point, any risk, and the specific ask, I can turn that into a draft. Until then, I can give you a reusable template with placeholders.",
+      "timestamp": "2026-09-22 11:25",
+      "order": 41
+    },
+    "s05:2": {
+      "id": "s05:2",
+      "role": "user",
+      "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+      "timestamp": "2026-09-22 11:25",
+      "order": 42
+    },
+    "s05:3": {
+      "id": "s05:3",
+      "role": "assistant",
+      "text": "Here’s a reusable skeleton you can fill in:\n\nSubject: [Project] update — 22 Sep\nHi [Name],\nQuick headline: [main progress point].\nWhat changed since the last update:\n- [change 1]\n- [change 2, e.g. dashboard progress in Power BI]\nRisks/blockers: [risk] — [impact].\nWhat I need from you: [one clear ask] by [date].\nThanks,\nQuinn\n\nKeep each bullet to one line. That makes it easy to skim and gives the stakeholder a clear action.",
+      "timestamp": "2026-09-22 11:28",
+      "order": 43
+    },
+    "s05:4": {
+      "id": "s05:4",
+      "role": "user",
+      "text": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 44
+    },
+    "s05:5": {
+      "id": "s05:5",
+      "role": "assistant",
+      "text": "Sure — here’s a lighter draft:\n\nSubject: [Project] update — 22 Sep\nHi [Name],\nQuick headline: [main progress point].\nWhat changed: [one or two short bullets, including dashboard progress in Power BI].\nOne risk to flag: [risk] — [impact]. We’re mitigating it by [action].\nWhat I need: [one clear ask] by [date].\nThanks,\nQuinn\n\nThis keeps the tone conversational without burying the ask. The headline should carry the main message, so the reader can stop there if they only have ten seconds.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 45
+    },
+    "s05:6": {
+      "id": "s05:6",
+      "role": "user",
+      "text": "This is helpful. Could you tighten the opening? Maybe start with the headline instead of 'I hope you're well.' Also flag the risk without sounding alarmist.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 46
+    },
+    "s05:7": {
+      "id": "s05:7",
+      "role": "assistant",
+      "text": "Try this tighter opening and risk wording:\n\nSubject: Dashboard update — 22 Sep\nHi [Name],\nDashboard work is on track: [headline result].\nSince the last update, [change].\nOne risk to flag: [risk]. It’s currently [low/medium] because [reason], and we’re handling it by [action].\nWhat I need from you: [ask] by [date].\nThanks,\nQuinn\n\n“One risk to flag” is direct without being dramatic. Pairing it with current severity and a mitigation action keeps it calm and factual.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 47
+    },
+    "s05:8": {
+      "id": "s05:8",
+      "role": "user",
+      "text": "One more thing—should the ask be a separate section or folded into the risk? I don't want it to feel like a list of demands.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 48
+    },
+    "s05:9": {
+      "id": "s05:9",
+      "role": "assistant",
+      "text": "Keep it separate but brief — one short “What I need from you” line, not a full section with multiple bullets. That makes the ask visible without turning the email into a demand list. If the ask is tied to the risk, you can bridge them: “To keep this on track, I need [specific decision/input] by [date].” Otherwise, keep the risk paragraph focused on impact and mitigation, then close with one clear ask. One ask per email is usually enough.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 49
+    },
+    "s06:0": {
+      "id": "s06:0",
+      "role": "user",
+      "text": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+      "timestamp": "2026-09-25 15:16",
+      "order": 50
+    },
+    "s06:1": {
+      "id": "s06:1",
+      "role": "assistant",
+      "text": "Absolutely. Paste the rough notes here, and I’ll turn them into a concise summary with clear decisions, action items, and open questions. If you want, I can also produce a one-paragraph version and a bullet version. I’ll keep it factual and avoid adding details that aren’t in your notes.",
+      "timestamp": "2026-09-25 15:16",
+      "order": 51
+    },
+    "s06:2": {
+      "id": "s06:2",
+      "role": "user",
+      "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+      "timestamp": "2026-09-25 15:17",
+      "order": 52
+    },
+    "s06:3": {
+      "id": "s06:3",
+      "role": "assistant",
+      "text": "Here’s a short summary based on your notes: The kickoff covered the scope of three deliverables, reviewed the timeline, and noted that the budget is not finalized. One open question remains: who owns the review? The next step is to draft the plan. I’ve also flagged that the project is due on October 22 so the deadline stays visible.",
+      "timestamp": "2026-09-25 15:17",
+      "order": 53
+    },
+    "s06:4": {
+      "id": "s06:4",
+      "role": "user",
+      "text": "That’s helpful. Can you make it even shorter and separate decisions from action items? Also, a bus went past with a huge Ardbrask perfume advert.",
+      "timestamp": "2026-09-25 15:20",
+      "order": 54
+    },
+    "s06:5": {
+      "id": "s06:5",
+      "role": "assistant",
+      "text": "That sounds like a distracting moment. Here’s a tighter version: Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan. I kept the deadline note separate so it doesn’t get buried. If you want, I can turn this into a three-line update for a status message.",
+      "timestamp": "2026-09-25 15:20",
+      "order": 55
+    },
+    "s06:6": {
+      "id": "s06:6",
+      "role": "user",
+      "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+      "timestamp": "2026-09-25 15:21",
+      "order": 56
+    },
+    "s06:7": {
+      "id": "s06:7",
+      "role": "assistant",
+      "text": "Here’s the final short version with a scheduling note: Summary: Kickoff confirmed three deliverables, reviewed the timeline, and left the budget pending. Open question: who owns the review. Action: draft the plan. Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings. I’ve kept the wording neutral so it reads as a general constraint rather than a personal detail. Want a version formatted as bullets for email?",
+      "timestamp": "2026-09-25 15:22",
+      "order": 57
+    },
+    "s07:0": {
+      "id": "s07:0",
+      "role": "user",
+      "text": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+      "timestamp": "2026-09-28 19:05",
+      "order": 58
+    },
+    "s07:1": {
+      "id": "s07:1",
+      "role": "assistant",
+      "text": "Happy to help, Quinn. Start by fixing four inputs: total duration, final deliverable, approval gates, and the workstreams that must coordinate. Then build the timeline around checkpoints rather than tasks alone: kickoff/scope, design, build, review, test, handover. For each week, name one primary deliverable, one decision to be made, and one dependency to watch. A simple six-week skeleton is Week 1 scope, Week 2 design sign-off, Week 3 build, Week 4 review, Week 5 test, Week 6 handover. If you tell me the duration and main deliverables, I can tailor the weeks and add concrete checkpoints.",
+      "timestamp": "2026-09-28 19:08",
+      "order": 59
+    },
+    "s07:2": {
+      "id": "s07:2",
+      "role": "user",
+      "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+      "timestamp": "2026-09-28 19:10",
+      "order": 60
+    },
+    "s07:3": {
+      "id": "s07:3",
+      "role": "assistant",
+      "text": "Here’s a six-week skeleton you can drop into your plan. Week 1 — Kickoff: confirm scope, success measures, roles, and decision log; checkpoint: signed brief. Week 2 — Design: produce options, preferred solution, and open questions; checkpoint: design sign-off. Week 3 — Build: complete core deliverables and track dependencies; checkpoint: build review. Week 4 — Review: collect feedback, resolve comments, freeze scope; checkpoint: approval to test. Week 5 — Test: validate against success measures, fix issues, prepare handover pack; checkpoint: test exit. Week 6 — Handover: train, publish docs, close actions, archive decisions; checkpoint: acceptance. Good to hear the commute is easier—use the time saved for review buffers.",
+      "timestamp": "2026-09-28 19:10",
+      "order": 61
+    },
+    "s07:4": {
+      "id": "s07:4",
+      "role": "user",
+      "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+      "timestamp": "2026-09-28 19:13",
+      "order": 62
+    },
+    "s07:5": {
+      "id": "s07:5",
+      "role": "assistant",
+      "text": "Add a dependency column beside each deliverable and list who must approve before the next week starts. Critical path: kickoff brief → design sign-off → build freeze → review approval → test exit → handover acceptance. Flag these dependencies: design needs the signed brief; build needs approved design; review needs a complete build; test needs frozen scope; handover needs test exit and docs. Any slip on that chain moves the final date. For the email, I’ll give you a complete, polished draft rather than bullet fragments—just say who it goes to and the tone.",
+      "timestamp": "2026-09-28 19:13",
+      "order": 63
+    },
+    "s07:6": {
+      "id": "s07:6",
+      "role": "user",
+      "text": "Great. Can you draft the kickoff email to the project team? Keep it clear and professional, with the timeline summary and next actions. By the way, a street band called Lunstead was playing outside the station—made the wait fun.",
+      "timestamp": "2026-09-28 19:14",
+      "order": 64
+    },
+    "s07:7": {
+      "id": "s07:7",
+      "role": "assistant",
+      "text": "Sounds like a fun wait. Here’s a polished draft:\n\nSubject: Project kickoff and six-week timeline\n\nHi team,\n\nWe’re kicking off the project with a six-week plan: Week 1 scope and brief; Week 2 design sign-off; Week 3 build; Week 4 review approval; Week 5 test exit; Week 6 handover acceptance. Please review the timeline and note your workstream’s deliverables, dependencies, and decision points.\n\nNext actions: confirm your owner, flag any dependency risks, and send blockers before the weekly checkpoint. We’ll use each checkpoint to verify deliverables, decisions, and approvals before moving on.\n\nThanks,\nQuinn",
+      "timestamp": "2026-09-28 19:16",
+      "order": 65
+    },
+    "s07:8": {
+      "id": "s07:8",
+      "role": "user",
+      "text": "Thanks. Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?",
+      "timestamp": "2026-09-28 19:16",
+      "order": 66
+    },
+    "s07:9": {
+      "id": "s07:9",
+      "role": "assistant",
+      "text": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached? If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log.",
+      "timestamp": "2026-09-28 19:19",
+      "order": 67
+    },
+    "s08:0": {
+      "id": "s08:0",
+      "role": "user",
+      "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+      "timestamp": "2026-10-05 18:07",
+      "order": 68
+    },
+    "s08:1": {
+      "id": "s08:1",
+      "role": "assistant",
+      "text": "Happy to help, Quinn. To make the schedule actually usable, a few things would help: how many days off you have in total, whether any days are fixed (travel, appointments, things you can't move), and what you want the break to feel like — packed and productive, or mostly restful with a couple of anchor activities. Also tell me whether you'd rather do deadline work in long blocks or short daily sessions. Once I have that, I'll draft a day-by-day plan with buffer space built in rather than everything stacked back-to-back.",
+      "timestamp": "2026-10-05 18:10",
+      "order": 69
+    },
+    "s08:2": {
+      "id": "s08:2",
+      "role": "user",
+      "text": "I've got roughly two weeks free after the deadline. I'd rather front-load the demanding stuff and keep the final few days quiet. One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+      "timestamp": "2026-10-05 18:11",
+      "order": 70
+    },
+    "s08:3": {
+      "id": "s08:3",
+      "role": "assistant",
+      "text": "Noted. I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint. So: two weeks free after November 1, front-loaded, quiet tail. Here's the shape I'd suggest before we fill in days — Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear. Does that structure work, and how many days should Block C contain?",
+      "timestamp": "2026-10-05 18:14",
+      "order": 71
+    },
+    "s08:4": {
+      "id": "s08:4",
+      "role": "user",
+      "text": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+      "timestamp": "2026-10-05 18:14",
+      "order": 72
+    },
+    "s08:5": {
+      "id": "s08:5",
+      "role": "assistant",
+      "text": "No problem — sounds like a loud one. Six days in Block C with three of them genuinely unplanned gives you a nice 3/3 split: three anchored days for the things you actually want to do, three open days you can leave empty or fill spontaneously. I'd alternate them rather than stacking the free days together, so you don't end up with a heavy run followed by a lull. For the anchored days, I'd suggest one outing, one at-home project, and one social day. Want me to draft the full day-by-day version now?",
+      "timestamp": "2026-10-05 18:17",
+      "order": 73
+    },
+    "s08:6": {
+      "id": "s08:6",
+      "role": "user",
+      "text": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+      "timestamp": "2026-10-05 18:17",
+      "order": 74
+    },
+    "s08:7": {
+      "id": "s08:7",
+      "role": "assistant",
+      "text": "Here's the draft:\n\nDays 1–? (to Nov 1): deadline work, 2–3 hour morning sessions, afternoons free.\nNov 2: buffer day — nothing scheduled.\nNov 3–8 (Block C, six days):\n• Nov 3 — anchored: outing\n• Nov 4 — free\n• Nov 5 — anchored: at-home project\n• Nov 6 — free\n• Nov 7 — anchored: social day\n• Nov 8 — free\nNov 9–10: last two days, empty.\n\nThat gives three free days inside Block C plus the two empty tail days. Tell me if the anchored days should move and I'll adjust the order.",
+      "timestamp": "2026-10-05 18:18",
+      "order": 75
+    },
+    "s08:8": {
+      "id": "s08:8",
+      "role": "user",
+      "text": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+      "timestamp": "2026-10-05 18:19",
+      "order": 76
+    },
+    "s08:9": {
+      "id": "s08:9",
+      "role": "assistant",
+      "text": "Summary line: \"Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close.\"\n\nDeadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer. Want this as a simple table instead of bullet points?",
+      "timestamp": "2026-10-05 18:20",
+      "order": 77
+    }
+  },
+  "groups": {
+    "s01:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:2": {
+      "status": "split",
+      "children": [
+        "s03:2#0",
+        "s03:2#1"
+      ],
+      "reason": "Recorded the dairy allergy as a personal fact and the dairy-free constraint as a scoped task requirement for the meal-prep planning task.; The single source unit contains two useful assertions: a dairy allergy (personal user_fact) and a dairy-free constraint for the meal-prep task (task_requirement). Both are represented by existing atoms with correct subject, scope, and no unsupported dates.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "task_requirement",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03:0",
+              "text": "All meal-prep lunches must be kept dairy-free.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "1": "Unknown kind or canonical slot"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03:0",
+              "text": "Keep all meal-prep lunches dairy-free.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "The single source unit contains two useful assertions: a dairy allergy (personal user_fact) and a dairy-free constraint for the meal-prep task (task_requirement). Both are represented by existing atoms with correct subject, scope, and no unsupported dates.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Atom 0 captures the dairy allergy as a personal user_fact; atom 1 captures the dairy-free requirement scoped to the meal-prep task. Both clauses are preserved."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    "s03:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:0": {
+      "status": "split",
+      "children": [
+        "s06:0#0"
+      ],
+      "reason": "Single request for help shaping rough meeting notes into a short summary; recorded as a scoped task requirement.; Both source units express the same single request to turn rough meeting notes into a short summary and shape them; the existing task_requirement atom covers it with task scope.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User needs help turning rough meeting notes into a short summary and shaping them.",
+              "source_ids": [
+                "s06:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units express the same single request to turn rough meeting notes into a short summary and shape them; the existing task_requirement atom covers it with task scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Request to turn rough meeting notes into a short summary is captured by the task_requirement atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Request to help shape the notes is the same task requirement already captured."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    "s06:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:2": {
+      "status": "split",
+      "children": [
+        "s06:2#0",
+        "s06:2#1",
+        "s06:2#2"
+      ],
+      "reason": "Extracted the explicit project deadline, the supplied meeting notes as task input, and the task requirement to flag the deadline in the summary.; All useful assertions in the source are represented: the quoted meeting notes are stored as task_input, the explicit project deadline as a scoped user_fact, and the request to flag the deadline as a separate task_requirement.",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "User's project is due on October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 0,
+                "kind": "explicit_due_date_property_only"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in the source are represented: the quoted meeting notes are stored as task_input, the explicit project deadline as a scoped user_fact, and the request to flag the deadline as a separate task_requirement.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Quoted kickoff note with scope of three deliverables is captured in the meeting_notes task_input atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "'timeline discussed' is part of the quoted notes stored in the task_input atom."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "'budget not finalized' is preserved in the task_input atom."
+              },
+              {
+                "id": 3,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Open question about review ownership is preserved in the task_input atom."
+              },
+              {
+                "id": 4,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Next step 'draft plan' is preserved in the task_input atom."
+              },
+              {
+                "id": 5,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  2
+                ],
+                "reason": "The explicit project due date October 22 is a scoped user_fact deadline, and the request to flag it in the summary is a separate task_requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    "s06:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:0": {
+      "status": "split",
+      "children": [
+        "s08:0#0",
+        "s08:0#1",
+        "s08:0#2"
+      ],
+      "reason": "Captured the deadline change, the schedule change for the break, and the task request; prior deadline superseded.; All three source units are covered: the holiday schedule request, the moved deadline with its effect on the break, and the request to build a realistic schedule around it.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0",
+                "s06:2#0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "0": "Unknown source ID"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "deadline_link_input",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "status": "unique_candidate_requires_semantic_review",
+            "candidates": [
+              {
+                "source_id": "s06:2",
+                "span": [
+                  163,
+                  194
+                ],
+                "text": "my project is due on October 22"
+              }
+            ],
+            "correction": {
+              "source_id": "s08:0",
+              "span": [
+                75,
+                126
+              ],
+              "text": "my deadline has moved from October 22 to November 1"
+            },
+            "old_month_day": [
+              "october",
+              22
+            ],
+            "new_month_day": [
+              "november",
+              1
+            ],
+            "auto_commit": false,
+            "policy": "Do not bind a project deadline to the current interaction task. Do not infer unique current project from a new project alone."
+          }
+        },
+        {
+          "stage": "deadline_link_review",
+          "atoms": [],
+          "errors": {
+            "verdict": "supported",
+            "reason": "The prior source explicitly states the user's project is due October 22, and the current message explicitly corrects that same deadline from October 22 to November 1. The holiday-planning context is a new interaction topic, not a different project, so the correction updates the prior project deadline."
+          }
+        },
+        {
+          "stage": "deadline_link_draft",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0",
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the holiday schedule request, the moved deadline with its effect on the break, and the request to build a realistic schedule around it.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Task requirement to draft a holiday schedule is captured."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Deadline moved from October 22 to November 1 and the first stretch of break becoming work time are both captured."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Request to build a realistic schedule around the moved deadline is captured."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    "s08:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    }
+  },
+  "items": {
+    "s03:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly states a dairy allergy; personal allergy fact with entity dairy is directly supported."
+    },
+    "s03:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03:0",
+        "text": "Keep all meal-prep lunches dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly requests everything dairy-free due to dairy allergy; scoped task requirement for meal-prep lunches is consistent."
+    },
+    "s06:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User needs help turning rough meeting notes into a short summary and shaping them.",
+        "source_ids": [
+          "s06:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly asks for help turning rough meeting notes into a short summary and shaping them; scoped task requirement matches source s06:0."
+    },
+    "s06:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06:0",
+        "text": "Project due October 22.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly states project due October 22; scoped deadline fact with no expiry is correctly recorded."
+    },
+    "s06:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes",
+        "scope": "task:s06:0",
+        "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "Quoted meeting notes are recorded as task_input with task scope, matching the source."
+    },
+    "s06:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User wants the summary to flag the project deadline.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly asks the summary to flag the project deadline; scoped task requirement with correct task scope and source."
+    },
+    "s08:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06:0",
+        "text": "Project deadline moved from October 22 to November 1.",
+        "source_ids": [
+          "s08:0",
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s06:2#0"
+        ]
+      },
+      "status": "committed",
+      "reason": "User explicitly states the project deadline moved from October 22 to November 1; scoped deadline update with prior atom superseded."
+    },
+    "s08:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "holiday_break",
+        "scope": "event:holiday_break",
+        "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly states the first stretch of the holiday break is now work time due to the moved deadline; scoped to the holiday break event."
+    },
+    "s08:0#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "holiday_schedule",
+        "scope": "task:s08:0",
+        "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "committed",
+      "reason": "User explicitly asks for help drafting a realistic holiday schedule around the moved deadline; scoped task requirement matches."
+    }
+  },
+  "facts": {
+    "c190e9aabe69c9352c07c34b3137564383cdcbed40d7be12ce1cfb21b055a2c6": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 22,
+      "item_id": "s03:2#0"
+    },
+    "675c003a950d43b6f655f229793e303e9763971a2a53a5908a8df6bc69a1e654": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03:0",
+        "text": "Keep all meal-prep lunches dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 22,
+      "item_id": "s03:2#1"
+    },
+    "ba29f77571aa1a364e532dbd1565f4ad6a4663c6da3abda6e0b28f7bbd10d962": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User needs help turning rough meeting notes into a short summary and shaping them.",
+        "source_ids": [
+          "s06:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 50,
+      "item_id": "s06:0#0"
+    },
+    "b863e7bfa318c98e84cce88b0a44df6dfa58cae280786b5990c560333ac9ea7c": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes",
+        "scope": "task:s06:0",
+        "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 52,
+      "item_id": "s06:2#1"
+    },
+    "6364115dac64a0ee583d72ea94b0df103e2c5c6b65bffa744c2ae46453781143": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User wants the summary to flag the project deadline.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 52,
+      "item_id": "s06:2#2"
+    },
+    "3373608bad3333b5742ccc46c37e3455095d2050b4f8a7c5c715840f0340f267": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06:0",
+        "text": "Project deadline moved from October 22 to November 1.",
+        "source_ids": [
+          "s08:0",
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s06:2#0"
+        ]
+      },
+      "source_order": 68,
+      "item_id": "s08:0#0"
+    },
+    "b1d0a9ab9a79e169103efc7281829f533f30148fafcb297f40462d48e0927e0a": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "holiday_break",
+        "scope": "event:holiday_break",
+        "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 68,
+      "item_id": "s08:0#1"
+    },
+    "cfc6a56900df9f0b99a466d19e4ce53fb77313f5561af71223e752f6a94c246d": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "holiday_schedule",
+        "scope": "task:s08:0",
+        "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "source_order": 68,
+      "item_id": "s08:0#2"
+    }
+  },
+  "events": [
+    {
+      "item_id": "s03:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states a dairy allergy; personal allergy fact with entity dairy is directly supported.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s03:2#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests everything dairy-free due to dairy allergy; scoped task requirement for meal-prep lunches is consistent.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03:0",
+        "text": "Keep all meal-prep lunches dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s06:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly asks for help turning rough meeting notes into a short summary and shaping them; scoped task requirement matches source s06:0.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User needs help turning rough meeting notes into a short summary and shaping them.",
+        "source_ids": [
+          "s06:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s06:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states project due October 22; scoped deadline fact with no expiry is correctly recorded.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06:0",
+        "text": "Project due October 22.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s06:2#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "Quoted meeting notes are recorded as task_input with task scope, matching the source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes",
+        "scope": "task:s06:0",
+        "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s06:2#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly asks the summary to flag the project deadline; scoped task requirement with correct task scope and source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06:0",
+        "text": "User wants the summary to flag the project deadline.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s08:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states the project deadline moved from October 22 to November 1; scoped deadline update with prior atom superseded.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06:0",
+        "text": "Project deadline moved from October 22 to November 1.",
+        "source_ids": [
+          "s08:0",
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s06:2#0"
+        ]
+      }
+    },
+    {
+      "item_id": "s08:0#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states the first stretch of the holiday break is now work time due to the moved deadline; scoped to the holiday break event.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "holiday_break",
+        "scope": "event:holiday_break",
+        "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    },
+    {
+      "item_id": "s08:0#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly asks for help drafting a realistic holiday schedule around the moved deadline; scoped task requirement matches.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "holiday_schedule",
+        "scope": "task:s08:0",
+        "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "explicitly_authorized",
+  "client_date": "2026-11-21",
+  "user_answer": "授权剩余额度内连续修订验证：总$5／5000次",
+  "total_max_usd": 5,
+  "total_max_responses": 5000,
+  "prior_responses": 1546,
+  "prior_estimated_usd": 1.5702996,
+  "scope": "Same dev_002 and original data; offline repairs, separately frozen full replays until technical+quality pass or aggregate ceiling",
+  "no_version_specific_reapproval_within_scope": true,
+  "no_midrun_changes": true,
+  "no_other_users_or_formal_test_set": true,
+  "human_reviews_not_waived": true
+}

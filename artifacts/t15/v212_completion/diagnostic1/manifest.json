@@ -1,0 +1,84 @@
+{
+  "status": "four_source_diagnostic_passed_assistant_audit",
+  "formal_acceptance": false,
+  "api_calls_for_export": 0,
+  "files": [
+    {
+      "path": "after_s03_2.json",
+      "sha256": "fabd76f42ac5ea52e99ddb6198de2db7d2671d92d618a84827a415e09ab18af3"
+    },
+    {
+      "path": "after_s06_0.json",
+      "sha256": "1e5966fe5900854a093c5ad54075ffd260de7702060d78e539273ca8f99e84e9"
+    },
+    {
+      "path": "after_s06_2.json",
+      "sha256": "2f3dce636883c00d6701186c533e33be290f3694eb112f8586f7c1aedcfd0dd0"
+    },
+    {
+      "path": "after_s08_0.json",
+      "sha256": "19e085ea9f0285a01b5f01a370c13a1d4ddccb0039ca0229a9638cdbbbc67ac7"
+    },
+    {
+      "path": "atomic_journal.json",
+      "sha256": "c7c5874e1d9f6afed41dd5d1f741fc0a4b1f13cf295a08b72bfe1af2948e4191"
+    },
+    {
+      "path": "audit.json",
+      "sha256": "37d1bb2705f44f3436ac01d143b1415e2657f44aa2cc399d85a67df8398bb346"
+    },
+    {
+      "path": "budget_status.json",
+      "sha256": "63acdc9304ca9dec61b391f4593602301b40f3e32ae765280111ac48a4fe3553"
+    },
+    {
+      "path": "date_2026-12-10.json",
+      "sha256": "19e085ea9f0285a01b5f01a370c13a1d4ddccb0039ca0229a9638cdbbbc67ac7"
+    },
+    {
+      "path": "date_2026-12-11.json",
+      "sha256": "19e085ea9f0285a01b5f01a370c13a1d4ddccb0039ca0229a9638cdbbbc67ac7"
+    },
+    {
+      "path": "finished.json",
+      "sha256": "b1608191cf2027854dcb2066550773a3388c91f1fdecbf2a6211f793d051adab"
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "ca204c00b7fdc59d146914e8b838a72a0cd15a3fb24cc48ee26add7347831613"
+    },
+    {
+      "path": "frozen_sources.zip",
+      "sha256": "c20786251c73e412c42db01624a33b2a02cdf25e17b15640a10d73131135dfc8"
+    },
+    {
+      "path": "judgments.jsonl",
+      "sha256": "a5c4fc2e30aa5a4153bfb79640dec74988ac3eafb0e762eec98c670e92af870c"
+    },
+    {
+      "path": "ledger.jsonl",
+      "sha256": "8887e118f191620d2676ba4c5c4ff0c46a7215172a1d94d466af716137e6c918"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "412a83edc87c31481ac112389abe4ebf5657f5fc8374cd56e5f4fb588a81d7bb"
+    },
+    {
+      "path": "result.json",
+      "sha256": "1bf1c17813a935eb3d7734c13425e258a3d0754e0524cae25d36972d771f06ab"
+    },
+    {
+      "path": "started.json",
+      "sha256": "d5dd174744ca66d4100b2a7cb4ef2a921cda4bffaf7d0de5646e1187c9ff57b3"
+    },
+    {
+      "path": "usage.json",
+      "sha256": "887629c1b96c8667e09caf78960ffc33b8b5d9289395c71e8524d1c67365e1ac"
+    }
+  ],
+  "omitted": [
+    "private configuration",
+    "request payloads",
+    "session databases"
+  ]
+}

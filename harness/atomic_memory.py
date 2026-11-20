@@ -13,9 +13,9 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.12'
+VERSION='atomic-memory-v2.13'
 SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
-       'answer_style','schedule','status','project','deadline','task_requirement','task_input','delivery','planned_event'}
+       'answer_style','schedule','status','project','deadline','task_requirement','task_input','delivery','planned_event','source_note'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
 TERMINAL={'committed','ignored'}
 
@@ -87,6 +87,9 @@ def validate_atom(atom,sources):
         raise ValueError('Due-date value is not deadline-fact expiry or project completion')
     if atom['slot']=='planned_event' and not atom['scope'].startswith(('event:','history:')):
         raise ValueError('Future plans need event/history scope, not current personal state')
+    if atom['slot']=='source_note':
+        from harness.source_notes import validate_source_note
+        validate_source_note(atom,sources)
     if atom['slot']=='residence':
         from harness.source_proposals import is_future_move
         if is_future_move(atom['text']):
@@ -240,6 +243,8 @@ class AtomicMemory:
             if state['items'][i]['status']=='committed' and state['items'][i]['atom']['slot']=='task_requirement'}
         for atom in atoms:
             validate_atom(atom,state['sources'])
+            if atom['slot']=='source_note' and atom['source_ids']==[sid]:
+                continue
             if atom['kind']!='user_fact' or atom['subject']!='user' or atom['slot']!='task_requirement' or atom['scope'] not in scopes or atom['source_ids']!=[sid] or atom['supersedes'] or atom['since'] is not None or atom['until'] is not None:
                 raise ValueError('Supplement inventory permits only source-owned scoped requests')
         before=len(group['children'])

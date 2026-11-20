@@ -98,3 +98,10 @@ def uncovered_requests(result,units,atoms):
                 unit['text'],[atoms[i] for i in row['atom_indices']])):
             targets.append(unit)
     return targets
+
+
+def uncovered_declarations(result,units,atoms):
+    """Only validated uncertain non-question spans, never invented dates/state."""
+    check_coverage(result,units,atoms)
+    return [units[row['id']] for row in result['units']
+            if row['status']=='uncertain' and not is_request(units[row['id']]['text'])]
