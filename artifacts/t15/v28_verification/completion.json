@@ -1,0 +1,20 @@
+{
+  "status": "finished_and_audited",
+  "returncode": 0,
+  "frozen_identity_verified_before_code_changes": true,
+  "delivery": "../r513/delivery.json",
+  "usage": {
+    "calls": 357,
+    "failed_calls": 0,
+    "input": 1166029,
+    "output": 43630,
+    "cache_read": 422272,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.40216470000000004,
+    "cache_adjusted_estimate_usd": 0.27801673200000004,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "candidate_quality_pass": false,
+  "formal_acceptance": false
+}

@@ -13,9 +13,9 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.8'
+VERSION='atomic-memory-v2.9'
 SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
-       'answer_style','schedule','status','project','deadline','task_requirement','delivery'}
+       'answer_style','schedule','status','project','deadline','task_requirement','delivery','planned_event'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
 TERMINAL={'committed','ignored'}
 
@@ -85,6 +85,12 @@ def validate_atom(atom,sources):
         raise ValueError('Explicit job titles use role; work_activity must not bypass job-title evidence checks')
     if atom['slot']=='deadline' and atom['until'] is not None:
         raise ValueError('Due-date value is not deadline-fact expiry or project completion')
+    if atom['slot']=='planned_event' and not atom['scope'].startswith(('event:','history:')):
+        raise ValueError('Future plans need event/history scope, not current personal state')
+    if atom['slot']=='residence':
+        from harness.source_proposals import is_future_move
+        if is_future_move(atom['text']):
+            raise ValueError('A future moving plan does not establish a new current residence')
     if atom['scope']=='personal' and atom['slot'] in {'residence','employer','manager','work_tool','diet','answer_style'} and atom['entity']!='self':
         raise ValueError('Personal single-valued attribute must use entity=self')
     for field in ['since','until']:

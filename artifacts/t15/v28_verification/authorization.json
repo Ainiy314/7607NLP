@@ -1,0 +1,15 @@
+{
+  "status": "explicitly_authorized",
+  "client_date": "2026-11-21",
+  "user_answer": "同意，执行v2.8完整验证",
+  "scope": "dev_002 × revise_merge_atoms × r513, 17 sessions, 5 checkpoints, 28 questions",
+  "version": "atomic-memory-v2.8",
+  "budget_usd": 3,
+  "max_responses": 700,
+  "reallocated_within_original_usd": 5,
+  "reallocated_within_original_responses": 1400,
+  "ordinary_item_failures_continue": true,
+  "no_midrun_rule_or_code_changes": true,
+  "no_auto_rerun": true,
+  "no_other_users_or_formal_test_set": true
+}
