@@ -23,7 +23,8 @@ def test_real_bundled_deadline_preserves_task_and_raw_draft():
     assert proposed[0]['text']=='Project due October 22.'
     assert proposed[1]==original[1]
     assert original[0]==J['items']['s06:2#0']['atom']
-    assert notes==[dict(index=0,kind='explicit_due_date_property_only')]
+    assert notes[0]==dict(index=0,kind='explicit_due_date_property_only')
+    assert len([a for a in proposed if a['slot']=='task_input'])==5
     validate_atom(proposed[0],J['sources'])
 
 
@@ -114,6 +115,38 @@ async def test_original_failure_sources_form_continuous_correct_state_after_revi
     assert any(a['slot']=='planned_event' for a in facts)
     assert phases.count('deadline_link_review')==1
     assert j.state['groups']['s06:2']['status']=='pending'  # Still no blanket coverage pass.
+
+
+def test_quoted_notes_are_scoped_input_not_personal_completion():
+    proposed,_=propose_source_atoms(J['sources']['s06:2'],[atom('s06:2#1')],[])
+    inputs=[a for a in proposed if a['slot']=='task_input']
+    assert len(inputs)==5
+    assert any('budget not finalized' in a['text'] for a in inputs)
+    assert all(a['scope']=='task:s06' and a['source_ids']==['s06:2'] and a['since'] is None for a in inputs)
+    for a in inputs:validate_atom(a,J['sources'])
+    with pytest.raises(ValueError):validate_atom(dict(inputs[0],scope='personal'),J['sources'])
+    assert propose_source_atoms(J['sources']['s06:2'],proposed,[])[0]==proposed
+
+
+def test_ambiguous_note_owner_does_not_guess_a_project():
+    atoms=[atom('s06:2#1'),dict(atom('s06:2#1'),entity='different_task')]
+    proposed,_=propose_source_atoms(J['sources']['s06:2'],atoms,[])
+    assert proposed==atoms
+
+
+def test_permission_is_not_rewritten_as_a_required_action():
+    original=[atom('s05:2#1')]
+    proposed,_=propose_source_atoms(J['sources']['s05:2'],original,[])
+    assert proposed[0]['text']=='The update may reference dashboard progress.'
+    assert original[0]['text'].startswith('Wants')
+
+
+def test_allergy_reference_keeps_actual_prior_user_source():
+    original=[atom('s10:2#0')]
+    proposed,_=propose_source_atoms(J['sources']['s10:2'],original,[record('s03:2#0')])
+    assert proposed[0]['source_ids']==['s10:2','s03:2']
+    assert propose_source_atoms(J['sources']['s10:2'],original,[])[0]==original
+    assert propose_source_atoms(J['sources']['s10:2'],original,[record('s03:2#0'),record('s03:2#0')])[0]==original
 
 
 @pytest.mark.asyncio

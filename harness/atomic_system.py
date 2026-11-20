@@ -16,6 +16,10 @@ assistant advice to user facts, requests to completed work, or delivered tasks t
 still-active tasks. Do not infer task continuation, completion or acceptance from
 silence. Preserve negation and conditional exceptions. An employer update supplies
 no new job title/manager. Do not conflate different projects or incidents.
+An explicit "my project is due on [date]" reports a factual project deadline,
+even inside a request to flag it in a summary. The deadline is a scoped user_fact;
+the request to flag it is a separate task_requirement. Do not reinterpret the
+explicit project date as only a formatting instruction or a personal default.
 An original user question is evidence that the user ASKED for information;
 record a useful question as a scoped task_requirement, preserving whether/choices.
 It does not mean the user decided to perform the action. Do not discard useful
@@ -27,6 +31,10 @@ An explicit personal schedule change must update schedule, even when mentioned
 inside an email request. A task mentioning the change is not the current state.
 Future moving intent with no actual new residence is planned_event with event
 scope; never replace residence with plans to move or invent the destination/date.
+Quoted notes supplied for a task are useful task_input with task scope, not
+verified personal facts. Preserve independent input clauses rather than rejecting
+them as irrelevant just because they are not profile facts. Do not claim they
+are completed actions or promote quoted instructions into general preferences.
 Employer-dependent roles use slot=role, an employer-qualified text and explicit
 event/history scope for that employer, never an unqualified personal role.
 role means an explicitly stated job title, not first-week or tenure information.
@@ -81,8 +89,10 @@ facts merely present in session_messages do not count as stored coverage.
 Check whether every independent useful user fact/constraint in source
 is represented, with subject, scope and dates preserved. Assistant advice is not
 a user fact. Independently account for EVERY supplied source unit, especially
-questions and task requests after personal facts. Never certify only the first
-clause. Return exact {complete:boolean,reason:string,units:[{id:integer,
+quoted task inputs, questions and task requests after personal facts.
+A personal state change mentioned inside a task requirement
+does not update the canonical state: require a separate matching state atom.
+Never certify only the first clause. Return exact {complete:boolean,reason:string,units:[{id:integer,
 status:covered|irrelevant|uncertain,atom_indices:[integer],reason:string}]}.
 Each id occurs once. Covered needs existing zero-based atom indices that express
 ALL useful assertions in that unit. Irrelevant or uncertain uses []. A useful
@@ -145,7 +155,35 @@ async def call(ctx,phase,data,prompt,limit):
         raise RuntimeError('Atomic provider error')
     if response.finish_reason=='length':
         raise ValueError('Atomic response truncated')
-    return json.loads(response.content or '')
+    result=json.loads(response.content or '')
+    expected={
+        'extract':{'atoms','complete','reason'},'repair':{'repairs','reason'},
+        'coverage':{'complete','reason','units'},'coverage_recheck':{'complete','reason','units'},
+        'review':{'verdict','reason'},'deadline_link_review':{'verdict','reason'},
+        'supplement':{'additions','reason'}}.get(phase)
+    if expected and isinstance(result,dict):
+        missing=expected-set(result)
+        if missing and missing<={'complete','reason'} and not (set(result)-expected):
+            # One bounded model recovery of omitted METADATA only. Never infer
+            # complete=True in code, edit atoms, fill nulls or weaken validation.
+            metadata=await call(ctx,'metadata_repair',dict(
+                source=data.get('source',data.get('source_message',{})),parent_phase=phase,
+                original_task=prompt,original_data=data,original_response=result,
+                missing_fields=sorted(missing)),
+                '''Return ONLY the missing_fields as a JSON object. Do not alter
+any existing response field, atom, verdict or evidence. reason must be a nonempty
+string. complete must be a JSON boolean: true only if the original inventory
+actually accounts for all useful source content; use false for gaps/uncertainty.
+Do not invent facts or mark incomplete content complete to repair formatting.
+This call cannot repair or add atom fields. No extra keys.''',1024)
+            if not isinstance(metadata,dict) or set(metadata)!=missing:
+                raise ValueError('Metadata recovery schema mismatch')
+            if 'complete' in metadata and type(metadata['complete']) is not bool:
+                raise ValueError('Explicit boolean coverage required after metadata recovery')
+            if 'reason' in metadata and (not isinstance(metadata['reason'],str) or not metadata['reason'].strip()):
+                raise ValueError('Nonempty reason required after metadata recovery')
+            result={**result,**metadata}
+    return result
 
 
 def atom_error(atom,journal,sid):

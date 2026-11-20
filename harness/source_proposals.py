@@ -12,6 +12,9 @@ DAY=r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)'
 PERIOD=r'(?:\s+(?:mornings?|afternoons?|evenings?|nights?))?'
 SCHEDULE_CHANGE=re.compile(r'\bmy\s+([a-z][a-z ]{0,60}?)\s+(?:(?:have|has)\s+)?moved\s+from\s+('+DAY+PERIOD+r')\s+to\s+('+DAY+PERIOD+r')\b',re.I)
 FUTURE_MOVE=re.compile(r"\b(?:(?:i(?:'|’)m|i am|is|am)\s+moving\s+(?:flats|houses?|homes?)\s+in\s+(?:a few|\w+)\s+(?:days?|weeks?|months?)|(?:plans?|planning)\s+to\s+move\s+(?:flats|houses?|homes?)|will\s+move\s+(?:flats|houses?|homes?))\b",re.I)
+QUOTED_NOTES=re.compile(r"\b(?:here are|these are)\s+(?:the|my)\s+notes\s*:\s*['‘](.+?)['’](?=\s|[.,!?]|$)",re.I|re.S)
+REFERENCE_PERMISSION=re.compile(r'\b((?:the|this|that)\s+[a-z][a-z -]{0,30}?)\s+can\s+reference\s+([^.!?]+)',re.I)
+FLAG_DEADLINE=re.compile(r'\bI\s+want\s+(?:the|this)\s+([a-z][a-z -]{0,30}?)\s+to\s+flag\s+the\s+deadline\b',re.I)
 
 
 def is_future_move(text):
@@ -37,6 +40,25 @@ def propose_source_atoms(source,atoms,known_records):
     if source['role']!='user':
         return result,[]
     notes=[];records=list(known_records)
+    # A repeated ingredient restriction can refer back to an established
+    # allergy. Retain its actual user source instead of pretending the current
+    # "no dairy" wording independently states an allergy diagnosis.
+    for index,atom in enumerate(result):
+        if not isinstance(atom,dict) or atom.get('kind')!='user_fact' or atom.get('slot')!='allergy' or 'source_ids' not in atom:
+            continue
+        prior=[r for r in records if all(r['atom'].get(k)==atom.get(k) for k in ['kind','subject','slot','entity','scope'])]
+        if len(prior)==1 and 'allerg' not in source['text'].casefold() and atom.get('entity','').replace('_',' ') in source['text'].casefold():
+            ids=list(dict.fromkeys([source['id'],*atom['source_ids'],*prior[0]['atom']['source_ids']]))
+            if ids!=atom['source_ids']:
+                atom['source_ids']=ids;notes.append(dict(index=index,kind='retain_prior_allergy_evidence_for_reference'))
+    permission=list(REFERENCE_PERMISSION.finditer(source['text']))
+    if len(permission)==1:
+        subject,value=permission[0].groups()
+        for index,atom in enumerate(result):
+            if isinstance(atom,dict) and atom.get('slot')=='task_requirement' and not atom.get('supersedes') and 'reference' in atom.get('text','').casefold() and value.casefold() in atom['text'].casefold():
+                text=subject.capitalize()+' may reference '+value+'.'
+                if atom['text']!=text:
+                    atom['text']=text;notes.append(dict(index=index,kind='preserve_permission_not_requirement'))
     dates=list(DUE.finditer(source['text']))
     if len(dates)==1:
         date=dates[0].group(1)
@@ -52,8 +74,48 @@ def propose_source_atoms(source,atoms,known_records):
             proposal.update(slot='deadline',text='Project due '+date+'.',since=None,until=None)
             if linked:
                 proposal['source_ids']=list(dict.fromkeys([source['id'],*atom['source_ids'],*linked[0]['atom']['source_ids']]))
+            elif re.search(r'\bmy\s+project\s+',dates[0].group(0),re.I):
+                # An unnamed work project is not the summary document itself.
+                # Scope still identifies this interaction; no title is invented.
+                proposal['entity']='project'
             if proposal!=atom:
                 result[index]=proposal;notes.append(dict(index=index,kind='explicit_due_date_property_only'))
+        flag=list(FLAG_DEADLINE.finditer(source['text']))
+        if len(flag)==1 and not any(isinstance(a,dict) and a.get('slot')=='task_requirement' and 'flag' in a.get('text','').casefold() and 'deadline' in a['text'].casefold() for a in result):
+            # Decomposition must preserve both sides of a bundled statement.
+            owners={(a.get('entity'),a.get('scope')) for a in result if isinstance(a,dict)
+                    and a.get('subject')=='user' and a.get('slot') in {'task_requirement','task_input'}
+                    and a.get('scope')=='task:'+source['id'].split(':')[0]}
+            if not owners:
+                owners={(r['atom']['entity'],r['atom']['scope']) for r in records
+                        if r['atom'].get('subject')=='user' and r['atom'].get('slot')=='task_requirement'
+                        and r['atom'].get('scope')=='task:'+source['id'].split(':')[0]}
+            if len(owners)==1:
+                entity,scope=next(iter(owners))
+                result.append(dict(kind='user_fact',subject='user',slot='task_requirement',entity=entity,scope=scope,
+                    text='Wants the '+flag[0].group(1)+' to flag the project deadline of '+date+'.',
+                    source_ids=[source['id']],since=None,until=None,supersedes=[]))
+                notes.append(dict(index=len(result)-1,kind='preserve_deadline_presentation_requirement'))
+    # Preserve quoted notes as scoped task INPUT, never as personal facts or
+    # completed actions. Only one unambiguous already-proposed task owns them.
+    quoted=list(QUOTED_NOTES.finditer(source['text']))
+    owners={(a.get('entity'),a.get('scope')) for a in result if isinstance(a,dict)
+            and a.get('kind')=='user_fact' and a.get('subject')=='user' and a.get('slot')=='task_requirement'
+            and isinstance(a.get('scope'),str) and a['scope'].startswith('task:')}
+    if len(quoted)==1 and len(owners)==1:
+        entity,scope=next(iter(owners))
+        for clause in quoted[0].group(1).split(';'):
+            clause=' '.join(clause.split()).strip()
+            if not clause or len(clause)>430:
+                continue
+            text='Quoted task input: '+clause
+            clause_words=set(re.findall(r'[a-z0-9]+',clause.casefold()))
+            if any(isinstance(a,dict) and a.get('slot')=='task_input' and a.get('scope')==scope
+                   and clause_words<=set(re.findall(r'[a-z0-9]+',a.get('text','').casefold())) for a in result):
+                continue
+            result.append(dict(kind='user_fact',subject='user',slot='task_input',entity=entity,scope=scope,
+                text=text,source_ids=[source['id']],since=None,until=None,supersedes=[]))
+            notes.append(dict(index=len(result)-1,kind='preserve_quoted_task_input'))
     move=FUTURE_MOVE.search(source['text'])
     if move:
         for index,atom in enumerate(result):

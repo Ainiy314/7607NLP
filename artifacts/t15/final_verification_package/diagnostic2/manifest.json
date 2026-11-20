@@ -1,0 +1,141 @@
+{
+  "status": "assistant_audited_diagnostic",
+  "api_calls_for_export": 0,
+  "files": [
+    {
+      "path": "after_s01_4.json",
+      "sha256": "431d541d4db28dc3aca1898cc59078518ae0e226f17b3d03d7c47c82d73cb6e1"
+    },
+    {
+      "path": "after_s03_0.json",
+      "sha256": "13518d45a0e36ea0e40b7f5597c0563b4e52c958d94ee7395aa15a8db3ce639b"
+    },
+    {
+      "path": "after_s03_2.json",
+      "sha256": "1a0f201d02a9221592c9aec7b0bba448809a632a08c283a89a35dc78eb9e0f9b"
+    },
+    {
+      "path": "after_s05_0.json",
+      "sha256": "7a178afe88ec217296bf75af0d4a652113c7a285f60718a8382b3d039a50818f"
+    },
+    {
+      "path": "after_s05_2.json",
+      "sha256": "63211c288b88509707bea48831846fc297930732c61b2b5f5dc58c878baac4a8"
+    },
+    {
+      "path": "after_s06_0.json",
+      "sha256": "edff3bf35c6847f7e5995c1b645fabf2888b184c5bc2cd3d92a487456807c9e8"
+    },
+    {
+      "path": "after_s06_2.json",
+      "sha256": "20ca83af6d975023458ba9c291545377a9586a4f38c5478f07841562011a93ef"
+    },
+    {
+      "path": "after_s06_6.json",
+      "sha256": "843466e3e4760411e25e77c0aad9c1ade8e6b0b123b692be93bff081e24499c5"
+    },
+    {
+      "path": "after_s07_2.json",
+      "sha256": "e6c9e521003d802c13cdc609f9754ae7b4d0f268af75ea1274727c52a8d1ac5b"
+    },
+    {
+      "path": "after_s08_0.json",
+      "sha256": "34238376df16f88d18bfa20c9d53844f7ae2019b3aad953aad672206f3ff37ab"
+    },
+    {
+      "path": "after_s09_0.json",
+      "sha256": "5be937da30c7e5f1526b25058b75a4169b0acba978bea62a31b839d24d807796"
+    },
+    {
+      "path": "after_s10_2.json",
+      "sha256": "558f1bf88d6c84141e9d7205baa5ca20d3af166329c03b7777a0500bfba97d98"
+    },
+    {
+      "path": "after_s11_4.json",
+      "sha256": "01adf1852b56ecc36a87fd9a34fbb4c5ce5675538dabb04fd81252f69689b3d1"
+    },
+    {
+      "path": "after_s14_6.json",
+      "sha256": "10265cb6b157e1a3d1d3f04bee2c5fd026206a3e99173ae9bd5018cb98231376"
+    },
+    {
+      "path": "after_s15_2.json",
+      "sha256": "10da60ac0eaf32ae50ea55d52cb054b9fc47d035e48b56bce6cf3a26acd9180b"
+    },
+    {
+      "path": "after_s15_4.json",
+      "sha256": "f9ac5fc1c86acca911d11b07056a1469d53222f13323d58d8417949be4af95c7"
+    },
+    {
+      "path": "after_s16_0.json",
+      "sha256": "acacf99176830847bb7289a488902a8513bb800fedd7d170ee13bd2022475b68"
+    },
+    {
+      "path": "atomic_journal.json",
+      "sha256": "420a236c51a670497dd0b6ab41e2db13355bd3bb3435f1f8b915d8aade3ab19b"
+    },
+    {
+      "path": "audit.json",
+      "sha256": "b11d47d662d80323603325c8745d40028c30849bae65381698522a6892155295"
+    },
+    {
+      "path": "audit_before_permission_checker_fix.json",
+      "sha256": "e517434e07f22d4c95d04d552db032ae7d0e683691fa73d6c35a0430ccb3cebb"
+    },
+    {
+      "path": "budget_status.json",
+      "sha256": "917f1905b358da071fcbda3b309f7ceb433dd46bd496c94bd93da7b8397d213e"
+    },
+    {
+      "path": "date_2026-12-10.json",
+      "sha256": "acacf99176830847bb7289a488902a8513bb800fedd7d170ee13bd2022475b68"
+    },
+    {
+      "path": "date_2026-12-11.json",
+      "sha256": "60f5e8ec52d5b84e2e17d1b401417f8014aa2fdeebfdc8b4522840ba944f62b3"
+    },
+    {
+      "path": "finished.json",
+      "sha256": "b1608191cf2027854dcb2066550773a3388c91f1fdecbf2a6211f793d051adab"
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "56bb3a9928f248ff16510511d1b8c07bce86756e59021fb2d003860658e754e0"
+    },
+    {
+      "path": "frozen_sources.zip",
+      "sha256": "66bbe787e1f6d420c1aa489f6a2f42d9d070a19310cdccad3a192502ecaaf23c"
+    },
+    {
+      "path": "judgments.jsonl",
+      "sha256": "9710b5229c8032f99f891dac657ad7b8fdfc101c3d9c38a1b3ae0dea85a6b09a"
+    },
+    {
+      "path": "ledger.jsonl",
+      "sha256": "fbdac8107a8cd1ac946417a540dbb5ffb4268cacf6c7787893eb193ecc52f452"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "10dbc850156579bb0f79644732ac2a944a706b3812a2d69a9db6a8ec1fd29909"
+    },
+    {
+      "path": "result.json",
+      "sha256": "b419c88968ecf4145165b6eba64992c159011698a72df379f1492fbecccaa784"
+    },
+    {
+      "path": "started.json",
+      "sha256": "f3c26c10b9c09499e84bd51ab634f817122726ec1eca75cc7987d3ed36b1900b"
+    },
+    {
+      "path": "usage.json",
+      "sha256": "2cd55aca117c10e3583e09b3513ed5fd7b62f29a90efbaae9ffa515c8084a2cc"
+    }
+  ],
+  "excluded": [
+    "private configuration",
+    "request payloads",
+    "session databases"
+  ],
+  "formal_acceptance": false,
+  "audit_checker_correction": "Permission check originally accepted only task_requirement/may, falsely rejecting task_input/can. Corrected to the unchanged semantic criterion; original assessment archived. Overall diagnostic still fails."
+}

@@ -1,0 +1,46 @@
+{
+  "status": "two_diagnostics_finished_quality_failed_full_not_started",
+  "diagnostic1": {
+    "version": "v2.10",
+    "sources": 17,
+    "calls": 79,
+    "estimated_usd": 0.058143299999999974,
+    "pass_quality": false,
+    "committed": 41
+  },
+  "diagnostic2": {
+    "version": "v2.11",
+    "sources": 17,
+    "calls": 71,
+    "estimated_usd": 0.0565734,
+    "pass_quality": false,
+    "committed": 33
+  },
+  "new_responses": 150,
+  "new_estimated_usd": 0.11471669999999998,
+  "total_authorized_envelope_usage": {
+    "responses": 1156,
+    "estimated_usd": 1.0993587,
+    "cap_responses": 1800,
+    "cap_usd": 5
+  },
+  "resolved_targets": [
+    "Course canonical changes",
+    "Current residence preserved with scoped future moving plan",
+    "Allergy references and project date references",
+    "Permission wording"
+  ],
+  "remaining_failure": "Deadline was rejected due to project/task identity confusion and its presentation request was not separately preserved. Full replay remained blocked.",
+  "audit_checker_correction": "Permission check originally accepted only task_requirement/may, falsely rejecting task_input/can. Corrected to the unchanged semantic criterion; original assessment archived. Overall diagnostic still fails.",
+  "offline_next_candidate": {
+    "version": "v2.12",
+    "tests_passed": 493,
+    "historical_expected_failures": 2,
+    "api_calls": 0,
+    "formal_acceptance": false
+  },
+  "no_extra_paid_phase": true,
+  "full_replay_started": false,
+  "formal_acceptance": false,
+  "human_full_run_reviews": 0
+}

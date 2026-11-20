@@ -44,10 +44,12 @@ def request_matches(text,atoms):
     # A generic anaphoric follow-up may add no new content beyond an already
     # reviewed task request. Trust coverage's referent judgement in this narrow
     # case; never let a biography atom or an empty list cover a request.
-    generic=words('help put make shape give write draft build turn one it them this that these those together')
-    if atoms and re.search(r'\b(it|them|one|this|that|these|those)\b',text,re.I) and not (content-generic) and all(a.get('slot')=='task_requirement' for a in atoms):
-        return True
     linked=words(' '.join(a.get('text','') for a in atoms))
+    generic=words('help put make shape give write draft build turn one it them this that these those together something around')
+    if atoms and re.search(r'\b(it|them|one|this|that|these|those)\b',text,re.I) and all(a.get('slot')=='task_requirement' for a in atoms):
+        specific=content-generic
+        if not specific or specific<=linked:
+            return True  # Every remaining concrete qualifier still must match.
     return bool(content) and len(content & linked)>=min(2,len(content))
 
 

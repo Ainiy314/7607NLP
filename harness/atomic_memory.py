@@ -13,9 +13,9 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.9'
+VERSION='atomic-memory-v2.12'
 SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
-       'answer_style','schedule','status','project','deadline','task_requirement','delivery','planned_event'}
+       'answer_style','schedule','status','project','deadline','task_requirement','task_input','delivery','planned_event'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
 TERMINAL={'committed','ignored'}
 
@@ -73,7 +73,7 @@ def validate_atom(atom,sources):
     # Task preferences cannot masquerade as personal/global defaults.
     if atom['scope']!='personal' and not re.fullmatch(r'(task|event|history):[a-z0-9_.:-]+',atom['scope']):
         raise ValueError('Explicit scope identifier required')
-    if atom['slot'] in {'task_requirement','delivery','project','deadline'} and atom['scope']=='personal':
+    if atom['slot'] in {'task_requirement','task_input','delivery','project','deadline'} and atom['scope']=='personal':
         raise ValueError('Task/project assertions require scoped identity')
     if atom['kind']!='user_fact' and atom['scope']=='personal':
         raise ValueError('Assistant history and acceptance are event/task scoped')
