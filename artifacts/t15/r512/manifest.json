@@ -133,7 +133,7 @@
   "derived_receipts": [
     {
       "path": "bulk_assertion_review.csv",
-      "sha256": "6f04e4637ba51e2d9c52ae9dac755bc54f9defd1975b275fe5a3d09d95f31223"
+      "sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87"
     },
     {
       "path": "full_run_reviews.csv",
@@ -150,7 +150,25 @@
     {
       "path": "question_revision_proposal.json",
       "sha256": "ba7664b94c0332a39f4baa07a165a81b260909736adbcf7c53499c159b1ed9f7"
+    },
+    {
+      "path": "human_reviews/bulk_assertion_review_filled_Miao_Zihan_20261120.csv",
+      "sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87"
+    },
+    {
+      "path": "human_reviews/import_receipt.json",
+      "sha256": "e5e0b172aa2b44c9c3f87c12cd5683be4353b8a249e7a2f5e7eeeb365eeb1c6d"
+    },
+    {
+      "path": "human_reviews/original_blank_template.csv",
+      "sha256": "6f04e4637ba51e2d9c52ae9dac755bc54f9defd1975b275fe5a3d09d95f31223"
     }
   ],
-  "review_assignment": "User and teammates jointly, confirmed2026-11-20; completed reviews0"
+  "review_assignment": "User and teammates jointly, confirmed2026-11-20; completed reviews0",
+  "human_assertion_review": {
+    "rows": 133,
+    "reviewer": "Miao Zihan",
+    "receipt": "human_reviews/import_receipt.json",
+    "full_run_signoff": false
+  }
 }

@@ -1,0 +1,51 @@
+{
+  "imported_on": "2026-11-20",
+  "review_type": "human_assertion_review_not_complete_run_signoff",
+  "reviewer": [
+    "Miao Zihan"
+  ],
+  "rows": 133,
+  "human_verdict_counts": {
+    "有依据": 127,
+    "不确定": 5,
+    "错误": 1
+  },
+  "received_filename": "bulk_assertion_review_filled.csv",
+  "received_sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87",
+  "active_table": "artifacts/t15/r512/bulk_assertion_review.csv",
+  "evidence_fields_unchanged": true,
+  "original_scores_and_assistant_audit_unchanged": true,
+  "independent_full_run_reviews_increment": 0,
+  "unresolved_items": [
+    {
+      "item_id": "s06:2#0",
+      "human_verdict": "不确定",
+      "notes": "原文只写10月22日，未写2026年份；年份来源需确认"
+    },
+    {
+      "item_id": "s08:0#0",
+      "human_verdict": "错误",
+      "notes": "原文是用户的截止日期影响假期安排，记忆写成假期安排本身的截止日期；且2026年份原文未出现"
+    },
+    {
+      "item_id": "s09:2#0",
+      "human_verdict": "不确定",
+      "notes": "原文只写10月17日，未写2026年份；年份来源需确认"
+    },
+    {
+      "item_id": "s12:6#0",
+      "human_verdict": "不确定",
+      "notes": "原文只写11月5日，未写2026年份；年份来源需确认"
+    },
+    {
+      "item_id": "s14:6#0",
+      "human_verdict": "不确定",
+      "notes": "原文只写12月10日，未写2026年份；年份来源需确认"
+    },
+    {
+      "item_id": "s17:4#0",
+      "human_verdict": "不确定",
+      "notes": "原文只写11月29日，未写2026年份；年份来源需确认"
+    }
+  ]
+}
