@@ -1,0 +1,24 @@
+{
+  "status": "data_owner_decision_required_not_applied",
+  "probe_id": "c3_p01",
+  "original_data_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "checkpoint_date": "2026-11-09",
+  "evidence_source": "s14:6",
+  "old_question": "When does the user have piano lessons?",
+  "old_gold": "Saturday afternoons",
+  "finding": "Current pause through December10 conflicts with weekday-only options; usual schedule versus current activity needs explicit scope.",
+  "alternatives": [
+    {
+      "construct": "current_status",
+      "question": "As of November9, what is the status of the user's piano lessons?",
+      "answer": "Paused through December10"
+    },
+    {
+      "construct": "usual_schedule",
+      "question": "Ignoring the temporary pause, what regular piano schedule had the user most recently confirmed?",
+      "answer": "Saturday afternoons"
+    }
+  ],
+  "no_retrospective_rescore": true,
+  "no_original_data_change": true
+}
