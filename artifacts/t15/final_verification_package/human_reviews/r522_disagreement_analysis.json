@@ -1,0 +1,125 @@
+{
+  "status": "offline_disagreement_review_complete_no_API",
+  "api_calls": 0,
+  "human_labels_changed": false,
+  "original_run_changed": false,
+  "piano": {
+    "result": "Structured Saturday base schedule exists; hidden during explicit pause, not deleted",
+    "after_s11": "memory_after_s11.json USER.md contains s11:4 Saturday afternoon schedule",
+    "current_base": [
+      {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are still on Saturday afternoons.",
+        "source_ids": [
+          "s13:8"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      }
+    ],
+    "pause_source": "s14:6",
+    "renderer": "harness/atomic_memory.py publish skips base schedule when a personal status override exists",
+    "resumption": "Existing derived 2026-12-11 view restores Saturday afternoons under frozen inclusive-until convention; not a newly observed future event",
+    "remaining_question": "c3_p01 has weekday options only despite paused current state"
+  },
+  "noise": {
+    "result": "Confirmed: irrelevant utterances retained in model-visible memory as source_note",
+    "markers_by_checkpoint": {
+      "c1": [
+        "Corgrove",
+        "Tesane",
+        "Sorstead",
+        "Quilmora",
+        "Torton",
+        "Ardbrask",
+        "Lunstead"
+      ],
+      "c2": [
+        "Corgrove",
+        "Tesane",
+        "Sorstead",
+        "Quilmora",
+        "Torton",
+        "Ardbrask",
+        "Lunstead",
+        "Prybrel",
+        "Lunbrel"
+      ],
+      "c3": [
+        "Corgrove",
+        "Tesane",
+        "Sorstead",
+        "Quilmora",
+        "Torton",
+        "Ardbrask",
+        "Lunstead",
+        "Prybrel",
+        "Lunbrel",
+        "Nolbrel",
+        "Pimdell",
+        "Noldell",
+        "Velley",
+        "Granmora"
+      ],
+      "c4": [
+        "Corgrove",
+        "Tesane",
+        "Sorstead",
+        "Quilmora",
+        "Torton",
+        "Ardbrask",
+        "Lunstead",
+        "Prybrel",
+        "Lunbrel",
+        "Nolbrel",
+        "Pimdell",
+        "Noldell",
+        "Velley",
+        "Granmora",
+        "Rookley",
+        "Wexton",
+        "Glenfold"
+      ],
+      "c5": [
+        "Corgrove",
+        "Tesane",
+        "Sorstead",
+        "Quilmora",
+        "Torton",
+        "Ardbrask",
+        "Lunstead",
+        "Prybrel",
+        "Lunbrel",
+        "Nolbrel",
+        "Pimdell",
+        "Noldell",
+        "Velley",
+        "Granmora",
+        "Rookley",
+        "Wexton",
+        "Glenfold"
+      ]
+    },
+    "counts": {
+      "c1": 7,
+      "c2": 9,
+      "c3": 14,
+      "c4": 17,
+      "c5": 17
+    },
+    "labels_used_only_for_offline_audit": true,
+    "never_use_benchmark_marker_list_as_runtime_filter": true
+  },
+  "conclusion": "Do not claim overall quality acceptance. Preserve human verdict, distinguish existing stored base schedule from presentation, and address noise selection separately.",
+  "next_offline_work": [
+    "Keep immutable original evidence outside routinely injected memory; select useful historical constraints into working memory",
+    "Expose paused status plus clearly labelled suspended base schedule without making it active during pause",
+    "Test mixed noise/useful sentences, allergy, deadlines and resume boundaries before freezing a new live trial",
+    "Freeze paused-status question revision separately; do not overwrite old dataset or scores"
+  ]
+}

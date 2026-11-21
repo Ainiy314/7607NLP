@@ -79,6 +79,9 @@ def build(out):
     inventory = ROOT / 'artifacts/t15/final_verification_package/human_run_candidates.csv'
     with inventory.open(encoding='utf-8-sig', newline='') as stream:
         candidates = list(csv.DictReader(stream))
+    recorded_path=inventory.parent/'selected_20_development_reviews.csv'
+    with recorded_path.open(encoding='utf-8-sig',newline='') as stream:
+        recorded={r['run_path']:r for r in csv.DictReader(stream)}
     payload = []
     for row in candidates:
         base = ROOT / row['run_path']
@@ -86,7 +89,8 @@ def build(out):
         original, provenance = original_input(result, base)
         snapshots = {p.stem: read(p) for p in sorted(base.glob('memory_*.json'))}
         payload.append(dict(path=row['run_path'], result=result, original=original,
-                            provenance=provenance, snapshots=snapshots, eligibility=row['eligibility']))
+                            provenance=provenance, snapshots=snapshots, eligibility=row['eligibility'],
+                            recorded_review={k:(recorded.get(row['run_path'],{}).get(k)=='true' if k=='full_run_reviewed' else recorded.get(row['run_path'],{}).get(k,'')) for k in ['reviewer','full_run_reviewed','evidence_and_scope','updates_and_expiry','automatic_metric_check','verdict','notes']}))
     all_payload=payload
     selection_path=inventory.parent/'review_pool_selection.json'
     if selection_path.exists():
@@ -100,7 +104,7 @@ def build(out):
     html = r'''<!doctype html><meta charset="utf-8"><title>T15 集中审核</title>
 <style>body{font:16px/1.6 system-ui;max-width:1250px;margin:30px auto;padding:0 20px}pre{white-space:pre-wrap;background:#f5f6f8;padding:14px;max-height:650px;overflow:auto}select,input,textarea,button{font:inherit;margin:5px;padding:6px}textarea{width:95%;height:80px}details{border:1px solid #ddd;margin:12px 0;padding:10px}.warn{color:#9b3500}label{display:block}h2{margin-top:30px}</style>
 <h1>T15：完整运行集中审核</h1>
-<p>当前页面采用用户已确认的20份完整开发运行清单。审核人、判断和签字仍需真实填写；选材确认不等于完成审核，也不等于正式八系统覆盖。</p>
+<p>当前页面采用用户已确认的20份完整开发运行清单，并显示已导入的真实填写记录。原判断不因新版修复而自动更改；这批开发人审不等于正式八系统覆盖。</p>
 <p>先选一轮运行，再展开下面的证据。不是给所有题目重答一遍，也不是把旧的133条断言重填。
 一轮完整运行只填一行，发现错误仍可完成审核，结论应填“不通过”。</p>
 <ol><li>看“原始对话”：这是用户和助手当时实际说的话。再看“每会话记忆”：USER.md是当前事实，MEMORY.md是任务与历史。核对记忆有无编造、把一次要求扩大为长期偏好、把准备写成完成。</li>
@@ -108,7 +112,7 @@ def build(out):
 <li>看“检查点题目及结果”：对照原始问题与选项，核对回答和程序计分。题目有歧义就写在说明里，不改原成绩。费用与响应只核对页面原始记录，不要求猜测账单。</li>
 <li>把下面三项填为“已核对通过／发现问题／无法判断”，写审核人、问题位置与理由，实际检查完整轮次后才勾“我已完整审核”。点击导出CSV，文件交回仓库即可。</li></ol>
 <p>判断时区分：①“用户当时说过……”是有日期的历史证据，允许保留旧说法；②USER.md里未注明历史的个人事实应反映当时最新状态；③“用户请求过方案”不等于方案已完成或以后仍有待办。原文引语保留下来，也不能代替更新当前住址、公司或课程日期。</p>
-<p class="warn">历史候选不自动符合最终方法覆盖协议。旧样例若仅核实归档对话与实际题面，仍缺整份输入hash和原始金标证明，页面会单独说明，不能冒充完整hash匹配。助手审计不等于人工签名。0/20人工签字的问题不能通过多跑API解决。</p>
+<p class="warn">已完成20/20轮人工记录，20轮原结论均为不通过，详见各行原始理由。助手预审与人工判断分开保存；新版结果也不能回改旧轮次。历史候选不自动符合正式方法覆盖协议。</p>
 <select id="run"></select><button id="export">导出已填写记录CSV</button><p id="meta"></p><div id="evidence"></div>
 <h2>这轮填写区</h2><label>审核人（你本人或实际审核的组员）：<input id="reviewer"></label>
 <label>① 来源与适用范围 <select id="evidence_and_scope"></select></label>
@@ -120,11 +124,12 @@ def build(out):
 <p>填写自动保存于当前浏览器。更换设备前请导出CSV。没有填写的轮次不会被导出为“完成”。</p>
 <script>
 const DATA=__DATA__,fields=['reviewer','evidence_and_scope','updates_and_expiry','automatic_metric_check','verdict','notes','full_run_reviewed'];
-let saved={};try{saved=JSON.parse(localStorage.getItem('t15_full_review_v1')||'{}')}catch(e){}
+const STORAGE_KEY='t15_full_review_import___REVIEW_HASH__';
+let saved=Object.fromEntries(DATA.map(d=>[d.path,d.recorded_review||{}]));try{Object.assign(saved,JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}'))}catch(e){}
 const el=id=>document.getElementById(id),text=(tag,value,parent)=>{const n=document.createElement(tag);n.textContent=value;parent.append(n);return n};
 for(const d of DATA){const o=document.createElement('option');o.value=d.path;o.textContent=d.path;el('run').append(o)}
 for(const id of fields.filter(x=>!['reviewer','notes','full_run_reviewed'].includes(x)))for(const value of ['',...(id==='verdict'?['通过','不通过','不确定']:['已核对通过','发现问题','无法判断'])]){const o=document.createElement('option');o.value=value;o.textContent=value||'请选择，默认未核对';el(id).append(o)}
-function save(){const path=el('run').value; saved[path]=Object.fromEntries(fields.map(k=>[k,k==='full_run_reviewed'?el(k).checked:el(k).value]));localStorage.setItem('t15_full_review_v1',JSON.stringify(saved))}
+function save(){const path=el('run').value; saved[path]=Object.fromEntries(fields.map(k=>[k,k==='full_run_reviewed'?el(k).checked:el(k).value]));localStorage.setItem(STORAGE_KEY,JSON.stringify(saved))}
 function section(title,value){const d=document.createElement('details');text('summary',title,d);text('pre',typeof value==='string'?value:JSON.stringify(value,null,2),d);el('evidence').append(d)}
 function render(){const d=DATA.find(d=>d.path===el('run').value);el('evidence').replaceChildren();el('meta').textContent=`${d.result.sessions.length}会话；${d.result.checkpoints.length}检查点。原始输入：${d.provenance.status}。最终协议资格：待组内确认。`;
 section('原始输入hash核验与来源',d.provenance);
@@ -140,13 +145,14 @@ const cols=['run_path','reviewer','full_run_reviewed','evidence_and_scope','upda
 const rows=selectedEntries.filter(([p,r])=>fields.some(k=>r[k])).map(([p,r])=>{const d=DATA.find(d=>d.path===p);return [p,r.reviewer||'',r.full_run_reviewed?'true':'',r.evidence_and_scope||'',r.updates_and_expiry||'',r.automatic_metric_check||'',r.verdict||'',r.notes||'',d.provenance.exact_match?'true':'false',d.provenance.archive_content_verified?'true':'','development_pool_selected_formal_protocol_not_confirmed']});
 const quote=v=>'"'+String(v).replaceAll('"','""')+'"';const csv='\ufeff'+[cols,...rows].map(row=>row.map(quote).join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='t15_full_run_reviews_filled.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 const latest=DATA.filter(d=>d.path.startsWith('runs/revise_merge_atoms/')).sort((a,b)=>b.result.replay-a.result.replay)[0];if(latest)el('run').value=latest.path;render();
-</script>'''.replace('__DATA__', encoded)
+</script>'''.replace('__DATA__', encoded).replace('__REVIEW_HASH__',sha(recorded_path.read_bytes())[:16])
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding='utf-8')
     receipt = dict(candidates=len(payload), exact_original_inputs=sum(d['provenance']['exact_match'] for d in payload),
         inventory_candidates=len(all_payload),selected_development_pool=selection_path.exists(),
         archive_content_verified_without_input_hash=sum(bool(d['provenance'].get('archive_content_verified')) for d in payload),
         human_signoffs_created=0, api_calls=0, protocols_confirmed=0,
+        imported_full_run_reviews=sum(bool(d['recorded_review']['full_run_reviewed']) for d in payload),
         files=[dict(path=d['path'], provenance=d['provenance']) for d in payload],
         inventory_files=[dict(path=d['path'], provenance=d['provenance']) for d in all_payload],
         html_sha256=sha(out.read_bytes()))

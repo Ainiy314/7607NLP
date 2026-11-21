@@ -1,0 +1,12 @@
+{
+  "status": "user_adopted_future_dev002_question_version",
+  "date": "2026-11-21",
+  "version": "dev_002.pause_status.v1",
+  "candidate_path": "artifacts/t15/human_followup/question_candidate/dev_002_pause_status_candidate.json",
+  "candidate_sha256": "4e118c51434c85e070eef17a53dbc4da3a181a695e4a803e5d494df287b45af0",
+  "user_answer": "采用新题并验证1次；通过后签收开发交付",
+  "single_question_live_check_passed": true,
+  "original_data_and_scores_unchanged": true,
+  "full_regression_on_new_question_version": false,
+  "comparison_rule": "All future compared methods must use the same data version;28/28 old score is not rescored or presented as new-version accuracy."
+}

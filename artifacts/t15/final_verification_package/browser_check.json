@@ -1,9 +1,9 @@
 {
-  "options": 36,
-  "evidence_sections": 46,
-  "metadata": "17会话；5检查点。原始输入：current_exact_input。最终协议资格：待组内确认。",
-  "selected_runs": 20,
-  "headless_browser_render": true,
-  "human_verdicts_created": 0,
-  "api_calls": 0
+  "imported_records_render_verified": true,
+  "default_run": "r522 in original20 pool",
+  "reviewer": "Miao Zihan",
+  "full_run_reviewed": true,
+  "verdict": "不通过",
+  "human_judgments_generated": 0,
+  "new_r524_not_substituted_into_original20": true
 }

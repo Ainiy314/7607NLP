@@ -1,0 +1,18 @@
+{
+  "status": "prepared_awaiting_question_scope_and_development_signoff",
+  "max_usd": 0.01,
+  "max_responses": 1,
+  "combined_ceiling_usd": 6,
+  "combined_ceiling_responses": 5000,
+  "hashes": {
+    "scripts/run_t15_pause_probe.py": "78b1d81baa3e559ca0cb402773c3d3432d7e66ab49b196ef202d9b653e3c0440",
+    "artifacts/t15/r524/memory_c3.json": "2c0a1e62e2690b954082e2a78d0fe696fe8f0df8e22ed8ecdc9f24a43d1e0564",
+    "artifacts/t15/human_followup/question_candidate/dev_002_pause_status_candidate.json": "4e118c51434c85e070eef17a53dbc4da3a181a695e4a803e5d494df287b45af0",
+    "config/prices.json": "5e69cd17409f275ffeacae2a54f51320050b578312baf808186a1c06215b56e8"
+  },
+  "frozen_runtime_receipt": "artifacts/t15/human_followup/r524/freeze.json",
+  "memory_source": "r524 c3 checkpoint, not final memory; no future user evidence",
+  "question": "As of2026-11-09, current piano status; four options including paused through December10",
+  "scope": "One fresh memory-only answer. New question version; original data, original28/28 and human verdicts unchanged. No full replay or automatic retries.",
+  "not_a_full_new_dataset_regression": true
+}

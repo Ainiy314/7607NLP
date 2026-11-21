@@ -1,12 +1,13 @@
 {
   "candidates": 20,
   "exact_original_inputs": 20,
-  "inventory_candidates": 23,
+  "inventory_candidates": 25,
   "selected_development_pool": true,
   "archive_content_verified_without_input_hash": 0,
   "human_signoffs_created": 0,
   "api_calls": 0,
   "protocols_confirmed": 0,
+  "imported_full_run_reviews": 20,
   "files": [
     {
       "path": "runs/nanobot_default/dev_001/r401",
@@ -463,6 +464,22 @@
       }
     },
     {
+      "path": "runs/revise_merge_atoms/dev_002/r523",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r524",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
       "path": "runs/revise_merge_evidence/dev_002/r507",
       "provenance": {
         "status": "current_exact_input",
@@ -479,5 +496,5 @@
       }
     }
   ],
-  "html_sha256": "a7b52c9dc075a5ee585c23ccf3782f4836cf900fdce0f2c09204e9b4e694cc47"
+  "html_sha256": "b54c6da7e5ac6f11c8157640011d4a7b3fe3c2c8a680c63ccc32fa13cfe84f6a"
 }

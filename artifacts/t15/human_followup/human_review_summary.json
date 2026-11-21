@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "reviewer": {
+      "Miao Zihan": 20
+    },
+    "full_run_reviewed": {
+      "true": 20
+    },
+    "evidence_and_scope": {
+      "发现问题": 14,
+      "已核对通过": 6
+    },
+    "updates_and_expiry": {
+      "发现问题": 19,
+      "已核对通过": 1
+    },
+    "automatic_metric_check": {
+      "已核对通过": 20
+    },
+    "verdict": {
+      "不通过": 20
+    }
+  },
+  "rows": 20,
+  "labels_changed": false,
+  "note": "Received human judgments, not adjudicated ground truth; repeated users/versions are not independent participants. Metric-check approval is not proof of memory quality."
+}

@@ -1,0 +1,78 @@
+{
+  "status": "T15_development_delivery_accepted_by_user",
+  "technical_pass": true,
+  "candidate_quality_pass": true,
+  "formal_acceptance": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 28,
+  "snapshots": 22,
+  "usage": {
+    "calls": 251,
+    "failed_calls": 0,
+    "input": 966968,
+    "output": 42129,
+    "cache_read": 579968,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.3406452000000001,
+    "cache_adjusted_estimate_usd": 0.17013460799999996,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "aggregate": {
+    "responses": 4524,
+    "estimated_usd": 5.9655353999999985,
+    "trial_receipts": [
+      {
+        "replay": 523,
+        "usage": {
+          "calls": 258,
+          "failed_calls": 0,
+          "input": 993758,
+          "output": 46374,
+          "cache_read": 653550,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3537761999999999,
+          "cache_adjusted_estimate_usd": 0.1616325,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      },
+      {
+        "replay": 524,
+        "usage": {
+          "calls": 251,
+          "failed_calls": 0,
+          "input": 966968,
+          "output": 42129,
+          "cache_read": 579968,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3406452000000001,
+          "cache_adjusted_estimate_usd": 0.17013460799999996,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  },
+  "factual_index_commits": 36,
+  "historical_notes_in_audit": 187,
+  "historical_notes_in_working_memory": 170,
+  "noise_markers_in_working_memory": 0,
+  "unsupported_or_uncertain_commits": 0,
+  "pending_items": 1,
+  "pending_groups": 1,
+  "pending_explanation": "Household-rhythm status lacks expiry; original utterance is retained. Short-trip extraction complete flag remains false despite covered original units and accepted event; no required canonical update missing.",
+  "human_full_run_reviews_completed": 20,
+  "historical_human_verdicts_unchanged": true,
+  "new_candidate_not_falsely_human_signed": true,
+  "remaining": [
+    "T16 formal experiment planning by lead; not part of this development delivery"
+  ],
+  "api_work_stopped_at_candidate_pass": true,
+  "development_delivery_accepted_by_user": true,
+  "acceptance_receipt": "artifacts/t15/human_followup/acceptance_result.json",
+  "formal_acceptance_scope": "User-signed T15 DEVELOPMENT EVALUATION DELIVERY only; not T16 formal multi-system experiments or primary-method superiority",
+  "T16_formal_experiments_completed": false
+}

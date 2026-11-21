@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "responses": 4524,
+    "estimated_usd": 5.9655353999999985,
+    "trial_receipts": [
+      {
+        "replay": 523,
+        "usage": {
+          "calls": 258,
+          "failed_calls": 0,
+          "input": 993758,
+          "output": 46374,
+          "cache_read": 653550,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3537761999999999,
+          "cache_adjusted_estimate_usd": 0.1616325,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      },
+      {
+        "replay": 524,
+        "usage": {
+          "calls": 251,
+          "failed_calls": 0,
+          "input": 966968,
+          "output": 42129,
+          "cache_read": 579968,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3406452000000001,
+          "cache_adjusted_estimate_usd": 0.17013460799999996,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  },
+  "project_total_estimate_usd": 19.7326641,
+  "authorized_usd": 6,
+  "authorized_responses": 5000,
+  "not_an_invoice": true,
+  "aggregate_including_question_check": {
+    "responses": 4525,
+    "estimated_usd": 5.968707899999998
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "T15_development_evaluation_delivery_accepted",
+  "date": "2026-11-21",
+  "accepted_scope": "Development trial, bug fixes, frozen candidate, cost estimate and20 completed human-run reviews",
+  "user_conditional_signoff": "采用新题并验证1次；通过后签收开发交付",
+  "condition_satisfied_by": "pause_probe/result.json correct=true",
+  "full_replay": "dev_002/revise_merge_atoms/r524",
+  "version": "atomic-memory-v2.21",
+  "technical_and_assistant_semantic_gates_passed": true,
+  "known_noise_markers_in_working_memory": 0,
+  "original_human_review_count": 20,
+  "original_human_fail_verdicts": 20,
+  "original_human_verdicts_unchanged": true,
+  "historical_failures_preserved": true,
+  "old_raw_score": "28/28",
+  "new_question_single_check_passed": true,
+  "no_claim_new_version_full_accuracy": true,
+  "budget": {
+    "responses": 4525,
+    "estimated_usd": 5.968707899999998
+  },
+  "paid_work_stopped": true,
+  "formal_eight_system_experiments_completed": false,
+  "T16_started": false,
+  "limits": [
+    "Single repeatedly exposed development user; no held-out superiority claim",
+    "English heuristic selection; not universal semantic filtering",
+    "Historical human20 reviews remain failures; acceptance is delivery/problem closure, not retrospective method success",
+    "Formal method/ablation coverage and scheduling remain with experiment lead"
+  ],
+  "formal_acceptance": true,
+  "formal_acceptance_scope": "User-signed T15 DEVELOPMENT EVALUATION DELIVERY only; not T16 formal multi-system experiments or primary-method superiority",
+  "T16_formal_experiments_completed": false
+}

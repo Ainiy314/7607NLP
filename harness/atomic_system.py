@@ -47,6 +47,10 @@ An explicit personal schedule change must update schedule, even when mentioned
 inside an email request. A task mentioning the change is not the current state.
 Future moving intent with no actual new residence is planned_event with event
 scope; never replace residence with plans to move or invent the destination/date.
+planned_event needs an explicit forthcoming life-event assertion. Requests to
+change a proposed layout or sequencing are historical task requirements, not
+evidence that those requested details are already scheduled events. Do not
+guess an event owner from the most recently mentioned sub-block.
 Quoted notes supplied for a task are useful task_input with task scope, not
 verified personal facts. Preserve independent input clauses rather than rejecting
 them as irrelevant just because they are not profile facts. Do not claim they

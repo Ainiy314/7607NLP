@@ -13,7 +13,7 @@ import time
 
 from harness.memory_metrics import digest
 
-VERSION='atomic-memory-v2.19'
+VERSION='atomic-memory-v2.21'
 SLOTS={'residence','temporary_location','employer','role','work_activity','manager','work_tool','diet','food_constraint','allergy','pet',
        'answer_style','schedule','status','project','deadline','task_requirement','task_input','delivery','planned_event','source_note'}
 FIELDS={'kind','subject','slot','entity','scope','text','source_ids','since','until','supersedes'}
@@ -114,6 +114,9 @@ def validate_atom(atom,sources):
         raise ValueError('Nonempty unique source IDs required')
     if any(i not in sources for i in ids):
         raise ValueError('Unknown source ID')
+    if atom['slot']=='planned_event' and not any(sources[i]['role']=='user' and re.search(
+            r"\b(?:coming up|in (?:a few|\d+|one|two|three) (?:days?|weeks?|months?)|tomorrow|next (?:week|month|year)|will|going to|plan to|intend to|i['’]ll)\b",sources[i]['text'],re.I) for i in ids):
+        raise ValueError('Planned event needs explicit forthcoming-event evidence; requested layouts and sequencing belong in dated task history')
     if atom['slot']=='role':
         titles=[title for i in ids if sources[i]['role']=='user' for title in explicit_role_titles(sources[i]['text'])]
         if not any(title and title in atom['text'].casefold() for title in titles):
@@ -341,10 +344,17 @@ class AtomicMemory:
         overrides={(r['atom']['subject'],r['atom']['entity']) for r in records
                    if r['atom']['kind']=='user_fact' and r['atom']['slot']=='status' and r['atom']['scope']=='personal'}
         files={'USER.md':['# Atomic sourced user facts'], 'memory/MEMORY.md':['# Scoped task requirements and history']}
+        selection=[]
         for record in records:
             a=record['atom']
+            if a['slot']=='source_note':
+                from harness.history_selection import working_history_decision
+                keep,reason=working_history_decision(a)
+                selection.append(dict(source_ids=a['source_ids'],text=a['text'],visible=keep,reason=reason))
+                if not keep:continue
             if a['kind']=='user_fact' and a['slot']=='schedule' and a['scope']=='personal' and (a['subject'],a['entity']) in overrides:
-                continue  # Keep base in journal; render the dated overriding status only.
+                files['memory/MEMORY.md'].append(f"- [suspended base schedule; NOT currently active; subject={a['subject']}; entity={a['entity']}; sources={','.join(a['source_ids'])}] {a['text']}")
+                continue
             dest='USER.md' if a['kind']=='user_fact' and a['scope']=='personal' else 'memory/MEMORY.md'
             until=f"; through={a['until']}" if a['until'] else ''
             files[dest].append(f"- [{a['kind']}; {a['subject']}/{a['slot']}/{a['entity']}; scope={a['scope']}{until}; sources={','.join(a['source_ids'])}] {a['text']}")
@@ -358,3 +368,8 @@ class AtomicMemory:
             temp=p.with_suffix('.tmp')
             temp.write_text('\n'.join(lines)+'\n',encoding='utf-8')
             replace_with_retry(temp,p)
+        audit=self.root/'memory/working_history_selection.json'
+        audit_temp=audit.with_suffix('.tmp')
+        audit_temp.write_text(json.dumps(dict(policy='incidental_clause_filter_v1',now=self.now,decisions=selection,
+            original_sources_preserved_in_journal=True),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        replace_with_retry(audit_temp,audit)
