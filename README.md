@@ -103,7 +103,9 @@ T14（2026-11-12）实现完成：新增 `revise_merge_overwrite`（检索后固
 - [Task outcomes and group discussion](docs/C_WORK_SUMMARY.md)
 - [Consolidated T15 report](docs/T15.md)
 - [Current handoff](docs/C_HANDOFF.md)
+- [Remaining work and ownership](docs/REMAINING_WORK.md)
+- [Zihan's editable T20 slides](docs/demo/T20_C_SLIDES.pptx) and [speaker notes](docs/demo/T20_C_PRESENTATION.md)
 
-Historical T15 progress logs are archived; current conclusions and remaining acceptance decisions are in the consolidated report.
+T20 slides can be opened directly. To rebuild them offline, install the optional presentation dependency with `.venv/Scripts/python -m pip install python-pptx`, then run `.venv/Scripts/python scripts/build_t20_presentation.py`. This does not call an API; `python-pptx` is not required for the experiment runner.
 
-最新T15完整试验：逐项候选r509为24/28，17会话／5检查点完整，309响应、API失败0、估算$2.0952405。技术执行通过，质量目标未通过；详见[合并报告](docs/T15.md)、[英文结果节](docs/REPORT_DRAFT.md#61-complete-per-item-candidate-diagnostic-r509-executed-16-november-2026)及[可分享证据包](artifacts/t15/r509/bundle_manifest.json)。本次仅整理与上传，不调用模型。旧续接日志在artifacts/t15/history/，不按旧指令恢复付费任务。
+T15开发评测交付已于2026-11-21签收：r524完整17会话／5检查点，原题28/28；36条事实助手审计与工作记忆已知噪声检查通过。20/20轮人审已归档，原失败结论不回改。修订课程题另外单次实测通过，不冒充新版整轮成绩。原始证据及历史失败保留；重复历史报告已删除，旧文字可从Git历史查阅。T16正式八系统／消融实验尚未启动，付费开发验证已停止。

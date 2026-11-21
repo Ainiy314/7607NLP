@@ -20,6 +20,6 @@ The prompt-only memory describes Wednesday's dinner as unresolved even though th
 
 ## 2:40–3:00 — What remains
 
-This is an offline replay of recorded evidence, not a live interactive application. Formal long-history comparisons, semantic evaluation calibration and complete-run human review remain pending. The evidence bundle permits offline reconstruction without API calls.
+This is an offline replay of recorded evidence, not a live interactive application. Formal held-out long-history comparisons remain pending. Subsequent T15 work completed20 historical full-run human reviews and accepted the development delivery; those reviews are not a formal multi-system comparison. The evidence bundle permits offline reconstruction without API calls.
 
 Suggested slides: dialogue correction; c1/final memory excerpts; three-system measurement table; one failure and experimental limits. Keep source quotes and numerical values unchanged when shortening slides.

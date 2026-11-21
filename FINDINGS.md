@@ -1,4 +1,4 @@
-# 项目记录：已完成的工作、发现和已知问题
+﻿# 项目记录：已完成的工作、发现和已知问题
 
 这份文档是写报告的素材库，全组共同维护。`TASKS.md` 管"谁做什么、做到哪"，这里管"做了什么、发现了什么、还有什么问题"。
 
@@ -503,7 +503,7 @@ Both targeted stage diagnostics now pass program validation and assistant snapsh
 
 ### r504 full development regression completed
 
-See [T15.md#technical-details](T15.md#technical-details). dev001: 28/28, 19 sessions, all maintenance complete. dev002: 26/28, 17 sessions, s07/s11 maintenance failed after rejection and rollback. Both pipelines finished; 429 responses, zero API failures, input/code hashes and ledger checks passed. Batch estimate USD1.8982926; cumulative USD6.8876487, historical configured prices, not invoice. No further tasks started; T15 remains incomplete. Next inspect dev002 identity/schedule failures offline; batch human review only.
+See [T15合并报告](docs/T15.md). dev001: 28/28, 19 sessions, all maintenance complete. dev002: 26/28, 17 sessions, s07/s11 maintenance failed after rejection and rollback. Both pipelines finished; 429 responses, zero API failures, input/code hashes and ledger checks passed. Batch estimate USD1.8982926; cumulative USD6.8876487, historical configured prices, not invoice. No further tasks started; T15 remains incomplete. Next inspect dev002 identity/schedule failures offline; batch human review only.
 
 
 ### F51 逐项候选完整开发结果与共享交付（2026-11-17整理）
@@ -512,4 +512,9 @@ See [T15.md#technical-details](T15.md#technical-details). dev001: 28/28, 19 sess
 
 目标质量未通过：周六课程两次截断未提交，旧公司／跑步跨键残留，54待审含36次截断。助手离线复核73提交：58有据、2范围扩大、13不确定，非独立人审。不得把24/28当作CurateMem正式结果、把与旧9/28的差值当受控提升，或把助手审计计入20次人工运行审核。T15当前累计历史配置估算$13.5639255，含失败／中断，非账单。
 
-最新条件、验收和团队讨论集中docs/T15.md，英文正文docs/REPORT_DRAFT.md第6.1节；白名单共享证据artifacts/t15/r509/不含私密配置、API请求或会话数据库。旧批次报告／交接保留artifacts/t15/history/，删除空T10_PLAN并移除过时RESUME入口，不删除原始runs或人工标签。本轮不追加模型调用。建议组内先决定候选收尾或继续，再讨论原子事实、稳定键和状态替换；同时明确T15审核分工与正式准入。
+最新条件、验收和团队讨论集中docs/T15.md，英文正文docs/REPORT_DRAFT.md第6.1节；白名单共享证据artifacts/t15/r509/不含私密配置、API请求或会话数据库。当时将旧批次报告／交接归档；2026-11-21已合并删除重复正文，旧文字见Git历史，原始运行及人工标签仍保留。本轮不追加模型调用。建议组内先决定候选收尾或继续，再讨论原子事实、稳定键和状态替换；同时明确T15审核分工与正式准入。
+
+
+### F52 T15开发交付最终签收（2026-11-21）
+
+v2.21/r524完整17会话／5检查点／原28题，原始分数28/28；36条事实完成助手原文审计，22份工作记忆中17种已知噪声为0。暂停、基础排课及到期恢复已验证。20/20轮真实人审完成，原20条不通过不变；修订课程题以固定c3记忆单独调用1次并正确，满足用户条件签收。T15开发交付已验收，T16正式方法／消融尚未运行。本包累计4525响应／估算$5.9687079，付费停止。当前报告看docs/T15.md；旧F51及此前记录为历史发现，不再作为当前阻塞状态。

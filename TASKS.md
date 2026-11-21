@@ -108,7 +108,7 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 | T17 | 错误分析：判断错误出在压缩、Dream 还是回答阶段 | Ruixin Gu | 2 天 | T16 | 🟡 | 工具已写好：`scripts/error_analysis.py`，在已有运行上验证过（`FINDINGS.md` F15）；等 T16 结果后跑全部系统，并人工核对 |
 | T18 | 画图：准确率–记忆大小权衡图、成本曲线 | Jinyan Shen | 0.5 天 | T16 | ⬜ | |
 | T19 | Demo：同一段对话，对比原版和 CurateMem 的结果 | Zihan Miao | 1 天 | T13 | ✅ | 静态演示及可分享证据包：docs/demo/T19_DEMO.md、T19_EVIDENCE.json；CurateMem真实8会话/8题全对、来源及cursor审计通过。原版为历史参考，非同批benchmark；展示调用/费用代价及失败边界，零API可重建。 |
-| T20 | 写报告，做 PPT | 全员 | 3 天 | T16–T18 | ⬜ | 每人写自己负责的部分 |
+| T20 | 写报告，做 PPT | 全员 | 3 天 | T16–T18 | 🟡 | 2026-11-21：Zihan个人评测正文、开发结果／局限、贡献声明及8页可编辑PPT与讲稿已交付，见docs/REPORT_DRAFT.md第5–9节和docs/demo/T20_C_PRESENTATION.md；全组正式结果、图表及最终合并待T16–T18。 |
 
 **关键路径**：T1 → T3 → T12 → T13 → T15 → T16 → T20
 
