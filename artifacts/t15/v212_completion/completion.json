@@ -1,0 +1,14 @@
+{
+  "status": "full_replay_complete_core_updates_passed_quality_incomplete",
+  "frozen_hashes_unchanged": true,
+  "diagnostic_passed": true,
+  "full_completed": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "total": {
+    "responses": 1546,
+    "estimated_usd": 1.5702996000000007,
+    "cap_responses": 1800,
+    "cap_usd": 5
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "status": "completed_with_target_failures",
+  "schema": "atomic-memory-v2.4",
+  "usage": {
+    "calls": 94,
+    "failed_calls": 0,
+    "input": 176829,
+    "output": 10921,
+    "cache_read": 88697,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.06615389999999999,
+    "cache_adjusted_estimate_usd": 0.04007698199999998,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "selected_sources": 20,
+  "completed_sources": 20,
+  "date_snapshots": 4,
+  "hashes_unchanged": true,
+  "api_errors": 0,
+  "truncated_responses": 0,
+  "items": {
+    "committed": 47,
+    "pending": 1
+  },
+  "pending_items": [
+    {
+      "item_id": "s11:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has started eating fish but still eats no other meat.",
+        "source_ids": [
+          "s11:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s01:4#0",
+          "s01:4#2"
+        ]
+      },
+      "status": "pending",
+      "reason": "Cross-identity or non-newer replacement prohibited"
+    }
+  ],
+  "selected_group_counts": {
+    "split": 19,
+    "pending": 1
+  },
+  "phase_counts": {
+    "extract": 20,
+    "coverage": 20,
+    "review": 48,
+    "repair": 3,
+    "supplement": 2,
+    "coverage_recheck": 1
+  },
+  "audit_counts": {
+    "supported_at_commit": 46,
+    "uncertain": 1
+  },
+  "confirmed_unsupported_commits": 0,
+  "uncertain_commits": 1,
+  "stale_current_assertions": [
+    "s01:4#0 vegetarian/no fish diet",
+    "s01:4#2 no-fish constraint"
+  ],
+  "coverage_gaps": [
+    {
+      "source_id": "s09:0",
+      "reason": "Specific request to structure the complaint is not explicitly retained; supplement returned empty claiming generic writing request already covers it."
+    }
+  ],
+  "target_results": {
+    "expense_request_recovery": "passed",
+    "diet_update": "failed_cross_identity_supersedes_rejected",
+    "stale_fish_constraint_removal": "failed",
+    "committed_scope_audit": "uncertain_dairy_rule",
+    "complaint_structure_request": "pending",
+    "residence": "passed",
+    "first_week_not_role": "passed",
+    "piano_pause_resume": "passed",
+    "running_pause_resume": "passed_on_selected_inputs",
+    "travel_expiry": "passed"
+  },
+  "diagnostic_pass": false,
+  "formal_acceptance": false,
+  "full_regression": false,
+  "regression_launched": false,
+  "regression_budget_spent_usd": 0,
+  "stopping": "D5 quality failed; package authorizes no regression, rerun or changed-version calls after diagnostic failure.",
+  "root_causes": [
+    "Redundant dietary prohibitions became structurally valid food_constraint atoms after repair and were accepted.",
+    "New diet proposal supersedes both an old diet and a food_constraint; commit correctly rejects cross-identity deletion, leaving the clear diet update pending.",
+    "Generic writing task is treated as covering explicit structuring request; supplement returns empty.",
+    "Allergy-derived global food rule not labelled as inference."
+  ],
+  "audit_authority": "assistant_only_not_independent_human"
+}

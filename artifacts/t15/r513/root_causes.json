@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rejected_deadline_no_recovery",
+    "sources": [
+      "s06:2",
+      "s08:0"
+    ],
+    "kind": "method_failure",
+    "finding": "Initial date atom combines due date and summary instruction; semantic review rejects it. No bounded semantic repair follows. Later identity linker requires an already committed deadline and therefore cannot repair the correction. Canonical project date never updates.",
+    "offline_fix": "Separate explicit due-date value from requested presentation before review; preserve original draft, still review normalized proposal. Never commit unresolved identity."
+  },
+  {
+    "id": "coverage_without_state_projection",
+    "sources": [
+      "s09:0"
+    ],
+    "kind": "method_failure",
+    "finding": "Friday course change is embedded only in a complaint-email task. Coverage declares complete based on textual mention, while current schedule remains Monday; c2_p03 selects stale Monday.",
+    "offline_fix": "For explicit old-to-new changes to a known activity, nominate a separate schedule proposal, preserve stable identity, require independent review, and do not treat task text as canonical state coverage."
+  },
+  {
+    "id": "future_move_overwrites_current_residence",
+    "sources": [
+      "s07:2",
+      "s16:0"
+    ],
+    "kind": "incorrect_commit",
+    "finding": "Planned move with no destination overwrites current TaiPo residence; final residence question fails.",
+    "offline_fix": "Future moving intent is scoped planning history, not current residence. Keep current location until actual new residence is explicitly supported."
+  },
+  {
+    "id": "c3_p01",
+    "sources": [
+      "s14:6"
+    ],
+    "kind": "unchanged_question_ambiguity",
+    "finding": "AtNov9 piano is paused throughDec10, but original question only offers weekdays. Pause is correctly stored; old question and score are preserved."
+  },
+  {
+    "id": "remaining_commit_audit",
+    "kind": "audit_uncertainty",
+    "items": [
+      "s05:2#1",
+      "s10:2#0",
+      "s15:4#0",
+      "s16:0#0"
+    ],
+    "finding": "In addition to the incorrect current-state slot, permission modality and citation/type boundaries require further review; no blanket zero-error claim."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "frozen_awaiting_new_batch_authorization",
+  "api_calls": 0,
+  "note": "Development diagnostic only; original old runs unchanged; configured historical prices, not current invoice guarantee.",
+  "files": {
+    "frozen_sources.zip": "e4935ce2a9d60f0e2ae46016795c2dec50a86a4d60a90e84f7386a1f7b1edba6",
+    "plan.json": "f5f57ab27c1db836fd2d4f07994b779ce731f6f2ff5e11e6b1c7452f72888c46"
+  }
+}

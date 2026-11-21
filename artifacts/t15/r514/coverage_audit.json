@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "s02:8",
+    "classification": "checker_format_failure",
+    "finding": "Invalid coverage atom index; both pet-risk question and final-shortlist request are actually present."
+  },
+  {
+    "source_id": "s08:2",
+    "classification": "confirmed_omission",
+    "finding": "Roughly two weeks free after the deadline is useful relative availability, omitted because extraction wrongly demands precision. Supplement only handles questions, so this declarative fact is never recovered."
+  },
+  {
+    "source_id": "s10:2",
+    "classification": "checker_type_and_retained_context_failure",
+    "finding": "Prior allergy is retained and picnic requests are present. Coverage asks for an incorrect overall-diet atom and cannot count retained prior allergy; invalid new citation was safely blocked."
+  },
+  {
+    "source_id": "s11:6",
+    "classification": "checker_context_leakage",
+    "finding": "Actual rain-jacket/umbrella question is stored. Judge incorrectly demands independent assertions from earlier session context."
+  },
+  {
+    "source_id": "s15:4",
+    "classification": "checker_format_failure",
+    "finding": "Uncovered coverage row contains atom links; current project deadline and timeline requirement are actually stored."
+  },
+  {
+    "source_id": "s17:6",
+    "classification": "checker_scope_format_failure",
+    "finding": "Placeholders request is stored with the established task:s17:0 identity. Judge incorrectly treats source message s17:6 as another session and rejects valid task reuse."
+  }
+]

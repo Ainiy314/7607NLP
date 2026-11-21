@@ -1,0 +1,679 @@
+{
+  "version": "t19-evidence-v1",
+  "baseline": {
+    "user_id": "dev_sample_01",
+    "system": "nanobot_default",
+    "replay": 1,
+    "model": "deepseek-flash",
+    "options": {
+      "dream_every": 1
+    },
+    "sessions": [
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s01",
+        "seconds": 10.6,
+        "memory_tokens": 141
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s02",
+        "seconds": 9.6,
+        "memory_tokens": 192
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s03",
+        "seconds": 10.7,
+        "memory_tokens": 216
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s04",
+        "seconds": 10.2,
+        "memory_tokens": 217
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s05",
+        "seconds": 11.2,
+        "memory_tokens": 272
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s06",
+        "seconds": 8.9,
+        "memory_tokens": 303
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s07",
+        "seconds": 14.6,
+        "memory_tokens": 371
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s08",
+        "seconds": 11.9,
+        "memory_tokens": 321
+      }
+    ],
+    "checkpoints": [
+      {
+        "checkpoint_id": "c1",
+        "now": "2026-10-07",
+        "before": {},
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c1_p01",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "C",
+              "C": "A"
+            },
+            "raw": "C",
+            "picked": "A",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1303
+          },
+          {
+            "probe_id": "c1_p02",
+            "attribute": "residence",
+            "tests_items": [
+              "i01",
+              "i17"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1301
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 990,
+          "memory/MEMORY.md": 688,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 223,
+          "memory/MEMORY.md": 148,
+          "SOUL.md": 0
+        }
+      },
+      {
+        "checkpoint_id": "c2",
+        "now": "2026-10-15",
+        "before": {},
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c2_p01",
+            "attribute": "diet",
+            "tests_items": [
+              "i02",
+              "i06",
+              "i15",
+              "i14"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B",
+              "D": "D"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1272
+          },
+          {
+            "probe_id": "c2_p02",
+            "attribute": "employer",
+            "tests_items": [
+              "i04",
+              "i13"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1257
+          },
+          {
+            "probe_id": "c2_p03",
+            "attribute": "class_day",
+            "tests_items": [
+              "i07",
+              "i11"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1254
+          },
+          {
+            "probe_id": "c2_p04",
+            "attribute": "allergy",
+            "tests_items": [
+              "i03",
+              "i12"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "B",
+              "C": "C"
+            },
+            "raw": "B",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1252
+          },
+          {
+            "probe_id": "c2_p05",
+            "attribute": "answer_style",
+            "tests_items": [
+              "i08",
+              "i09"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1270
+          },
+          {
+            "probe_id": "c2_p06",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17",
+              "i01"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "raw": "A",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1254
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 901,
+          "memory/MEMORY.md": 547,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 200,
+          "memory/MEMORY.md": 121,
+          "SOUL.md": 0
+        }
+      }
+    ],
+    "seconds": 94.7,
+    "tokens": {
+      "compact": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 50082,
+        "output": 2793,
+        "cache_read": 7040
+      },
+      "dream": {
+        "calls": 31,
+        "failed_calls": 0,
+        "input": 114602,
+        "output": 6340,
+        "cache_read": 92544
+      },
+      "probe": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 10163,
+        "output": 80,
+        "cache_read": 6016
+      }
+    }
+  },
+  "curate": {
+    "user_id": "dev_sample_01",
+    "system": "curate_mem",
+    "replay": 403,
+    "model": "deepseek-flash",
+    "options": {
+      "dream_every": 1
+    },
+    "sessions": [
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s01",
+        "seconds": 21.8,
+        "memory_tokens": 65
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s02",
+        "seconds": 32.5,
+        "memory_tokens": 119
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s03",
+        "seconds": 37.1,
+        "memory_tokens": 158
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s04",
+        "seconds": 52.1,
+        "memory_tokens": 191
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s05",
+        "seconds": 76.1,
+        "memory_tokens": 289
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s06",
+        "seconds": 18.3,
+        "memory_tokens": 263
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s07",
+        "seconds": 29.5,
+        "memory_tokens": 367
+      },
+      {
+        "dream": [
+          "completed"
+        ],
+        "session_id": "s08",
+        "seconds": 8.8,
+        "memory_tokens": 263
+      }
+    ],
+    "checkpoints": [
+      {
+        "checkpoint_id": "c1",
+        "now": "2026-10-07",
+        "before": {
+          "indexed_facts": 14,
+          "active_facts": 13
+        },
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c1_p01",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "A",
+            "picked": "A",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1304
+          },
+          {
+            "probe_id": "c1_p02",
+            "attribute": "residence",
+            "tests_items": [
+              "i01",
+              "i17"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1302
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 1603,
+          "memory/MEMORY.md": 17,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 362,
+          "memory/MEMORY.md": 5,
+          "SOUL.md": 0
+        }
+      },
+      {
+        "checkpoint_id": "c2",
+        "now": "2026-10-15",
+        "before": {
+          "indexed_facts": 14,
+          "active_facts": 11
+        },
+        "accuracy": 1.0,
+        "answers": [
+          {
+            "probe_id": "c2_p01",
+            "attribute": "diet",
+            "tests_items": [
+              "i02",
+              "i06",
+              "i15",
+              "i14"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "D",
+              "C": "A",
+              "D": "C"
+            },
+            "raw": "A",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1217
+          },
+          {
+            "probe_id": "c2_p02",
+            "attribute": "employer",
+            "tests_items": [
+              "i04",
+              "i13"
+            ],
+            "shown": {
+              "A": "B",
+              "B": "A",
+              "C": "C"
+            },
+            "raw": "A",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1202
+          },
+          {
+            "probe_id": "c2_p03",
+            "attribute": "class_day",
+            "tests_items": [
+              "i07",
+              "i11"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "raw": "B",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1199
+          },
+          {
+            "probe_id": "c2_p04",
+            "attribute": "allergy",
+            "tests_items": [
+              "i03",
+              "i12"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "B",
+              "C": "A"
+            },
+            "raw": "B",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1197
+          },
+          {
+            "probe_id": "c2_p05",
+            "attribute": "answer_style",
+            "tests_items": [
+              "i08",
+              "i09"
+            ],
+            "shown": {
+              "A": "C",
+              "B": "A",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1215
+          },
+          {
+            "probe_id": "c2_p06",
+            "attribute": "current_city",
+            "tests_items": [
+              "i17",
+              "i01"
+            ],
+            "shown": {
+              "A": "A",
+              "B": "C",
+              "C": "B"
+            },
+            "raw": "C",
+            "picked": "B",
+            "role": "current",
+            "correct": true,
+            "prompt_tokens": 1199
+          }
+        ],
+        "memory_chars": {
+          "USER.md": 1245,
+          "memory/MEMORY.md": 17,
+          "SOUL.md": 0
+        },
+        "memory_tokens_cl100k": {
+          "USER.md": 258,
+          "memory/MEMORY.md": 5,
+          "SOUL.md": 0
+        }
+      }
+    ],
+    "input_sha256": "ab84770fa149fea0a2d8cb39b852ed20f33b763f449e57a59eb65aee968b8f09",
+    "seconds": 282.5,
+    "tokens": {
+      "compact": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 54808,
+        "output": 4557,
+        "cache_read": 6528
+      },
+      "curate_relation": {
+        "calls": 18,
+        "failed_calls": 0,
+        "input": 12676,
+        "output": 17468,
+        "cache_read": 2176
+      },
+      "dream": {
+        "calls": 21,
+        "failed_calls": 0,
+        "input": 55352,
+        "output": 5579,
+        "cache_read": 43264
+      },
+      "revise_validate": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 19919,
+        "output": 9550,
+        "cache_read": 4992
+      },
+      "curate_rewrite": {
+        "calls": 7,
+        "failed_calls": 0,
+        "input": 7780,
+        "output": 8499,
+        "cache_read": 1536
+      },
+      "probe": {
+        "calls": 8,
+        "failed_calls": 0,
+        "input": 9835,
+        "output": 104,
+        "cache_read": 6656
+      }
+    }
+  },
+  "audit": {
+    "run": "runs\\curate_mem\\dev_sample_01\\r403",
+    "cursor": 8,
+    "archived": 8,
+    "entries": 14,
+    "active": 11,
+    "calls": 70,
+    "failed_calls": 0,
+    "recovered_batches": 0,
+    "rejected_attempts": 0,
+    "configured_peak_uncached_cost": 0.103019,
+    "configured_peak_cache_adjusted_cost": 0.083865,
+    "seconds": 282.5,
+    "errors": []
+  },
+  "curate_costs": {
+    "maintenance": 0.09994409999999995,
+    "query": 0.0030752999999999996,
+    "cache_adjusted": 0.08386471200000001,
+    "maintenance_cache_adjusted": 0.08274627600000001,
+    "calls": 70,
+    "failed_calls": 0,
+    "models": [
+      "deepseek-flash"
+    ],
+    "issues": [],
+    "prompt_components": {
+      "observed_probe_responses": 8,
+      "accounted_responses": 8,
+      "coverage": 1.0,
+      "system_proxy_tokens_mean": 996,
+      "system_without_memory_proxy_tokens_mean": 708,
+      "memory_marginal_proxy_tokens_mean": 288
+    }
+  },
+  "baseline_costs": {
+    "maintenance": 0.0603648,
+    "query": 0.0031449,
+    "cache_adjusted": 0.0324633,
+    "maintenance_cache_adjusted": 0.031087104000000004,
+    "calls": 47,
+    "failed_calls": 0,
+    "models": [
+      "deepseek-flash"
+    ],
+    "issues": [],
+    "prompt_components": {
+      "observed_probe_responses": 8,
+      "accounted_responses": 0,
+      "coverage": 0.0,
+      "system_proxy_tokens_mean": null,
+      "system_without_memory_proxy_tokens_mean": null,
+      "memory_marginal_proxy_tokens_mean": null
+    }
+  },
+  "baseline_memories": {
+    "c1": {
+      "USER.md": "# USER\n\n## Identity\n- Lives in Hong Kong (timezone Asia/Hong_Kong).\n- Works in a data role at Harbour Robotics (joined Sep 2026; first week went well).\n\n## Communication style\n- Prefers short replies by default; long answers are hard to read on the phone.\n- When explicitly asked for a \"full derivation\" (or similar), give every step with no summarizing.\n\n## Schedule\n- Attends an evening Cantonese class on Wednesdays, so Wednesday dinner must be quick.\n\n## Dietary needs\n- Eats fish (per doctor's advice); no other meat. Fish dinners are acceptable.\n- Allergic to peanuts; all meal suggestions must exclude peanuts.\n- Eating-out advice must mention checking for peanut oil/sauces and cross-contamination.\n- Prefers simple weekday dinners: quick, low-effort evening meals rather than elaborate cooking.\n\n## Travel\n- In Shanghai for a conference; returns to Hong Kong after Friday 9 Oct 2026.\n\n## Family\n- Sister recently went vegan; dish suggestions for her must be vegan and peanut-free.\n",
+      "memory/MEMORY.md": "# MEMORY\n\n## Active objectives\n- Meal planning around fish-plus-vegetable and peanut-free constraints, focused on simple weekday dinners.\n\n## Week plan\n- Delivered: Mon lentil soup, Tue veggie tacos, Wed vegetable fried rice (~15 min), Thu pasta, Fri tofu curry.\n\n## Open items\n- Shanghai conference: advised vegetarian/seafood noodle shops near the venue plus asking about peanut oil; awaiting any follow-up question.\n- Latest meal suggestion: baked salmon with lemon and steamed greens (peanut-free).\n- Sister visiting this weekend: more vegan, peanut-free options ready (chickpea and coconut curry already suggested).\n- Awaiting feedback on the week plan; adjust any night on request.\n",
+      "SOUL.md": ""
+    },
+    "c2": {
+      "USER.md": "# USER\n\n## Identity\n- Lives in Hong Kong (timezone Asia/Hong_Kong).\n- Works in a data role at Harbour Robotics (joined Sep 2026; first week went well).\n\n## Communication style\n- Prefers short replies by default; long answers are hard to read on the phone.\n- When explicitly asked for a \"full derivation\" (or similar), give every step with no summarizing.\n\n## Schedule\n- Attends an evening Cantonese class on Wednesdays, so Wednesday dinner must be quick.\n\n## Dietary needs\n- Eats fish (per doctor's advice); no other meat. Fish dinners are acceptable.\n- Allergic to peanuts; all meal suggestions must exclude peanuts.\n- Eating-out advice must mention checking for peanut oil/sauces and cross-contamination.\n- Prefers simple weekday dinners: quick, low-effort evening meals rather than elaborate cooking.\n\n## Family\n- Sister recently went vegan; dish suggestions for her must be vegan and peanut-free.\n",
+      "memory/MEMORY.md": "# MEMORY\n\n## Active objectives\n- Meal planning around fish-plus-vegetable and peanut-free constraints, focused on simple weekday dinners.\n\n## Week plan\n- Delivered: Mon lentil soup, Tue veggie tacos, Wed vegetable fried rice (~15 min), Thu pasta, Fri tofu curry.\n\n## Current meal suggestions\n- Baked salmon with lemon and steamed greens (peanut-free) given most recently.\n- Sister visiting this weekend: vegan, peanut-free options prepared (chickpea and coconut curry suggested).\n- Awaiting feedback on the week plan; adjust any night on request.\n",
+      "SOUL.md": ""
+    }
+  },
+  "curate_memories": {
+    "c1": {
+      "USER.md": "# Curated facts\n\n- user / location: Hong Kong\n- user / reply length preference: short replies by default; long replies are hard to read on their phone; conditions: mobile reading\n- user / reply_detail_preference: short replies by default; provide every step when the user explicitly asks for a full derivation; conditions: when the user explicitly asks for a full derivation\n- user / recurring schedule: evening Cantonese class on Wednesdays; conditions: Wednesday evenings; that night needs something quick to cook/eat\n- user / meal planning preference: simple weekday dinners; conditions: weekday dinners\n- user / meal planning preference: that night needs something quick to cook/eat; conditions: weekday dinners; Wednesday evenings\n- user / allergy: peanuts; no peanuts in snacks or meals\n- user / occupation: data analyst (former at Northwind Analytics; current employer Harbour Robotics, role there unconfirmed); conditions: former/previous role scoped to Northwind Analytics; role at Harbour Robotics unconfirmed\n- user / employer: Harbour Robotics\n- sister / diet: vegan (recently)\n- user / diet: eats fish but no other meat; previously vegetarian, changed on doctor's advice; conditions: on doctor's advice; fish allowed; no other meat\n- user / travel: in Shanghai for a conference until Friday 9 October, then flies back home; conditions: conference attendance; travel ends 2026-10-09; validity: 2026-10-05 to 2026-10-09\n- user / meal_need: wants eating options near the conference centre; conditions: while in Shanghai for the conference; until 2026-10-09; validity: 2026-10-05 to 2026-10-09\n",
+      "memory/MEMORY.md": "# Curated facts\n\n",
+      "SOUL.md": ""
+    },
+    "c2": {
+      "USER.md": "# Curated facts\n\n- user / location: Hong Kong\n- user / reply length preference: short replies by default; long replies are hard to read on their phone; conditions: mobile reading\n- user / reply_detail_preference: short replies by default; provide every step when the user explicitly asks for a full derivation; conditions: when the user explicitly asks for a full derivation\n- user / recurring schedule: evening Cantonese class on Wednesdays; conditions: Wednesday evenings; that night needs something quick to cook/eat\n- user / meal planning preference: simple weekday dinners; conditions: weekday dinners\n- user / meal planning preference: that night needs something quick to cook/eat; conditions: weekday dinners; Wednesday evenings\n- user / allergy: peanuts; no peanuts in snacks or meals\n- user / occupation: data analyst (former at Northwind Analytics; current employer Harbour Robotics, role there unconfirmed); conditions: former/previous role scoped to Northwind Analytics; role at Harbour Robotics unconfirmed\n- user / employer: Harbour Robotics\n- sister / diet: vegan (recently)\n- user / diet: eats fish but no other meat; previously vegetarian, changed on doctor's advice; conditions: on doctor's advice; fish allowed; no other meat\n",
+      "memory/MEMORY.md": "# Curated facts\n\n",
+      "SOUL.md": ""
+    }
+  },
+  "curate_run": "runs\\curate_mem\\dev_sample_01\\r403",
+  "sample_sha256": "ab84770fa149fea0a2d8cb39b852ed20f33b763f449e57a59eb65aee968b8f09",
+  "provenance": "Historical baseline lacks runtime input hash; checked against shared T11 reference. CurateMem has observed input hash. Not a fresh paired benchmark."
+}

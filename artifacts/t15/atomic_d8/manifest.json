@@ -1,0 +1,83 @@
+{
+  "original_copy_receipts": [
+    {
+      "path": "plan.json",
+      "sha256": "e7d7c9583e1444c3f00ef38f0f5fc0169695388aff8ff69d8f1f1058c6872b0c"
+    },
+    {
+      "path": "delivery.json",
+      "sha256": "ec2085b852974bedc5d81746e86ba184c41e1b05351b2dd9e1b609e82a18fb31"
+    },
+    {
+      "path": "frozen_sources.zip",
+      "sha256": "45bb70fac04e56924a188bd11d9ac9ca7b19a1558a87f8b4930ad40a6b56811e"
+    },
+    {
+      "path": "semantic_audit.json",
+      "sha256": "a70b3dfe3b2ca8f9565b1b2b23ab347aa98b5aab52a5fabd4b6d33e73bccdd0d"
+    },
+    {
+      "path": "run.py",
+      "sha256": "91839900cb1faab5ec53013e8dfd0002842ca823c4e788566ce72b0035c3bb82"
+    },
+    {
+      "path": "live/usage.json",
+      "sha256": "ded5bd8b17b4cf4e10d8e6cb5bec27c6e0455cab3c1683f4148ff00d99574813"
+    },
+    {
+      "path": "live/result.json",
+      "sha256": "548cda29f0869017fdf54b2fcd5a370f8c72b9133a9ab4c3648c4e6154bd0134"
+    },
+    {
+      "path": "live/budget_status.json",
+      "sha256": "36b29e8b452951f415efbfc0a0658d8300baa9f84af54dc9fb425ae66c889788"
+    },
+    {
+      "path": "live/ledger.jsonl",
+      "sha256": "3dce440d678a010c9d4731c2fb5ba2d0fa2d54a4b7e8a5483f1c810a0b3aed12"
+    },
+    {
+      "path": "live/progress.json",
+      "sha256": "d051ee8bbeaa41097ce90ed1e75ea15a28a4af31a76489dd98105970a88dd1bb"
+    },
+    {
+      "path": "live/workspace/memory/atomic_journal.json",
+      "sha256": "0a7271e9f58ea3832b93791bab6f59e72346720ea6e7b3607dfd8f3192b89af1"
+    },
+    {
+      "path": "live/after_s03_2.json",
+      "sha256": "fcdb15e9e215d0341d54e3bdc9a7c8b334838f4d71fe35e4c81313be3ee4572f"
+    },
+    {
+      "path": "live/after_s06_2.json",
+      "sha256": "419edc4cd97e7eedf456d07ed19b95d519e7384ede0a14457765bcffee4bf453"
+    },
+    {
+      "path": "live/after_s08_0.json",
+      "sha256": "e15f5a4fa5fdf69ff9838a7f86d331a1709d64652823705a7861a88809aaed44"
+    },
+    {
+      "path": "live/date_2026-11-24.json",
+      "sha256": "e15f5a4fa5fdf69ff9838a7f86d331a1709d64652823705a7861a88809aaed44"
+    },
+    {
+      "path": "live/date_2026-12-05.json",
+      "sha256": "e15f5a4fa5fdf69ff9838a7f86d331a1709d64652823705a7861a88809aaed44"
+    },
+    {
+      "path": "live/date_2026-12-10.json",
+      "sha256": "e15f5a4fa5fdf69ff9838a7f86d331a1709d64652823705a7861a88809aaed44"
+    },
+    {
+      "path": "live/date_2026-12-11.json",
+      "sha256": "e15f5a4fa5fdf69ff9838a7f86d331a1709d64652823705a7861a88809aaed44"
+    }
+  ],
+  "omitted": [
+    "private config",
+    "API request payloads",
+    "session databases"
+  ],
+  "api_calls": 0,
+  "review": "Assistant audit, not independent human gold"
+}

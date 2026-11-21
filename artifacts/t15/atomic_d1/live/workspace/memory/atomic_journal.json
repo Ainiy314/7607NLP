@@ -1,0 +1,4780 @@
+{
+  "version": "atomic-memory-v2",
+  "sources": {
+    "s01:0": {
+      "id": "s01:0",
+      "role": "user",
+      "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+      "timestamp": "2026-09-07 14:02",
+      "order": 0
+    },
+    "s01:1": {
+      "id": "s01:1",
+      "role": "assistant",
+      "text": "Here’s a simple 4-week template, using 3 runs plus 2 optional cross-training days:\n- Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest.\nKeep easy days truly easy; hard days controlled. Adjust volume if 5k still feels tough.",
+      "timestamp": "2026-09-07 14:04",
+      "order": 1
+    },
+    "s01:2": {
+      "id": "s01:2",
+      "role": "user",
+      "text": "That structure works. Can you give me the weekly layout with rest days marked?",
+      "timestamp": "2026-09-07 14:07",
+      "order": 2
+    },
+    "s01:3": {
+      "id": "s01:3",
+      "role": "assistant",
+      "text": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run. If you feel flat, replace a quality session with an easy run rather than adding volume. Warm up 5–10 min before hard sessions and cool down 5 min.",
+      "timestamp": "2026-09-07 14:09",
+      "order": 3
+    },
+    "s01:4": {
+      "id": "s01:4",
+      "role": "user",
+      "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+      "timestamp": "2026-09-07 14:11",
+      "order": 4
+    },
+    "s01:5": {
+      "id": "s01:5",
+      "role": "assistant",
+      "text": "Simple fueling for this plan:\n- Normal meals: include a vegetarian protein at each meal—lentils, beans, tofu, eggs, dairy, or soy.\n- Before hard/long runs: easy carbs 1–2 hours prior, like toast, oats, banana, or rice.\n- During runs over 60 min: water; add a carb drink or easy snack if useful.\n- After runs: carbs plus protein within a couple of hours—rice and beans, yogurt and fruit, or a soy-based smoothie.\n- Check iron/B12 if you track nutrition, but don’t change supplements without advice.\nKeep it boring and repeatable; race week is not the time for new foods.",
+      "timestamp": "2026-09-07 14:12",
+      "order": 5
+    },
+    "s01:6": {
+      "id": "s01:6",
+      "role": "user",
+      "text": "By the way, the cafe downstairs, Corgrove, repainted its sign again. What should the hard sessions feel like?",
+      "timestamp": "2026-09-07 14:12",
+      "order": 6
+    },
+    "s01:7": {
+      "id": "s01:7",
+      "role": "assistant",
+      "text": "The repainted sign sounds like a local saga—hope it sticks this time.\n- Easy runs: conversational; you can speak in full sentences.\n- Tempo: comfortably hard; short phrases only, controlled breathing.\n- Intervals: hard but repeatable; not all-out. The last rep should feel similar to the first, maybe slightly harder.\n- Long run: steady and relaxed; finish feeling you could do 5–10 more minutes.\nIf breathing is ragged on an easy day, slow down. If a hard session feels impossible, cut one rep or shorten the tempo block. Consistency beats hero efforts.",
+      "timestamp": "2026-09-07 14:14",
+      "order": 7
+    },
+    "s01:8": {
+      "id": "s01:8",
+      "role": "user",
+      "text": "Can you add a final race-week checklist?",
+      "timestamp": "2026-09-07 14:16",
+      "order": 8
+    },
+    "s01:9": {
+      "id": "s01:9",
+      "role": "assistant",
+      "text": "Race-week checklist:\n- Keep the last hard session early in the week; then easy running only.\n- Shorten the long run to 30–35 min or rest.\n- Rehearse race breakfast and kit on an easy day.\n- Pack water, a simple carb snack, and weather layers.\n- Check the course/start time and travel plan.\n- Prioritise sleep; skip late extra training.\n- Race day: 5–10 min warm-up, start controlled, aim for even effort.\n- Fuel with familiar vegetarian options before and after; nothing new on race day.\nAfter the 10k, take 2–3 easy days before resuming normal running.",
+      "timestamp": "2026-09-07 14:16",
+      "order": 9
+    },
+    "s02:0": {
+      "id": "s02:0",
+      "role": "user",
+      "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+      "timestamp": "2026-09-10 13:48",
+      "order": 10
+    },
+    "s02:1": {
+      "id": "s02:1",
+      "role": "assistant",
+      "text": "Absolutely, Quinn. Start with five categories: experience gifts (class, concert, museum membership), consumables (good coffee, chocolate, spice set), cozy practical items (nice throw, mug, warm socks), hobby supplies (art materials, kitchen tool, garden kit), and personalized keepsakes (photo book, engraved item). For each, note budget, shopping effort, and whether it feels thoughtful versus generic. If you want a quick comparison table, I can draft columns and sample rows. What type of shortlist would be most useful: budget-first, experience-first, or low-clutter?",
+      "timestamp": "2026-09-10 13:51",
+      "order": 11
+    },
+    "s02:2": {
+      "id": "s02:2",
+      "role": "user",
+      "text": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+      "timestamp": "2026-09-10 13:54",
+      "order": 12
+    },
+    "s02:3": {
+      "id": "s02:3",
+      "role": "assistant",
+      "text": "That sign repaint sounds like a small local update—nice. For a budget-first table: Experience—safe: movie gift card; distinctive: workshop voucher. Consumable—safe: coffee sampler; distinctive: regional chocolate tasting box. Cozy practical—safe: quality mug; distinctive: personalized bookend. Hobby—safe: notebook set; distinctive: starter kit for a craft. Personalized—safe: framed photo; distinctive: custom illustration. Add columns for estimated cost, shopping effort, and risk of duplication. If you share a rough budget range, I can tighten the rows further.",
+      "timestamp": "2026-09-10 13:56",
+      "order": 13
+    },
+    "s02:4": {
+      "id": "s02:4",
+      "role": "user",
+      "text": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
+      "timestamp": "2026-09-10 13:56",
+      "order": 14
+    },
+    "s02:5": {
+      "id": "s02:5",
+      "role": "assistant",
+      "text": "Yes—add a low-clutter column with yes/no and a short note. Safest when tastes are unclear: a consumable sampler and an experience voucher, because both let the recipient choose timing or flavor and don’t require storage space. For the table, mark consumables as low-clutter only if packaging is simple; experiences are usually low-clutter. I’d also add a “needs a follow-up question” flag for hobby kits and personalized items. That keeps the shortlist honest without overcommitting to a guess.",
+      "timestamp": "2026-09-10 13:58",
+      "order": 15
+    },
+    "s02:6": {
+      "id": "s02:6",
+      "role": "user",
+      "text": "Good. Could you write a short list of follow-up questions I could ask without making the gift feel like a survey?",
+      "timestamp": "2026-09-10 13:59",
+      "order": 16
+    },
+    "s02:7": {
+      "id": "s02:7",
+      "role": "assistant",
+      "text": "Try light, optional questions: “Is there anything you’ve been meaning to try lately?” “Would you rather have something to do or something to keep?” “Do you have a favorite small treat lately?” “Any space-saving preferences?” Keep it to one or two questions in normal conversation, not a checklist. You can also ask a household member for a hint. Then map answers to your table: “to do” points to experiences, “to keep” to practical or personalized, and “small treat” to consumables.",
+      "timestamp": "2026-09-10 14:02",
+      "order": 17
+    },
+    "s02:8": {
+      "id": "s02:8",
+      "role": "user",
+      "text": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+      "timestamp": "2026-09-10 14:04",
+      "order": 18
+    },
+    "s02:9": {
+      "id": "s02:9",
+      "role": "assistant",
+      "text": "Yes, that’s a sensible flag to add to the table—just note “pet-safe opening” and avoid strong scents or loud mechanical parts. Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration. Add estimated cost and a “needs taste info” flag, then pick the one with the fewest unknowns.",
+      "timestamp": "2026-09-10 14:07",
+      "order": 19
+    },
+    "s03:0": {
+      "id": "s03:0",
+      "role": "user",
+      "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+      "timestamp": "2026-09-13 09:49",
+      "order": 20
+    },
+    "s03:1": {
+      "id": "s03:1",
+      "role": "assistant",
+      "text": "Sure. A reliable template is: one cooked grain, one protein, two vegetables, and a dairy-free sauce kept separate. For five lunches, rotate a soy-ginger chicken bowl, lentil-tomato salad, tuna-white bean box, roasted vegetable quinoa, and turkey pesto pasta salad made without cheese. Prep components rather than full dishes so nothing goes soggy. Do you have any ingredients you need to avoid?",
+      "timestamp": "2026-09-13 09:49",
+      "order": 21
+    },
+    "s03:2": {
+      "id": "s03:2",
+      "role": "user",
+      "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+      "timestamp": "2026-09-13 09:52",
+      "order": 22
+    },
+    "s03:3": {
+      "id": "s03:3",
+      "role": "assistant",
+      "text": "Thanks for flagging that. Keep all dairy out: use olive oil or dairy-free pesto instead of butter or cheese, check stock cubes and bread, and choose tuna in oil rather than creamy sauces. Revised five lunches: chicken rice bowl with sesame carrots; lentil-tomato salad with olive oil; tuna-white bean salad; roasted veg quinoa with lemon tahini; turkey pasta salad with dairy-free pesto. Pack sauces separately. Chill within two hours and label with the day.",
+      "timestamp": "2026-09-13 09:53",
+      "order": 23
+    },
+    "s03:4": {
+      "id": "s03:4",
+      "role": "user",
+      "text": "Sorry for the slow reply — the Sorstead printer on our floor jammed twice. Could you turn the lunch plan into a Sunday prep order?",
+      "timestamp": "2026-09-13 09:56",
+      "order": 24
+    },
+    "s03:5": {
+      "id": "s03:5",
+      "role": "assistant",
+      "text": "No problem. Sunday order: 1) cook rice and quinoa; 2) roast carrots, peppers, and courgette; 3) pan-cook chicken and turkey; 4) drain beans and tuna; 5) mix lemon-tahini and dairy-free pesto; 6) cool everything, then portion into five containers with sauces separate. Work in batches and use the oven for veg while grains cook. Keep raw and cooked items apart. Refrigerate promptly and eat within four days, freezing Friday’s lunch if needed.",
+      "timestamp": "2026-09-13 09:59",
+      "order": 25
+    },
+    "s03:6": {
+      "id": "s03:6",
+      "role": "user",
+      "text": "Can you give me a shopping list for those lunches?",
+      "timestamp": "2026-09-13 10:01",
+      "order": 26
+    },
+    "s03:7": {
+      "id": "s03:7",
+      "role": "assistant",
+      "text": "Shopping list: rice, quinoa, pasta, lentils, white beans, tuna in oil, chicken thighs, turkey mince, carrots, peppers, courgette, tomatoes, lemons, garlic, tahini, dairy-free pesto, olive oil, sesame oil, soy sauce, stock cubes, and herbs. Check labels on pesto, stock, and any sauces for milk. Quantities for five lunches: about 250g rice, 250g quinoa, 250g pasta, 2 tins beans, 2 tins tuna, 500g chicken, 300g turkey, and 4–5 vegetables.",
+      "timestamp": "2026-09-13 10:04",
+      "order": 27
+    },
+    "s03:8": {
+      "id": "s03:8",
+      "role": "user",
+      "text": "What should I swap if I get bored of one lunch?",
+      "timestamp": "2026-09-13 10:04",
+      "order": 28
+    },
+    "s03:9": {
+      "id": "s03:9",
+      "role": "assistant",
+      "text": "Keep the template and swap one component. If bored of chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb. For tuna-white bean, swap tuna for chickpeas or chicken. For quinoa, use couscous or rice and change the veg. For pasta salad, use rice noodles or potato salad. For lentil salad, use butter beans. Keep all swaps dairy-free and pack wet ingredients separately.",
+      "timestamp": "2026-09-13 10:04",
+      "order": 29
+    },
+    "s04:0": {
+      "id": "s04:0",
+      "role": "user",
+      "text": "I need to draft interview questions for a small user study. Could you help me build a short, usable set? the cafe downstairs, Quilmora, repainted its sign again",
+      "timestamp": "2026-09-17 14:30",
+      "order": 30
+    },
+    "s04:1": {
+      "id": "s04:1",
+      "role": "assistant",
+      "text": "That repainted sign sounds like a nice small distraction. For the study, start with a short set that separates recall from judgment: warm-up, current process, trust, correction behavior, and handoff. A useful skeleton is: “Walk me through the last time you reviewed a weekly forecast,” “What did you check first, and why?”, “When did you trust or doubt the number?”, “What would make you correct it?”, and “Who needs the result next?” Keep questions open-ended and ask for a recent concrete example. If you tell me the study’s focus, I can tailor the wording.",
+      "timestamp": "2026-09-17 14:33",
+      "order": 31
+    },
+    "s04:2": {
+      "id": "s04:2",
+      "role": "user",
+      "text": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+      "timestamp": "2026-09-17 14:33",
+      "order": 32
+    },
+    "s04:3": {
+      "id": "s04:3",
+      "role": "assistant",
+      "text": "Here’s a first draft you can adapt: 1) “Tell me about the last weekly forecast you reviewed.” 2) “What did you look at first, and what did that tell you?” 3) “How did you decide whether to trust it?” 4) “What usually prompts you to adjust a forecast?” 5) “Walk me through a correction you made recently.” 6) “What information do you pass on, and to whom?” 7) “Where does the current process slow you down?” 8) “What would make the forecast easier to review?” Add probes like “Can you give a recent example?” and “What happened next?” Avoid asking people to rate things until the end.",
+      "timestamp": "2026-09-17 14:34",
+      "order": 33
+    },
+    "s04:4": {
+      "id": "s04:4",
+      "role": "user",
+      "text": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+      "timestamp": "2026-09-17 14:37",
+      "order": 34
+    },
+    "s04:5": {
+      "id": "s04:5",
+      "role": "assistant",
+      "text": "To reduce leading wording, replace “did you trust it?” with “How did you decide how much weight to give it?” Replace “what would make you correct it?” with “Tell me about a time you changed a forecast—what prompted that?” For each core question, add one neutral probe: “What did you notice first?”, “What did you do next?”, “How did you know that was right?”, and “Who else was involved?” Keep the interviewer quiet after each probe. Also separate current behavior from ideal-state wishes, so you don’t blend what people do with what they say they want.",
+      "timestamp": "2026-09-17 14:37",
+      "order": 35
+    },
+    "s04:6": {
+      "id": "s04:6",
+      "role": "user",
+      "text": "Could you also suggest a short opening and closing script? I don’t want to over-explain the forecast.",
+      "timestamp": "2026-09-17 14:40",
+      "order": 36
+    },
+    "s04:7": {
+      "id": "s04:7",
+      "role": "assistant",
+      "text": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds, don’t explain the forecast model, and use neutral prompts like “Tell me more” rather than teaching the participant what you hope to hear.",
+      "timestamp": "2026-09-17 14:43",
+      "order": 37
+    },
+    "s04:8": {
+      "id": "s04:8",
+      "role": "user",
+      "text": "Great. Can you compress the final set to five core questions with follow-ups, suitable for a 20-minute session?",
+      "timestamp": "2026-09-17 14:46",
+      "order": 38
+    },
+    "s04:9": {
+      "id": "s04:9",
+      "role": "assistant",
+      "text": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question.",
+      "timestamp": "2026-09-17 14:47",
+      "order": 39
+    },
+    "s05:0": {
+      "id": "s05:0",
+      "role": "user",
+      "text": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+      "timestamp": "2026-09-22 11:23",
+      "order": 40
+    },
+    "s05:1": {
+      "id": "s05:1",
+      "role": "assistant",
+      "text": "Happy to help. For a short stakeholder update, I’d suggest this structure: subject line with project and date, a one-line headline, “What changed,” “Risks/blockers,” and “What I need from you.” On the tote bag, handing it to reception or building management is probably safest. If you share the main progress point, any risk, and the specific ask, I can turn that into a draft. Until then, I can give you a reusable template with placeholders.",
+      "timestamp": "2026-09-22 11:25",
+      "order": 41
+    },
+    "s05:2": {
+      "id": "s05:2",
+      "role": "user",
+      "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+      "timestamp": "2026-09-22 11:25",
+      "order": 42
+    },
+    "s05:3": {
+      "id": "s05:3",
+      "role": "assistant",
+      "text": "Here’s a reusable skeleton you can fill in:\n\nSubject: [Project] update — 22 Sep\nHi [Name],\nQuick headline: [main progress point].\nWhat changed since the last update:\n- [change 1]\n- [change 2, e.g. dashboard progress in Power BI]\nRisks/blockers: [risk] — [impact].\nWhat I need from you: [one clear ask] by [date].\nThanks,\nQuinn\n\nKeep each bullet to one line. That makes it easy to skim and gives the stakeholder a clear action.",
+      "timestamp": "2026-09-22 11:28",
+      "order": 43
+    },
+    "s05:4": {
+      "id": "s05:4",
+      "role": "user",
+      "text": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 44
+    },
+    "s05:5": {
+      "id": "s05:5",
+      "role": "assistant",
+      "text": "Sure — here’s a lighter draft:\n\nSubject: [Project] update — 22 Sep\nHi [Name],\nQuick headline: [main progress point].\nWhat changed: [one or two short bullets, including dashboard progress in Power BI].\nOne risk to flag: [risk] — [impact]. We’re mitigating it by [action].\nWhat I need: [one clear ask] by [date].\nThanks,\nQuinn\n\nThis keeps the tone conversational without burying the ask. The headline should carry the main message, so the reader can stop there if they only have ten seconds.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 45
+    },
+    "s05:6": {
+      "id": "s05:6",
+      "role": "user",
+      "text": "This is helpful. Could you tighten the opening? Maybe start with the headline instead of 'I hope you're well.' Also flag the risk without sounding alarmist.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 46
+    },
+    "s05:7": {
+      "id": "s05:7",
+      "role": "assistant",
+      "text": "Try this tighter opening and risk wording:\n\nSubject: Dashboard update — 22 Sep\nHi [Name],\nDashboard work is on track: [headline result].\nSince the last update, [change].\nOne risk to flag: [risk]. It’s currently [low/medium] because [reason], and we’re handling it by [action].\nWhat I need from you: [ask] by [date].\nThanks,\nQuinn\n\n“One risk to flag” is direct without being dramatic. Pairing it with current severity and a mitigation action keeps it calm and factual.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 47
+    },
+    "s05:8": {
+      "id": "s05:8",
+      "role": "user",
+      "text": "One more thing—should the ask be a separate section or folded into the risk? I don't want it to feel like a list of demands.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 48
+    },
+    "s05:9": {
+      "id": "s05:9",
+      "role": "assistant",
+      "text": "Keep it separate but brief — one short “What I need from you” line, not a full section with multiple bullets. That makes the ask visible without turning the email into a demand list. If the ask is tied to the risk, you can bridge them: “To keep this on track, I need [specific decision/input] by [date].” Otherwise, keep the risk paragraph focused on impact and mitigation, then close with one clear ask. One ask per email is usually enough.",
+      "timestamp": "2026-09-22 11:30",
+      "order": 49
+    },
+    "s06:0": {
+      "id": "s06:0",
+      "role": "user",
+      "text": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+      "timestamp": "2026-09-25 15:16",
+      "order": 50
+    },
+    "s06:1": {
+      "id": "s06:1",
+      "role": "assistant",
+      "text": "Absolutely. Paste the rough notes here, and I’ll turn them into a concise summary with clear decisions, action items, and open questions. If you want, I can also produce a one-paragraph version and a bullet version. I’ll keep it factual and avoid adding details that aren’t in your notes.",
+      "timestamp": "2026-09-25 15:16",
+      "order": 51
+    },
+    "s06:2": {
+      "id": "s06:2",
+      "role": "user",
+      "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+      "timestamp": "2026-09-25 15:17",
+      "order": 52
+    },
+    "s06:3": {
+      "id": "s06:3",
+      "role": "assistant",
+      "text": "Here’s a short summary based on your notes: The kickoff covered the scope of three deliverables, reviewed the timeline, and noted that the budget is not finalized. One open question remains: who owns the review? The next step is to draft the plan. I’ve also flagged that the project is due on October 22 so the deadline stays visible.",
+      "timestamp": "2026-09-25 15:17",
+      "order": 53
+    },
+    "s06:4": {
+      "id": "s06:4",
+      "role": "user",
+      "text": "That’s helpful. Can you make it even shorter and separate decisions from action items? Also, a bus went past with a huge Ardbrask perfume advert.",
+      "timestamp": "2026-09-25 15:20",
+      "order": 54
+    },
+    "s06:5": {
+      "id": "s06:5",
+      "role": "assistant",
+      "text": "That sounds like a distracting moment. Here’s a tighter version: Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan. I kept the deadline note separate so it doesn’t get buried. If you want, I can turn this into a three-line update for a status message.",
+      "timestamp": "2026-09-25 15:20",
+      "order": 55
+    },
+    "s06:6": {
+      "id": "s06:6",
+      "role": "user",
+      "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+      "timestamp": "2026-09-25 15:21",
+      "order": 56
+    },
+    "s06:7": {
+      "id": "s06:7",
+      "role": "assistant",
+      "text": "Here’s the final short version with a scheduling note: Summary: Kickoff confirmed three deliverables, reviewed the timeline, and left the budget pending. Open question: who owns the review. Action: draft the plan. Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings. I’ve kept the wording neutral so it reads as a general constraint rather than a personal detail. Want a version formatted as bullets for email?",
+      "timestamp": "2026-09-25 15:22",
+      "order": 57
+    },
+    "s07:0": {
+      "id": "s07:0",
+      "role": "user",
+      "text": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+      "timestamp": "2026-09-28 19:05",
+      "order": 58
+    },
+    "s07:1": {
+      "id": "s07:1",
+      "role": "assistant",
+      "text": "Happy to help, Quinn. Start by fixing four inputs: total duration, final deliverable, approval gates, and the workstreams that must coordinate. Then build the timeline around checkpoints rather than tasks alone: kickoff/scope, design, build, review, test, handover. For each week, name one primary deliverable, one decision to be made, and one dependency to watch. A simple six-week skeleton is Week 1 scope, Week 2 design sign-off, Week 3 build, Week 4 review, Week 5 test, Week 6 handover. If you tell me the duration and main deliverables, I can tailor the weeks and add concrete checkpoints.",
+      "timestamp": "2026-09-28 19:08",
+      "order": 59
+    },
+    "s07:2": {
+      "id": "s07:2",
+      "role": "user",
+      "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+      "timestamp": "2026-09-28 19:10",
+      "order": 60
+    },
+    "s07:3": {
+      "id": "s07:3",
+      "role": "assistant",
+      "text": "Here’s a six-week skeleton you can drop into your plan. Week 1 — Kickoff: confirm scope, success measures, roles, and decision log; checkpoint: signed brief. Week 2 — Design: produce options, preferred solution, and open questions; checkpoint: design sign-off. Week 3 — Build: complete core deliverables and track dependencies; checkpoint: build review. Week 4 — Review: collect feedback, resolve comments, freeze scope; checkpoint: approval to test. Week 5 — Test: validate against success measures, fix issues, prepare handover pack; checkpoint: test exit. Week 6 — Handover: train, publish docs, close actions, archive decisions; checkpoint: acceptance. Good to hear the commute is easier—use the time saved for review buffers.",
+      "timestamp": "2026-09-28 19:10",
+      "order": 61
+    },
+    "s07:4": {
+      "id": "s07:4",
+      "role": "user",
+      "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+      "timestamp": "2026-09-28 19:13",
+      "order": 62
+    },
+    "s07:5": {
+      "id": "s07:5",
+      "role": "assistant",
+      "text": "Add a dependency column beside each deliverable and list who must approve before the next week starts. Critical path: kickoff brief → design sign-off → build freeze → review approval → test exit → handover acceptance. Flag these dependencies: design needs the signed brief; build needs approved design; review needs a complete build; test needs frozen scope; handover needs test exit and docs. Any slip on that chain moves the final date. For the email, I’ll give you a complete, polished draft rather than bullet fragments—just say who it goes to and the tone.",
+      "timestamp": "2026-09-28 19:13",
+      "order": 63
+    },
+    "s07:6": {
+      "id": "s07:6",
+      "role": "user",
+      "text": "Great. Can you draft the kickoff email to the project team? Keep it clear and professional, with the timeline summary and next actions. By the way, a street band called Lunstead was playing outside the station—made the wait fun.",
+      "timestamp": "2026-09-28 19:14",
+      "order": 64
+    },
+    "s07:7": {
+      "id": "s07:7",
+      "role": "assistant",
+      "text": "Sounds like a fun wait. Here’s a polished draft:\n\nSubject: Project kickoff and six-week timeline\n\nHi team,\n\nWe’re kicking off the project with a six-week plan: Week 1 scope and brief; Week 2 design sign-off; Week 3 build; Week 4 review approval; Week 5 test exit; Week 6 handover acceptance. Please review the timeline and note your workstream’s deliverables, dependencies, and decision points.\n\nNext actions: confirm your owner, flag any dependency risks, and send blockers before the weekly checkpoint. We’ll use each checkpoint to verify deliverables, decisions, and approvals before moving on.\n\nThanks,\nQuinn",
+      "timestamp": "2026-09-28 19:16",
+      "order": 65
+    },
+    "s07:8": {
+      "id": "s07:8",
+      "role": "user",
+      "text": "Thanks. Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?",
+      "timestamp": "2026-09-28 19:16",
+      "order": 66
+    },
+    "s07:9": {
+      "id": "s07:9",
+      "role": "assistant",
+      "text": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached? If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log.",
+      "timestamp": "2026-09-28 19:19",
+      "order": 67
+    },
+    "s08:0": {
+      "id": "s08:0",
+      "role": "user",
+      "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+      "timestamp": "2026-10-05 18:07",
+      "order": 68
+    },
+    "s08:1": {
+      "id": "s08:1",
+      "role": "assistant",
+      "text": "Happy to help, Quinn. To make the schedule actually usable, a few things would help: how many days off you have in total, whether any days are fixed (travel, appointments, things you can't move), and what you want the break to feel like — packed and productive, or mostly restful with a couple of anchor activities. Also tell me whether you'd rather do deadline work in long blocks or short daily sessions. Once I have that, I'll draft a day-by-day plan with buffer space built in rather than everything stacked back-to-back.",
+      "timestamp": "2026-10-05 18:10",
+      "order": 69
+    },
+    "s08:2": {
+      "id": "s08:2",
+      "role": "user",
+      "text": "I've got roughly two weeks free after the deadline. I'd rather front-load the demanding stuff and keep the final few days quiet. One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+      "timestamp": "2026-10-05 18:11",
+      "order": 70
+    },
+    "s08:3": {
+      "id": "s08:3",
+      "role": "assistant",
+      "text": "Noted. I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint. So: two weeks free after November 1, front-loaded, quiet tail. Here's the shape I'd suggest before we fill in days — Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear. Does that structure work, and how many days should Block C contain?",
+      "timestamp": "2026-10-05 18:14",
+      "order": 71
+    },
+    "s08:4": {
+      "id": "s08:4",
+      "role": "user",
+      "text": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+      "timestamp": "2026-10-05 18:14",
+      "order": 72
+    },
+    "s08:5": {
+      "id": "s08:5",
+      "role": "assistant",
+      "text": "No problem — sounds like a loud one. Six days in Block C with three of them genuinely unplanned gives you a nice 3/3 split: three anchored days for the things you actually want to do, three open days you can leave empty or fill spontaneously. I'd alternate them rather than stacking the free days together, so you don't end up with a heavy run followed by a lull. For the anchored days, I'd suggest one outing, one at-home project, and one social day. Want me to draft the full day-by-day version now?",
+      "timestamp": "2026-10-05 18:17",
+      "order": 73
+    },
+    "s08:6": {
+      "id": "s08:6",
+      "role": "user",
+      "text": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+      "timestamp": "2026-10-05 18:17",
+      "order": 74
+    },
+    "s08:7": {
+      "id": "s08:7",
+      "role": "assistant",
+      "text": "Here's the draft:\n\nDays 1–? (to Nov 1): deadline work, 2–3 hour morning sessions, afternoons free.\nNov 2: buffer day — nothing scheduled.\nNov 3–8 (Block C, six days):\n• Nov 3 — anchored: outing\n• Nov 4 — free\n• Nov 5 — anchored: at-home project\n• Nov 6 — free\n• Nov 7 — anchored: social day\n• Nov 8 — free\nNov 9–10: last two days, empty.\n\nThat gives three free days inside Block C plus the two empty tail days. Tell me if the anchored days should move and I'll adjust the order.",
+      "timestamp": "2026-10-05 18:18",
+      "order": 75
+    },
+    "s08:8": {
+      "id": "s08:8",
+      "role": "user",
+      "text": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+      "timestamp": "2026-10-05 18:19",
+      "order": 76
+    },
+    "s08:9": {
+      "id": "s08:9",
+      "role": "assistant",
+      "text": "Summary line: \"Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close.\"\n\nDeadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer. Want this as a simple table instead of bullet points?",
+      "timestamp": "2026-10-05 18:20",
+      "order": 77
+    },
+    "s09:0": {
+      "id": "s09:0",
+      "role": "user",
+      "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+      "timestamp": "2026-10-11 15:38",
+      "order": 78
+    },
+    "s09:1": {
+      "id": "s09:1",
+      "role": "assistant",
+      "text": "Absolutely. A polite complaint works best in four short moves: a neutral subject line, a friendly opening, a clear statement of the change, and a specific request. For example: subject 'Request about piano lesson schedule'; opening 'I hope you're well'; issue 'I'm writing about the recent timetable change'; then ask whether the previous time can be restored or whether another option exists. Keep the tone factual, avoid blame, and close with thanks. If you draft the key details, I can turn them into a full email.",
+      "timestamp": "2026-10-11 15:38",
+      "order": 79
+    },
+    "s09:2": {
+      "id": "s09:2",
+      "role": "user",
+      "text": "That structure makes sense. I also need to mention that I'll be in Osaka for a training course until October 17. On my way back, a street band called Lunbrel was playing outside the station, so I got distracted.",
+      "timestamp": "2026-10-11 15:38",
+      "order": 80
+    },
+    "s09:3": {
+      "id": "s09:3",
+      "role": "assistant",
+      "text": "That sounds like a lively distraction. Here's a draft you can adapt: 'Subject: Polite request regarding piano lesson schedule. Dear [Name], I hope you are well. I am writing because my piano lessons moved from Monday evenings to Friday evenings. I would like to ask whether it is possible to revisit this change or arrange an alternative time. I'll be in Osaka for a training course until October 17, so I may be slower to reply than usual. Thank you for your help. Kind regards, Quinn.'",
+      "timestamp": "2026-10-11 15:39",
+      "order": 81
+    },
+    "s09:4": {
+      "id": "s09:4",
+      "role": "user",
+      "text": "Please make it warmer and a bit shorter; the current version sounds a little legalistic.",
+      "timestamp": "2026-10-11 15:40",
+      "order": 82
+    },
+    "s09:5": {
+      "id": "s09:5",
+      "role": "assistant",
+      "text": "Here's a warmer, shorter version: 'Subject: A quick request about piano lesson times. Dear [Name], I hope you're well. I'm writing because my piano lessons moved from Monday evenings to Friday evenings, and I wanted to ask if we could review that change or find another time that works. I'll be in Osaka for a training course until October 17, so I may not reply straight away. I'd be grateful for your thoughts when you can. Thank you, Quinn.' It keeps the complaint clear but friendly, and the request is easy to answer.",
+      "timestamp": "2026-10-11 15:42",
+      "order": 83
+    },
+    "s09:6": {
+      "id": "s09:6",
+      "role": "user",
+      "text": "Thanks. Could you also suggest a subject line that is polite but specific, and check whether the wording sounds too demanding?",
+      "timestamp": "2026-10-11 15:42",
+      "order": 84
+    },
+    "s09:7": {
+      "id": "s09:7",
+      "role": "assistant",
+      "text": "Subject line: 'Polite request about piano lesson schedule.' It is specific without sounding stern. The body is not too demanding: 'I wanted to ask if we could review that change' is a soft request, and 'I'd be grateful for your thoughts' keeps the pressure low. One small tweak: 'I'm writing because my piano lessons moved...' is clear and neutral. If you want it even softer, change 'review that change' to 'discuss the timetable.' Avoid 'I need' or 'you must,' and keep the closing brief. That should read as polite, reasonable, and easy to respond to.",
+      "timestamp": "2026-10-11 15:44",
+      "order": 85
+    },
+    "s10:0": {
+      "id": "s10:0",
+      "role": "user",
+      "text": "Can you help me plan a picnic for six people? I’d like something simple but nice, with a clear food list and a supplies checklist. Also, the Nolbrel printer on our floor jammed twice this morning, so I’m a bit distracted.",
+      "timestamp": "2026-10-18 15:36",
+      "order": 86
+    },
+    "s10:1": {
+      "id": "s10:1",
+      "role": "assistant",
+      "text": "Absolutely. Start with a 2–3 hour window at a park with tables and shade. For six, plan: a main (sandwich fixings or grilled veg), two sides, fruit, a dessert, and drinks. Bring plates, napkins, utensils, cups, a cooler, blanket/chairs, trash bags, sunscreen, and a small first-aid kit. Assign one person drinks, one dessert, one supplies. Do you have any dietary needs I should work around before we finalize the menu?",
+      "timestamp": "2026-10-18 15:39",
+      "order": 87
+    },
+    "s10:2": {
+      "id": "s10:2",
+      "role": "user",
+      "text": "Yes — remember, no dairy for me. The others can have cheese or creamy sides, but I’d like the main spread to be easy to keep separate. Could you suggest a dairy-free menu that still works for six?",
+      "timestamp": "2026-10-18 15:42",
+      "order": 88
+    },
+    "s10:3": {
+      "id": "s10:3",
+      "role": "assistant",
+      "text": "Got it — dairy-free for you, with optional dairy on the side. Menu: grilled chicken or marinated tofu, a big green salad with dressing on the side, tomato-cucumber salad, roasted potatoes, fruit, and oatmeal cookies (check labels). Use separate serving spoons and label the dairy-free items. For drinks: sparkling water, lemonade, and ice. That keeps the main spread flexible and avoids cross-contact. Want a shopping quantity list for six?",
+      "timestamp": "2026-10-18 15:45",
+      "order": 89
+    },
+    "s10:4": {
+      "id": "s10:4",
+      "role": "user",
+      "text": "A quantity list would help. By the way, my brother just got two goldfish.",
+      "timestamp": "2026-10-18 15:48",
+      "order": 90
+    },
+    "s10:5": {
+      "id": "s10:5",
+      "role": "assistant",
+      "text": "Nice — goldfish are low-maintenance company. For six: 6–8 sandwich portions or 1.5 lb protein, 2 large salads, 2 lb potatoes, 12 cookies, 12–18 drinks, ice, and extra napkins. Bring two blankets, four chairs, a cooler, serving spoons, trash bags, and wipes. Keep dairy-free items on one end of the table with their own utensils. A printed checklist and a 15-minute setup plan will keep it relaxed.",
+      "timestamp": "2026-10-18 15:49",
+      "order": 91
+    },
+    "s10:6": {
+      "id": "s10:6",
+      "role": "user",
+      "text": "What’s the best way to handle shade and seating if the park tables are taken?",
+      "timestamp": "2026-10-18 15:51",
+      "order": 92
+    },
+    "s10:7": {
+      "id": "s10:7",
+      "role": "assistant",
+      "text": "Bring a pop-up shade tent or a large umbrella, two picnic blankets, and four lightweight folding chairs; six people can rotate or sit on blankets. Arrive 20–30 minutes early to claim a table, and have a backup spot near trees. Put the cooler in shade, weigh napkins down, and bring a small tarp in case the ground is damp. A wagon helps move everything in one trip.",
+      "timestamp": "2026-10-18 15:53",
+      "order": 93
+    },
+    "s10:8": {
+      "id": "s10:8",
+      "role": "user",
+      "text": "That covers it. Can you give me a final short timeline and packing checklist I can follow on the day?",
+      "timestamp": "2026-10-18 15:56",
+      "order": 94
+    },
+    "s10:9": {
+      "id": "s10:9",
+      "role": "assistant",
+      "text": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash. Checklist: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, blanket, chairs, shade, sunscreen, bug spray, first-aid kit, games. Enjoy — simple, flexible, and easy to clean up.",
+      "timestamp": "2026-10-18 15:56",
+      "order": 95
+    },
+    "s11:0": {
+      "id": "s11:0",
+      "role": "user",
+      "text": "I have a short trip coming up and need a packing list. Can you help me put one together?",
+      "timestamp": "2026-10-24 09:19",
+      "order": 96
+    },
+    "s11:1": {
+      "id": "s11:1",
+      "role": "assistant",
+      "text": "Hi Quinn—happy to help. For a short trip, start with a core list: one outfit per day plus one spare, sleepwear, underwear and socks, a toiletry kit, medications, phone charger, power bank, headphones, reusable water bottle, and a small bag for dirty clothes. Add weather-specific items once you check the forecast. If you tell me the number of days and whether you need dressy clothes, I can trim it to a minimal checklist.",
+      "timestamp": "2026-10-24 09:19",
+      "order": 97
+    },
+    "s11:2": {
+      "id": "s11:2",
+      "role": "user",
+      "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+      "timestamp": "2026-10-24 09:21",
+      "order": 98
+    },
+    "s11:3": {
+      "id": "s11:3",
+      "role": "assistant",
+      "text": "Thanks—that helps. For fish-friendly snacks, pack shelf-stable tuna or salmon pouches, crackers, roasted chickpeas, nuts, dried fruit, and a couple of protein bars you already like. For the core list: 2–3 tops, 1–2 bottoms, sleepwear, socks and underwear, one layer, toiletries in a leakproof bag, medications, charger, power bank, headphones, water bottle, and a small day bag. Keep shoes to one worn pair plus one packable pair. If you share the weather forecast, I can adjust the clothing and add rain gear.",
+      "timestamp": "2026-10-24 09:24",
+      "order": 99
+    },
+    "s11:4": {
+      "id": "s11:4",
+      "role": "user",
+      "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+      "timestamp": "2026-10-24 09:26",
+      "order": 100
+    },
+    "s11:5": {
+      "id": "s11:5",
+      "role": "assistant",
+      "text": "Keeping it simple is smart. Use a capsule approach: pick one color palette, pack 2–3 tops, 1–2 bottoms, one light layer, and one pair of shoes you can walk in. Roll clothes to save space, use packing cubes or ziplock bags, and leave one small section empty for souvenirs or dirty laundry. Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm, and any personal medications. Keep chargers and cables in one pouch. That should cover a two- or three-day trip without overpacking.",
+      "timestamp": "2026-10-24 09:26",
+      "order": 101
+    },
+    "s11:6": {
+      "id": "s11:6",
+      "role": "user",
+      "text": "By the way, the Pimdell billboard outside my window finally changed. Anyway, should I bring a rain jacket or just a compact umbrella?",
+      "timestamp": "2026-10-24 09:28",
+      "order": 102
+    },
+    "s11:7": {
+      "id": "s11:7",
+      "role": "assistant",
+      "text": "That sounds like a nice change of scenery. For rain, a compact umbrella is lighter and easier for city walking; a rain jacket is better if you’ll be outdoors for longer or need both hands free. If space is tight, choose the umbrella and pack a light water-resistant layer. Add a small first-aid kit: adhesive bandages, blister pads, pain reliever, antiseptic wipes, and any personal medication. Also pack a laundry bag and a few ziplock bags for wet items.",
+      "timestamp": "2026-10-24 09:31",
+      "order": 103
+    },
+    "s11:8": {
+      "id": "s11:8",
+      "role": "user",
+      "text": "Great. Can you give me a final checklist I can copy, including a small first-aid kit and chargers?",
+      "timestamp": "2026-10-24 09:33",
+      "order": 104
+    },
+    "s11:9": {
+      "id": "s11:9",
+      "role": "assistant",
+      "text": "Sure, Quinn. Copyable checklist:\n- Clothing: 2–3 tops, 1–2 bottoms, 1 light layer, sleepwear, socks, underwear, 1–2 pairs shoes\n- Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm\n- Health: small first-aid kit (bandages, blister pads, pain reliever, antiseptic wipes), personal medications\n- Tech: phone charger, power bank, cable pouch, headphones\n- Food: fish-friendly snacks (tuna or salmon pouches, crackers, nuts, dried fruit)\n- Extras: reusable water bottle, compact umbrella, laundry bag, ziplock bags, day bag\n- Documents: ID, tickets, reservations\nCheck the forecast and trim anything you won’t use.",
+      "timestamp": "2026-10-24 09:35",
+      "order": 105
+    },
+    "s12:0": {
+      "id": "s12:0",
+      "role": "user",
+      "text": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time.",
+      "timestamp": "2026-10-30 17:03",
+      "order": 106
+    },
+    "s12:1": {
+      "id": "s12:1",
+      "role": "assistant",
+      "text": "Absolutely. Start with a simple 60-minute structure: 5 min check-in and goal, 10 min priority updates, 15 min blockers and dependencies, 15 min decisions needed, 10 min action items and owners, 5 min parking lot and close. For each section, ask people to prepare one key point rather than a full report. Put the decision items in the agenda in advance so the meeting doesn’t drift into status updates. If you want, I can tighten it into a shareable agenda with columns for topic, owner, time, and desired outcome.",
+      "timestamp": "2026-10-30 17:05",
+      "order": 107
+    },
+    "s12:2": {
+      "id": "s12:2",
+      "role": "user",
+      "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+      "timestamp": "2026-10-30 17:07",
+      "order": 108
+    },
+    "s12:3": {
+      "id": "s12:3",
+      "role": "assistant",
+      "text": "That’s good to hear. For a constructive tone, frame the agenda around outcomes: 1) 5 min—meeting goal and what “done” looks like; 2) 10 min—wins and context, with one highlight per person; 3) 15 min—current priorities and trade-offs; 4) 15 min—blockers, dependencies, and decisions needed; 5) 10 min—action items with owners and dates; 6) 5 min—parking lot and close. Add a line: “Please bring one win, one risk, and one decision you need.” That keeps it forward-looking and avoids a round-robin status readout.",
+      "timestamp": "2026-10-30 17:10",
+      "order": 109
+    },
+    "s12:4": {
+      "id": "s12:4",
+      "role": "user",
+      "text": "Small aside: the Noldell printer on our floor jammed twice. Anyway, could the agenda include a short section for cross-team dependencies?",
+      "timestamp": "2026-10-30 17:10",
+      "order": 110
+    },
+    "s12:5": {
+      "id": "s12:5",
+      "role": "assistant",
+      "text": "That sounds frustrating—hope it gets sorted soon. Yes, include a 10-minute “Cross-team dependencies” block after priorities: ask each person to name only dependencies that need a response, an owner, or a date. Use a simple format: dependency, impact, owner, needed-by date. If an item needs more than two minutes, move it to a follow-up with named attendees. Keep the main meeting focused on decisions and unblocking; the dependency list can be shared afterward so nothing gets lost.",
+      "timestamp": "2026-10-30 17:11",
+      "order": 111
+    },
+    "s12:6": {
+      "id": "s12:6",
+      "role": "user",
+      "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+      "timestamp": "2026-10-30 17:12",
+      "order": 112
+    },
+    "s12:7": {
+      "id": "s12:7",
+      "role": "assistant",
+      "text": "Good to flag that. Add a 5-minute “Coverage and follow-ups” item near the end: list open actions, assign a temporary owner for anything due while you’re away, and confirm where decisions will be recorded. Avoid naming people in advance if you don’t need to; instead, put a blank owner column in the agenda and fill it live. Also add a line that any action without an owner and a date is not closed. That keeps coverage explicit without turning the meeting into a handover.",
+      "timestamp": "2026-10-30 17:13",
+      "order": 113
+    },
+    "s12:8": {
+      "id": "s12:8",
+      "role": "user",
+      "text": "Could you make the agenda include a decision log and a parking lot? I want to keep it to 60 minutes.",
+      "timestamp": "2026-10-30 17:14",
+      "order": 114
+    },
+    "s12:9": {
+      "id": "s12:9",
+      "role": "assistant",
+      "text": "Here’s a 60-minute version you can share: 0–5 min: goal and ground rules; 5–15 min: wins and context; 15–30 min: priorities and trade-offs; 30–40 min: blockers and cross-team dependencies; 40–50 min: decisions needed, with a decision log (item, options, owner, decision, follow-up); 50–57 min: action items with owners and dates; 57–60 min: parking lot and close. Add a parking-lot line to the notes, and ask someone to capture decisions live. Keep each update to one minute and park anything that needs a separate deep dive.",
+      "timestamp": "2026-10-30 17:15",
+      "order": 115
+    },
+    "s13:0": {
+      "id": "s13:0",
+      "role": "user",
+      "text": "Can you help me set up a simple monthly budget? I need a clear structure and a few categories.",
+      "timestamp": "2026-11-02 16:21",
+      "order": 116
+    },
+    "s13:1": {
+      "id": "s13:1",
+      "role": "assistant",
+      "text": "Absolutely. Start with a one-page spreadsheet: columns for Category, Planned, Actual, and Difference. List income at the top, then group expenses into Fixed (rent/utilities/insurance), Variable (food/transport), and Savings/Debt. Use last month's bank statement to estimate planned amounts, then update Actual weekly. Keep only 8–12 categories so it stays usable. At month end, compare Planned vs Actual and adjust next month. If you want a rule of thumb, try 50% needs, 30% wants, 20% savings/debt—but the exact split matters less than reviewing it monthly.",
+      "timestamp": "2026-11-02 16:22",
+      "order": 117
+    },
+    "s13:2": {
+      "id": "s13:2",
+      "role": "user",
+      "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+      "timestamp": "2026-11-02 16:22",
+      "order": 118
+    },
+    "s13:3": {
+      "id": "s13:3",
+      "role": "assistant",
+      "text": "Keep it to five columns: Category, Type, Planned, Actual, and Difference. Type can be Fixed, Variable, or Savings/Debt, which makes sorting easy. Add a top row for total monthly income, then a formula for Difference = Planned minus Actual. Below the table, add a small summary: total planned expenses, total actual expenses, and leftover. Use data validation for the Type column so entries stay consistent, and freeze the header row. That is enough structure for a monthly review without turning it into a big reporting project.",
+      "timestamp": "2026-11-02 16:25",
+      "order": 119
+    },
+    "s13:4": {
+      "id": "s13:4",
+      "role": "user",
+      "text": "Sorry — a Velley delivery van blocked the road for an hour. Back to the budget: how many spending categories should I use?",
+      "timestamp": "2026-11-02 16:26",
+      "order": 120
+    },
+    "s13:5": {
+      "id": "s13:5",
+      "role": "assistant",
+      "text": "No problem—that sounds frustrating. For categories, aim for 8–10: Housing, Utilities, Groceries, Transport, Insurance, Debt, Savings, Fun, Health, and Misc. If a category has only one small expense, fold it into Misc. Review the list after two months and merge or split only where the actual column shows a real pattern. The goal is quick entry and a useful monthly comparison, not perfect detail.",
+      "timestamp": "2026-11-02 16:27",
+      "order": 121
+    },
+    "s13:6": {
+      "id": "s13:6",
+      "role": "user",
+      "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+      "timestamp": "2026-11-02 16:30",
+      "order": 122
+    },
+    "s13:7": {
+      "id": "s13:7",
+      "role": "assistant",
+      "text": "Use a sinking fund for irregular costs. Add one category called Sinking Fund, decide a monthly amount based on past annual/irregular expenses divided by 12, and transfer that amount to a separate savings bucket. When a repair or annual bill arrives, pay it from that bucket and record it as an expense without changing the monthly plan. For annual bills, note the due month in the category label, such as “Insurance – Apr,” so you can check it during the monthly review.",
+      "timestamp": "2026-11-02 16:32",
+      "order": 123
+    },
+    "s13:8": {
+      "id": "s13:8",
+      "role": "user",
+      "text": "my piano lessons are still on Saturday afternoons — where should that payment go in the budget?",
+      "timestamp": "2026-11-02 16:34",
+      "order": 124
+    },
+    "s13:9": {
+      "id": "s13:9",
+      "role": "assistant",
+      "text": "Put it under a Hobbies or Education category, and mark it as Fixed if the amount is the same each month. If you pay in blocks, use a Sinking Fund instead and set aside one-twelfth of the block cost monthly. Add the payment date in the category label, such as “Piano – monthly,” so it is easy to spot during your review. Keep the line item simple; the important part is that the planned amount matches what actually leaves your account.",
+      "timestamp": "2026-11-02 16:34",
+      "order": 125
+    },
+    "s14:0": {
+      "id": "s14:0",
+      "role": "user",
+      "text": "I want to plan a relaxed weekend schedule that doesn’t feel packed. Can you help me sketch a loose template with room to breathe?",
+      "timestamp": "2026-11-08 19:39",
+      "order": 126
+    },
+    "s14:1": {
+      "id": "s14:1",
+      "role": "assistant",
+      "text": "Sure. A useful low-pressure template is to give each day one optional anchor and leave the rest open. Saturday: a slow start, one flexible block for errands or a walk, an unstructured afternoon, and a simple evening. Sunday: a gentle reset, one small useful task, free time, and an early wind-down. Keep transitions generous and avoid back-to-back plans. You can also set a “no more than two scheduled things per day” rule. If you tell me whether you want more structure or more blank space, I can tighten or loosen it.",
+      "timestamp": "2026-11-08 19:42",
+      "order": 127
+    },
+    "s14:2": {
+      "id": "s14:2",
+      "role": "user",
+      "text": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+      "timestamp": "2026-11-08 19:42",
+      "order": 128
+    },
+    "s14:3": {
+      "id": "s14:3",
+      "role": "assistant",
+      "text": "Good to know. That makes Saturday a natural blank-slate day: no run to schedule around, so I’d keep it almost entirely unstructured. Friday can be a quieter evening—easy dinner, a short walk, and an early night if you want. For Saturday, choose at most one optional anchor, like a market, a long coffee, or a movie, and leave the rest of the day unplanned. Sunday can hold one light reset task and a calm evening. The key is protecting the gaps rather than filling them.",
+      "timestamp": "2026-11-08 19:42",
+      "order": 129
+    },
+    "s14:4": {
+      "id": "s14:4",
+      "role": "user",
+      "text": "I saw an old Granmora cartoon on the flight screen. Could you keep Sunday evening completely free in the template?",
+      "timestamp": "2026-11-08 19:44",
+      "order": 130
+    },
+    "s14:5": {
+      "id": "s14:5",
+      "role": "assistant",
+      "text": "That in-flight cartoon sounds like a nice bit of nostalgia. For Sunday evening, yes—leave it completely free. I’d make Sunday: a slow morning, one optional small task before lunch, free afternoon, and nothing scheduled after an early dinner. Put a hard stop on errands by mid-afternoon so the evening stays open. If you want a visual plan, use three columns—morning, afternoon, evening—and write “open” in most slots. That keeps the weekend feeling loose while still giving you a few gentle anchors.",
+      "timestamp": "2026-11-08 19:45",
+      "order": 131
+    },
+    "s14:6": {
+      "id": "s14:6",
+      "role": "user",
+      "text": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+      "timestamp": "2026-11-08 19:46",
+      "order": 132
+    },
+    "s14:7": {
+      "id": "s14:7",
+      "role": "assistant",
+      "text": "Got it—I’ll remove any lesson-related block from the weekend plan. A final loose schedule could be: Friday evening—easy wind-down and early night; Saturday—slow start, one optional anchor, open afternoon, simple evening; Sunday—gentle reset task before lunch, free afternoon, completely open evening. Keep a “two scheduled things max” rule for Saturday and a “one small task max” rule for Sunday. If something slips, move it to the next open slot rather than squeezing it in. That should keep the weekend relaxed without feeling aimless.",
+      "timestamp": "2026-11-08 19:49",
+      "order": 133
+    },
+    "s14:8": {
+      "id": "s14:8",
+      "role": "user",
+      "text": "Can you turn that into a short checklist I can glance at on Friday?",
+      "timestamp": "2026-11-08 19:51",
+      "order": 134
+    },
+    "s14:9": {
+      "id": "s14:9",
+      "role": "assistant",
+      "text": "Here’s a quick checklist: 1) Friday evening: easy wind-down, no chores after a set time. 2) Saturday: slow start; pick at most one optional anchor; leave afternoon open. 3) Saturday evening: keep it simple and unscheduled. 4) Sunday: one small reset task before lunch. 5) Sunday afternoon: free. 6) Sunday evening: completely open; hard stop on errands by mid-afternoon. 7) Protect gaps—if plans expand, cut something rather than compress. Glance at it Friday, then mostly ignore it.",
+      "timestamp": "2026-11-08 19:52",
+      "order": 135
+    },
+    "s15:0": {
+      "id": "s15:0",
+      "role": "user",
+      "text": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+      "timestamp": "2026-11-15 10:44",
+      "order": 136
+    },
+    "s15:1": {
+      "id": "s15:1",
+      "role": "assistant",
+      "text": "Happy to help. A strong short paragraph usually does three things: states what kind of work you do, gives one concrete current example, and closes with how you approach the work. I’d avoid a list of skills and keep it to 70–90 words. If you share the one or two details you most want included, I can draft a version and then we can tune the tone.",
+      "timestamp": "2026-11-15 10:47",
+      "order": 137
+    },
+    "s15:2": {
+      "id": "s15:2",
+      "role": "user",
+      "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+      "timestamp": "2026-11-15 10:50",
+      "order": 138
+    },
+    "s15:3": {
+      "id": "s15:3",
+      "role": "assistant",
+      "text": "That advert sounds hard to miss. Here’s a first pass you can adapt: 'I build clear, practical digital work, with a focus on making complex information easier to use. Right now I’m building a churn dashboard for a gym chain, which means turning messy data into something readable and useful. I care about clean execution, straightforward communication, and work that helps people make better decisions.' This keeps the project concrete but not too technical. We can warm up the opening or swap “digital work” for a more precise phrase if you have one.",
+      "timestamp": "2026-11-15 10:52",
+      "order": 139
+    },
+    "s15:4": {
+      "id": "s15:4",
+      "role": "user",
+      "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+      "timestamp": "2026-11-15 10:52",
+      "order": 140
+    },
+    "s15:5": {
+      "id": "s15:5",
+      "role": "assistant",
+      "text": "Here’s a version that brings the timeline in naturally: 'I build clear, practical digital work, with a focus on making complex information easier to use. My current project is a churn dashboard for a gym chain, due on January 3, and it’s a good example of the kind of work I enjoy: turning messy data into something readable and useful. I care about clean execution, straightforward communication, and work that helps people make better decisions.' The due date adds momentum without making it sound like a status update. If you want it less specific, we can say “early January” instead.",
+      "timestamp": "2026-11-15 10:54",
+      "order": 141
+    },
+    "s15:6": {
+      "id": "s15:6",
+      "role": "user",
+      "text": "I like that. Could you make it a bit warmer and less resume-like? I don't want it to sound like a list of skills.",
+      "timestamp": "2026-11-15 10:57",
+      "order": 142
+    },
+    "s15:7": {
+      "id": "s15:7",
+      "role": "assistant",
+      "text": "Sure — warmer usually means shorter sentences and a little more voice. Try this: 'I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3, and it’s the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them.' It still sounds professional, but less like a CV bullet list. We can tighten the middle sentence if you want it closer to 80 words.",
+      "timestamp": "2026-11-15 11:00",
+      "order": 143
+    },
+    "s15:8": {
+      "id": "s15:8",
+      "role": "user",
+      "text": "That's close. Please tighten it to about 80 words and keep the sentence about current work.",
+      "timestamp": "2026-11-15 11:03",
+      "order": 144
+    },
+    "s15:9": {
+      "id": "s15:9",
+      "role": "assistant",
+      "text": "Here’s a tightened version: 'I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them.' That’s about 60 words. If you need closer to 80, add one sentence about how you like to collaborate, but keep it general so it doesn’t turn into a skills list.",
+      "timestamp": "2026-11-15 11:03",
+      "order": 145
+    },
+    "s16:0": {
+      "id": "s16:0",
+      "role": "user",
+      "text": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+      "timestamp": "2026-11-20 12:06",
+      "order": 146
+    },
+    "s16:1": {
+      "id": "s16:1",
+      "role": "assistant",
+      "text": "Here's a phased checklist you can work top to bottom:\n\n**4–6 weeks out**\n- Confirm move date and van/removal booking\n- Measure doorways and decide furniture that won't fit\n- Start decluttering one room at a time\n- Gather boxes, tape, bubble wrap, markers\n\n**2 weeks out**\n- Notify landlord/letting agent in writing\n- Book broadband install and set up utilities\n- Arrange mail redirect\n- Start packing non-essentials: books, decor, off-season clothes\n\n**Week of**\n- Pack everything except essentials\n- Clean as rooms empty\n- Confirm van time and parking\n\n**Moving day**\n- Meter readings, keys, final walkthrough\n\nWant me to expand any phase into a day-by-day version?",
+      "timestamp": "2026-11-20 12:07",
+      "order": 147
+    },
+    "s16:2": {
+      "id": "s16:2",
+      "role": "user",
+      "text": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+      "timestamp": "2026-11-20 12:07",
+      "order": 148
+    },
+    "s16:3": {
+      "id": "s16:3",
+      "role": "assistant",
+      "text": "For short evening sessions, pack by category rather than by room — it's easier to stop mid-task. Suggested order:\n\n1. **Session 1–2:** Books, DVDs, decor, anything on shelves\n2. **Session 3:** Off-season clothes and spare bedding\n3. **Session 4:** Kitchen duplicates — extra mugs, gadgets, pantry overflow\n4. **Session 5:** Paperwork, cables, drawer clutter\n5. **Session 6:** Bathroom except daily items\n\nKeep one \"do not pack\" zone for the last week: toiletries, charger, one outfit per day, basic kitchen kit. Label each box with room plus a one-line contents list, and number them so you can check nothing's missing at the other end.",
+      "timestamp": "2026-11-20 12:09",
+      "order": 149
+    },
+    "s16:4": {
+      "id": "s16:4",
+      "role": "user",
+      "text": "Makes sense. Sorry for the delay replying — a Wexton delivery van blocked the road for an hour and I only just got back. What should I do about utilities and address changes?",
+      "timestamp": "2026-11-20 12:09",
+      "order": 150
+    },
+    "s16:5": {
+      "id": "s16:5",
+      "role": "assistant",
+      "text": "No problem — that sounds like a frustrating hour to lose.\n\nFor utilities and admin, build a single list and tick items off:\n\n- **Energy:** give notice at the old place, open an account at the new one, and photograph meters on move day\n- **Water:** check whether it's billed or included\n- **Broadband:** book installation for a day you'll be there; it often has a lead time\n- **Council tax:** tell both councils, with moving dates\n- **Mail redirect:** set it to start a few days before you move\n- **Bank, insurance, employer, GP, dentist:** update address\n- **Subscriptions and online shops:** update saved addresses\n\nSend everything in writing where possible and keep confirmation emails in one folder.",
+      "timestamp": "2026-11-20 12:09",
+      "order": 151
+    },
+    "s16:6": {
+      "id": "s16:6",
+      "role": "user",
+      "text": "Good. How far ahead should I start decluttering, and what's worth getting rid of versus keeping?",
+      "timestamp": "2026-11-20 12:10",
+      "order": 152
+    },
+    "s16:7": {
+      "id": "s16:7",
+      "role": "assistant",
+      "text": "Start decluttering about four weeks out, and do one small area per evening rather than a whole room. Sort into four piles: keep, sell, donate, bin.\n\nPractical rules of thumb:\n\n- **Sell:** anything worth more than a few pounds that you haven't used in a year\n- **Donate:** clothes, books, kitchenware in good condition\n- **Bin or recycle:** broken items, expired food, old paperwork you don't need to keep\n- **Keep:** things you've used in the last six months, plus documents and sentimental items you'd genuinely miss\n\nDon't pack anything you've decided to get rid of — it's the most common way clutter travels with you.",
+      "timestamp": "2026-11-20 12:10",
+      "order": 153
+    },
+    "s16:8": {
+      "id": "s16:8",
+      "role": "user",
+      "text": "Last thing — what should I double-check on the actual moving day?",
+      "timestamp": "2026-11-20 12:11",
+      "order": 154
+    },
+    "s16:9": {
+      "id": "s16:9",
+      "role": "assistant",
+      "text": "Moving day checklist:\n\n- **Before the van arrives:** essentials box packed and set aside, bags for one night, phone charged\n- **Meter readings:** gas, electric, water — photograph them with timestamps\n- **Keys:** hand back old keys, collect new ones, check every door and window lock\n- **Walkthrough:** empty every cupboard, loft, shed and socket; check nothing's left behind\n- **Van loading:** heavy boxes at the bottom, nothing loose on top, label sides facing out\n- **At the new place:** check meters, run taps, test smoke alarms, confirm utilities are live\n- **Admin:** note the date for redirects and first bills\n\nKeep the essentials box with you rather than in the van.",
+      "timestamp": "2026-11-20 12:12",
+      "order": 155
+    },
+    "s17:0": {
+      "id": "s17:0",
+      "role": "user",
+      "text": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+      "timestamp": "2026-11-23 17:11",
+      "order": 156
+    },
+    "s17:1": {
+      "id": "s17:1",
+      "role": "assistant",
+      "text": "Quinn, a concise retro note usually works best in four blocks: what went well, what didn’t, key discussion points, and action items with owner + due date. I’d keep each bullet short and verb-first. If you paste the sprint’s highlights and pain points, I can turn them into clean notes. Start with outcomes, then process issues, then decisions. Avoid writing a narrative; the notes should be scannable. Want me to give you a fill-in template with prompts for each section?",
+      "timestamp": "2026-11-23 17:13",
+      "order": 157
+    },
+    "s17:2": {
+      "id": "s17:2",
+      "role": "user",
+      "text": "Also, the Glenfold printer on our floor jammed twice — irrelevant, but annoying. Can you suggest a clean format for action items?",
+      "timestamp": "2026-11-23 17:13",
+      "order": 158
+    },
+    "s17:3": {
+      "id": "s17:3",
+      "role": "assistant",
+      "text": "That sounds frustrating — hope it gets fixed soon. For action items, use a consistent format: [Action] — Owner — Due date — Success check. Example: 'Add staging smoke test — [owner] — [date] — test runs before release.' Keep each item to one line, assign one owner, and phrase it as a completed outcome. If something has no owner yet, mark it 'TBD' and flag it as a risk in the retro. That keeps the notes useful without turning them into a status report.",
+      "timestamp": "2026-11-23 17:14",
+      "order": 159
+    },
+    "s17:4": {
+      "id": "s17:4",
+      "role": "user",
+      "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+      "timestamp": "2026-11-23 17:16",
+      "order": 160
+    },
+    "s17:5": {
+      "id": "s17:5",
+      "role": "assistant",
+      "text": "Sorry about the ankle — we can keep the retro notes focused on the sprint and avoid unnecessary personal detail. Here’s a compact draft skeleton: **Sprint Retro — [dates]**; **Went well:** [3 bullets]; **Didn’t go well:** [3 bullets]; **Discussion:** [key themes]; **Actions:** [action — owner — due — check]; **Risks:** [TBD items]. Tell me the sprint highlights and I’ll fill it in with neutral, concrete wording.",
+      "timestamp": "2026-11-23 17:18",
+      "order": 161
+    },
+    "s17:6": {
+      "id": "s17:6",
+      "role": "user",
+      "text": "Can you draft the notes with placeholders?",
+      "timestamp": "2026-11-23 17:20",
+      "order": 162
+    },
+    "s17:7": {
+      "id": "s17:7",
+      "role": "assistant",
+      "text": "Here’s a draft you can paste and edit: **Sprint Retro — [sprint/dates]** / **Went well** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion themes** • [Theme and decision] / **Action items** • [Action] — [Owner] — [Due date] — [Success check] • [Action] — [Owner] — [Due date] — [Success check] / **Risks / TBD** • [Ownerless action or dependency]. Keep bullets verb-first and short; replace brackets with specifics. If you share the sprint’s highlights, I can tighten the wording.",
+      "timestamp": "2026-11-23 17:23",
+      "order": 163
+    },
+    "s17:8": {
+      "id": "s17:8",
+      "role": "user",
+      "text": "That works. Can you add a short 'risks' section and keep it under 300 words?",
+      "timestamp": "2026-11-23 17:24",
+      "order": 164
+    },
+    "s17:9": {
+      "id": "s17:9",
+      "role": "assistant",
+      "text": "Here’s the tightened version: **Sprint Retro — [dates]** / **Went well:** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well:** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion:** • [Theme] → [Decision] • [Theme] → [Decision] / **Action items:** • [Action] — [Owner] — [Due] — [Check] • [Action] — [Owner] — [Due] — [Check] / **Risks:** • [Dependency or TBD owner] — [Mitigation] • [Dependency or TBD owner] — [Mitigation]. This stays under 300 words and keeps risks visible. Replace placeholders with two or three real points per section; don’t add extra narrative.",
+      "timestamp": "2026-11-23 17:26",
+      "order": 165
+    }
+  },
+  "groups": {
+    "s01:0": {
+      "status": "split",
+      "children": [
+        "s01:0#0",
+        "s01:0#1",
+        "s01:0#2",
+        "s01:0#3",
+        "s01:0#4",
+        "s01:0#5",
+        "s01:0#6"
+      ],
+      "reason": "Captured user answer-style preference, vegetarian diet, accepted plan structure, weekly layout with rest days, simple vegetarian fueling, race-week checklist request, and hard-session effort guidance; cafe sign remark is irrelevant.; All independent user facts and accepted plan requirements are represented with correct scope and provenance."
+    },
+    "s01:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:4": {
+      "status": "split",
+      "children": [
+        "s01:4#0",
+        "s01:4#1"
+      ],
+      "reason": "Captured the vegetarian diet fact and the task-scoped request for simple fueling notes; other messages are assistant plans or unrelated small talk.; Both useful assertions from the source are represented: vegetarian diet and simple fueling notes requirement."
+    },
+    "s01:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s01:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:0": {
+      "status": "pending",
+      "children": [
+        "s02:0#0",
+        "s02:0#1",
+        "s02:0#2",
+        "s02:0#3",
+        "s02:0#4",
+        "s02:0#5",
+        "s02:0#6",
+        "s02:0#7",
+        "s02:0#8",
+        "s02:0#9"
+      ],
+      "reason": "Captured user employer, role, pet, answer style, and explicit task requirements and accepted plan elements; assistant advice and local cafe update excluded.; Missing user fact that the gift recipient is a family member (relationship), and the user's request for follow-up questions phrased conversationally is not represented; also the accepted plan for follow-up questions is absent."
+    },
+    "s02:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s02:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:0": {
+      "status": "split",
+      "children": [
+        "s03:0#0",
+        "s03:0#1",
+        "s03:0#2",
+        "s03:0#3",
+        "s03:0#4",
+        "s03:0#5"
+      ],
+      "reason": "Captured residence, dairy allergy, and each explicit meal-prep request as separate task-scoped requirements; assistant suggestions are not user facts.; All independent user facts and task requirements are represented with correct scope and dates."
+    },
+    "s03:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:2": {
+      "status": "split",
+      "children": [
+        "s03:2#0",
+        "s03:2#1",
+        "s03:2#2"
+      ],
+      "reason": "Captured dairy allergy, dairy-free diet, and the task-scoped dairy-free requirement; other messages are assistant plans or requests without independent user facts.; All independent user facts and constraints from the source are represented with correct subject, scope, and dates."
+    },
+    "s03:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s03:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s04:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s05:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s06:6": {
+      "status": "split",
+      "children": [
+        "s06:6#0",
+        "s06:6#1"
+      ],
+      "reason": "Captured the piano schedule and the task-scoped scheduling constraint with neutral wording.; Both independent user facts from the source are represented: the Monday evening piano schedule and the neutral scheduling constraint for follow-up meetings."
+    },
+    "s06:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:2": {
+      "status": "split",
+      "children": [
+        "s07:2#0",
+        "s07:2#1",
+        "s07:2#2",
+        "s07:2#3",
+        "s07:2#4",
+        "s07:2#5"
+      ],
+      "reason": "Captured residence and task-scoped requirements; no assistant-history or accepted-plan atoms since no explicit user acceptance of a plan.; All independent user facts and task requirements are represented with correct scope and provenance."
+    },
+    "s07:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:4": {
+      "status": "split",
+      "children": [
+        "s07:4#0",
+        "s07:4#1",
+        "s07:4#2",
+        "s07:4#3",
+        "s07:4#4",
+        "s07:4#5"
+      ],
+      "reason": "Captured independent user constraints: dependency column/critical path, email draft style, Tai Po residence, six-week timeline structure, kickoff email request, and checkpoint checklist request.; All independent user facts and task requirements are represented with correct scope and provenance."
+    },
+    "s07:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s07:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s08:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:0": {
+      "status": "pending",
+      "children": [
+        "s09:0#0",
+        "s09:0#1",
+        "s09:0#2",
+        "s09:0#3"
+      ],
+      "reason": "Captured piano schedule change, Osaka temporary location with end date, and task-scoped email style requirements; no employer, role, or completion inferences made.; Missing user fact that a street band called Lunbrel was playing outside the station on the way back, which distracted the user."
+    },
+    "s09:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:2": {
+      "status": "split",
+      "children": [
+        "s09:2#0",
+        "s09:2#1",
+        "s09:2#2"
+      ],
+      "reason": "Captured trip temporary location with end date and explicit email constraints; no other independent useful assertions.; All independent user facts and constraints are represented with correct scope and dates."
+    },
+    "s09:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s09:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s10:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:2": {
+      "status": "split",
+      "children": [
+        "s11:2#0",
+        "s11:2#1",
+        "s11:2#2",
+        "s11:2#3"
+      ],
+      "reason": "Captured diet change, piano schedule change, and explicit packing-list constraints; no other independent useful assertions.; All independent user facts and task requirements are represented with correct subjects, scopes, and preserved negation."
+    },
+    "s11:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:4": {
+      "status": "split",
+      "children": [
+        "s11:4#0",
+        "s11:4#1"
+      ],
+      "reason": "Captured the piano schedule change and the scoped packing preference; other content is assistant advice or task requests.; Both independent user facts from the source are represented: the piano schedule change and the packing simplicity constraint, with correct subject, scope, and no unsupported dates."
+    },
+    "s11:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s11:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:2": {
+      "status": "split",
+      "children": [
+        "s12:2#0",
+        "s12:2#1",
+        "s12:2#2",
+        "s12:2#3",
+        "s12:2#4",
+        "s12:2#5"
+      ],
+      "reason": "Captured employer, temporary trip with end date, and independent agenda constraints from user messages.; All independent user facts and task requirements are represented with correct subjects, scopes, and dates."
+    },
+    "s12:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:6": {
+      "status": "split",
+      "children": [
+        "s12:6#0",
+        "s12:6#1",
+        "s12:6#2",
+        "s12:6#3",
+        "s12:6#4",
+        "s12:6#5"
+      ],
+      "reason": "Captured trip, agenda constraints, tone preference, and employer from user statements.; All independent user facts and task requirements are represented with preserved scope, dates, and negation."
+    },
+    "s12:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s12:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:2": {
+      "status": "split",
+      "children": [
+        "s13:2#0",
+        "s13:2#1",
+        "s13:2#2",
+        "s13:2#3"
+      ],
+      "reason": "Extracted work tool switch, new manager, quick-review preference, and piano lesson schedule; other messages are task questions or assistant advice.; All independent user facts captured: work tool switch, new manager, quick-review preference, and piano schedule; assistant advice excluded."
+    },
+    "s13:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:6": {
+      "status": "pending",
+      "children": [
+        "s13:6#0",
+        "s13:6#1"
+      ],
+      "reason": "Captured the new manager fact and the scoped budget-review speed preference; other content is questions or assistant advice.; Missing user facts: switched work tool from Power BI to Tableau; piano lessons still on Saturday afternoons; and the Velley delivery van road blockage event."
+    },
+    "s13:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s13:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:2": {
+      "status": "split",
+      "children": [
+        "s14:2#0",
+        "s14:2#1",
+        "s14:2#2"
+      ],
+      "reason": "Captured run schedule change, piano pause with end date, and the accepted weekend template constraints including Sunday evening free.; All independent user facts and accepted plan constraints are represented with correct scope and dates."
+    },
+    "s14:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:6": {
+      "status": "split",
+      "children": [
+        "s14:6#0",
+        "s14:6#1",
+        "s14:6#2"
+      ],
+      "reason": "Captured piano pause with end date, running schedule change, and Sunday evening constraint; other content is assistant advice or task delivery.; All independent user facts and constraints are represented with correct subjects, scopes, and dates."
+    },
+    "s14:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s14:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s15:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:0": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:4": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s16:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:0": {
+      "status": "pending",
+      "children": [
+        "s17:0#0",
+        "s17:0#1",
+        "s17:0#2",
+        "s17:0#3",
+        "s17:0#4",
+        "s17:0#5"
+      ],
+      "reason": "Captured the ankle running pause and the explicit retro-note constraints; employer mention supplies no new employer fact and the printer remark is irrelevant.; Missing user fact that Saltmarsh Digital is busy (employer context) and the Glenfold printer jammed twice; also task scope should use first-session id, not 'task:s17'."
+    },
+    "s17:1": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:2": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:3": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:4": {
+      "status": "split",
+      "children": [
+        "s17:4#0",
+        "s17:4#1",
+        "s17:4#2",
+        "s17:4#3",
+        "s17:4#4",
+        "s17:4#5"
+      ],
+      "reason": "Captured ankle injury status with end date and all explicit retro-notes constraints; employer mention supplies no new employer fact.; All independent user facts and task constraints are represented with correct scope and dates."
+    },
+    "s17:5": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:6": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:7": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:8": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    },
+    "s17:9": {
+      "status": "new",
+      "children": [],
+      "reason": ""
+    }
+  },
+  "items": {
+    "s01:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User prefers answers as short bullet points.",
+        "source_ids": [
+          "s01:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states preference for short bullet point answers; personal answer_style fact."
+    },
+    "s01:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is vegetarian and eats no meat or fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s01:0#2": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Four-week 10k training plan accepted with structure of 3 runs plus 2 optional cross-training days per week.",
+        "source_ids": [
+          "s01:0",
+          "s01:1",
+          "s01:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly accepted the assistant's 4-week plan structure of 3 runs plus 2 optional cross-training days."
+    },
+    "s01:0#3": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Weekly layout should mark rest days, using a flexible 5-day layout with at least one full rest day after the long run.",
+        "source_ids": [
+          "s01:2",
+          "s01:3"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s01:0#4": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Fueling notes should be simple and vegetarian, with no meat or fish.",
+        "source_ids": [
+          "s01:4",
+          "s01:5"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s01:0#5": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Plan should include a final race-week checklist.",
+        "source_ids": [
+          "s01:8",
+          "s01:9"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s01:0#6": {
+      "atom": {
+        "kind": "assistant_history",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Hard sessions: tempo comfortably hard with short phrases only; intervals hard but repeatable, not all-out, last rep similar to first.",
+        "source_ids": [
+          "s01:6",
+          "s01:7"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s01:4#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is vegetarian and does not eat meat or fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states being vegetarian and avoiding meat or fish; personal diet fact."
+    },
+    "s01:4#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Any fueling notes in the 10k training plan should be kept simple.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly asked to keep fueling notes simple for the 10k plan; task-scoped requirement is directly supported."
+    },
+    "s02:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works at Northwind Analytics.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states they work as a data analyst at Northwind Analytics; employer assertion matches."
+    },
+    "s02:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works as a data analyst at Northwind Analytics.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Employer affiliation and trips require explicit event/history scope"
+    },
+    "s02:0#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "pet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a cat named Tofu.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states they have a cat named Tofu; personal pet fact with self entity."
+    },
+    "s02:0#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User prefers a structured shortlist to compare options.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states a structured shortlist would help compare options, supporting a personal answer-style preference."
+    },
+    "s02:0#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests help brainstorming a birthday gift for a family member, starting with gift categories and examples; task-scoped requirement matches source."
+    },
+    "s02:0#5": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User accepted a budget-first shortlist format.",
+        "source_ids": [
+          "s02:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Acceptance requires both roles; semantics must also be reviewed"
+    },
+    "s02:0#6": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User accepted turning the gift categories into a table with one safe and one more distinctive idea per category.",
+        "source_ids": [
+          "s02:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Acceptance requires both roles; semantics must also be reviewed"
+    },
+    "s02:0#7": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User accepted adding a low-clutter flag to the gift table.",
+        "source_ids": [
+          "s02:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Acceptance requires both roles; semantics must also be reviewed"
+    },
+    "s02:0#8": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User accepted flagging strong scents or noisy parts as a possible issue if gifts might be opened around pets.",
+        "source_ids": [
+          "s02:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Acceptance requires both roles; semantics must also be reviewed"
+    },
+    "s02:0#9": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User accepted a final three-item shortlist with a backup.",
+        "source_ids": [
+          "s02:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Acceptance requires both roles; semantics must also be reviewed"
+    },
+    "s03:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User lives in Sheung Wan.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states living in Sheung Wan; personal residence fact."
+    },
+    "s03:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is allergic to dairy and requires all meals to be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s03:0#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "User wants a week of simple meal-prep lunches planned.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests planning a week of simple meal-prep lunches; task requirement scoped to s03."
+    },
+    "s03:0#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "User wants the lunch plan turned into a Sunday prep order.",
+        "source_ids": [
+          "s03:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s03:0#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "User wants a shopping list for the planned lunches.",
+        "source_ids": [
+          "s03:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s03:0#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "User wants dairy-free swap suggestions if bored of one lunch.",
+        "source_ids": [
+          "s03:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s03:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states a dairy allergy; personal user_fact with self entity is appropriate."
+    },
+    "s03:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User requires all meals to be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states dairy allergy and requests everything dairy-free, supporting a personal dairy-free diet requirement."
+    },
+    "s03:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "All meals in the week of simple meal-prep lunches must be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requires everything dairy-free for the meal-prep lunch task; scope and entity match."
+    },
+    "s06:6#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are on Monday evenings.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states piano lessons are Monday evenings; personal schedule fact with no unsupported dates."
+    },
+    "s06:6#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_summary",
+        "scope": "task:s06",
+        "text": "Follow-up meetings should be scheduled after Monday evening piano lessons; the scheduling note should be phrased neutrally, not as a personal detail.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests follow-up meetings after Monday evening piano lessons and a neutral, non-personal scheduling note; task-scoped requirement matches source."
+    },
+    "s07:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a new flat in Tai Po.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states a new flat in Tai Po, supporting a personal residence fact."
+    },
+    "s07:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Assume a six-week project with kickoff, design, build, review, test, and handover; lay out each week with deliverables and a checkpoint.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests a six-week project layout with weekly deliverables and a checkpoint; task-scoped requirement matches source."
+    },
+    "s07:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Add a dependency column and flag the critical path.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:2#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "task:s07",
+        "text": "For emails, user wants a complete, polished draft instead of bullet fragments.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:2#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "kickoff_email",
+        "scope": "task:s07",
+        "text": "Draft the kickoff email to the project team, clear and professional, with the timeline summary and next actions.",
+        "source_ids": [
+          "s07:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:2#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "weekly_checkpoint_checklist",
+        "scope": "task:s07",
+        "text": "Make a one-page checklist to use at each weekly checkpoint to verify before moving on.",
+        "source_ids": [
+          "s07:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:4#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Add a dependency column to the six-week project timeline and flag the critical path.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests adding a dependency column and flagging the critical path for the six-week project timeline in task s07."
+    },
+    "s07:4#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "For emails, wants a complete, polished draft rather than bullet fragments.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states for emails they want a complete, polished draft instead of fragments; personal answer-style preference."
+    },
+    "s07:4#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Lives in a new flat in Tai Po.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:4#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Six-week project with kickoff, design, build, review, test, and handover, each week with deliverables and a checkpoint.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:4#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Draft a clear, professional kickoff email to the project team with the timeline summary and next actions.",
+        "source_ids": [
+          "s07:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s07:4#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Create a one-page checklist to verify items at each weekly checkpoint before moving on.",
+        "source_ids": [
+          "s07:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s09:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+        "source_ids": [
+          "s09:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states piano lessons moved from Monday to Friday evenings; personal schedule fact with source evidence."
+    },
+    "s09:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s09",
+        "text": "User will be in Osaka for a training course until October 17.",
+        "source_ids": [
+          "s09:2"
+        ],
+        "since": null,
+        "until": "2026-10-17"
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s09:0#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "task:s09",
+        "text": "Complaint email should be warmer and shorter, not legalistic.",
+        "source_ids": [
+          "s09:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s09:0#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "piano_complaint_email",
+        "scope": "task:s09",
+        "text": "Complaint email should be polite, not rude or too demanding, with a polite but specific subject line.",
+        "source_ids": [
+          "s09:0",
+          "s09:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "Both user messages explicitly request a polite, non-rude, non-demanding complaint email with a polite but specific subject line."
+    },
+    "s09:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s09:2",
+        "text": "User will be in Osaka for a training course until October 17, 2026.",
+        "source_ids": [
+          "s09:2"
+        ],
+        "since": null,
+        "until": "2026-10-17"
+      },
+      "status": "pending",
+      "reason": "Explicit scope identifier required"
+    },
+    "s09:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "piano_complaint_email",
+        "scope": "task:s09",
+        "text": "Complaint email should be warmer and a bit shorter, not legalistic.",
+        "source_ids": [
+          "s09:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s09:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "piano_complaint_email",
+        "scope": "task:s09",
+        "text": "Email should include a subject line that is polite but specific, and wording should not sound too demanding.",
+        "source_ids": [
+          "s09:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s11:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has started eating fish but still eats no other meat.",
+        "source_ids": [
+          "s11:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states they started eating fish but still eat no other meat; personal diet fact with no unsupported dates."
+    },
+    "s11:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s11:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Packing list should be simple and avoid overpacking for a two- or three-day trip.",
+        "source_ids": [
+          "s11:2",
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states a two- or three-day trip and asks to keep packing simple and not overpack; task-scoped requirement is directly supported."
+    },
+    "s11:2#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Final checklist should include a small first-aid kit and chargers.",
+        "source_ids": [
+          "s11:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s11:4#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states piano lessons moved from Friday evenings to Saturday afternoons; personal schedule with entity piano."
+    },
+    "s11:4#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Keep the packing simple and avoid overpacking.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Old/same-order conflicting evidence cannot replace accepted atom"
+    },
+    "s12:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works at Saltmarsh Digital, having just completed their first week there.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states their first week at Saltmarsh Digital went well, supporting current employer and first week completed."
+    },
+    "s12:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s12",
+        "text": "User will be in Shanghai for a family wedding until November 5.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": "2026-11-05"
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The meeting agenda should feel constructive rather than like a status readout.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests the meeting feel constructive rather than a status readout; task-scoped requirement matches source."
+    },
+    "s12:2#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should include a short section for cross-team dependencies.",
+        "source_ids": [
+          "s12:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:2#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should make clear who covers follow-ups while the user is away until November 5.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:2#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should include a decision log and a parking lot, kept to 60 minutes.",
+        "source_ids": [
+          "s12:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:6#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s12:6",
+        "text": "User will be in Shanghai for a family wedding until November 5, 2026.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": "2026-11-05"
+      },
+      "status": "pending",
+      "reason": "Explicit scope identifier required"
+    },
+    "s12:6#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should make clear who covers follow-ups while the user is away in Shanghai until November 5.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states Shanghai trip until Nov 5 and asks agenda to clarify follow-up coverage during that stretch."
+    },
+    "s12:6#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should include a short section for cross-team dependencies.",
+        "source_ids": [
+          "s12:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:6#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should include a decision log and a parking lot, kept to 60 minutes.",
+        "source_ids": [
+          "s12:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:6#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The meeting should feel constructive rather than like a status readout.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s12:6#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User's employer is Saltmarsh Digital, where they recently started their first week.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s13:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "work_tool",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User switched from Power BI to Tableau for work.",
+        "source_ids": [
+          "s13:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states switching from Power BI to Tableau for work; personal work_tool fact with self entity."
+    },
+    "s13:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "manager",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User's new manager is Wei Chen.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s13:2#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User wants the budget review to be quick.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s13:2#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "User's piano lessons are still on Saturday afternoons.",
+        "source_ids": [
+          "s13:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s13:6#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "manager",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User's new manager is Wei Chen.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User directly states their new manager is Wei Chen; personal manager fact with self entity."
+    },
+    "s13:6#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "monthly_budget",
+        "scope": "task:s13",
+        "text": "User wants the budget review to be quick.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly states wanting the budget review to be quick; task-scoped requirement matches source."
+    },
+    "s14:2#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User runs on Friday mornings, having switched from Tuesday and Saturday mornings.",
+        "source_ids": [
+          "s14:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User states runs switched to Friday mornings instead of Tuesday and Saturday; personal schedule with entity running."
+    },
+    "s14:2#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "User is pausing piano lessons until December 10.",
+        "source_ids": [
+          "s14:6"
+        ],
+        "since": null,
+        "until": "2026-12-10"
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s14:2#2": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "weekend_schedule_template",
+        "scope": "task:s14",
+        "text": "Weekend template: Friday evening easy wind-down; Saturday slow start with at most one optional anchor and open afternoon/evening; Sunday one small reset task before lunch, free afternoon, completely open evening with errands stopped by mid-afternoon.",
+        "source_ids": [
+          "s14:4",
+          "s14:5",
+          "s14:7",
+          "s14:9"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s14:6#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are paused until December 10, 2026.",
+        "source_ids": [
+          "s14:6"
+        ],
+        "since": null,
+        "until": "2026-12-10"
+      },
+      "status": "committed",
+      "reason": "User states pausing piano lessons until December 10; atom correctly records status with until date and personal scope."
+    },
+    "s14:6#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "running",
+        "scope": "personal",
+        "text": "Runs are on Friday mornings instead of Tuesday and Saturday mornings.",
+        "source_ids": [
+          "s14:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s14:6#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "weekend_schedule",
+        "scope": "task:s14",
+        "text": "Sunday evening must be kept completely free in the weekend template.",
+        "source_ids": [
+          "s14:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:0#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User sprained their ankle and will not run until November 29.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": null,
+        "until": "2026-11-29"
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:0#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be concise.",
+        "source_ids": [
+          "s17:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests concise sprint retrospective notes; task-scoped requirement matches source."
+    },
+    "s17:0#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be drafted with placeholders.",
+        "source_ids": [
+          "s17:4",
+          "s17:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:0#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should keep personal details out.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:0#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should include a short risks section.",
+        "source_ids": [
+          "s17:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:0#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should stay under 300 words.",
+        "source_ids": [
+          "s17:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:4#0": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User sprained their ankle and is not running until November 29, 2026.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": "2026-11-23",
+        "until": "2026-11-29"
+      },
+      "status": "committed",
+      "reason": "User states ankle sprain and no running until November 29; status with until date is directly supported."
+    },
+    "s17:4#1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be drafted with placeholders.",
+        "source_ids": [
+          "s17:4",
+          "s17:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "committed",
+      "reason": "User explicitly requests drafting retro notes with placeholders in task s17; scope and entity match."
+    },
+    "s17:4#2": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes must keep personal details out.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Old/same-order conflicting evidence cannot replace accepted atom"
+    },
+    "s17:4#3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should include a short risks section.",
+        "source_ids": [
+          "s17:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:4#4": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should stay under 300 words.",
+        "source_ids": [
+          "s17:8"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    },
+    "s17:4#5": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be concise.",
+        "source_ids": [
+          "s17:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "status": "pending",
+      "reason": "Atom must cite its owning source message"
+    }
+  },
+  "facts": {
+    "e5d333dbba8b89c04afef468066765abfce11fe5da44b4dfb081296c586c037e": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "For emails, wants a complete, polished draft rather than bullet fragments.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 62,
+      "item_id": "s07:4#1"
+    },
+    "f02f435ab8cfa42957fd5f2d7465d8f622e7badfe8efbb19f691f62737800e2e": {
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Four-week 10k training plan accepted with structure of 3 runs plus 2 optional cross-training days per week.",
+        "source_ids": [
+          "s01:0",
+          "s01:1",
+          "s01:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 2,
+      "item_id": "s01:0#2"
+    },
+    "10ab59386908e796513db665f74d3ab1550c03bf6dd24f5c5a9fe30f1906dc0e": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has started eating fish but still eats no other meat.",
+        "source_ids": [
+          "s11:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 98,
+      "item_id": "s11:2#0"
+    },
+    "b93edc096c8c02dbb8b25ea6a3d64c1c9f4315ad8bd50103441503821da4f48f": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Any fueling notes in the 10k training plan should be kept simple.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 4,
+      "item_id": "s01:4#1"
+    },
+    "828f6e1123a9b006c75ae51046218d7d9a672d6939eeb6ddee7a566d5b895c78": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works at Saltmarsh Digital, having just completed their first week there.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 108,
+      "item_id": "s12:2#0"
+    },
+    "364b0addd74c65d855ecbfa7fbe21b86feb2e09993a4eed1d29bffc337fd7422": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "pet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a cat named Tofu.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 10,
+      "item_id": "s02:0#2"
+    },
+    "04575950cb1c540110a734ab181688a3565b82340c2f3311f520e092fe9bcde1": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 10,
+      "item_id": "s02:0#4"
+    },
+    "38433cf642808fdd316fc5b5c697c5ad587c5a266a5aa9c133a545958a2c0efb": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a new flat in Tai Po.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 60,
+      "item_id": "s07:2#0"
+    },
+    "995b858b78863dc288ff072727c517d2a70041fa4dd124600169612bd5322d73": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "All meals in the week of simple meal-prep lunches must be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 22,
+      "item_id": "s03:2#2"
+    },
+    "90a9366a8877131b296ba7e7f8386bb5df87c0834904cc06a25ff6c5c4f4662e": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 22,
+      "item_id": "s03:2#0"
+    },
+    "3f70d40b6660f5cd805ce728275433c90ccb006f71f3216d8cf1f4074fc9cdc3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 100,
+      "item_id": "s11:4#0"
+    },
+    "49c67fc42ad0e0be5d05bbb6148817af0b584b4bb1424ce62eddf5cfe1b0d5f3": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_summary",
+        "scope": "task:s06",
+        "text": "Follow-up meetings should be scheduled after Monday evening piano lessons; the scheduling note should be phrased neutrally, not as a personal detail.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 56,
+      "item_id": "s06:6#1"
+    },
+    "69ab1f278243c5d5beead58d3ccbe4704ca5f81e35d698122eee1dbfe4335057": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Add a dependency column to the six-week project timeline and flag the critical path.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 62,
+      "item_id": "s07:4#0"
+    },
+    "95455f129cfd1813c57601b2a68f875105cbcb87f81feb865ca7068ccf9a8336": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "piano_complaint_email",
+        "scope": "task:s09",
+        "text": "Complaint email should be polite, not rude or too demanding, with a polite but specific subject line.",
+        "source_ids": [
+          "s09:0",
+          "s09:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 84,
+      "item_id": "s09:0#3"
+    },
+    "fb6195a12c2c45968e9ec6f7171b8a1d2d858df562269e79a1ea8b769b24369f": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Packing list should be simple and avoid overpacking for a two- or three-day trip.",
+        "source_ids": [
+          "s11:2",
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 100,
+      "item_id": "s11:2#2"
+    },
+    "a8db87b08d77aa6f12ed2dba52e6da64011823a114652f3201d7ba9ea2cc70b7": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should make clear who covers follow-ups while the user is away in Shanghai until November 5.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 112,
+      "item_id": "s12:6#1"
+    },
+    "7a43f572012923af7b91b2e69fcca4d73119038a28477054d6f496f6a2420e3f": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "work_tool",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User switched from Power BI to Tableau for work.",
+        "source_ids": [
+          "s13:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 118,
+      "item_id": "s13:2#0"
+    },
+    "4f8d864f962c6ac56913d8723159dcb3739907788bfeb70c808611ff009ca42a": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "manager",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User's new manager is Wei Chen.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 122,
+      "item_id": "s13:6#0"
+    },
+    "38599befd1b6442e7d7d7b16a021361301ad71b975c0d8901d92b0817948bdad": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "monthly_budget",
+        "scope": "task:s13",
+        "text": "User wants the budget review to be quick.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 122,
+      "item_id": "s13:6#1"
+    },
+    "12c5b2eae9c757c3eff5e7ed8af94a03d6c3b657fbce29129ab3a9246cdb0d7f": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User runs on Friday mornings, having switched from Tuesday and Saturday mornings.",
+        "source_ids": [
+          "s14:2"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 128,
+      "item_id": "s14:2#0"
+    },
+    "f5567ac228d7a99d668435e239abdce39b5058e50632115f6588d853ca134b10": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are paused until December 10, 2026.",
+        "source_ids": [
+          "s14:6"
+        ],
+        "since": null,
+        "until": "2026-12-10"
+      },
+      "source_order": 132,
+      "item_id": "s14:6#0"
+    },
+    "6fe11643b29c0f1d7e1396559d588ad00490769091becf72068b251831545abd": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be drafted with placeholders.",
+        "source_ids": [
+          "s17:4",
+          "s17:6"
+        ],
+        "since": null,
+        "until": null
+      },
+      "source_order": 162,
+      "item_id": "s17:4#1"
+    },
+    "a3df7255b6331811f8431cd7da145dc10a50d70bfa8e0ad607ce70459d1e8782": {
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User sprained their ankle and is not running until November 29, 2026.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": "2026-11-23",
+        "until": "2026-11-29"
+      },
+      "source_order": 160,
+      "item_id": "s17:4#0"
+    }
+  },
+  "events": [
+    {
+      "item_id": "s01:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states preference for short bullet point answers; personal answer_style fact.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User prefers answers as short bullet points.",
+        "source_ids": [
+          "s01:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s01:0#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly accepted the assistant's 4-week plan structure of 3 runs plus 2 optional cross-training days.",
+      "atom": {
+        "kind": "accepted_plan",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Four-week 10k training plan accepted with structure of 3 runs plus 2 optional cross-training days per week.",
+        "source_ids": [
+          "s01:0",
+          "s01:1",
+          "s01:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s01:4#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states being vegetarian and avoiding meat or fish; personal diet fact.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is vegetarian and does not eat meat or fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s01:4#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly asked to keep fueling notes simple for the 10k plan; task-scoped requirement is directly supported.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Any fueling notes in the 10k training plan should be kept simple.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s02:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states they work as a data analyst at Northwind Analytics; employer assertion matches.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works at Northwind Analytics.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s02:0#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states they have a cat named Tofu; personal pet fact with self entity.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "pet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a cat named Tofu.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s02:0#3",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states a structured shortlist would help compare options, supporting a personal answer-style preference.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User prefers a structured shortlist to compare options.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s02:0#4",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests help brainstorming a birthday gift for a family member, starting with gift categories and examples; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "birthday_gift_shortlist",
+        "scope": "task:s02",
+        "text": "User wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+        "source_ids": [
+          "s02:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s03:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states living in Sheung Wan; personal residence fact.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User lives in Sheung Wan.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s03:0#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests planning a week of simple meal-prep lunches; task requirement scoped to s03.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "User wants a week of simple meal-prep lunches planned.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s03:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states a dairy allergy; personal user_fact with self entity is appropriate.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User is allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s03:2#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states dairy allergy and requests everything dairy-free, supporting a personal dairy-free diet requirement.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User requires all meals to be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s03:2#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requires everything dairy-free for the meal-prep lunch task; scope and entity match.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "All meals in the week of simple meal-prep lunches must be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s06:6#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states piano lessons are Monday evenings; personal schedule fact with no unsupported dates.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are on Monday evenings.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s06:6#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests follow-up meetings after Monday evening piano lessons and a neutral, non-personal scheduling note; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_summary",
+        "scope": "task:s06",
+        "text": "Follow-up meetings should be scheduled after Monday evening piano lessons; the scheduling note should be phrased neutrally, not as a personal detail.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s07:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states a new flat in Tai Po, supporting a personal residence fact.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has a new flat in Tai Po.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s07:2#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests a six-week project layout with weekly deliverables and a checkpoint; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Assume a six-week project with kickoff, design, build, review, test, and handover; lay out each week with deliverables and a checkpoint.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s07:4#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests adding a dependency column and flagging the critical path for the six-week project timeline in task s07.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "six_week_project_timeline",
+        "scope": "task:s07",
+        "text": "Add a dependency column to the six-week project timeline and flag the critical path.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s07:4#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states for emails they want a complete, polished draft instead of fragments; personal answer-style preference.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "answer_style",
+        "entity": "self",
+        "scope": "personal",
+        "text": "For emails, wants a complete, polished draft rather than bullet fragments.",
+        "source_ids": [
+          "s07:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s09:0#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states piano lessons moved from Monday to Friday evenings; personal schedule fact with source evidence.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+        "source_ids": [
+          "s09:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s09:0#3",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "Both user messages explicitly request a polite, non-rude, non-demanding complaint email with a polite but specific subject line.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "piano_complaint_email",
+        "scope": "task:s09",
+        "text": "Complaint email should be polite, not rude or too demanding, with a polite but specific subject line.",
+        "source_ids": [
+          "s09:0",
+          "s09:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s11:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states they started eating fish but still eat no other meat; personal diet fact with no unsupported dates.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User has started eating fish but still eats no other meat.",
+        "source_ids": [
+          "s11:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s11:2#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states a two- or three-day trip and asks to keep packing simple and not overpack; task-scoped requirement is directly supported.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Packing list should be simple and avoid overpacking for a two- or three-day trip.",
+        "source_ids": [
+          "s11:2",
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s11:4#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states piano lessons moved from Friday evenings to Saturday afternoons; personal schedule with entity piano.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s11:4#1",
+      "verdict": "supported",
+      "status": "pending",
+      "reason": "Old/same-order conflicting evidence cannot replace accepted atom",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "trip_packing_list",
+        "scope": "task:s11",
+        "text": "Keep the packing simple and avoid overpacking.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s12:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states their first week at Saltmarsh Digital went well, supporting current employer and first week completed.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User works at Saltmarsh Digital, having just completed their first week there.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s12:2#2",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests the meeting feel constructive rather than a status readout; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The meeting agenda should feel constructive rather than like a status readout.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s12:6#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states Shanghai trip until Nov 5 and asks agenda to clarify follow-up coverage during that stretch.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "team_meeting_agenda",
+        "scope": "task:s12",
+        "text": "The agenda should make clear who covers follow-ups while the user is away in Shanghai until November 5.",
+        "source_ids": [
+          "s12:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s13:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states switching from Power BI to Tableau for work; personal work_tool fact with self entity.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "work_tool",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User switched from Power BI to Tableau for work.",
+        "source_ids": [
+          "s13:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s13:6#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User directly states their new manager is Wei Chen; personal manager fact with self entity.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "manager",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User's new manager is Wei Chen.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s13:6#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly states wanting the budget review to be quick; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "monthly_budget",
+        "scope": "task:s13",
+        "text": "User wants the budget review to be quick.",
+        "source_ids": [
+          "s13:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s14:2#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states runs switched to Friday mornings instead of Tuesday and Saturday; personal schedule with entity running.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User runs on Friday mornings, having switched from Tuesday and Saturday mornings.",
+        "source_ids": [
+          "s14:2"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s14:6#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states pausing piano lessons until December 10; atom correctly records status with until date and personal scope.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are paused until December 10, 2026.",
+        "source_ids": [
+          "s14:6"
+        ],
+        "since": null,
+        "until": "2026-12-10"
+      }
+    },
+    {
+      "item_id": "s17:0#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests concise sprint retrospective notes; task-scoped requirement matches source.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be concise.",
+        "source_ids": [
+          "s17:0"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s17:4#0",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User states ankle sprain and no running until November 29; status with until date is directly supported.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "running",
+        "scope": "personal",
+        "text": "User sprained their ankle and is not running until November 29, 2026.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": "2026-11-23",
+        "until": "2026-11-29"
+      }
+    },
+    {
+      "item_id": "s17:4#1",
+      "verdict": "supported",
+      "status": "committed",
+      "reason": "User explicitly requests drafting retro notes with placeholders in task s17; scope and entity match.",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes should be drafted with placeholders.",
+        "source_ids": [
+          "s17:4",
+          "s17:6"
+        ],
+        "since": null,
+        "until": null
+      }
+    },
+    {
+      "item_id": "s17:4#2",
+      "verdict": "supported",
+      "status": "pending",
+      "reason": "Old/same-order conflicting evidence cannot replace accepted atom",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "sprint_retro_notes",
+        "scope": "task:s17",
+        "text": "Retro notes must keep personal details out.",
+        "source_ids": [
+          "s17:4"
+        ],
+        "since": null,
+        "until": null
+      }
+    }
+  ]
+}

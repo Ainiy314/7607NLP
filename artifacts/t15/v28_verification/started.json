@@ -1,0 +1,23 @@
+{
+  "plan_sha256": "230865e96956a6a3174e55bfc0e599ca909976baf0997ff8202b9333e4748df3",
+  "command": [
+    "D:\\pythonProject\\COMP7607A_NLP\\7607NLP\\.venv\\Scripts\\python.exe",
+    "-m",
+    "harness.run_user",
+    "--user",
+    "data/dev/dev_002.json",
+    "--system",
+    "revise_merge_atoms",
+    "--replay",
+    "513",
+    "--out",
+    "D:\\pythonProject\\COMP7607A_NLP\\7607NLP\\runs\\revise_merge_atoms\\dev_002\\r513",
+    "--dream-every",
+    "1",
+    "--budget-usd",
+    "3",
+    "--max-calls",
+    "700"
+  ],
+  "authorization": "User-approved v2.8 package reallocation required before executing this command"
+}

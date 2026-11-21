@@ -1,0 +1,18 @@
+{
+  "selection_slot": "18",
+  "run_path": "runs/revise_merge_atoms/dev_002/r522",
+  "user": "dev_002",
+  "system": "revise_merge_atoms",
+  "sessions": "17",
+  "checkpoints": "5",
+  "answers": "28",
+  "original_input_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "selection_status": "user_confirmed_development_review_pool_not_formal_coverage",
+  "reviewer": "Miao Zihan",
+  "full_run_reviewed": "true",
+  "evidence_and_scope": "发现问题",
+  "updates_and_expiry": "发现问题",
+  "automatic_metric_check": "已核对通过",
+  "verdict": "不通过",
+  "notes": "c1-c5保留Corgrove、Tesane等17个无关噪声，作为user/source_note冗余储存；s11:4周六下午钢琴课变更未作为当前有效课时维护，虽c3_p01猜中；c5临时跑步暂停已从活动事实移除，仍不能视为整轮通过。"
+}

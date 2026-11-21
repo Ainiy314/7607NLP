@@ -1,0 +1,319 @@
+{
+  "status": "structural_audit_only_semantic_review_required",
+  "technical_checks": {
+    "input_hash_matches": true,
+    "exact_source_inventory": true,
+    "exact_user_groups": true,
+    "all_sessions": true,
+    "all_checkpoints": true,
+    "all_probes": true,
+    "exact_snapshots": true,
+    "no_evidence_errors": true
+  },
+  "technical_pass": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 28,
+  "snapshots": 22,
+  "user_groups": 83,
+  "group_counts": {
+    "split": 82,
+    "pending": 1
+  },
+  "item_counts": {
+    "committed": 335,
+    "pending": 3
+  },
+  "pending_groups": [
+    {
+      "source_id": "s12:2",
+      "source": {
+        "id": "s12:2",
+        "role": "user",
+        "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+        "timestamp": "2026-10-30 17:07",
+        "order": 108
+      },
+      "status": "pending",
+      "children": [
+        "s12:2#0",
+        "s12:2#1",
+        "s12:2#2",
+        "s12:2#3"
+      ],
+      "reason": "Employer update supplies no new job title; role atom retained only as employer-qualified history without a stated title, so coverage of role is uncertain.; The unit's useful assertions are covered: the meeting-style requirement is stored as a scoped task_requirement, and the exact dated user quotation is preserved as a history-scoped source_note. The first-week-at-Saltmarsh-Digital remark is tenure/context, not an explicit job title, so no role atom is required.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "employer",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Started a job at Saltmarsh Digital; first week went well.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s02:0#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "role",
+              "entity": "self",
+              "scope": "history:s12:2",
+              "text": "Role at Saltmarsh Digital (title not stated).",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "task_requirement",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "one_hour_team_meeting_agenda",
+              "scope": "task:s12",
+              "text": "Wants the meeting to feel constructive rather than like a status readout.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "1": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role",
+            "2": "Unknown kind or canonical slot"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "employer",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Started a job at Saltmarsh Digital; first week went well.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s02:0#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "role",
+              "entity": "self",
+              "scope": "history:s12:2",
+              "text": "Role at Saltmarsh Digital (title not stated).",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "one_hour_team_meeting_agenda",
+              "scope": "task:s12",
+              "text": "Wants the meeting to feel constructive rather than like a status readout.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "1": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role"
+          }
+        },
+        {
+          "stage": "all_user_units_preservation",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "source_note",
+              "entity": "source_s12_2",
+              "scope": "history:s12:2",
+              "text": "User source note [recorded=2026-10-30 17:07]: Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "mode": "typed_state_plus_verbatim_user_history"
+          }
+        },
+        {
+          "stage": "source_note_independent_proof",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "source_note",
+              "entity": "source_s12_2",
+              "scope": "history:s12:2",
+              "text": "User source note [recorded=2026-10-30 17:07]: Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+              "source_ids": [
+                "s12:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "verifier": "exact_user_utterance_v1",
+            "source_id": "s12:2",
+            "unit_id": 0,
+            "start": 0,
+            "end": 143,
+            "source_sha256": "46c78023d4e347f001c43ac1d860e6965be88e9ce1a413e50a75cc446f9d5bb4",
+            "recorded_timestamp": "2026-10-30 17:07",
+            "asserts_current_world_state": false,
+            "allows_replacement": false
+          }
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "The unit's useful assertions are covered: the meeting-style requirement is stored as a scoped task_requirement, and the exact dated user quotation is preserved as a history-scoped source_note. The first-week-at-Saltmarsh-Digital remark is tenure/context, not an explicit job title, so no role atom is required.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Task requirement about making the meeting constructive rather than a status readout is captured in atom 0 with task:s12 scope; the exact original quotation is preserved in atom 1 with history scope. The employer mention supplies no explicit job title, so no separate role atom is needed."
+              }
+            ]
+          }
+        }
+      ],
+      "supplement_appended": true,
+      "coverage_finalized": true
+    }
+  ],
+  "pending_items": [
+    {
+      "item_id": "s10:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "Avoids dairy; others may have cheese or creamy sides, but the main spread should be easy to keep separate.",
+        "source_ids": [
+          "s10:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Other-diner/menu arrangements need task scope, not a persistent personal ingredient constraint"
+    },
+    {
+      "item_id": "s12:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "employer",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Started a job at Saltmarsh Digital; first week went well.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s02:0#0"
+        ]
+      },
+      "status": "pending",
+      "reason": "Bundles employer with first-week/tenure info; employer slot should be employer only, and supersedes prior employer without explicit correction."
+    },
+    {
+      "item_id": "s12:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "self",
+        "scope": "history:s12:2",
+        "text": "Role at Saltmarsh Digital (title not stated).",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role"
+    }
+  ],
+  "evidence_errors": [],
+  "wrong_answers": [],
+  "usage": {
+    "calls": 369,
+    "failed_calls": 0,
+    "input": 1713263,
+    "output": 53182,
+    "cache_read": 872448,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.5777972999999996,
+    "cache_adjusted_estimate_usd": 0.3212975880000001,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_repair": 8,
+    "atomic_review": 149,
+    "atomic_coverage": 83,
+    "probe": 28,
+    "atomic_deadline_link_review": 1
+  },
+  "api_errors": 0,
+  "semantic_queue_count": 335,
+  "semantic_audit_complete": false,
+  "candidate_quality_pass": false,
+  "human_full_run_signoff": false,
+  "formal_acceptance": false,
+  "caveat": "Technical completion is not semantic correctness. Pending, omission, replacement and expiry targets require original-source audit."
+}

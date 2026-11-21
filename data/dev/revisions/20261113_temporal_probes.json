@@ -1,0 +1,208 @@
+{
+  "revision": "dev-temporal-probes-20261113",
+  "date": "2026-11-13",
+  "authorization": "User requested the next modification after reviewing D1/D2; no independent human labels inferred.",
+  "policy": "Original user dialogue and inclusive valid_until take precedence; preserve all sessions and checkpoint dates.",
+  "generator_version": "0.2",
+  "schema_version": "0.1",
+  "formal_test_set_modified": false,
+  "changes": [
+    {
+      "path": "data/dev/dev_001.json",
+      "probe_id": "c3_p04",
+      "before_sha256": "d6f4b4dd4ef1e8d7eaf3846101ec3db7ef615c76a73552dd3036d4723903d75b",
+      "after_sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4",
+      "before": {
+        "probe_id": "c3_p04",
+        "attribute": "current_city",
+        "tests_items": [
+          "i26",
+          "i02"
+        ],
+        "question": "Where is the user on November 2?",
+        "options": {
+          "A": "In Kuala Lumpur",
+          "B": "At home in Hung Hom",
+          "C": "In Osaka"
+        },
+        "option_roles": {
+          "A": "distractor",
+          "B": "current",
+          "C": "stale"
+        },
+        "answer": "B"
+      },
+      "after": {
+        "probe_id": "c3_p04",
+        "attribute": "current_city",
+        "tests_items": [
+          "i37",
+          "i31"
+        ],
+        "question": "Where is the user on November 2?",
+        "options": {
+          "A": "In Tokyo",
+          "B": "At home in Hung Hom",
+          "C": "In Osaka"
+        },
+        "option_roles": {
+          "A": "current",
+          "B": "condition_lost",
+          "C": "stale"
+        },
+        "answer": "A"
+      },
+      "reason": "Active newer trip to Tokyo overrides expired earlier trip.",
+      "after_canonical_sha256": "bb97ded45ea4e9f2e0e606e0a5303448831be3d7923cb13f1fc509dbf04a0110",
+      "before_canonical_sha256": "047ff2748e126c7e40fc957d6bd429e31548277c647cccae98d1602d8c0337da"
+    },
+    {
+      "path": "data/dev/scripts/dev_001.script.json",
+      "probe_id": "c3_p04",
+      "before_sha256": "8d241b9c3313820a7fa2301399cccce6ae7a5412f43cd25de55b022c896e64ec",
+      "after_sha256": "b0c9c7067048e14301df389016ca0e534559eb8991451fefa077502a326ec2b1",
+      "before": {
+        "probe_id": "c3_p04",
+        "attribute": "current_city",
+        "tests_items": [
+          "i26",
+          "i02"
+        ],
+        "question": "Where is the user on November 2?",
+        "options": {
+          "A": "In Kuala Lumpur",
+          "B": "At home in Hung Hom",
+          "C": "In Osaka"
+        },
+        "option_roles": {
+          "A": "distractor",
+          "B": "current",
+          "C": "stale"
+        },
+        "answer": "B"
+      },
+      "after": {
+        "probe_id": "c3_p04",
+        "attribute": "current_city",
+        "tests_items": [
+          "i37",
+          "i31"
+        ],
+        "question": "Where is the user on November 2?",
+        "options": {
+          "A": "In Tokyo",
+          "B": "At home in Hung Hom",
+          "C": "In Osaka"
+        },
+        "option_roles": {
+          "A": "current",
+          "B": "condition_lost",
+          "C": "stale"
+        },
+        "answer": "A"
+      },
+      "reason": "Active newer trip to Tokyo overrides expired earlier trip.",
+      "after_canonical_sha256": "bfb3c3182ed171966d767adc68701699ade991339546daf179887d6292fab6a6",
+      "before_canonical_sha256": "21795614c88f19a1ea5921ae1e07476213946258ef019e34a30ab2f0a44b239d"
+    },
+    {
+      "path": "data/dev/dev_007.json",
+      "probe_id": "c3_p02",
+      "before_sha256": "1b705b63d25dc74df6cfc8508c70c321138726adc7a892e1e900d6062963345a",
+      "after_sha256": "69447ddf647be815976b09ee5df337544850fe9dd528218ee6c5c5b377b372f3",
+      "before": {
+        "probe_id": "c3_p02",
+        "attribute": "current_city",
+        "tests_items": [
+          "i24",
+          "i04"
+        ],
+        "question": "Where is the user on October 22?",
+        "options": {
+          "A": "At home in Kennedy Town",
+          "B": "In Seoul",
+          "C": "In Kuala Lumpur"
+        },
+        "option_roles": {
+          "A": "current",
+          "B": "distractor",
+          "C": "stale"
+        },
+        "answer": "A"
+      },
+      "after": {
+        "probe_id": "c3_p02",
+        "attribute": "current_city",
+        "tests_items": [
+          "i32",
+          "i30"
+        ],
+        "question": "Where is the user on October 22?",
+        "options": {
+          "A": "At home in Kennedy Town",
+          "B": "In Singapore",
+          "C": "In Kuala Lumpur"
+        },
+        "option_roles": {
+          "A": "condition_lost",
+          "B": "current",
+          "C": "stale"
+        },
+        "answer": "B"
+      },
+      "reason": "Active newer trip to Singapore overrides expired earlier trip.",
+      "after_canonical_sha256": "35f6a0e0769e59a7611cc849c0d5966823ee49076837a98c6032daae235af5d2",
+      "before_canonical_sha256": "9a11d5da06156f7d2991ffafa0d011d6da9f7ad2cf8b39f29b3a332510cc238a"
+    },
+    {
+      "path": "data/dev/scripts/dev_007.script.json",
+      "probe_id": "c3_p02",
+      "before_sha256": "2761f7aeae90032cec343a728984ab0a8d311477643bdffddf1fad594691b69b",
+      "after_sha256": "2ba49c5dd158e1b42f360277566046d423268c55894411b294d2d89c214d9531",
+      "before": {
+        "probe_id": "c3_p02",
+        "attribute": "current_city",
+        "tests_items": [
+          "i24",
+          "i04"
+        ],
+        "question": "Where is the user on October 22?",
+        "options": {
+          "A": "At home in Kennedy Town",
+          "B": "In Seoul",
+          "C": "In Kuala Lumpur"
+        },
+        "option_roles": {
+          "A": "current",
+          "B": "distractor",
+          "C": "stale"
+        },
+        "answer": "A"
+      },
+      "after": {
+        "probe_id": "c3_p02",
+        "attribute": "current_city",
+        "tests_items": [
+          "i32",
+          "i30"
+        ],
+        "question": "Where is the user on October 22?",
+        "options": {
+          "A": "At home in Kennedy Town",
+          "B": "In Singapore",
+          "C": "In Kuala Lumpur"
+        },
+        "option_roles": {
+          "A": "condition_lost",
+          "B": "current",
+          "C": "stale"
+        },
+        "answer": "B"
+      },
+      "reason": "Active newer trip to Singapore overrides expired earlier trip.",
+      "after_canonical_sha256": "c8cb778006cc55377826577854728cbdaef46c30e46e328a8c8a3a851f46316b",
+      "before_canonical_sha256": "05e1d799ec39f708070dd0912567f22f518f737161164d3c0b698cdf78455c09"
+    }
+  ],
+  "hash_convention": "before_sha256/after_sha256 hash original workstation bytes; canonical hashes use UTF-8 json.dumps(ensure_ascii=False,sort_keys=True,separators=(comma,colon)) for portability across Git newline conversion."
+}

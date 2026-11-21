@@ -1,0 +1,1179 @@
+[
+  {
+    "item_id": "s01:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "answer_style",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Prefers answers as short bullet points.",
+      "source_ids": [
+        "s01:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s01:0",
+        "role": "user",
+        "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+        "timestamp": "2026-09-07 14:02",
+        "order": 0
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s01:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Wants a four-week 10k training plan.",
+      "source_ids": [
+        "s01:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s01:0",
+        "role": "user",
+        "text": "I want a four-week 10k training plan. I like answers as short bullet points.",
+        "timestamp": "2026-09-07 14:02",
+        "order": 0
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s01:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "diet",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Vegetarian; avoids meat and fish.",
+      "source_ids": [
+        "s01:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s01:4",
+        "role": "user",
+        "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+        "timestamp": "2026-09-07 14:11",
+        "order": 4
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s01:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "ten_k_training_plan",
+      "scope": "task:s01",
+      "text": "Keep any fueling notes simple.",
+      "source_ids": [
+        "s01:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s01:4",
+        "role": "user",
+        "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+        "timestamp": "2026-09-07 14:11",
+        "order": 4
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "employer",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Works at Northwind Analytics.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "role",
+      "entity": "self",
+      "scope": "history:s02:0",
+      "text": "Data analyst at Northwind Analytics.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "pet",
+      "entity": "tofu",
+      "scope": "personal",
+      "text": "Has a cat named Tofu.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#3",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "birthday_gift_shortlist",
+      "scope": "task:s02",
+      "text": "Wants a structured shortlist to compare birthday gift options for a family member, starting with gift categories and a few examples in each.",
+      "source_ids": [
+        "s02:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s02:0",
+        "role": "user",
+        "text": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+        "timestamp": "2026-09-10 13:48",
+        "order": 10
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "residence",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Lives in Sheung Wan.",
+      "source_ids": [
+        "s03:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s03:0",
+        "role": "user",
+        "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+        "timestamp": "2026-09-13 09:49",
+        "order": 20
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Wants a week of simple meal-prep lunches planned.",
+      "source_ids": [
+        "s03:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s03:0",
+        "role": "user",
+        "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+        "timestamp": "2026-09-13 09:49",
+        "order": 20
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s03:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "allergy",
+      "entity": "dairy",
+      "scope": "personal",
+      "text": "Allergic to dairy.",
+      "source_ids": [
+        "s03:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s03:2",
+        "role": "user",
+        "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+        "timestamp": "2026-09-13 09:52",
+        "order": 22
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s03:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "meal_prep_lunches",
+      "scope": "task:s03",
+      "text": "Keep all meal-prep lunches dairy-free.",
+      "source_ids": [
+        "s03:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s03:2",
+        "role": "user",
+        "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+        "timestamp": "2026-09-13 09:52",
+        "order": 22
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons are on Monday evenings.",
+      "source_ids": [
+        "s06:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s06:6",
+        "role": "user",
+        "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+        "timestamp": "2026-09-25 15:21",
+        "order": 56
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "follow_up_meeting",
+      "scope": "task:s06",
+      "text": "Wants any follow-up meeting scheduled after Monday evening piano lessons, noted as a scheduling constraint without making it personal.",
+      "source_ids": [
+        "s06:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s06:6",
+        "role": "user",
+        "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+        "timestamp": "2026-09-25 15:21",
+        "order": 56
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "six_week_project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a six-week project timeline with kickoff, design, build, review, test, and handover, laying out each week with deliverables and a checkpoint.",
+      "source_ids": [
+        "s07:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s07:2",
+        "role": "user",
+        "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+        "timestamp": "2026-09-28 19:10",
+        "order": 60
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "residence",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Lives in a new flat in Tai Po.",
+      "source_ids": [
+        "s07:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s03:0#0"
+      ]
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s07:2",
+        "role": "user",
+        "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+        "timestamp": "2026-09-28 19:10",
+        "order": 60
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "six_week_project_timeline",
+      "scope": "task:s07",
+      "text": "Wants a dependency column added to the six-week project timeline and the critical path flagged.",
+      "source_ids": [
+        "s07:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s07:4",
+        "role": "user",
+        "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+        "timestamp": "2026-09-28 19:13",
+        "order": 62
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "six_week_project_timeline",
+      "scope": "task:s07",
+      "text": "For emails communicating this project timeline, wants a complete, polished draft.",
+      "source_ids": [
+        "s07:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s07:4",
+        "role": "user",
+        "text": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+        "timestamp": "2026-09-28 19:13",
+        "order": 62
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+      "source_ids": [
+        "s09:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s06:6#0"
+      ]
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s09:0",
+        "role": "user",
+        "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+        "timestamp": "2026-10-11 15:38",
+        "order": 78
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "complaint_email",
+      "scope": "task:s09",
+      "text": "Wants help writing a polite complaint email objecting to the piano lesson schedule change without sounding rude, including structure.",
+      "source_ids": [
+        "s09:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s09:0",
+        "role": "user",
+        "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+        "timestamp": "2026-10-11 15:38",
+        "order": 78
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s09:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "temporary_location",
+      "entity": "osaka",
+      "scope": "event:s09:2",
+      "text": "Will be in Osaka for a training course until October 17.",
+      "source_ids": [
+        "s09:2"
+      ],
+      "since": null,
+      "until": "2026-10-17",
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s09:2",
+        "role": "user",
+        "text": "That structure makes sense. I also need to mention that I'll be in Osaka for a training course until October 17. On my way back, a street band called Lunbrel was playing outside the station, so I got distracted.",
+        "timestamp": "2026-10-11 15:38",
+        "order": 80
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "diet",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Eats fish but no other meat.",
+      "source_ids": [
+        "s11:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s01:4#0"
+      ]
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s11:2",
+        "role": "user",
+        "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+        "timestamp": "2026-10-24 09:21",
+        "order": 98
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Trip is two or three days; wants easy snack ideas that fit the fish-but-no-other-meat diet.",
+      "source_ids": [
+        "s11:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s11:2",
+        "role": "user",
+        "text": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+        "timestamp": "2026-10-24 09:21",
+        "order": 98
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s11:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+      "source_ids": [
+        "s11:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s09:0#0"
+      ]
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s11:4",
+        "role": "user",
+        "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+        "timestamp": "2026-10-24 09:26",
+        "order": 100
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s11:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "packing_list",
+      "scope": "task:s11",
+      "text": "Wants packing kept simple and not overpacked.",
+      "source_ids": [
+        "s11:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s11:4",
+        "role": "user",
+        "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+        "timestamp": "2026-10-24 09:26",
+        "order": 100
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s12:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "employer",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Works at Saltmarsh Digital.",
+      "source_ids": [
+        "s12:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": [
+        "s02:0#0"
+      ]
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s12:2",
+        "role": "user",
+        "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+        "timestamp": "2026-10-30 17:07",
+        "order": 108
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s12:2#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "Wants the one-hour team meeting agenda to feel constructive rather than like a status readout.",
+      "source_ids": [
+        "s12:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s12:2",
+        "role": "user",
+        "text": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+        "timestamp": "2026-10-30 17:07",
+        "order": 108
+      },
+      {
+        "id": "s12:0",
+        "role": "user",
+        "text": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time.",
+        "timestamp": "2026-10-30 17:03",
+        "order": 106
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s12:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "temporary_location",
+      "entity": "shanghai",
+      "scope": "event:s12:6",
+      "text": "Will be in Shanghai for a family wedding until November 5.",
+      "source_ids": [
+        "s12:6"
+      ],
+      "since": null,
+      "until": "2026-11-05",
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s12:6",
+        "role": "user",
+        "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+        "timestamp": "2026-10-30 17:12",
+        "order": 112
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s12:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "team_meeting_agenda",
+      "scope": "task:s12",
+      "text": "The agenda should make clear who covers follow-ups during the Shanghai trip through November 5.",
+      "source_ids": [
+        "s12:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s12:6",
+        "role": "user",
+        "text": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+        "timestamp": "2026-10-30 17:12",
+        "order": 112
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "work_tool",
+      "entity": "self",
+      "scope": "personal",
+      "text": "Uses Tableau for work, having switched from Power BI.",
+      "source_ids": [
+        "s13:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s13:2",
+        "role": "user",
+        "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+        "timestamp": "2026-11-02 16:22",
+        "order": 118
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "budget_template",
+      "scope": "task:s13",
+      "text": "Requests guidance on which columns the budget template should have.",
+      "source_ids": [
+        "s13:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s13:2",
+        "role": "user",
+        "text": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+        "timestamp": "2026-11-02 16:22",
+        "order": 118
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "manager",
+      "entity": "self",
+      "scope": "personal",
+      "text": "New manager is Wei Chen.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "budget_template",
+      "scope": "task:s13",
+      "text": "Wants the budget review to be quick.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "budget_template",
+      "scope": "task:s13",
+      "text": "Wants guidance on handling irregular expenses such as car repairs or annual bills.",
+      "source_ids": [
+        "s13:6"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s13:6",
+        "role": "user",
+        "text": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+        "timestamp": "2026-11-02 16:30",
+        "order": 122
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s14:2#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "schedule",
+      "entity": "running",
+      "scope": "personal",
+      "text": "Runs on Friday mornings instead of Tuesday and Saturday mornings.",
+      "source_ids": [
+        "s14:2"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s14:2",
+        "role": "user",
+        "text": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+        "timestamp": "2026-11-08 19:42",
+        "order": 128
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s14:6#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "status",
+      "entity": "piano",
+      "scope": "personal",
+      "text": "Piano lessons are paused until December 10.",
+      "source_ids": [
+        "s14:6"
+      ],
+      "since": null,
+      "until": "2026-12-10",
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s14:6",
+        "role": "user",
+        "text": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+        "timestamp": "2026-11-08 19:46",
+        "order": 132
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s17:0#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants concise notes for the sprint retrospective.",
+      "source_ids": [
+        "s17:0"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s17:0",
+        "role": "user",
+        "text": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+        "timestamp": "2026-11-23 17:11",
+        "order": 156
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#0",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "status",
+      "entity": "running",
+      "scope": "personal",
+      "text": "Running is paused due to a sprained ankle until November 29.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": "2026-11-29",
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#1",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Wants the retro notes drafted with placeholders.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#2",
+    "atom": {
+      "kind": "user_fact",
+      "subject": "user",
+      "slot": "task_requirement",
+      "entity": "sprint_retrospective_notes",
+      "scope": "task:s17",
+      "text": "Keep personal details out of the retro notes.",
+      "source_ids": [
+        "s17:4"
+      ],
+      "since": null,
+      "until": null,
+      "supersedes": []
+    },
+    "verdict": "supported_at_commit",
+    "reason": "Assistant checked original user evidence, ownership and task scope; task requirements are historical requests, not inferred active obligations or acceptance.",
+    "evidence": [
+      {
+        "id": "s17:4",
+        "role": "user",
+        "text": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+        "timestamp": "2026-11-23 17:16",
+        "order": 160
+      }
+    ],
+    "reviewer": "assistant_offline_not_independent_human"
+  }
+]

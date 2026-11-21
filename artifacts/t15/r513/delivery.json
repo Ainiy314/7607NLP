@@ -1,0 +1,74 @@
+{
+  "status": "technical_complete_candidate_quality_failed",
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 24,
+  "snapshots": 22,
+  "user_source_groups": 83,
+  "seconds": 494.7,
+  "usage": {
+    "calls": 357,
+    "failed_calls": 0,
+    "input": 1166029,
+    "output": 43630,
+    "cache_read": 422272,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.40216470000000004,
+    "cache_adjusted_estimate_usd": 0.27801673200000004,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "item_counts": {
+    "committed": 137,
+    "pending": 4
+  },
+  "group_counts": {
+    "split": 81,
+    "pending": 2
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_review": 138,
+    "atomic_coverage": 83,
+    "atomic_repair": 7,
+    "probe": 28,
+    "atomic_supplement": 1
+  },
+  "technical_pass": true,
+  "frozen_identity_verified_at_completion": true,
+  "audit_counts": {
+    "supported_at_commit": 133,
+    "uncertain_modality": 1,
+    "uncertain_evidence_attribution": 1,
+    "uncertain_reference_and_slot": 1,
+    "incorrect_current_state_slot": 1
+  },
+  "assistant_audited_commits": 137,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "human_full_run_reviews_completed": 0,
+  "failed_required_targets": [
+    "original_deadline_replacement",
+    "friday_course_update_at_c2",
+    "current_residence_preserved",
+    "useful_source_coverage",
+    "zero_uncertain_or_wrong_commits"
+  ],
+  "old_scores_preserved": true,
+  "ambiguous_question_not_rescored": true,
+  "ordinary_item_failures_continued": true,
+  "no_midrun_changes": true,
+  "no_additional_api_calls_for_audit": true,
+  "no_auto_rerun": true,
+  "original_package_total": {
+    "responses": 1006,
+    "estimated_usd": 0.984642,
+    "cap_responses": 1400,
+    "cap_usd": 5
+  },
+  "remaining_formal_requirements": [
+    "20 complete-run human checks and agreed method coverage; no T13 prerequisite for this candidate verification"
+  ]
+}

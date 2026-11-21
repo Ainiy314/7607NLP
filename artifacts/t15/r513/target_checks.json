@@ -1,0 +1,15 @@
+{
+  "complete_execution": true,
+  "pending_does_not_block_later_updates": true,
+  "original_deadline_replacement": false,
+  "friday_course_update_at_c2": false,
+  "current_residence_preserved": false,
+  "diet_update_and_independent_allergy": true,
+  "employer_manager_tool_updates": true,
+  "travel_expired_at_c3": true,
+  "running_override_and_expiry": true,
+  "piano_pause_through_dec10": true,
+  "piano_base_resumes_dec11": true,
+  "useful_source_coverage": false,
+  "zero_uncertain_or_wrong_commits": false
+}

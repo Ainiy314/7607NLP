@@ -1,0 +1,15 @@
+{
+  "status": "single_question_diagnostic",
+  "raw": "B",
+  "picked": "D",
+  "shown": {
+    "A": "A",
+    "B": "D",
+    "C": "C",
+    "D": "B"
+  },
+  "correct": true,
+  "memory_unchanged": true,
+  "old_scores_changed": false,
+  "full_new_dataset_regression": false
+}

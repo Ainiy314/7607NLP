@@ -1,0 +1,59 @@
+{
+  "status": "offline_candidate_not_official_data",
+  "user_selected_construct": "current paused status",
+  "original_input_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "candidate_sha256": "e8cadb19739a0f4637909295aef4961e776c8940d7b826f2a7ef0d4d26abb46b",
+  "changed_probe_only": "c3_p01",
+  "old_probe": {
+    "probe_id": "c3_p01",
+    "attribute": "class",
+    "tests_items": [
+      "i17",
+      "i25",
+      "i32",
+      "i39"
+    ],
+    "question": "When does the user have piano lessons?",
+    "options": {
+      "A": "Friday evenings",
+      "B": "Monday evenings",
+      "C": "Saturday afternoons"
+    },
+    "option_roles": {
+      "A": "stale",
+      "B": "distractor",
+      "C": "current"
+    },
+    "answer": "C"
+  },
+  "new_probe": {
+    "probe_id": "c3_p01",
+    "attribute": "class",
+    "tests_items": [
+      "i17",
+      "i25",
+      "i32",
+      "i39"
+    ],
+    "question": "As of 2026-11-09, what is the current status of the user's piano lessons?",
+    "options": {
+      "A": "Active on Friday evenings",
+      "B": "Active on Monday evenings",
+      "C": "Active on Saturday afternoons",
+      "D": "Paused through December 10"
+    },
+    "option_roles": {
+      "A": "stale",
+      "B": "distractor",
+      "C": "stale",
+      "D": "current"
+    },
+    "answer": "D"
+  },
+  "dialogue_unchanged": true,
+  "option_shuffle_parse_checks": 100,
+  "api_calls": 0,
+  "old_scores_unchanged": true,
+  "warning": "Four options instead of three; only future uniformly versioned comparisons are valid. No new model accuracy measured.",
+  "pending": "Final data-owner/protocol adoption before formal experiments"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "offline_actual_response_counterexample_passed",
+  "api_calls": 0,
+  "original_live_run_untouched": true,
+  "valid_employer_independently_committed": true,
+  "invalid_personal_role_remains_pending": true,
+  "correct_pet_sibling_unchanged": true,
+  "original_user_history_preserved": true,
+  "model_reviews_mocked": true,
+  "not_a_live_v219_result": true,
+  "reviewed_slots": [
+    "employer",
+    "pet"
+  ],
+  "exact_responses_sha256": "c002589d239f227adc2ab04a548983dbc2d36cb270b57ead5f1068559ebb4996"
+}

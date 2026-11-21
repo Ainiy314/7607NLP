@@ -1,0 +1,37 @@
+[
+  {
+    "id": "deadline_identity",
+    "kind": "method_failure",
+    "sources": [
+      "s06:2",
+      "s08:0"
+    ],
+    "finding": "Deadline update follows interaction scope rather than stable work-project identity; old22October remains beside1November.",
+    "next": "Test an evidence-grounded old-date correction link; never merge unrelated projects merely because the user has a new task."
+  },
+  {
+    "id": "c3_p01",
+    "kind": "question_status_ambiguity",
+    "now": "2026-11-09",
+    "sources": [
+      "s11:4",
+      "s13:8",
+      "s14:6"
+    ],
+    "finding": "Piano paused through10December, while question asks when lessons occur and all choices are weekdays; gold is Saturday. Regular schedule and current active state are conflated.",
+    "next": "Propose a separate data version with an explicit usual-schedule question or a current-status question including paused; no retrospective rescore."
+  },
+  {
+    "id": "coverage",
+    "kind": "method_failure",
+    "finding": "11source groups pending; several useful questions dismissed as not facts, including training intensity, weather gear and moving logistics. Current mechanism does not reliably preserve all useful requests."
+  },
+  {
+    "id": "work_activity",
+    "kind": "schema_gap",
+    "sources": [
+      "s04:2"
+    ],
+    "finding": "Forecasting demand is a work activity, not a stated job title; guard correctly refuses role but no suitable work-activity atom is retained."
+  }
+]

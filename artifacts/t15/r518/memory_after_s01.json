@@ -1,0 +1,5 @@
+{
+  "USER.md": "# Atomic sourced user facts\n- [user_fact; user/answer_style/self; scope=personal; sources=s01:0] Prefers answers as short bullet points.\n- [user_fact; user/diet/self; scope=personal; sources=s01:4] Vegetarian; avoids meat and fish.\n",
+  "memory/MEMORY.md": "# Scoped task requirements and history\n- [user_fact; user/source_note/source_s01_0; scope=history:s01:0; sources=s01:0] User source note [recorded=2026-09-07 14:02]: I want a four-week 10k training plan.\n- [user_fact; user/task_requirement/self; scope=task:s01; sources=s01:2] Weekly layout for the four-week 10k training plan with rest days marked.\n- [user_fact; user/task_requirement/self; scope=task:s01; sources=s01:4] Keep any fueling notes simple.\n- [user_fact; user/task_requirement/self; scope=task:s01; sources=s01:6] Asked what the hard sessions should feel like.\n- [user_fact; user/task_requirement/self; scope=task:s01; sources=s01:8] Add a final race-week checklist.\n",
+  "SOUL.md": ""
+}

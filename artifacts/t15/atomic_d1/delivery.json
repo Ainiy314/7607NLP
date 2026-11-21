@@ -1,0 +1,42 @@
+{
+  "status": "completed_with_target_failures",
+  "selected_messages": 20,
+  "usage": {
+    "calls": 77,
+    "failed_calls": 0,
+    "input": 119717,
+    "output": 8401,
+    "cache_read": 28928,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.045996300000000004,
+    "cache_adjusted_estimate_usd": 0.037491468,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "items": {
+    "committed": 35,
+    "pending": 56
+  },
+  "pending_reasons": {
+    "Atom must cite its owning source message": 46,
+    "Employer affiliation and trips require explicit event/history scope": 1,
+    "Acceptance requires both roles; semantics must also be reviewed": 5,
+    "Explicit scope identifier required": 2,
+    "Old/same-order conflicting evidence cannot replace accepted atom": 2
+  },
+  "confirmed_scope_errors": [
+    "s02:0#3",
+    "s07:4#1"
+  ],
+  "no_truncations": true,
+  "production_version": "atomic-memory-v2",
+  "code_hashes_matched_before_followup": true,
+  "formal_acceptance": false,
+  "reviewer": "assistant_offline_not_independent_human",
+  "findings": [
+    "Model extracted other same-session turns despite owner instruction; 46 children rejected.",
+    "Task email request became personal answer_style and replaced the short-reply default.",
+    "Task requirements shared one key and could overwrite independent requirements.",
+    "Role scope invalid and travel scope syntax invalid caused omissions."
+  ]
+}

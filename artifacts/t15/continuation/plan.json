@@ -1,0 +1,60 @@
+{
+  "status": "prepared_awaiting_continuation_authorization",
+  "initial_version": "atomic-memory-v2.13",
+  "user": "dev_002",
+  "system": "revise_merge_atoms",
+  "workers": 1,
+  "initial_replay": 515,
+  "scope": "Offline repair, separately frozen full development replays until technical+quality pass or aggregate ceiling. No automatic per-version scope expansion.",
+  "total_max_usd": 5,
+  "total_max_responses": 5000,
+  "prior_usage": {
+    "responses": 1546,
+    "estimated_usd": 1.5702996000000007,
+    "cap_responses": 1800,
+    "cap_usd": 5
+  },
+  "fixed_inputs": {
+    "data/dev/dev_002.json": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+    "config/prices.json": "5e69cd17409f275ffeacae2a54f51320050b578312baf808186a1c06215b56e8"
+  },
+  "quality_gates": [
+    "Audit every committed atom: zero confirmed unsupported and zero unaudited/uncertain commits",
+    "Residence, employer, manager, tool, diet, course and running updates retained; old-value replacement checked separately",
+    "Original-project deadline replaced without deleting independent allergy",
+    "Pause/expiry override base schedule correctly; due date does not imply project completion",
+    "Useful user requests represented; clear required updates not left pending; pending drafts do not block later updates"
+  ],
+  "technical_gates": [
+    "All17 sessions,5 checkpoints,28 answers,22 snapshots,83 user-source groups accounted for",
+    "Exact original input and frozen code hashes; full ledger reconciliation; no future/gold evidence"
+  ],
+  "initial_fix": "Exact dated source-note rescue for omitted non-question facts; preserve qualifiers rather than invent precise dates or free-calendar status.",
+  "initial_full_scope": {
+    "sessions": 17,
+    "user_sources": 83,
+    "checkpoints": 5,
+    "questions": 28,
+    "snapshots": 22
+  },
+  "expected_first_full": {
+    "responses": [
+      370,
+      500
+    ],
+    "uncached_estimate_usd": [
+      0.5,
+      0.9
+    ],
+    "not_guaranteed": true
+  },
+  "stop": "Stop paid work at candidate technical+quality pass, totalUSD5/5000 responses, unrecoverable service/program error or user stop. Ordinary item failures continue to end of run.",
+  "iteration": "After a failed complete audit, offline repair and a new frozen candidate may be run within the SAME envelope without another version-specific approval, only if user explicitly authorizes this continuation.",
+  "no_midrun_changes": true,
+  "no_data_or_gold_revision": true,
+  "no_official_test_set": true,
+  "no_other_users": true,
+  "no_human_signoff_substitution": true,
+  "human_full_run_reviews_remain": 20,
+  "formal_acceptance": "Technical pass does not waive20 human full-run reviews or final protocol coverage. No more paid iterations just because human signatures are missing."
+}

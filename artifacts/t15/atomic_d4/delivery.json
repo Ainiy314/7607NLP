@@ -1,0 +1,125 @@
+{
+  "status": "completed_with_coverage_failure",
+  "schema": "atomic-memory-v2.3",
+  "usage": {
+    "calls": 85,
+    "failed_calls": 0,
+    "input": 157542,
+    "output": 11632,
+    "cache_read": 55296,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.061221,
+    "cache_adjusted_estimate_usd": 0.044963976,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "selected_sources": 20,
+  "completed_sources": 20,
+  "date_snapshots": 4,
+  "api_errors": 0,
+  "truncated_responses": 0,
+  "hashes_unchanged": true,
+  "items": {
+    "committed": 42,
+    "pending": 2
+  },
+  "pending_items": [
+    {
+      "item_id": "s01:4#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User avoids meat.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Food constraint needs ingredient identity and no task/presentation requirement; split independently",
+      "classification": "invalid_structure_and_semantically_redundant_diet_reencoding"
+    },
+    {
+      "item_id": "s01:4#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "self",
+        "scope": "personal",
+        "text": "User avoids fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Food constraint needs ingredient identity and no task/presentation requirement; split independently",
+      "classification": "invalid_structure_and_semantically_redundant_diet_reencoding"
+    }
+  ],
+  "unreviewed_items": 0,
+  "selected_group_counts": {
+    "split": 19,
+    "pending": 1
+  },
+  "pending_semantic_uncertainty_items": 0,
+  "pending_redundant_invalid_items": 2,
+  "coverage_gaps": [
+    {
+      "source_id": "s13:6",
+      "text": "How should I handle irregular expenses like car repairs or annual bills?",
+      "disposition": "Detected and pending, not committed, not silently certified complete",
+      "root_cause": "Extractor reason treats a request as not a stored fact, despite scoped task_requirement supporting original requests. Coverage detects but cannot append atoms under this frozen protocol."
+    }
+  ],
+  "audit_counts": {
+    "supported_at_commit": 42
+  },
+  "confirmed_unsupported_commits": 0,
+  "uncertain_commits": 0,
+  "audit_authority": "assistant_only_not_independent_human",
+  "phase_counts": {
+    "extract": 20,
+    "coverage": 20,
+    "review": 42,
+    "repair": 3
+  },
+  "replacement_summary": {
+    "personal_attribute_replacements": 5,
+    "details": [
+      "Sheung Wan -> Tai Po",
+      "Northwind -> Saltmarsh",
+      "vegetarian -> fish/no other meat",
+      "piano Monday -> Friday",
+      "piano Friday -> Saturday"
+    ],
+    "limitations": "Original Tue/Sat running base and old manager/tool not separately present in selected20, so no full prior-history replacement claim."
+  },
+  "target_results": {
+    "execution": "passed",
+    "Tai_Po_residence": "passed",
+    "first_week_not_role": "passed",
+    "coverage_detection": "passed",
+    "coverage_completeness": "failed_missing_irregular_expense_request",
+    "diet_allergy": "passed",
+    "project_email_scope": "passed",
+    "employer_manager_tool": "passed",
+    "piano_schedule_and_pause_resume": "passed",
+    "running_pause_resume": "passed_on_selected_inputs",
+    "trip_expiry": "passed",
+    "committed_atom_audit": "passed_assistant_audit_only"
+  },
+  "diagnostic_pass": false,
+  "formal_acceptance": false,
+  "full_regression": false,
+  "no_additional_batch": true,
+  "conclusion": "Execution and sampled commit safety improved; useful-request coverage still fails the unchanged frozen gate. No automatic rerun or budget transfer."
+}

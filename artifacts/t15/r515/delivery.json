@@ -1,0 +1,94 @@
+{
+  "status": "full_replay_complete_quality_failed_source_note_review_and_recovery",
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "sessions": 17,
+  "user_sources": 83,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 27,
+  "snapshots": 22,
+  "seconds": 528.6,
+  "usage": {
+    "calls": 376,
+    "failed_calls": 0,
+    "input": 1353360,
+    "output": 53948,
+    "cache_read": 551552,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.4707455999999995,
+    "cache_adjusted_estimate_usd": 0.3085893119999998,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "audit_counts": {
+    "supported_at_commit": 149
+  },
+  "assistant_reviewed_commits": 149,
+  "confirmed_incorrect_commits": 0,
+  "uncertain_commits": 0,
+  "confirmed_omitted_source_units": 2,
+  "item_counts": {
+    "committed": 149,
+    "pending": 6
+  },
+  "group_counts": {
+    "split": 80,
+    "pending": 3
+  },
+  "remaining_issues": [
+    {
+      "id": "quoted_evidence_wrongly_rejected",
+      "sources": [
+        "s08:2",
+        "s14:2"
+      ],
+      "finding": "The model review mistakes program-generated exact historical quotations for prohibited extraction proposals. The literal source/recorded timestamp/history scope remain independently verifiable; old rejected outputs stay rejected."
+    },
+    {
+      "id": "coverage_schema_blocks_safe_recovery",
+      "sources": [
+        "s16:2"
+      ],
+      "finding": "Weekday-off planning constraint was rejected as a bundled task input, then invalid coverage row links prevent source-unit recovery."
+    },
+    {
+      "id": "coverage_context_leak",
+      "sources": [
+        "s17:6"
+      ],
+      "finding": "Existing placeholders request is stored; judge incorrectly requires an earlier ankle fact from reference context."
+    },
+    {
+      "id": "original_question_ambiguity",
+      "sources": [
+        "s14:6"
+      ],
+      "finding": "Only wrong official item still lacks a paused option. Score27/28 unchanged."
+    }
+  ],
+  "old_scores_and_failed_reviews_preserved": true,
+  "human_full_run_reviews": 0,
+  "aggregate_envelope_usage": {
+    "responses": 1922,
+    "estimated_usd": 2.0410452,
+    "trial_receipts": [
+      {
+        "replay": 515,
+        "usage": {
+          "calls": 376,
+          "failed_calls": 0,
+          "input": 1353360,
+          "output": 53948,
+          "cache_read": 551552,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.4707455999999995,
+          "cache_adjusted_estimate_usd": 0.3085893119999998,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-21",
+  "source_filename": "T15_20轮完整审核结果_Miao_Zihan.csv",
+  "source_sha256": "6f282b8077d016bf2499778b9224a5e6f9db5f0fa040dc2bf23784c1a134c19a",
+  "blank_template_sha256": "1b7d66dd49f41b142205eaf6ed25d6f200ba7f3816e618b3d48b03882b66e56e",
+  "rows": 20,
+  "completed_human_reviews": 20,
+  "reviewers": {
+    "Miao Zihan": 20
+  },
+  "verdicts": {
+    "不通过": 20
+  },
+  "judgments_preserved_verbatim": true,
+  "assistant_judgments_not_overwritten": true,
+  "formal_acceptance": false,
+  "note": "Human conclusions imported, not independently adjudicated. r522 human verdict disagrees with prior assistant candidate pass; no automatic T15 acceptance."
+}

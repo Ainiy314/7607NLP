@@ -1,0 +1,1958 @@
+[
+  {
+    "item_id": "s01:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s01:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#6",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#7",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:0#8",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:8#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s02:8#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s03:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:4#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s04:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:4#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:6#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s05:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#6",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#7",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:2#8",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s06:6#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:0#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:4#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:6#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s07:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:4#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:6#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s08:8#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s09:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#1",
+    "verdict": "incorrect_scope_or_modality",
+    "reason": "Picnic-specific other-diner/menu separation clause stored with personal scope",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:2#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s10:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s11:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s12:8#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:6#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s13:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:2#0",
+    "verdict": "incorrect_scope_or_modality",
+    "reason": "Can stay open strengthened into Saturday is now open",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s14:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s15:8#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:0#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:0#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:2#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:2#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:2#5",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:6#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:6#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s16:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:0#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:0#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:0#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:2#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:2#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:2#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:4#4",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:6#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:6#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:8#0",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:8#1",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:8#2",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  },
+  {
+    "item_id": "s17:8#3",
+    "verdict": "supported_at_commit",
+    "reason": "Assistant read original sources and bounded referent context; literal notes independently checked as historical utterances only",
+    "reviewer": "assistant_not_independent_human"
+  }
+]

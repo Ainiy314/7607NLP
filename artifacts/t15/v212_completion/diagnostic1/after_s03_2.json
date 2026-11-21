@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/allergy/dairy; scope=personal; sources=s03:2] User is allergic to dairy.\n",
+  "memory": "# Scoped task requirements and history\n- [user_fact; user/task_requirement/meal_prep_lunches; scope=task:s03:0; sources=s03:2] Keep all meal-prep lunches dairy-free.\n"
+}

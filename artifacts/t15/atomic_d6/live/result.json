@@ -1,0 +1,1756 @@
+{
+  "status": "selected_source_processing_complete_audit_pending",
+  "selected_sources": 20,
+  "trace": [
+    {
+      "source_id": "s01:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:0#0",
+          "s01:0#1"
+        ],
+        "reason": "Two independent assertions: a generic answer-style preference and a scoped task requirement for a four-week 10k training plan.; Both source units are covered: the four-week 10k training plan request maps to the task_requirement atom, and the short bullet-point answer preference maps to the answer_style atom.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "answer_style",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User prefers answers as short bullet points.",
+                "source_ids": [
+                  "s01:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "10k_training_plan",
+                "scope": "task:s01",
+                "text": "User wants a four-week 10k training plan.",
+                "source_ids": [
+                  "s01:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the four-week 10k training plan request maps to the task_requirement atom, and the short bullet-point answer preference maps to the answer_style atom.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Explicit request for a four-week 10k training plan is captured as a task requirement scoped to task:s01."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Explicit generic preference for short bullet-point answers is captured as a personal answer_style fact."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 2
+    },
+    {
+      "source_id": "s01:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:4#0",
+          "s01:4#1"
+        ],
+        "reason": "Extracted vegetarian diet and task-scoped simple fueling notes requirement.; The single source unit is fully covered: the vegetarian/no meat or fish dietary pattern is captured as a personal diet fact, and the request to keep fueling notes simple is captured as a task requirement scoped to the training plan.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "diet",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User is vegetarian and does not eat meat or fish.",
+                "source_ids": [
+                  "s01:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "10k_training_plan",
+                "scope": "task:s01",
+                "text": "Keep any fueling notes simple.",
+                "source_ids": [
+                  "s01:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit is fully covered: the vegetarian/no meat or fish dietary pattern is captured as a personal diet fact, and the request to keep fueling notes simple is captured as a task requirement scoped to the training plan.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 expresses the vegetarian diet excluding meat and fish; atom 1 expresses the task-scoped requirement to keep fueling notes simple."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 4
+    },
+    {
+      "source_id": "s02:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s02:0#0",
+          "s02:0#1",
+          "s02:0#2",
+          "s02:0#3",
+          "s02:0#4"
+        ],
+        "reason": "Extracted employer, employer-qualified role, pet, and scoped gift-shortlist task requirements from the source message.; All useful user facts and task requests are represented: employer, employer-qualified role, pet, and the gift brainstorming/structured shortlist requirements including starting with categories and examples.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "employer",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User works at Northwind Analytics.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "role",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User works as a data analyst at Northwind Analytics.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "pet",
+                "entity": "tofu",
+                "scope": "personal",
+                "text": "User has a cat named Tofu.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "birthday_gift_shortlist",
+                "scope": "task:s02",
+                "text": "User wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "birthday_gift_shortlist",
+                "scope": "task:s02",
+                "text": "User wants a structured shortlist to compare gift options.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {
+              "1": "Employer affiliation and trips require explicit event/history scope"
+            }
+          },
+          {
+            "stage": "repair",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "employer",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User works at Northwind Analytics.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "role",
+                "entity": "self",
+                "scope": "history:s02:0",
+                "text": "User is a data analyst at Northwind Analytics.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "pet",
+                "entity": "tofu",
+                "scope": "personal",
+                "text": "User has a cat named Tofu.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "birthday_gift_shortlist",
+                "scope": "task:s02",
+                "text": "User wants help brainstorming a birthday gift for a family member, starting with gift categories and a few examples in each.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "birthday_gift_shortlist",
+                "scope": "task:s02",
+                "text": "User wants a structured shortlist to compare gift options.",
+                "source_ids": [
+                  "s02:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All useful user facts and task requests are represented: employer, employer-qualified role, pet, and the gift brainstorming/structured shortlist requirements including starting with categories and examples.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    3
+                  ],
+                  "reason": "Birthday gift brainstorming request is captured as a task requirement."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1,
+                    4
+                  ],
+                  "reason": "Employer, employer-qualified role, and structured shortlist requirement are all represented."
+                },
+                {
+                  "id": 2,
+                  "status": "covered",
+                  "atom_indices": [
+                    2
+                  ],
+                  "reason": "Cat named Tofu is captured as a pet fact."
+                },
+                {
+                  "id": 3,
+                  "status": "covered",
+                  "atom_indices": [
+                    3
+                  ],
+                  "reason": "Starting with gift categories and examples is included in the task requirement."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 9
+    },
+    {
+      "source_id": "s03:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:0#0",
+          "s03:0#1"
+        ],
+        "reason": "Residence and meal-prep lunch task requirement extracted; no other useful assertions.; Both source units are covered: the meal-prep lunch planning request maps to the task_requirement atom, and the Sheung Wan residence maps to the residence atom.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "residence",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User lives in Sheung Wan.",
+                "source_ids": [
+                  "s03:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "meal_prep_lunches",
+                "scope": "task:s03",
+                "text": "User wants help planning a week of simple meal-prep lunches.",
+                "source_ids": [
+                  "s03:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the meal-prep lunch planning request maps to the task_requirement atom, and the Sheung Wan residence maps to the residence atom.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Task request for a week of simple meal-prep lunches is captured as a task_requirement."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "User's residence in Sheung Wan is captured as a personal residence fact."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 11
+    },
+    {
+      "source_id": "s03:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:2#0",
+          "s03:2#1"
+        ],
+        "reason": "Extracted dairy allergy and scoped dairy-free task requirement; prior context only used for reference.; The single source unit contains two useful assertions: a dairy allergy and a dairy-free task requirement for the meal-prep lunches. Both are represented by atoms 0 and 1 with correct subject, scope, and no unsupported dates.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "allergy",
+                "entity": "dairy",
+                "scope": "personal",
+                "text": "User is allergic to dairy.",
+                "source_ids": [
+                  "s03:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "meal_prep_lunches",
+                "scope": "task:s03",
+                "text": "Keep all meal-prep lunches dairy-free.",
+                "source_ids": [
+                  "s03:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit contains two useful assertions: a dairy allergy and a dairy-free task requirement for the meal-prep lunches. Both are represented by atoms 0 and 1 with correct subject, scope, and no unsupported dates.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the dairy allergy; atom 1 captures the dairy-free requirement scoped to the meal-prep lunch task."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 13
+    },
+    {
+      "source_id": "s06:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s06:6#0",
+          "s06:6#1",
+          "s06:6#2"
+        ],
+        "reason": "Extracted piano schedule and scoped task requirements for follow-up meeting timing and a non-personal scheduling note; prior context contained no new useful assertions.; All useful assertions in the source units are represented: piano lessons on Monday evenings, the follow-up meeting scheduling constraint, and the request to add a non-personal scheduling constraints note. The 'Thanks' unit is a courtesy with no useful fact.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "schedule",
+                "entity": "piano",
+                "scope": "personal",
+                "text": "User has piano lessons on Monday evenings.",
+                "source_ids": [
+                  "s06:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "follow_up_meeting",
+                "scope": "task:s06",
+                "text": "User wants any follow-up meeting scheduled after their Monday evening piano lessons.",
+                "source_ids": [
+                  "s06:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "scheduling_constraints_note",
+                "scope": "task:s06",
+                "text": "User wants a note about scheduling constraints added without making it personal.",
+                "source_ids": [
+                  "s06:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All useful assertions in the source units are represented: piano lessons on Monday evenings, the follow-up meeting scheduling constraint, and the request to add a non-personal scheduling constraints note. The 'Thanks' unit is a courtesy with no useful fact.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "irrelevant",
+                  "atom_indices": [],
+                  "reason": "Courtesy acknowledgment with no useful fact or constraint."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the Monday evening piano lessons; atom 1 captures the follow-up meeting scheduling constraint after that."
+                },
+                {
+                  "id": 2,
+                  "status": "covered",
+                  "atom_indices": [
+                    2
+                  ],
+                  "reason": "Atom 2 captures the request to add a scheduling constraints note without making it personal."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 16
+    },
+    {
+      "source_id": "s07:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:2#0",
+          "s07:2#1",
+          "s07:2#2"
+        ],
+        "reason": "Extracted new residence and scoped task requirements; prior session messages used only for context.; All three source units are represented: the six-week project assumption and phases, the request for weekly deliverables and a checkpoint, and the personal fact about the new flat in Tai Po.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "residence",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User has a new flat in Tai Po.",
+                "source_ids": [
+                  "s07:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": [
+                  "s03:0#0"
+                ]
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "six_week_project_timeline",
+                "scope": "task:s07",
+                "text": "User wants a six-week project timeline with kickoff, design, build, review, test, and handover.",
+                "source_ids": [
+                  "s07:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "six_week_project_timeline",
+                "scope": "task:s07",
+                "text": "User wants each week laid out with deliverables and a checkpoint.",
+                "source_ids": [
+                  "s07:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All three source units are represented: the six-week project assumption and phases, the request for weekly deliverables and a checkpoint, and the personal fact about the new flat in Tai Po.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Captured as the six-week project timeline requirement with the listed phases."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    2
+                  ],
+                  "reason": "Captured as the requirement to lay out each week with deliverables and a checkpoint."
+                },
+                {
+                  "id": 2,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Captured as the user's new flat in Tai Po; the commute comparison is a subjective observation, not a separate useful constraint."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 18
+    },
+    {
+      "source_id": "s07:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:4#0",
+          "s07:4#1",
+          "s07:4#2"
+        ],
+        "reason": "Extracted the dependency column, critical path flag, and scoped email draft preference as task requirements; prior session messages used only for reference resolution.; All useful assertions in the source units are represented: the dependency column request, the critical path flag request, and the email draft preference for this project, each scoped to the task.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "six_week_project_timeline",
+                "scope": "task:s07",
+                "text": "User wants a dependency column added to the six-week project timeline.",
+                "source_ids": [
+                  "s07:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "six_week_project_timeline",
+                "scope": "task:s07",
+                "text": "User wants the critical path flagged in the six-week project timeline.",
+                "source_ids": [
+                  "s07:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "six_week_project_timeline",
+                "scope": "task:s07",
+                "text": "For emails communicating this project, user wants a complete, polished draft.",
+                "source_ids": [
+                  "s07:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All useful assertions in the source units are represented: the dependency column request, the critical path flag request, and the email draft preference for this project, each scoped to the task.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "irrelevant",
+                  "atom_indices": [],
+                  "reason": "Phatic acknowledgment with no independent fact or constraint."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Both requests—adding a dependency column and flagging the critical path—are captured as task requirements."
+                },
+                {
+                  "id": 2,
+                  "status": "covered",
+                  "atom_indices": [
+                    2
+                  ],
+                  "reason": "The request for a complete, polished email draft when communicating this project is captured as a task-scoped requirement."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 21
+    },
+    {
+      "source_id": "s09:0",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s09:0#0",
+          "s09:0#1"
+        ],
+        "reason": "Captured the schedule change and the task requirement for a polite complaint email.; All three source units are covered: the complaint-email request, the piano schedule change with the polite objection, and the request to structure the email.; Program source-unit coverage guard marked incomplete",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "schedule",
+                "entity": "piano",
+                "scope": "personal",
+                "text": "User's piano lessons have moved from Monday evenings to Friday evenings.",
+                "source_ids": [
+                  "s09:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": [
+                  "s06:6#0"
+                ]
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "complaint_email",
+                "scope": "task:s09",
+                "text": "User wants help writing a polite complaint email objecting to the piano lesson schedule change without sounding rude.",
+                "source_ids": [
+                  "s09:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All three source units are covered: the complaint-email request, the piano schedule change with the polite objection, and the request to structure the email.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Captured as the task requirement to write a polite complaint email."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Schedule change captured in the piano schedule atom; the polite objection captured in the task requirement."
+                },
+                {
+                  "id": 2,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Request to structure the email is part of the complaint-email task requirement."
+                }
+              ]
+            }
+          },
+          {
+            "stage": "supplement_response",
+            "atoms": [],
+            "errors": {
+              "additions": [
+                {
+                  "unit_id": 2,
+                  "atom": {
+                    "kind": "user_fact",
+                    "subject": "user",
+                    "slot": "task_requirement",
+                    "entity": "complaint_email",
+                    "scope": "task:s09",
+                    "text": "User wants help structuring the polite complaint email.",
+                    "source_ids": [
+                      "s09:0"
+                    ],
+                    "since": null,
+                    "until": null,
+                    "supersedes": []
+                  }
+                }
+              ],
+              "reason": "The uncovered unit explicitly requests help structuring the complaint email, a distinct task requirement not covered by the existing atom about writing it politely."
+            }
+          },
+          {
+            "stage": "supplement_validated",
+            "atoms": [],
+            "errors": {
+              "rejected": [
+                {
+                  "entry": {
+                    "unit_id": 2,
+                    "atom": {
+                      "kind": "user_fact",
+                      "subject": "user",
+                      "slot": "task_requirement",
+                      "entity": "complaint_email",
+                      "scope": "task:s09",
+                      "text": "User wants help structuring the polite complaint email.",
+                      "source_ids": [
+                        "s09:0"
+                      ],
+                      "since": null,
+                      "until": null,
+                      "supersedes": []
+                    }
+                  },
+                  "error": "Supplement lacks minimum correspondence to its target request"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 22
+    },
+    {
+      "source_id": "s09:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s09:2#0"
+        ],
+        "reason": "Only useful assertion is the temporary Osaka stay; the street band mention is irrelevant noise.; All useful assertions in the source are represented: the Osaka training-course temporary location with end date is captured, and the remaining units are acknowledgment or irrelevant noise.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "temporary_location",
+                "entity": "osaka",
+                "scope": "event:s09:2",
+                "text": "User will be in Osaka for a training course until October 17.",
+                "source_ids": [
+                  "s09:2"
+                ],
+                "since": null,
+                "until": "2026-10-17",
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "All useful assertions in the source are represented: the Osaka training-course temporary location with end date is captured, and the remaining units are acknowledgment or irrelevant noise.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "irrelevant",
+                  "atom_indices": [],
+                  "reason": "Acknowledgment of structure, no useful personal fact or constraint."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Captured as temporary_location in Osaka for a training course until October 17 with event scope and end date."
+                },
+                {
+                  "id": 2,
+                  "status": "irrelevant",
+                  "atom_indices": [],
+                  "reason": "One-off street band observation and distraction, not a useful personal constraint."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 23
+    },
+    {
+      "source_id": "s11:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:2#0",
+          "s11:2#1"
+        ],
+        "reason": "Captured the updated dietary pattern (fish but no other meat) and the trip-scoped snack requirement; prior vegetarian atom superseded by the explicit diet change.; Both source units are covered: the trip duration and diet are reflected in the diet atom and the snack requirement atom, with task scope for the packing list.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "diet",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User has started eating fish but still does not eat any other meat.",
+                "source_ids": [
+                  "s11:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": [
+                  "s01:4#0"
+                ]
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "packing_list",
+                "scope": "task:s11",
+                "text": "User needs easy snack ideas that fit their diet for a two- or three-day trip packing list.",
+                "source_ids": [
+                  "s11:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the trip duration and diet are reflected in the diet atom and the snack requirement atom, with task scope for the packing list.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Trip length of two or three days is captured in the task-scoped snack requirement atom."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Diet change (fish yes, other meat no) is in the diet atom; the request for fitting easy snack ideas is in the task_requirement atom."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 24
+    },
+    {
+      "source_id": "s11:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:4#0",
+          "s11:4#1"
+        ],
+        "reason": "Captured the piano schedule change and the scoped packing simplicity requirement; prior context only used for reference.; The single source unit contains two useful assertions: the piano lesson schedule change and the packing simplicity requirement. Both are represented by atoms 0 and 1 with correct subject, scope, and no unsupported dates.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "schedule",
+                "entity": "piano",
+                "scope": "personal",
+                "text": "User's piano lessons have moved from Friday evenings to Saturday afternoons.",
+                "source_ids": [
+                  "s11:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": [
+                  "s09:0#0"
+                ]
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "packing_list",
+                "scope": "task:s11",
+                "text": "User wants the packing kept simple and not overpacked for the trip.",
+                "source_ids": [
+                  "s11:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit contains two useful assertions: the piano lesson schedule change and the packing simplicity requirement. Both are represented by atoms 0 and 1 with correct subject, scope, and no unsupported dates.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the piano lessons moving from Friday evenings to Saturday afternoons; atom 1 captures the task-scoped request to keep packing simple and not overpack."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 25
+    },
+    {
+      "source_id": "s12:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:2#0",
+          "s12:2#1"
+        ],
+        "reason": "Extracted employer change and the scoped meeting preference; first-week timing is not a job title.; The single source unit is fully covered: the employer fact (Saltmarsh Digital) is captured, and the task requirement that the meeting feel constructive rather than a status readout is captured with task scope. First-week timing is not a job title, so no role atom is needed.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "employer",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User works at Saltmarsh Digital.",
+                "source_ids": [
+                  "s12:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": [
+                  "s02:0#0"
+                ]
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "team_meeting_agenda",
+                "scope": "task:s12",
+                "text": "User wants the one-hour team meeting agenda to feel constructive rather than like a status readout.",
+                "source_ids": [
+                  "s12:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit is fully covered: the employer fact (Saltmarsh Digital) is captured, and the task requirement that the meeting feel constructive rather than a status readout is captured with task scope. First-week timing is not a job title, so no role atom is needed.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the employer Saltmarsh Digital; atom 1 captures the scoped task requirement for a constructive rather than status-readout meeting. First-week tenure is not a stated job title, so no role atom is required."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 26
+    },
+    {
+      "source_id": "s12:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:6#0",
+          "s12:6#1"
+        ],
+        "reason": "Captured the temporary Shanghai trip with end date and the scoped agenda requirement about follow-up coverage; prior session messages were context only.; The single source unit contains two useful assertions: the user's temporary location in Shanghai until November 5 for a family wedding, and the task requirement that the agenda clarify follow-up coverage during that period. Both are represented by atoms 0 and 1 with correct scope and dates.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "temporary_location",
+                "entity": "shanghai",
+                "scope": "event:s12:6",
+                "text": "User will be in Shanghai for a family wedding until November 5.",
+                "source_ids": [
+                  "s12:6"
+                ],
+                "since": null,
+                "until": "2026-11-05",
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "team_meeting_agenda",
+                "scope": "task:s12",
+                "text": "The agenda should make clear who covers follow-ups during the user's Shanghai trip through November 5.",
+                "source_ids": [
+                  "s12:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit contains two useful assertions: the user's temporary location in Shanghai until November 5 for a family wedding, and the task requirement that the agenda clarify follow-up coverage during that period. Both are represented by atoms 0 and 1 with correct scope and dates.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the temporary Shanghai location with event scope and until date; atom 1 captures the agenda requirement about follow-up coverage during that stretch."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 28
+    },
+    {
+      "source_id": "s13:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s13:2#0",
+          "s13:2#1"
+        ],
+        "reason": "Captured the work tool switch and the budget template task requirement; assistant advice in prior context was not extracted.; Both source units are covered: the work tool switch to Tableau is captured as a personal work_tool fact, and the request for budget template columns is captured as a task requirement scoped to the monthly budget template.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "work_tool",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User uses Tableau for work, having switched from Power BI.",
+                "source_ids": [
+                  "s13:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "monthly_budget_template",
+                "scope": "task:s13",
+                "text": "User wants a simple monthly budget template with a clear structure and a few categories.",
+                "source_ids": [
+                  "s13:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the work tool switch to Tableau is captured as a personal work_tool fact, and the request for budget template columns is captured as a task requirement scoped to the monthly budget template.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Atom 0 records the switch from Power BI to Tableau for work as a personal work_tool fact."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    1
+                  ],
+                  "reason": "Atom 1 captures the budget template request with clear structure and categories under the task scope."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 29
+    },
+    {
+      "source_id": "s13:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s13:6#0",
+          "s13:6#1",
+          "s13:6#2"
+        ],
+        "reason": "Extracted new manager and quick budget review preference; prior session messages used only for context.; Both source units are covered: the manager fact and quick budget review requirement in unit 0, and the irregular-expenses question in unit 1, each mapped to existing atoms.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "manager",
+                "entity": "self",
+                "scope": "personal",
+                "text": "User's new manager is Wei Chen.",
+                "source_ids": [
+                  "s13:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "budget_review",
+                "scope": "task:s13",
+                "text": "User wants the budget review to be quick.",
+                "source_ids": [
+                  "s13:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": false,
+              "reason": "Unit 0 is covered by the manager fact and the quick budget review requirement. Unit 1 is a useful user question about handling irregular expenses (car repairs, annual bills) with no corresponding atom, so it is uncertain rather than irrelevant.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Manager Wei Chen and the quick budget review requirement are both represented."
+                },
+                {
+                  "id": 1,
+                  "status": "uncertain",
+                  "atom_indices": [],
+                  "reason": "A useful request for guidance on irregular expenses has no atom expressing it."
+                }
+              ]
+            }
+          },
+          {
+            "stage": "supplement_response",
+            "atoms": [],
+            "errors": {
+              "additions": [
+                {
+                  "unit_id": 1,
+                  "atom": {
+                    "kind": "user_fact",
+                    "subject": "user",
+                    "slot": "task_requirement",
+                    "entity": "budget_review",
+                    "scope": "task:s13",
+                    "text": "User asks how to handle irregular expenses such as car repairs or annual bills in the budget review.",
+                    "source_ids": [
+                      "s13:6"
+                    ],
+                    "since": null,
+                    "until": null,
+                    "supersedes": []
+                  }
+                }
+              ],
+              "reason": "The uncovered unit is an explicit user question about handling irregular expenses within the budget review task; stored as a task-scoped requirement without inferring an answer or global preference."
+            }
+          },
+          {
+            "stage": "supplement_validated",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "budget_review",
+                "scope": "task:s13",
+                "text": "User asks how to handle irregular expenses such as car repairs or annual bills in the budget review.",
+                "source_ids": [
+                  "s13:6"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {
+              "rejected": []
+            }
+          },
+          {
+            "stage": "coverage_recheck",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the manager fact and quick budget review requirement in unit 0, and the irregular-expenses question in unit 1, each mapped to existing atoms.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Atom 0 captures the new manager Wei Chen; atom 1 captures the desire for a quick budget review."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    2
+                  ],
+                  "reason": "Atom 2 captures the question about handling irregular expenses like car repairs or annual bills."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 32
+    },
+    {
+      "source_id": "s14:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:2#0"
+        ],
+        "reason": "Source states a schedule change for runs; captured as a personal schedule fact. No other useful assertions.; The single source unit's useful assertion (runs moved to Friday mornings, replacing Tuesday and Saturday, leaving Saturday open) is fully expressed by atom 0 with personal scope and no unsupported dates.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "schedule",
+                "entity": "running",
+                "scope": "personal",
+                "text": "User's runs are on Friday mornings instead of Tuesday and Saturday mornings.",
+                "source_ids": [
+                  "s14:2"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit's useful assertion (runs moved to Friday mornings, replacing Tuesday and Saturday, leaving Saturday open) is fully expressed by atom 0 with personal scope and no unsupported dates.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Atom 0 captures the schedule change to Friday mornings and the removal of Tuesday/Saturday runs, preserving the Saturday-open implication."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 33
+    },
+    {
+      "source_id": "s14:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:6#0"
+        ],
+        "reason": "Captured the temporary pause of piano lessons with explicit end date; prior context not re-extracted.; The single source unit is fully represented by the existing atom: piano lessons paused until December 10, with status slot, personal scope, and until date preserved.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "status",
+                "entity": "piano",
+                "scope": "personal",
+                "text": "User's piano lessons are paused until December 10.",
+                "source_ids": [
+                  "s14:6"
+                ],
+                "since": null,
+                "until": "2026-12-10",
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "The single source unit is fully represented by the existing atom: piano lessons paused until December 10, with status slot, personal scope, and until date preserved.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Atom 0 captures the pause of piano lessons until December 10 with matching subject, slot, entity, scope, and until date."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 34
+    },
+    {
+      "source_id": "s17:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s17:0#0"
+        ],
+        "reason": "Only a task-specific request for concise retrospective notes is asserted; employer context is already known and no new personal fact is stated.; Both source units are covered: the request for sprint retrospective notes and the concise requirement, with Saltmarsh Digital context not asserted as a separate useful fact.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "sprint_retrospective_notes",
+                "scope": "task:s17",
+                "text": "User wants concise notes for the sprint retrospective.",
+                "source_ids": [
+                  "s17:0"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the request for sprint retrospective notes and the concise requirement, with Saltmarsh Digital context not asserted as a separate useful fact.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Atom 0 captures the task request for sprint retrospective notes."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    0
+                  ],
+                  "reason": "Atom 0 captures the concise requirement; the busy-at-Saltmarsh remark is contextual and not a separate useful assertion."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 35
+    },
+    {
+      "source_id": "s17:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s17:4#0",
+          "s17:4#1",
+          "s17:4#2"
+        ],
+        "reason": "Captured ankle-related running pause with end date and the two scoped retro-notes requirements; printer incident and assistant formatting advice excluded as noise/prior context.; Both source units are covered: the ankle/running pause with until date, and the retro notes request with placeholders and personal-details exclusion.",
+        "extraction_attempts": [
+          {
+            "stage": "initial",
+            "atoms": [
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "status",
+                "entity": "running",
+                "scope": "personal",
+                "text": "User sprained their ankle and cannot run until November 29.",
+                "source_ids": [
+                  "s17:4"
+                ],
+                "since": null,
+                "until": "2026-11-29",
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "sprint_retrospective_notes",
+                "scope": "task:s17",
+                "text": "User wants the retro notes drafted with placeholders.",
+                "source_ids": [
+                  "s17:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              },
+              {
+                "kind": "user_fact",
+                "subject": "user",
+                "slot": "task_requirement",
+                "entity": "sprint_retrospective_notes",
+                "scope": "task:s17",
+                "text": "Keep personal details out of the retro notes.",
+                "source_ids": [
+                  "s17:4"
+                ],
+                "since": null,
+                "until": null,
+                "supersedes": []
+              }
+            ],
+            "errors": {}
+          },
+          {
+            "stage": "coverage",
+            "atoms": [],
+            "errors": {
+              "complete": true,
+              "reason": "Both source units are covered: the ankle/running pause with until date, and the retro notes request with placeholders and personal-details exclusion.",
+              "units": [
+                {
+                  "id": 0,
+                  "status": "covered",
+                  "atom_indices": [
+                    0,
+                    1
+                  ],
+                  "reason": "Ankle sprain/no running until November 29 is captured by the status atom; wanting retro notes done is captured by the task requirement atom."
+                },
+                {
+                  "id": 1,
+                  "status": "covered",
+                  "atom_indices": [
+                    1,
+                    2
+                  ],
+                  "reason": "Drafting notes with placeholders and keeping personal details out are both captured as task requirements."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "facts": 38
+    }
+  ],
+  "formal_acceptance": false,
+  "no_full_run": true,
+  "note": "Unselected original user groups are registered evidence, not processed cases; exclude them from selected-source completion counts."
+}

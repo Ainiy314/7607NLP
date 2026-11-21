@@ -1,0 +1,56 @@
+{
+  "status": "deadline_target_passed_with_broader_audit_caveats",
+  "selected_sources": 3,
+  "completed_sources": 3,
+  "usage": {
+    "calls": 15,
+    "failed_calls": 0,
+    "input": 20076,
+    "output": 4671,
+    "cache_read": 12928,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.011627999999999998,
+    "cache_adjusted_estimate_usd": 0.007827168,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "hashes_unchanged": true,
+  "item_counts": {
+    "committed": 7
+  },
+  "phase_counts": {
+    "extract": 3,
+    "review": 7,
+    "coverage": 3,
+    "repair": 1,
+    "deadline_link_review": 1
+  },
+  "audit_counts": {
+    "supported_at_commit": 5,
+    "uncertain_validity": 1,
+    "uncertain_extraction_ownership": 1
+  },
+  "deadline_target_pass": true,
+  "independent_allergy_preserved": true,
+  "link_review_supported": true,
+  "independent_content_review_supported": true,
+  "diagnostic_pass": false,
+  "formal_acceptance": false,
+  "distinction": "Required identity/replacement target succeeded. Broader zero-uncertainty audit gate is not certified; do not advertise whole-method acceptance.",
+  "source_coverage_pending": [
+    "s06:2 meeting-note input details not all stored"
+  ],
+  "caveats": [
+    "Old due date also appeared as until validity; premature expiry risk remains outside this corrected trace.",
+    "Extra short-summary assertion comes from prior user context; extraction ownership rule needs clarification."
+  ],
+  "no_full_regression": true,
+  "no_retrospective_score_change": true,
+  "no_auto_rerun": true,
+  "original_package_total": {
+    "responses": 649,
+    "estimated_usd": 0.5824773,
+    "cap_responses": 1400,
+    "cap_usd": 5
+  }
+}

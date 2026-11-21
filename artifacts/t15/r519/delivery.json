@@ -1,0 +1,26 @@
+{
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "status": "complete_28_of_28_but_scope_and_modality_failed",
+  "semantic_commits_reviewed": true,
+  "commits": 326,
+  "issues": {
+    "s10:2#1": "Picnic-specific other-diner/menu separation clause stored with personal scope",
+    "s14:2#0": "Can stay open strengthened into Saturday is now open"
+  },
+  "exact_source_units_preserved": 187,
+  "human_full_run_reviews": 0,
+  "usage": {
+    "calls": 357,
+    "failed_calls": 0,
+    "input": 2282874,
+    "output": 43828,
+    "cache_read": 832000,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.7374557999999999,
+    "cache_adjusted_estimate_usd": 0.49284780000000045,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  }
+}

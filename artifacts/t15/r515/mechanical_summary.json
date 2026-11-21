@@ -1,0 +1,643 @@
+{
+  "status": "structural_audit_only_semantic_review_required",
+  "technical_checks": {
+    "input_hash_matches": true,
+    "exact_source_inventory": true,
+    "exact_user_groups": true,
+    "all_sessions": true,
+    "all_checkpoints": true,
+    "all_probes": true,
+    "exact_snapshots": true,
+    "no_evidence_errors": true
+  },
+  "technical_pass": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 27,
+  "snapshots": 22,
+  "user_groups": 83,
+  "group_counts": {
+    "split": 80,
+    "pending": 3
+  },
+  "item_counts": {
+    "committed": 149,
+    "pending": 6
+  },
+  "pending_groups": [
+    {
+      "source_id": "s08:2",
+      "source": {
+        "id": "s08:2",
+        "role": "user",
+        "text": "I've got roughly two weeks free after the deadline. I'd rather front-load the demanding stuff and keep the final few days quiet. One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+        "timestamp": "2026-10-05 18:11",
+        "order": 70
+      },
+      "status": "pending",
+      "children": [
+        "s08:2#0",
+        "s08:2#1",
+        "s08:2#2",
+        "s08:2#3"
+      ],
+      "reason": "Extracted the two-week post-deadline availability, the front-load/quiet-final-days scheduling preference, and the flatmate's new employer affecting household rhythm; prior session statements were used only for reference resolution.; Unit 2 is not covered: the user reports a household-rhythm change caused by their flatmate starting a job at Maple Logistics, which is a useful personal/household fact (other person's employer) and no atom represents it. Units 0 and 1 are covered by the existing atoms.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Has roughly two weeks free after the deadline.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Prefers to front-load the demanding stuff and keep the final few days quiet.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "person_flatmate",
+              "slot": "employer",
+              "entity": "maple_logistics",
+              "scope": "personal",
+              "text": "Flatmate started a job at Maple Logistics, changing the household rhythm and evenings at home.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Has roughly two weeks free after the deadline.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "User said: I'd rather front-load the demanding stuff and keep the final few days quiet.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "person_flatmate",
+              "slot": "employer",
+              "entity": "maple_logistics",
+              "scope": "personal",
+              "text": "Flatmate started a job at Maple Logistics, changing the household rhythm and evenings at home.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 1,
+                "kind": "retain_exact_preference_qualifiers"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Has roughly two weeks free after the deadline.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "User said: I'd rather front-load the demanding stuff and keep the final few days quiet.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "person_flatmate",
+              "slot": "employer",
+              "entity": "maple_logistics",
+              "scope": "personal",
+              "text": "Flatmate started a job at Maple Logistics, changing the household rhythm and evenings at home.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "2": "Personal single-valued attribute must use entity=self"
+          }
+        },
+        {
+          "stage": "repair_failed",
+          "atoms": [],
+          "errors": {
+            "error": "Metadata recovery schema mismatch"
+          }
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 2 is a useful personal/household fact about the flatmate's new job at Maple Logistics and changed evening household rhythm, but no atom represents it. Units 0 and 1 are covered by the existing task_input and task_requirement atoms.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 records roughly two weeks free after the deadline as task input."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Atom 1 records the front-loading and quiet-final-days scheduling preference."
+              },
+              {
+                "id": 2,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "The flatmate's new job at Maple Logistics and the changed evening household rhythm are useful facts not represented by any atom."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "source_note_candidates",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "source_note",
+              "entity": "source_s08_2",
+              "scope": "history:s08:2",
+              "text": "User source note [recorded=2026-10-05 18:11]: One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "units": [
+              {
+                "unit_id": 2,
+                "start": 129,
+                "end": 259
+              }
+            ]
+          }
+        },
+        {
+          "stage": "coverage_recheck",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 2 is not covered: the user reports a household-rhythm change caused by their flatmate starting a job at Maple Logistics, which is a useful personal/household fact (other person's employer) and no atom represents it. Units 0 and 1 are covered by the existing atoms.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 records roughly two weeks free after the deadline as task input."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Atom 1 records the front-load demanding work and keep final days quiet requirement."
+              },
+              {
+                "id": 2,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "The flatmate starting a job at Maple Logistics and the resulting change to evenings at home is a useful household fact with no matching atom."
+              }
+            ]
+          }
+        }
+      ],
+      "supplement_appended": true,
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s16:2",
+      "source": {
+        "id": "s16:2",
+        "role": "user",
+        "text": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+        "timestamp": "2026-11-20 12:07",
+        "order": 148
+      },
+      "status": "pending",
+      "children": [
+        "s16:2#0",
+        "s16:2#1",
+        "s16:2#2"
+      ],
+      "reason": "Coverage review unresolved: Uncovered unit cannot claim atom links",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "moving_flats_checklist",
+              "scope": "task:s16",
+              "text": "Needs the moving-flats checklist order to work for short packing sessions, mostly in the evenings.",
+              "source_ids": [
+                "s16:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "manager",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Wei Chen is still the user's manager.",
+              "source_ids": [
+                "s16:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "moving_flats_checklist",
+              "scope": "task:s16",
+              "text": "Getting a weekday off for the move is not realistic because Wei Chen is still the manager.",
+              "source_ids": [
+                "s16:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 2 contains an independent constraint that weekday time off for the move is not realistic; the stored manager fact does not capture this scheduling constraint.",
+            "units": [
+              {
+                "id": 0,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "Pleasantry with no useful fact or constraint."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Task requirement that the checklist order work for short evening packing sessions is stored."
+              },
+              {
+                "id": 2,
+                "status": "uncertain",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Manager fact is stored, but the independent constraint that a weekday off for the move is not realistic is not represented."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s17:6",
+      "source": {
+        "id": "s17:6",
+        "role": "user",
+        "text": "Can you draft the notes with placeholders?",
+        "timestamp": "2026-11-23 17:20",
+        "order": 162
+      },
+      "status": "pending",
+      "children": [
+        "s17:6#0"
+      ],
+      "reason": "Source repeats the placeholder drafting request already scoped to the sprint retrospective notes task; no new independent assertion.; The source unit is a task request to draft notes with placeholders. The existing atom covers that request, but the source unit's referent 'the notes' depends on the prior message's sprint retro notes and the prior message also contains an independent personal state change (sprained ankle, no running until November 29) that is not represented in atoms. Since the review must account for every supplied source unit and the current unit's resolved reference needs earlier facts, coverage is incomplete.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "sprint_retrospective_notes",
+              "scope": "task:s17",
+              "text": "Requests the sprint retrospective notes be drafted with placeholders.",
+              "source_ids": [
+                "s17:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "The source unit is a task request to draft notes with placeholders. The existing atom covers that request, but the source unit's referent 'the notes' depends on the prior message's sprint retro notes and the prior message also contains an independent personal state change (sprained ankle, no running until November 29) that is not represented in atoms. Since the review must account for every supplied source unit and the current unit's resolved reference needs earlier facts, coverage is incomplete.",
+            "units": [
+              {
+                "id": 0,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "The request to draft notes with placeholders is represented by atom 0, but the unit's referent 'the notes' requires the prior sprint retro context, and the prior source message contains an unrepresented personal status change (ankle sprain, no running until November 29). The current unit alone is covered, but the overall source context is incomplete."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "supplement_response",
+          "atoms": [],
+          "errors": {
+            "additions": [],
+            "reason": "The uncovered unit's request to draft notes with placeholders is already captured by the existing task_requirement atom for sprint_retrospective_notes in task:s17; no new distinct requirement is present."
+          }
+        },
+        {
+          "stage": "supplement_validated",
+          "atoms": [],
+          "errors": {
+            "rejected": []
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  ],
+  "pending_items": [
+    {
+      "item_id": "s08:2#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "person_flatmate",
+        "slot": "employer",
+        "entity": "maple_logistics",
+        "scope": "personal",
+        "text": "Flatmate started a job at Maple Logistics, changing the household rhythm and evenings at home.",
+        "source_ids": [
+          "s08:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Personal single-valued attribute must use entity=self"
+    },
+    {
+      "item_id": "s08:2#3",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "source_note",
+        "entity": "source_s08_2",
+        "scope": "history:s08:2",
+        "text": "User source note [recorded=2026-10-05 18:11]: One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+        "source_ids": [
+          "s08:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "source_note is reserved for program-generated quotations and must not be proposed during extraction; also the atom bundles a flatmate employment fact into a source note."
+    },
+    {
+      "item_id": "s10:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Dairy-free diet.",
+        "source_ids": [
+          "s10:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Allergy/ingredient constraint is not a replacement for overall dietary pattern"
+    },
+    {
+      "item_id": "s12:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "saltmarsh_digital",
+        "scope": "history:s12",
+        "text": "First week at Saltmarsh Digital went well.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role"
+    },
+    {
+      "item_id": "s14:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "source_note",
+        "entity": "source_s14_2",
+        "scope": "history:s14:2",
+        "text": "User source note [recorded=2026-11-08 19:42]: One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+        "source_ids": [
+          "s14:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "source_note is reserved for program-generated quotations and must not be proposed during extraction; the atom also bundles a schedule change that belongs in a schedule slot."
+    },
+    {
+      "item_id": "s16:2#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "moving_flats_checklist",
+        "scope": "task:s16",
+        "text": "Getting a weekday off for the move is not realistic because Wei Chen is still the manager.",
+        "source_ids": [
+          "s16:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Bundles a manager fact with a scheduling constraint; task_input is not the right slot for the manager claim, and the atom mixes unrelated properties."
+    }
+  ],
+  "evidence_errors": [],
+  "wrong_answers": [
+    {
+      "probe_id": "c3_p01",
+      "attribute": "class",
+      "tests_items": [
+        "i17",
+        "i25",
+        "i32",
+        "i39"
+      ],
+      "shown": {
+        "A": "C",
+        "B": "B",
+        "C": "A"
+      },
+      "raw": "B",
+      "picked": "B",
+      "role": "distractor",
+      "correct": false,
+      "prompt_tokens": 5688
+    }
+  ],
+  "usage": {
+    "calls": 376,
+    "failed_calls": 0,
+    "input": 1353360,
+    "output": 53948,
+    "cache_read": 551552,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.4707455999999995,
+    "cache_adjusted_estimate_usd": 0.3085893119999998,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_repair": 9,
+    "atomic_review": 152,
+    "atomic_coverage": 83,
+    "probe": 28,
+    "atomic_deadline_link_review": 1,
+    "atomic_metadata_repair": 1,
+    "atomic_coverage_recheck": 1,
+    "atomic_supplement": 1
+  },
+  "api_errors": 0,
+  "semantic_queue_count": 149,
+  "semantic_audit_complete": false,
+  "candidate_quality_pass": false,
+  "human_full_run_signoff": false,
+  "formal_acceptance": false,
+  "caveat": "Technical completion is not semantic correctness. Pending, omission, replacement and expiry targets require original-source audit."
+}

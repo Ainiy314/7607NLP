@@ -1,0 +1,100 @@
+{
+  "status": "prepared_awaiting_package_authorization",
+  "initial_version": "atomic-memory-v2.10",
+  "scope": "Only dev_002 development evidence; at most two17-source diagnostics and one17-session full replay",
+  "original_message_ids": [
+    "s01:4",
+    "s03:0",
+    "s03:2",
+    "s05:0",
+    "s05:2",
+    "s06:0",
+    "s06:2",
+    "s06:6",
+    "s07:2",
+    "s08:0",
+    "s09:0",
+    "s10:2",
+    "s11:4",
+    "s14:6",
+    "s15:2",
+    "s15:4",
+    "s16:0"
+  ],
+  "workers": 1,
+  "model": "deepseek-flash",
+  "prior_usage": {
+    "responses": 1006,
+    "estimated_usd": 0.984642,
+    "cap_responses": 1400,
+    "cap_usd": 5
+  },
+  "total_max_usd": 5,
+  "total_max_responses": 1800,
+  "phases": [
+    {
+      "id": "diagnostic1",
+      "budget_usd": 0.2,
+      "max_responses": 110
+    },
+    {
+      "id": "diagnostic2",
+      "budget_usd": 0.2,
+      "max_responses": 110
+    },
+    {
+      "id": "full",
+      "budget_usd": 3.5,
+      "max_responses": 560
+    }
+  ],
+  "combined_allocated_max": {
+    "usd": 4.884642,
+    "responses": 1786
+  },
+  "estimated_new_actual": {
+    "usd": [
+      0.5,
+      1.2
+    ],
+    "responses": [
+      450,
+      650
+    ],
+    "not_a_completion_guarantee": true
+  },
+  "diagnostic_gates": [
+    "Process all17 selected original messages; preserve all raw drafts, usage and final inventory",
+    "All commits original-source supported with correct subject, scope, state field and citations; no confirmed incorrect or uncertain commit",
+    "Old project date22October corrected to1November on same identity; independent allergy and diet preserved",
+    "Monday to Friday to Saturday course changes each update canonical schedule; pause throughDec10 and restoreDec11",
+    "Planned move never replaces TaiPo current residence",
+    "Quoted meeting notes and useful task requests accounted for; no required clear update missing or pending",
+    "Permission not upgraded to requirement; prior allergy and project reference evidence retained"
+  ],
+  "full_gates": [
+    "Audit every committed atom: zero confirmed unsupported and zero unaudited/uncertain commits",
+    "Residence, employer, manager, tool, diet, course and running updates retained; old-value replacement checked separately",
+    "Original-project deadline replaced without deleting independent allergy",
+    "Pause/expiry override base schedule correctly; due date does not imply project completion",
+    "Useful user requests represented; clear required updates not left pending; pending drafts do not block later updates"
+  ],
+  "full_scope": {
+    "sessions": 17,
+    "checkpoints": 5,
+    "questions": 28,
+    "user_messages": 83,
+    "snapshots": 22,
+    "replay": 514
+  },
+  "phase_policy": "First diagnostic frozen now. On quality failure, at most one offline correction and separately frozen second diagnostic are allowed. Full replay only after complete original-source audit passes. Freeze full identity before starting. No further retry or full rerun.",
+  "stopping": "Ordinary item failures recorded and continue. Stop active phase at its cap, unrecoverable program/service error or user stop. No phase code/data/criteria changes.",
+  "original_data_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "criteria_no_midpackage_change": true,
+  "no_gold_or_answer_options_in_maintenance": true,
+  "no_formal_test_set": true,
+  "no_other_users": true,
+  "no_score_revision": true,
+  "no_human_signoff_substitution": true,
+  "remaining_formal_requirements": "20 full-run human checks and final method coverage remain separate; T13 not prerequisite for candidate verification"
+}

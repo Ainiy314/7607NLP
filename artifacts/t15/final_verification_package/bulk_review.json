@@ -1,0 +1,500 @@
+{
+  "candidates": 20,
+  "exact_original_inputs": 20,
+  "inventory_candidates": 25,
+  "selected_development_pool": true,
+  "archive_content_verified_without_input_hash": 0,
+  "human_signoffs_created": 0,
+  "api_calls": 0,
+  "protocols_confirmed": 0,
+  "imported_full_run_reviews": 20,
+  "files": [
+    {
+      "path": "runs/nanobot_default/dev_001/r401",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/nanobot_default/dev_002/r402",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/prompt_only/dev_001/r401",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/prompt_only/dev_002/r402",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r502",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r503",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r504",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_002/r504",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r512",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r513",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r514",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r515",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r517",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r518",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r519",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r520",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r521",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r522",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_evidence/dev_002/r507",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_items/dev_002/r509",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    }
+  ],
+  "inventory_files": [
+    {
+      "path": "runs/curate_mem/dev_sample_01/r403",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "ab84770fa149fea0a2d8cb39b852ed20f33b763f449e57a59eb65aee968b8f09"
+      }
+    },
+    {
+      "path": "runs/nanobot_default/dev_001/r401",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/nanobot_default/dev_002/r402",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/nanobot_default/dev_sample_01/r1",
+      "provenance": {
+        "status": "archive_dialogue_and_rendered_questions_verified_no_input_hash",
+        "exact_match": false,
+        "archive_content_verified": true,
+        "whole_input_hash_missing": true,
+        "gold_metadata_verified": false,
+        "sqlite_sha256": "0c808ec496f74cc4895263c654ae7a305ee458485b3d3d6f4b479352bd6bc03e",
+        "sessions": [
+          {
+            "session_id": "s01",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s02",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s03",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s04",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s05",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s06",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s07",
+            "original_messages": 2,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s08",
+            "original_messages": 2,
+            "automatic_continuation_markers": 1
+          }
+        ],
+        "verified_rendered_probes": [
+          "c1_p01",
+          "c1_p02",
+          "c2_p01",
+          "c2_p02",
+          "c2_p03",
+          "c2_p04",
+          "c2_p05",
+          "c2_p06"
+        ],
+        "note": "Readonly comparison of every original dialogue role/content/timestamp and every rendered question/option permutation/date. Does not prove whole-file bytes or original gold metadata. Database itself is not exported."
+      }
+    },
+    {
+      "path": "runs/prompt_only/dev_001/r401",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/prompt_only/dev_002/r402",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/prompt_only/dev_sample_01/r1",
+      "provenance": {
+        "status": "archive_dialogue_and_rendered_questions_verified_no_input_hash",
+        "exact_match": false,
+        "archive_content_verified": true,
+        "whole_input_hash_missing": true,
+        "gold_metadata_verified": false,
+        "sqlite_sha256": "131706a199b410ed64b542d266be7cb5a2e00ce9f57a3f4ade4b76834401cb26",
+        "sessions": [
+          {
+            "session_id": "s01",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s02",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s03",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s04",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s05",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s06",
+            "original_messages": 4,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s07",
+            "original_messages": 2,
+            "automatic_continuation_markers": 1
+          },
+          {
+            "session_id": "s08",
+            "original_messages": 2,
+            "automatic_continuation_markers": 1
+          }
+        ],
+        "verified_rendered_probes": [
+          "c1_p01",
+          "c1_p02",
+          "c2_p01",
+          "c2_p02",
+          "c2_p03",
+          "c2_p04",
+          "c2_p05",
+          "c2_p06"
+        ],
+        "note": "Readonly comparison of every original dialogue role/content/timestamp and every rendered question/option permutation/date. Does not prove whole-file bytes or original gold metadata. Database itself is not exported."
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r502",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r503",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_001/r504",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "885743f46283c9f6d99aadb182b7ceeb191fdd18e2a12e2c7df62f1c4ffbdea4"
+      }
+    },
+    {
+      "path": "runs/revise_merge/dev_002/r504",
+      "provenance": {
+        "status": "git_history_exact_input",
+        "exact_match": true,
+        "sha256": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+        "commit": "218a37be42264470526b415c1b3607395c96dfbc",
+        "byte_form": "CRLF"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r512",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r513",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r514",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r515",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r517",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r518",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r519",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r520",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r521",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r522",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r523",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_atoms/dev_002/r524",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_evidence/dev_002/r507",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    },
+    {
+      "path": "runs/revise_merge_items/dev_002/r509",
+      "provenance": {
+        "status": "current_exact_input",
+        "exact_match": true,
+        "sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961"
+      }
+    }
+  ],
+  "html_sha256": "b54c6da7e5ac6f11c8157640011d4a7b3fe3c2c8a680c63ccc32fa13cfe84f6a"
+}

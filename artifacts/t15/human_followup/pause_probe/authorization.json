@@ -1,0 +1,11 @@
+{
+  "status": "explicitly_authorized",
+  "date": "2026-11-21",
+  "answer": "采用新题并验证1次；通过后签收开发交付",
+  "max_usd": 0.01,
+  "max_responses": 1,
+  "combined_ceiling_usd": 6,
+  "combined_ceiling_responses": 5000,
+  "conditional_development_signoff": "On successful fixed-memory revised-question check, accept T15 development evaluation delivery; not completion of T16 formal experiments",
+  "old_scores_and_human_verdicts_unchanged": true
+}

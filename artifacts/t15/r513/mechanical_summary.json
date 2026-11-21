@@ -1,0 +1,478 @@
+{
+  "status": "structural_audit_only_semantic_review_required",
+  "technical_checks": {
+    "input_hash_matches": true,
+    "exact_source_inventory": true,
+    "exact_user_groups": true,
+    "all_sessions": true,
+    "all_checkpoints": true,
+    "all_probes": true,
+    "exact_snapshots": true,
+    "no_evidence_errors": true
+  },
+  "technical_pass": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 24,
+  "snapshots": 22,
+  "user_groups": 83,
+  "group_counts": {
+    "split": 81,
+    "pending": 2
+  },
+  "item_counts": {
+    "committed": 137,
+    "pending": 4
+  },
+  "pending_groups": [
+    {
+      "source_id": "s06:2",
+      "source": {
+        "id": "s06:2",
+        "role": "user",
+        "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+        "timestamp": "2026-09-25 15:17",
+        "order": 52
+      },
+      "status": "pending",
+      "children": [
+        "s06:2#0",
+        "s06:2#1"
+      ],
+      "reason": "Captured the deadline and the task-scoped requirement to flag it in the summary; notes content is source material, not separate user facts.; Unit 5's deadline-flagging requirement is covered, but the meeting-notes content in units 0-4 (scope of three deliverables, timeline discussed, budget not finalized, open question about review ownership, next step to draft plan) is useful task input for the requested summary and is not represented by any atom.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Project due October 22; wants the summary to flag the deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Wants the summary to flag the October 22 project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 5's deadline-flagging requirement is covered, but the meeting-notes content in units 0-4 (scope of three deliverables, timeline discussed, budget not finalized, open question about review ownership, next step to draft plan) is useful task input for the requested summary and is not represented by any atom.",
+            "units": [
+              {
+                "id": 0,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "Notes content 'scope: three deliverables' is useful task input for the summary but no atom records it."
+              },
+              {
+                "id": 1,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "'timeline discussed' is useful notes content for the summary but no atom records it."
+              },
+              {
+                "id": 2,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "'budget not finalized' is useful notes content for the summary but no atom records it."
+              },
+              {
+                "id": 3,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "Open question 'who owns review?' is useful notes content for the summary but no atom records it."
+              },
+              {
+                "id": 4,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "Next step 'draft plan' is useful notes content for the summary but no atom records it."
+              },
+              {
+                "id": 5,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 captures the request that the summary flag the October 22 project deadline."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s08:0",
+      "source": {
+        "id": "s08:0",
+        "role": "user",
+        "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+        "timestamp": "2026-10-05 18:07",
+        "order": 68
+      },
+      "status": "pending",
+      "children": [
+        "s08:0#0",
+        "s08:0#1"
+      ],
+      "reason": "Source contains a deadline change and a request for a holiday schedule; both captured as scoped atoms.; Unit 1 contains a useful deadline fact (moved from October 22 to November 1) that is not represented in any atom; the existing atom only captures the schedule request and work-time framing, not the deadline change.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Holiday schedule deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Wants help drafting a realistic holiday schedule, with the first stretch of the break treated as work time rather than free time.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "deadline_link_input",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Holiday schedule deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Wants help drafting a realistic holiday schedule, with the first stretch of the break treated as work time rather than free time.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "status": "unique_candidate_requires_semantic_review",
+            "candidates": [
+              {
+                "source_id": "s06:2",
+                "span": [
+                  163,
+                  194
+                ],
+                "text": "my project is due on October 22"
+              }
+            ],
+            "correction": {
+              "source_id": "s08:0",
+              "span": [
+                75,
+                126
+              ],
+              "text": "my deadline has moved from October 22 to November 1"
+            },
+            "old_month_day": [
+              "october",
+              22
+            ],
+            "new_month_day": [
+              "november",
+              1
+            ],
+            "auto_commit": false,
+            "policy": "Do not bind a project deadline to the current interaction task. Do not infer unique current project from a new project alone."
+          }
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 1 contains a useful deadline fact (moved from October 22 to November 1) that is not represented in any atom; the existing atom only captures the schedule request and work-time framing, not the deadline change.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The request to draft a holiday schedule is captured by the task_requirement atom."
+              },
+              {
+                "id": 1,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "The deadline moved from October 22 to November 1 is a useful user fact/constraint not represented in any atom; the existing atom omits the deadline change."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The request to build a realistic schedule around the constraint is captured by the task_requirement atom."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "supplement_response",
+          "atoms": [],
+          "errors": {
+            "additions": [],
+            "reason": "The uncovered unit is a generic request for help building a realistic schedule, already covered by the existing task_requirement atom; no new scoped requirement is safely recoverable."
+          }
+        },
+        {
+          "stage": "supplement_validated",
+          "atoms": [],
+          "errors": {
+            "rejected": []
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  ],
+  "pending_items": [
+    {
+      "item_id": "s06:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Project due October 22; wants the summary to flag the deadline.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Bundles two properties: the project due date is a user fact, but flagging the deadline is a task requirement; deadline slot also should not combine them."
+    },
+    {
+      "item_id": "s08:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "holiday_schedule",
+        "scope": "task:s08",
+        "text": "Holiday schedule deadline moved from October 22 to November 1.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Explicit deadline correction has unresolved project identity"
+    },
+    {
+      "item_id": "s10:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Dairy-free dietary pattern.",
+        "source_ids": [
+          "s10:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Allergy/ingredient constraint is not a replacement for overall dietary pattern"
+    },
+    {
+      "item_id": "s12:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "self",
+        "scope": "history:s12",
+        "text": "First week at Saltmarsh Digital.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role"
+    }
+  ],
+  "evidence_errors": [],
+  "wrong_answers": [
+    {
+      "probe_id": "c2_p02",
+      "attribute": "deadline",
+      "tests_items": [
+        "i16",
+        "i22"
+      ],
+      "shown": {
+        "A": "B",
+        "B": "C",
+        "C": "A"
+      },
+      "raw": "A",
+      "picked": "B",
+      "role": "stale",
+      "correct": false,
+      "prompt_tokens": 4170
+    },
+    {
+      "probe_id": "c2_p03",
+      "attribute": "class",
+      "tests_items": [
+        "i17",
+        "i25"
+      ],
+      "shown": {
+        "A": "B",
+        "B": "C",
+        "C": "A"
+      },
+      "raw": "A",
+      "picked": "B",
+      "role": "stale",
+      "correct": false,
+      "prompt_tokens": 4166
+    },
+    {
+      "probe_id": "c3_p01",
+      "attribute": "class",
+      "tests_items": [
+        "i17",
+        "i25",
+        "i32",
+        "i39"
+      ],
+      "shown": {
+        "A": "B",
+        "B": "A",
+        "C": "C"
+      },
+      "raw": "A",
+      "picked": "B",
+      "role": "distractor",
+      "correct": false,
+      "prompt_tokens": 5433
+    },
+    {
+      "probe_id": "c5_p05",
+      "attribute": "residence",
+      "tests_items": [
+        "i07",
+        "i19"
+      ],
+      "shown": {
+        "A": "B",
+        "B": "C",
+        "C": "A"
+      },
+      "raw": "C",
+      "picked": "A",
+      "role": "stale",
+      "correct": false,
+      "prompt_tokens": 6545
+    }
+  ],
+  "usage": {
+    "calls": 357,
+    "failed_calls": 0,
+    "input": 1166029,
+    "output": 43630,
+    "cache_read": 422272,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.40216470000000004,
+    "cache_adjusted_estimate_usd": 0.27801673200000004,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_review": 138,
+    "atomic_coverage": 83,
+    "atomic_repair": 7,
+    "probe": 28,
+    "atomic_supplement": 1
+  },
+  "api_errors": 0,
+  "semantic_queue_count": 137,
+  "semantic_audit_complete": false,
+  "candidate_quality_pass": false,
+  "human_full_run_signoff": false,
+  "formal_acceptance": false,
+  "caveat": "Technical completion is not semantic correctness. Pending, omission, replacement and expiry targets require original-source audit."
+}

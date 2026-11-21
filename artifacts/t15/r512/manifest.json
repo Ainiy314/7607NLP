@@ -1,0 +1,196 @@
+{
+  "original_copy_receipts": [
+    {
+      "path": "result.json",
+      "sha256": "25f122c1ce53e4b0a3c6af3a02f77914272538b57a35ed463e0b1257a84d6db1"
+    },
+    {
+      "path": "ledger.jsonl",
+      "sha256": "04bb39e554f9c415bdc71c012e9a4b921b1696ea7e42c7d6560ad58ccb45ce60"
+    },
+    {
+      "path": "budget_status.json",
+      "sha256": "5847a9da0e5f2a0f03561a0d2b954babe9eb80fcd4896f2bc5ffa6486aa9c5e6"
+    },
+    {
+      "path": "memory_after_s01.json",
+      "sha256": "1b5464b8d2be606d5c16b00570d00949c3bd5011564390197cdd7d12cbad14b9"
+    },
+    {
+      "path": "memory_after_s02.json",
+      "sha256": "b0071400ea26202b9e24523485698abdec6288509ccdf76fbc865e0d40001710"
+    },
+    {
+      "path": "memory_after_s03.json",
+      "sha256": "03d9635deb33a43e4110fb64180314cd6b4c3b3d07738ca5991901b471f91508"
+    },
+    {
+      "path": "memory_after_s04.json",
+      "sha256": "c0dfbc458543474b693fe1841e95e54a81f3615a459bc2a09c56c14dea240b13"
+    },
+    {
+      "path": "memory_after_s05.json",
+      "sha256": "58d6798360055b4d2471a71ed08c3a47a757d1336bcffee358a3f19756dcdbee"
+    },
+    {
+      "path": "memory_after_s06.json",
+      "sha256": "d4ff660a1bd87a66dc4011b7ac355ce26b20602e3f1735189d8e7569986bee4e"
+    },
+    {
+      "path": "memory_after_s07.json",
+      "sha256": "ed7a63ffd6ed8f7aab2357cc7ac5d5b8d646478b956ba6af49821ba1c11008a5"
+    },
+    {
+      "path": "memory_after_s08.json",
+      "sha256": "b0c5b0aab871b13a4c3e0ad0ebb28bdb52853d2efaa4f0113f33424056102c63"
+    },
+    {
+      "path": "memory_after_s09.json",
+      "sha256": "ad5498d9bd9dc2cd219ca40e27db9b3be6fdc61c71a367ad7591ec4d95c292ad"
+    },
+    {
+      "path": "memory_after_s10.json",
+      "sha256": "541585cedff7a8df22b20c7a937512d0443bd91c9621ac75a52861adc5140033"
+    },
+    {
+      "path": "memory_after_s11.json",
+      "sha256": "d9360507893b74d9826bd8340f9728f023c5665c08a13ecc4ab31e1daf169dec"
+    },
+    {
+      "path": "memory_after_s12.json",
+      "sha256": "1fcc173d6ec84adcac037e870d21371501210f286f62d5ad5300adb426930d1c"
+    },
+    {
+      "path": "memory_after_s13.json",
+      "sha256": "ef5c501c629cf44419f03538a5a016fd590b8c9cbdf46af0cff0abf7cb4332e6"
+    },
+    {
+      "path": "memory_after_s14.json",
+      "sha256": "23cb62b1fcf2a362d6eb505712bf262f26ff33aa35fad58c39a1c19d21d0c212"
+    },
+    {
+      "path": "memory_after_s15.json",
+      "sha256": "fb58ab69a48239f6035239fb36710d12221dd2a037a5f95d2351d135f2058e1a"
+    },
+    {
+      "path": "memory_after_s16.json",
+      "sha256": "250e356cdf9a44a9f4e3c388c7768cbb29dee7879579d76b720022119fd355f7"
+    },
+    {
+      "path": "memory_after_s17.json",
+      "sha256": "54aa5ce9bec068e0254e4c14ea617c6b7551dedc4e185c2fcdfcd0290213d93a"
+    },
+    {
+      "path": "memory_c1.json",
+      "sha256": "ed7a63ffd6ed8f7aab2357cc7ac5d5b8d646478b956ba6af49821ba1c11008a5"
+    },
+    {
+      "path": "memory_c2.json",
+      "sha256": "ad5498d9bd9dc2cd219ca40e27db9b3be6fdc61c71a367ad7591ec4d95c292ad"
+    },
+    {
+      "path": "memory_c3.json",
+      "sha256": "23cb62b1fcf2a362d6eb505712bf262f26ff33aa35fad58c39a1c19d21d0c212"
+    },
+    {
+      "path": "memory_c4.json",
+      "sha256": "54aa5ce9bec068e0254e4c14ea617c6b7551dedc4e185c2fcdfcd0290213d93a"
+    },
+    {
+      "path": "memory_c5.json",
+      "sha256": "12978e8bbb02cc4c892ec851110fcf8762344df8dd44424d8c796661d40a6dd4"
+    },
+    {
+      "path": "atomic_journal.json",
+      "sha256": "fd20fd070ce3faee8d428f47c44032b8ac0aaea283e3041c4f6bae9437defbab"
+    },
+    {
+      "path": "delivery.json",
+      "sha256": "77a35ef714747041b226f5664bd7d389b30f03f2b5d9564214d92d2fbbc31187"
+    },
+    {
+      "path": "mechanical_summary.json",
+      "sha256": "fb232fd61d2ab26ac1d86a107e4597fbf172579aed30cb33385a657d2527811d"
+    },
+    {
+      "path": "semantic_audit.json",
+      "sha256": "9289b0ab485ae57ae8e6fb997cb21b1a75cd5b5972d3c03bc980d83425defce7"
+    },
+    {
+      "path": "root_causes.json",
+      "sha256": "1153b550dbc1898b823a16b1a73f1ab18828d2b359e563cf8a3674395f5eec40"
+    }
+  ],
+  "export_api_calls": 0,
+  "trial_model_responses": 366,
+  "omitted": [
+    "private config",
+    "API request payloads",
+    "session databases"
+  ],
+  "authority": "Assistant audit complete; independent human full-run reviews remain0. CSV rows are not completed reviews.",
+  "frozen_code_reference": "../v26_execution_package/frozen_sources.zip",
+  "derived_receipts": [
+    {
+      "path": "bulk_assertion_review.csv",
+      "sha256": "45f3423c0190a4dea8f1d0d9f0f695d77818f9d09cda66fe6830c35a869bd614"
+    },
+    {
+      "path": "deadline_link_offline_proposal.json",
+      "sha256": "a8e86d925b8574234343b45d8bdb52e6e951cb6a1292e0629bceb581cc904de3"
+    },
+    {
+      "path": "full_run_reviews.csv",
+      "sha256": "bf6fd19017ce1a5086dae0f43f1fef7348c5b3b2154c0086b749b562e3a3822e"
+    },
+    {
+      "path": "judgments.jsonl",
+      "sha256": "411412c0a3531a124eb3b95c58a70b56e8804cf1d24683375397993c6387a8de"
+    },
+    {
+      "path": "proposed_20_run_review_plan.csv",
+      "sha256": "232bac8c0b203f4e747950d9788f104f8c73fcca9e6f3a765807c185934a2b0b"
+    },
+    {
+      "path": "question_revision_proposal.json",
+      "sha256": "c7bf7f17ef124c0a5ba5ebd8bb5ca84bc2a74a71434ad3814fd25f3bfa05c316"
+    },
+    {
+      "path": "human_reviews/bulk_assertion_review_filled_Miao_Zihan_20261120.csv",
+      "sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87"
+    },
+    {
+      "path": "human_reviews/import_receipt.json",
+      "sha256": "e5e0b172aa2b44c9c3f87c12cd5683be4353b8a249e7a2f5e7eeeb365eeb1c6d"
+    },
+    {
+      "path": "human_reviews/original_blank_template.csv",
+      "sha256": "6f04e4637ba51e2d9c52ae9dac755bc54f9defd1975b275fe5a3d09d95f31223"
+    },
+    {
+      "path": "human_reviews/r512_signoff_checklist.json",
+      "sha256": "93a7b7e45402cc7e824075fefa2f805375b2e91face9a2a11fbb37f822fc2803"
+    },
+    {
+      "path": "human_reviews/year_context_followup.csv",
+      "sha256": "8d7deddffbf232a4957e133e1b8bc8389fa144ad33624b105125034acd1e8b3d"
+    },
+    {
+      "path": "human_reviews/year_followup_confirmation.json",
+      "sha256": "097e5ea84b1e34f06cea7ba110ff5dbf8a142b438b8bd2e90141ec903791ea6e"
+    }
+  ],
+  "review_assignment": "User and teammates jointly, confirmed2026-11-20; completed reviews0",
+  "human_assertion_review": {
+    "rows": 133,
+    "reviewer": "Miao Zihan",
+    "receipt": "human_reviews/import_receipt.json",
+    "full_run_signoff": false,
+    "current_counts": {
+      "\u6709\u4f9d\u636e": 132,
+      "\u9519\u8bef": 1,
+      "\u4e0d\u786e\u5b9a": 0
+    },
+    "year_confirmation": "human_reviews/year_followup_confirmation.json"
+  }
+}

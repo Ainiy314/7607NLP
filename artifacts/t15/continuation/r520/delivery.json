@@ -1,0 +1,24 @@
+{
+  "status": "complete_28_of_28_failed_employer_update_at_s12",
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "semantic_commits_reviewed": true,
+  "commits": 335,
+  "required_update_missing_at_source": "s12:2",
+  "later_recovered_at": "s17:0",
+  "reason": "Literal history does not substitute for timely canonical employer update",
+  "usage": {
+    "calls": 369,
+    "failed_calls": 0,
+    "input": 1713263,
+    "output": 53182,
+    "cache_read": 872448,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.5777972999999996,
+    "cache_adjusted_estimate_usd": 0.3212975880000001,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "human_full_run_reviews": 0
+}

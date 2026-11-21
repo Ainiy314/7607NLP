@@ -1,0 +1,12 @@
+{
+  "calls": 86,
+  "failed_calls": 0,
+  "input": 133349,
+  "output": 8517,
+  "cache_read": 73856,
+  "tier": "peak",
+  "missing_prices": [],
+  "uncached_estimate_usd": 0.050225099999999995,
+  "cache_adjusted_estimate_usd": 0.028511435999999998,
+  "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+}

@@ -1,0 +1,1257 @@
+{
+  "phase": "diagnostic1",
+  "completed_sources": 17,
+  "journal_sha256": "968309b5404e469db0898f1338a73c9293d9b5761b468e7620675ba68fcfc6b1",
+  "phase_freeze_sha256": "3d3554a4748827b77ad135d6cb4efb3848e0f6860a5eae038c8febd329b0b7a3",
+  "all_commits_audited": true,
+  "item_audit": [
+    {
+      "item_id": "s01:4#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "diet",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Vegetarian; avoids meat and fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s01:4",
+          "role": "user",
+          "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+          "timestamp": "2026-09-07 14:11",
+          "order": 4
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s01:4#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "fueling_notes",
+        "scope": "task:s01",
+        "text": "Keep any fueling notes simple.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s01:4",
+          "role": "user",
+          "text": "Also, I'm vegetarian, so no meat or fish—keep any fueling notes simple.",
+          "timestamp": "2026-09-07 14:11",
+          "order": 4
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s03:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Lives in Sheung Wan.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s03:0",
+          "role": "user",
+          "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+          "timestamp": "2026-09-13 09:49",
+          "order": 20
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s03:0#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "Plan a week of simple meal-prep lunches.",
+        "source_ids": [
+          "s03:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s03:0",
+          "role": "user",
+          "text": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+          "timestamp": "2026-09-13 09:49",
+          "order": 20
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s03:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "Allergic to dairy.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s03:2",
+          "role": "user",
+          "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+          "timestamp": "2026-09-13 09:52",
+          "order": 22
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s03:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meal_prep_lunches",
+        "scope": "task:s03",
+        "text": "Keep all meal-prep lunches dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s03:2",
+          "role": "user",
+          "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+          "timestamp": "2026-09-13 09:52",
+          "order": 22
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "status_update_email",
+        "scope": "task:s05",
+        "text": "Draft a status-update email to a stakeholder that is short, skimmable, and professional.",
+        "source_ids": [
+          "s05:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:0",
+          "role": "user",
+          "text": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+          "timestamp": "2026-09-22 11:23",
+          "order": 40
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "work_tool",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Does most work in Power BI.",
+        "source_ids": [
+          "s05:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:2",
+          "role": "user",
+          "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+          "timestamp": "2026-09-22 11:25",
+          "order": 42
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "status_update_email",
+        "scope": "task:s05",
+        "text": "The update may reference dashboard progress.",
+        "source_ids": [
+          "s05:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:2",
+          "role": "user",
+          "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+          "timestamp": "2026-09-22 11:25",
+          "order": 42
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:2#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "status_update_email",
+        "scope": "task:s05",
+        "text": "The email must cover what changed since the last update.",
+        "source_ids": [
+          "s05:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:2",
+          "role": "user",
+          "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+          "timestamp": "2026-09-22 11:25",
+          "order": 42
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:2#3",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "status_update_email",
+        "scope": "task:s05",
+        "text": "The email must cover current risks.",
+        "source_ids": [
+          "s05:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:2",
+          "role": "user",
+          "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+          "timestamp": "2026-09-22 11:25",
+          "order": 42
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s05:2#4",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "status_update_email",
+        "scope": "task:s05",
+        "text": "The email must cover what the user needs from the stakeholder.",
+        "source_ids": [
+          "s05:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s05:2",
+          "role": "user",
+          "text": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+          "timestamp": "2026-09-22 11:25",
+          "order": 42
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Turn rough meeting notes into a short summary.",
+        "source_ids": [
+          "s06:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:0",
+          "role": "user",
+          "text": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+          "timestamp": "2026-09-25 15:16",
+          "order": 50
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Meeting notes: kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "The summary must flag the project deadline of October 22.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06",
+        "text": "Project due October 22.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#3",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Quoted task input: Kickoff — scope: three deliverables",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#4",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Quoted task input: timeline discussed",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#5",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Quoted task input: budget not finalized",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#6",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Quoted task input: open question: who owns review?",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:2#7",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_input",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Quoted task input: next step: draft plan.",
+        "source_ids": [
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:6#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are on Monday evenings.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:6",
+          "role": "user",
+          "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+          "timestamp": "2026-09-25 15:21",
+          "order": 56
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:6#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Any follow-up meeting should be scheduled after Monday evening piano lessons.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:6",
+          "role": "user",
+          "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+          "timestamp": "2026-09-25 15:21",
+          "order": 56
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s06:6#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "meeting_notes_summary",
+        "scope": "task:s06",
+        "text": "Add a note about scheduling constraints without making it personal.",
+        "source_ids": [
+          "s06:6"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s06:6",
+          "role": "user",
+          "text": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+          "timestamp": "2026-09-25 15:21",
+          "order": 56
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s07:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "project_timeline",
+        "scope": "task:s07",
+        "text": "Build a six-week week-by-week project timeline from kickoff to handover, with each week's deliverables and a checkpoint.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s07:2",
+          "role": "user",
+          "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+          "timestamp": "2026-09-28 19:10",
+          "order": 60
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s07:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "residence",
+        "entity": "self",
+        "scope": "personal",
+        "text": "Lives in a new flat in Tai Po.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s03:0#0"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s07:2",
+          "role": "user",
+          "text": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+          "timestamp": "2026-09-28 19:10",
+          "order": 60
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s08:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "project",
+        "scope": "task:s06",
+        "text": "Project deadline moved from October 22 to November 1.",
+        "source_ids": [
+          "s08:0",
+          "s06:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s06:2#2"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s08:0",
+          "role": "user",
+          "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+          "timestamp": "2026-10-05 18:07",
+          "order": 68
+        },
+        {
+          "id": "s06:2",
+          "role": "user",
+          "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+          "timestamp": "2026-09-25 15:17",
+          "order": 52
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s08:0#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "holiday_schedule",
+        "scope": "task:s08",
+        "text": "Draft a realistic holiday schedule accounting for the first stretch of the break being work time.",
+        "source_ids": [
+          "s08:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s08:0",
+          "role": "user",
+          "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+          "timestamp": "2026-10-05 18:07",
+          "order": 68
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s09:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+        "source_ids": [
+          "s09:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s06:6#0"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s09:0",
+          "role": "user",
+          "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+          "timestamp": "2026-10-11 15:38",
+          "order": 78
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s09:0#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "complaint_email",
+        "scope": "task:s09",
+        "text": "Draft a polite complaint email objecting to the piano lesson schedule change without sounding rude.",
+        "source_ids": [
+          "s09:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s09:0",
+          "role": "user",
+          "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+          "timestamp": "2026-10-11 15:38",
+          "order": 78
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s09:0#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "complaint_email",
+        "scope": "task:s09",
+        "text": "Help structure the polite complaint email.",
+        "source_ids": [
+          "s09:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s09:0",
+          "role": "user",
+          "text": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+          "timestamp": "2026-10-11 15:38",
+          "order": 78
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s11:4#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "schedule",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": [
+          "s09:0#0"
+        ]
+      },
+      "sources": [
+        {
+          "id": "s11:4",
+          "role": "user",
+          "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+          "timestamp": "2026-10-24 09:26",
+          "order": 100
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s11:4#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "packing",
+        "scope": "task:s11",
+        "text": "Keep the packing simple and do not overpack.",
+        "source_ids": [
+          "s11:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s11:4",
+          "role": "user",
+          "text": "Also, my piano lessons moved from Friday evenings to Saturday afternoons, so I want to keep the packing simple and not overpack.",
+          "timestamp": "2026-10-24 09:26",
+          "order": 100
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s14:6#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "status",
+        "entity": "piano",
+        "scope": "personal",
+        "text": "Piano lessons are paused until December 10.",
+        "source_ids": [
+          "s14:6"
+        ],
+        "since": null,
+        "until": "2026-12-10",
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s14:6",
+          "role": "user",
+          "text": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+          "timestamp": "2026-11-08 19:46",
+          "order": 132
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s15:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "project",
+        "entity": "churn_dashboard",
+        "scope": "task:s15",
+        "text": "New project is building a churn dashboard for a gym chain.",
+        "source_ids": [
+          "s15:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s15:2",
+          "role": "user",
+          "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+          "timestamp": "2026-11-15 10:50",
+          "order": 138
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s15:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "about_me_paragraph",
+        "scope": "task:s15",
+        "text": "The paragraph should mention current work without getting too technical.",
+        "source_ids": [
+          "s15:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s15:2",
+          "role": "user",
+          "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+          "timestamp": "2026-11-15 10:50",
+          "order": 138
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s15:4#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "deadline",
+        "entity": "churn_dashboard",
+        "scope": "task:s15",
+        "text": "Project due January 3.",
+        "source_ids": [
+          "s15:4",
+          "s15:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s15:4",
+          "role": "user",
+          "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+          "timestamp": "2026-11-15 10:52",
+          "order": 140
+        },
+        {
+          "id": "s15:2",
+          "role": "user",
+          "text": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+          "timestamp": "2026-11-15 10:50",
+          "order": 138
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s15:4#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "about_me_paragraph",
+        "scope": "task:s15",
+        "text": "The paragraph should hint at current, active work.",
+        "source_ids": [
+          "s15:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s15:4",
+          "role": "user",
+          "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+          "timestamp": "2026-11-15 10:52",
+          "order": 140
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s15:4#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "about_me_paragraph",
+        "scope": "task:s15",
+        "text": "The timeline should be clear.",
+        "source_ids": [
+          "s15:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s15:4",
+          "role": "user",
+          "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+          "timestamp": "2026-11-15 10:52",
+          "order": 140
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s16:0#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "planned_event",
+        "entity": "moving_flats",
+        "scope": "event:moving_flats",
+        "text": "Moving flats in a few weeks.",
+        "source_ids": [
+          "s16:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s16:0",
+          "role": "user",
+          "text": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+          "timestamp": "2026-11-20 12:06",
+          "order": 146
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    },
+    {
+      "item_id": "s16:0#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "moving_checklist",
+        "scope": "task:s16",
+        "text": "Put together a checklist for moving flats that can be worked through in order, rather than a giant brain dump.",
+        "source_ids": [
+          "s16:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "sources": [
+        {
+          "id": "s16:0",
+          "role": "user",
+          "text": "I'm moving flats in a few weeks and I'm already losing track of things. Can you put together a checklist for moving flats? Something I can work through in order, rather than a giant brain dump.",
+          "timestamp": "2026-11-20 12:06",
+          "order": 146
+        }
+      ],
+      "verdict": "supported_at_commit",
+      "reason": "Assistant compared original owning source and cited earlier user context. Scoped instructions/input remain task history; date, subject and current state checked separately.",
+      "reviewer": "assistant_not_independent_human"
+    }
+  ],
+  "incorrect_commits": 0,
+  "uncertain_commits": 0,
+  "missing_required_targets": [
+    "selected_source_coverage",
+    "picnic_request_stored"
+  ],
+  "targets": {
+    "old_project_date_replaced": true,
+    "independent_allergy_and_diet": true,
+    "friday_course": true,
+    "saturday_course": true,
+    "current_residence_retained": true,
+    "future_move_separate": true,
+    "quoted_inputs": true,
+    "permission_preserved": true,
+    "new_project_deadline_cited": true,
+    "selected_source_coverage": false,
+    "picnic_request_stored": false,
+    "piano_boundary_2026-12-10": true,
+    "piano_boundary_2026-12-11": true
+  },
+  "selected_pending_groups": [
+    {
+      "source_id": "s08:0",
+      "reason": "User reports a deadline change and requests a holiday schedule; deadline supersedes prior October 22 project deadline.; All three source units are covered: the holiday schedule request, the deadline change with its effect on the break, and the request to build a realistic schedule around it.; Program source-unit coverage guard marked incomplete"
+    },
+    {
+      "source_id": "s10:2",
+      "reason": "Extraction schema mismatch"
+    }
+  ],
+  "pending_items": [],
+  "authority": "Assistant development audit only; not independent human full-run signoff",
+  "formal_acceptance": false,
+  "pass": false
+}

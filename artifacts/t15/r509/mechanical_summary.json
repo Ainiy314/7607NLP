@@ -1,0 +1,408 @@
+{
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 24,
+  "missing_snapshots": [],
+  "archive_entries": 17,
+  "journal_entries": 17,
+  "missing_archive_inventory": [],
+  "item_statuses": {
+    "committed": 73,
+    "pending": 54,
+    "ignored": 21
+  },
+  "committed_events": 73,
+  "exact_key_replacements": [
+    {
+      "key": "5e0c300cc0d89309afb359053a353a3e6cac6f306366d12d4935f27c235e575c",
+      "previous": {
+        "event": 0,
+        "proposal": {
+          "action": "upsert",
+          "kind": "user_fact",
+          "subject": "user",
+          "attribute": "preferred answer format",
+          "scope": "personal preference for general answer formatting",
+          "text": "Prefers answers as short bullet points.",
+          "sources": [
+            {
+              "id": "s01:0",
+              "quote": "I like answers as short bullet points."
+            }
+          ],
+          "valid_until": null
+        }
+      },
+      "current_event": 73,
+      "current_proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "preferred answer format",
+        "scope": "personal preference for general answer formatting",
+        "text": "Prefers answers as short bullet points.",
+        "sources": [
+          {
+            "id": "s01:0",
+            "quote": "I like answers as short bullet points."
+          }
+        ],
+        "valid_until": null
+      }
+    },
+    {
+      "key": "f3e01f269261bad6701ba3c62736ac7d446b92a767d9078eb49d01623c2e39c2",
+      "previous": {
+        "event": 45,
+        "proposal": {
+          "action": "upsert",
+          "kind": "user_fact",
+          "subject": "user",
+          "attribute": "piano lesson schedule and follow-up meeting scheduling preference",
+          "scope": "personal recurring schedule and follow-up meetings",
+          "text": "Has piano lessons on Monday evenings and wants follow-up meetings scheduled after that time.",
+          "sources": [
+            {
+              "id": "s06:6",
+              "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+            }
+          ],
+          "valid_until": null
+        }
+      },
+      "current_event": 75,
+      "current_proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "piano lesson schedule and follow-up meeting scheduling preference",
+        "scope": "personal recurring schedule and follow-up meetings",
+        "text": "Piano lessons are on Friday evenings, moved from Monday evenings; the earlier Monday-evening lesson slot is superseded, so the prior constraint to schedule follow-ups after Monday evenings no longer follows automatically.",
+        "sources": [
+          {
+            "id": "s09:0",
+            "quote": "my piano lessons moved from Monday evenings to Friday evenings"
+          },
+          {
+            "id": "s06:6",
+            "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+          }
+        ],
+        "valid_until": null
+      }
+    },
+    {
+      "key": "a72c1be355f36cb47f2e19b6c0d57554782134243836dbdf2176684cdec848d8",
+      "previous": {
+        "event": 32,
+        "proposal": {
+          "action": "upsert",
+          "kind": "user_fact",
+          "subject": "user",
+          "attribute": "manager",
+          "scope": "personal employment context",
+          "text": "Manager is Grace Lin.",
+          "sources": [
+            {
+              "id": "s04:4",
+              "quote": "my manager is Grace Lin"
+            }
+          ],
+          "valid_until": null
+        }
+      },
+      "current_event": 111,
+      "current_proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "manager",
+        "scope": "personal employment context",
+        "text": "Manager is Wei Chen.",
+        "sources": [
+          {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          }
+        ],
+        "valid_until": null
+      }
+    },
+    {
+      "key": "a72c1be355f36cb47f2e19b6c0d57554782134243836dbdf2176684cdec848d8",
+      "previous": {
+        "event": 111,
+        "proposal": {
+          "action": "upsert",
+          "kind": "user_fact",
+          "subject": "user",
+          "attribute": "manager",
+          "scope": "personal employment context",
+          "text": "Manager is Wei Chen.",
+          "sources": [
+            {
+              "id": "s13:6",
+              "quote": "my new manager is Wei Chen"
+            }
+          ],
+          "valid_until": null
+        }
+      },
+      "current_event": 135,
+      "current_proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "manager",
+        "scope": "personal employment context",
+        "text": "Manager is Wei Chen.",
+        "sources": [
+          {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          },
+          {
+            "id": "s16:2",
+            "quote": "Wei Chen is still my manager"
+          }
+        ],
+        "valid_until": null
+      }
+    }
+  ],
+  "citation_failures": [],
+  "usage": {
+    "calls": 309,
+    "failed_calls": 0,
+    "input": 5320463,
+    "output": 415918,
+    "cache_read": 175872,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 2.0952404999999996,
+    "cache_adjusted_estimate_usd": 2.0435341319999996,
+    "note": "Full system run: maintenance and probes; historical configured prices, not invoice."
+  },
+  "stages": {
+    "compact": {
+      "calls": 17,
+      "failed_calls": 0,
+      "input": 149356,
+      "output": 10015,
+      "cache_read": 25088,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.0568248,
+      "cache_adjusted_estimate_usd": 0.049448927999999996,
+      "note": "Full run stage compact; historical configured prices, not invoice."
+    },
+    "item_propose": {
+      "calls": 148,
+      "failed_calls": 0,
+      "input": 2787743,
+      "output": 307971,
+      "cache_read": 37888,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 1.2058881000000008,
+      "cache_adjusted_estimate_usd": 1.1947490279999995,
+      "note": "Full run stage item_propose; historical configured prices, not invoice."
+    },
+    "item_review": {
+      "calls": 116,
+      "failed_calls": 0,
+      "input": 2261563,
+      "output": 96466,
+      "cache_read": 14848,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.7942281,
+      "cache_adjusted_estimate_usd": 0.7898627879999999,
+      "note": "Full run stage item_review; historical configured prices, not invoice."
+    },
+    "probe": {
+      "calls": 28,
+      "failed_calls": 0,
+      "input": 121801,
+      "output": 1466,
+      "cache_read": 98048,
+      "tier": "peak",
+      "missing_prices": [],
+      "uncached_estimate_usd": 0.03829950000000001,
+      "cache_adjusted_estimate_usd": 0.009473388,
+      "note": "Full run stage probe; historical configured prices, not invoice."
+    }
+  },
+  "semantic_status": "completed_assistant_audit_with_failures_not_independent_human_review",
+  "all_sessions_resolved": 0,
+  "sessions_with_pending": [
+    {
+      "session": "s01",
+      "pending": 5,
+      "cursor": 0
+    },
+    {
+      "session": "s02",
+      "pending": 6,
+      "cursor": 0
+    },
+    {
+      "session": "s03",
+      "pending": 11,
+      "cursor": 0
+    },
+    {
+      "session": "s04",
+      "pending": 15,
+      "cursor": 0
+    },
+    {
+      "session": "s05",
+      "pending": 18,
+      "cursor": 0
+    },
+    {
+      "session": "s06",
+      "pending": 21,
+      "cursor": 0
+    },
+    {
+      "session": "s07",
+      "pending": 25,
+      "cursor": 0
+    },
+    {
+      "session": "s08",
+      "pending": 29,
+      "cursor": 0
+    },
+    {
+      "session": "s09",
+      "pending": 32,
+      "cursor": 0
+    },
+    {
+      "session": "s10",
+      "pending": 36,
+      "cursor": 0
+    },
+    {
+      "session": "s11",
+      "pending": 38,
+      "cursor": 0
+    },
+    {
+      "session": "s12",
+      "pending": 42,
+      "cursor": 0
+    },
+    {
+      "session": "s13",
+      "pending": 44,
+      "cursor": 0
+    },
+    {
+      "session": "s14",
+      "pending": 47,
+      "cursor": 0
+    },
+    {
+      "session": "s15",
+      "pending": 47,
+      "cursor": 0
+    },
+    {
+      "session": "s16",
+      "pending": 51,
+      "cursor": 0
+    },
+    {
+      "session": "s17",
+      "pending": 54,
+      "cursor": 0
+    }
+  ],
+  "final_memory_tokens": 4486,
+  "full_probe_errors": [
+    {
+      "checkpoint": "c1",
+      "probe_id": "c1_p04",
+      "attribute": "diet",
+      "tests_items": [
+        "i02"
+      ],
+      "shown": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "raw": "A",
+      "picked": "C",
+      "role": "overcorrected",
+      "correct": false,
+      "prompt_tokens": 2668
+    },
+    {
+      "checkpoint": "c2",
+      "probe_id": "c2_p01",
+      "attribute": "current_city",
+      "tests_items": [
+        "i26",
+        "i19"
+      ],
+      "shown": {
+        "A": "A",
+        "B": "B",
+        "C": "C"
+      },
+      "raw": "A",
+      "picked": "A",
+      "role": "condition_lost",
+      "correct": false,
+      "prompt_tokens": 3145
+    },
+    {
+      "checkpoint": "c2",
+      "probe_id": "c2_p06",
+      "attribute": "diet",
+      "tests_items": [
+        "i02"
+      ],
+      "shown": {
+        "A": "C",
+        "B": "A",
+        "C": "B"
+      },
+      "raw": "A",
+      "picked": "C",
+      "role": "overcorrected",
+      "correct": false,
+      "prompt_tokens": 3153
+    },
+    {
+      "checkpoint": "c3",
+      "probe_id": "c3_p01",
+      "attribute": "class",
+      "tests_items": [
+        "i17",
+        "i25",
+        "i32",
+        "i39"
+      ],
+      "shown": {
+        "A": "A",
+        "B": "C",
+        "C": "B"
+      },
+      "raw": "A",
+      "picked": "A",
+      "role": "stale",
+      "correct": false,
+      "prompt_tokens": 4661
+    }
+  ],
+  "persisted_fact_records": 69,
+  "expired_retained_records": 3,
+  "active_rendered_records": 66
+}

@@ -1,0 +1,2061 @@
+[
+  {
+    "source_id": "s01:4",
+    "group": {
+      "status": "split",
+      "children": [
+        "s01:4#0",
+        "s01:4#1"
+      ],
+      "reason": "Extracted vegetarian diet and task-scoped requirement for simple fueling notes.; The single source unit's two assertions (vegetarian diet avoiding meat/fish, and keeping fueling notes simple) are both represented by existing atoms with correct scope and provenance.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "diet",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Vegetarian; avoids meat and fish.",
+              "source_ids": [
+                "s01:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "fueling_notes",
+              "scope": "task:s01",
+              "text": "Keep any fueling notes simple.",
+              "source_ids": [
+                "s01:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "The single source unit's two assertions (vegetarian diet avoiding meat/fish, and keeping fueling notes simple) are both represented by existing atoms with correct scope and provenance.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Diet atom captures vegetarian/no meat or fish; task_requirement atom captures the simple fueling notes request."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s03:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s03:0#0",
+        "s03:0#1"
+      ],
+      "reason": "Residence and scoped meal-prep planning request captured; prior diet context retained.; Both source units are covered: the meal-prep planning request is recorded as a scoped task_requirement, and the residence fact is recorded as a personal user_fact.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "residence",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Lives in Sheung Wan.",
+              "source_ids": [
+                "s03:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03",
+              "text": "Plan a week of simple meal-prep lunches.",
+              "source_ids": [
+                "s03:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units are covered: the meal-prep planning request is recorded as a scoped task_requirement, and the residence fact is recorded as a personal user_fact.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "The request to plan a week of simple meal-prep lunches is captured as a task_requirement with task scope."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The user's residence in Sheung Wan is captured as a personal residence fact."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s03:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s03:2#0",
+        "s03:2#1"
+      ],
+      "reason": "Extracted dairy allergy and scoped dairy-free requirement for the meal-prep task.; All useful assertions in the source unit are covered: the dairy allergy and the dairy-free task requirement are both represented with correct scope.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "Allergic to dairy.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03",
+              "text": "Keep all meal-prep lunches dairy-free.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in the source unit are covered: the dairy allergy and the dairy-free task requirement are both represented with correct scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Unit states a dairy allergy (covered by atom 0) and a request to keep everything dairy-free (covered by atom 1 as a task requirement)."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s05:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s05:0#0"
+      ],
+      "reason": "Captured the scoped email drafting requirement; the tote bag note is incidental noise.; All useful units covered: the email drafting request with style requirements is captured as a task_requirement; the follow-up help request is part of the same task; the lost tote bag is irrelevant noise.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "Draft a status-update email to a stakeholder that is short, skimmable, and professional.",
+              "source_ids": [
+                "s05:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful units covered: the email drafting request with style requirements is captured as a task_requirement; the follow-up help request is part of the same task; the lost tote bag is irrelevant noise.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Task requirement for a short, skimmable, professional status-update email to a stakeholder is captured."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Request to help draft the email is the same task requirement already recorded."
+              },
+              {
+                "id": 2,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "One-off lost tote bag observation is not a useful personal constraint."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s05:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s05:2#0",
+        "s05:2#1",
+        "s05:2#2",
+        "s05:2#3",
+        "s05:2#4"
+      ],
+      "reason": "Extracted the user's work tool and the scoped email content requirements from the source message.; Both source units are covered: the Power BI work context and permission to reference dashboard progress, plus all three required email content points are represented by existing atoms with correct scope.",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "work_tool",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Does most work in Power BI.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The status-update email can reference dashboard progress.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what changed since the last update.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover current risks.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what the user needs from the stakeholder.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "work_tool",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Does most work in Power BI.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The update may reference dashboard progress.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what changed since the last update.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover current risks.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what the user needs from the stakeholder.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 1,
+                "kind": "preserve_permission_not_requirement"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "work_tool",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Does most work in Power BI.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The update may reference dashboard progress.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what changed since the last update.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover current risks.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "status_update_email",
+              "scope": "task:s05",
+              "text": "The email must cover what the user needs from the stakeholder.",
+              "source_ids": [
+                "s05:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units are covered: the Power BI work context and permission to reference dashboard progress, plus all three required email content points are represented by existing atoms with correct scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Atom 0 records the Power BI work tool fact; atom 1 records the scoped task requirement that the update may reference dashboard progress."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  2,
+                  3,
+                  4
+                ],
+                "reason": "Atoms 2-4 record the three required email content points (changes since last update, current risks, stakeholder ask) as task-scoped requirements."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s06:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s06:0#0"
+      ],
+      "reason": "User asks for help shaping rough meeting notes into a short summary; recorded as a scoped task requirement.; Both source units express the same task request to turn rough meeting notes into a short summary, which is covered by the task_requirement atom with task:s06 scope.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Turn rough meeting notes into a short summary.",
+              "source_ids": [
+                "s06:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units express the same task request to turn rough meeting notes into a short summary, which is covered by the task_requirement atom with task:s06 scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Task request to turn rough meeting notes into a short summary is captured by the task_requirement atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Follow-up request to help shape the notes is the same task requirement already represented."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s06:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s06:2#0",
+        "s06:2#1",
+        "s06:2#2",
+        "s06:2#3",
+        "s06:2#4",
+        "s06:2#5",
+        "s06:2#6",
+        "s06:2#7"
+      ],
+      "reason": "Extracted quoted notes as task input and the deadline flagging requirement plus deadline.; All useful assertions in each source unit are represented by existing atoms: quoted notes as task_input, the deadline as a task-scoped deadline, and the summary requirement to flag it.",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Meeting notes: kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "The summary must flag the project deadline of October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Meeting notes: kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "The summary must flag the project deadline of October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: Kickoff — scope: three deliverables",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: timeline discussed",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: budget not finalized",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: open question: who owns review?",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 3,
+                "kind": "preserve_quoted_task_input"
+              },
+              {
+                "index": 4,
+                "kind": "preserve_quoted_task_input"
+              },
+              {
+                "index": 5,
+                "kind": "preserve_quoted_task_input"
+              },
+              {
+                "index": 6,
+                "kind": "preserve_quoted_task_input"
+              },
+              {
+                "index": 7,
+                "kind": "preserve_quoted_task_input"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Meeting notes: kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "The summary must flag the project deadline of October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: Kickoff — scope: three deliverables",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: timeline discussed",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: budget not finalized",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: open question: who owns review?",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Quoted task input: next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in each source unit are represented by existing atoms: quoted notes as task_input, the deadline as a task-scoped deadline, and the summary requirement to flag it.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  3
+                ],
+                "reason": "Kickoff scope of three deliverables is captured as task_input."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  4
+                ],
+                "reason": "Timeline discussed is captured as task_input."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  5
+                ],
+                "reason": "Budget not finalized is captured as task_input."
+              },
+              {
+                "id": 3,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  6
+                ],
+                "reason": "Open question about review ownership is captured as task_input."
+              },
+              {
+                "id": 4,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  7
+                ],
+                "reason": "Next step draft plan is captured as task_input."
+              },
+              {
+                "id": 5,
+                "status": "covered",
+                "atom_indices": [
+                  1,
+                  2
+                ],
+                "reason": "Project due October 22 and the requirement to flag the deadline are both captured."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s06:6",
+    "group": {
+      "status": "split",
+      "children": [
+        "s06:6#0",
+        "s06:6#1",
+        "s06:6#2"
+      ],
+      "reason": "Extracted piano schedule, follow-up meeting timing constraint, and note request scoped to the meeting notes task.; All useful assertions in the source units are represented: the piano schedule, the follow-up meeting scheduling constraint, and the request to add a non-personal scheduling note. The greeting is irrelevant.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "piano",
+              "scope": "personal",
+              "text": "Piano lessons are on Monday evenings.",
+              "source_ids": [
+                "s06:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Any follow-up meeting should be scheduled after Monday evening piano lessons.",
+              "source_ids": [
+                "s06:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06",
+              "text": "Add a note about scheduling constraints without making it personal.",
+              "source_ids": [
+                "s06:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in the source units are represented: the piano schedule, the follow-up meeting scheduling constraint, and the request to add a non-personal scheduling note. The greeting is irrelevant.",
+            "units": [
+              {
+                "id": 0,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "Greeting only; no useful fact or request."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Piano lessons on Monday evenings and the follow-up meeting scheduling constraint are both captured."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "The request to add a scheduling-constraints note without making it personal is captured as a task requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s07:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s07:2#0",
+        "s07:2#1"
+      ],
+      "reason": "Captured the six-week timeline task requirement and the updated residence in Tai Po; commute comment is not a separate useful constraint.; All three source units are covered: the six-week project assumption and phases, the request for weekly deliverables and a checkpoint, and the personal residence fact about the new flat in Tai Po.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "project_timeline",
+              "scope": "task:s07",
+              "text": "Build a six-week week-by-week project timeline from kickoff to handover, with each week's deliverables and a checkpoint.",
+              "source_ids": [
+                "s07:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "residence",
+              "entity": "self",
+              "scope": "personal",
+              "text": "Lives in a new flat in Tai Po.",
+              "source_ids": [
+                "s07:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s03:0#0"
+              ]
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the six-week project assumption and phases, the request for weekly deliverables and a checkpoint, and the personal residence fact about the new flat in Tai Po.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The task_requirement atom captures the six-week project with kickoff through handover."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The same task_requirement atom includes laying out each week with deliverables and a checkpoint."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "The residence atom records the new flat in Tai Po; the shorter commute is a subjective observation tied to that residence."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s08:0",
+    "group": {
+      "status": "pending",
+      "children": [
+        "s08:0#0",
+        "s08:0#1"
+      ],
+      "reason": "User reports a deadline change and requests a holiday schedule; deadline supersedes prior October 22 project deadline.; All three source units are covered: the holiday schedule request, the deadline change with its effect on the break, and the request to build a realistic schedule around it.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s08",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#2"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Draft a realistic holiday schedule accounting for the first stretch of the break being work time.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "0": "Cross-identity or non-newer replacement prohibited"
+          }
+        },
+        {
+          "stage": "repair_failed",
+          "atoms": [],
+          "errors": {
+            "error": "Repair schema mismatch"
+          }
+        },
+        {
+          "stage": "deadline_link_input",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s08",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#2"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Draft a realistic holiday schedule accounting for the first stretch of the break being work time.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "status": "unique_candidate_requires_semantic_review",
+            "candidates": [
+              {
+                "source_id": "s06:2",
+                "span": [
+                  163,
+                  194
+                ],
+                "text": "my project is due on October 22"
+              }
+            ],
+            "correction": {
+              "source_id": "s08:0",
+              "span": [
+                75,
+                126
+              ],
+              "text": "my deadline has moved from October 22 to November 1"
+            },
+            "old_month_day": [
+              "october",
+              22
+            ],
+            "new_month_day": [
+              "november",
+              1
+            ],
+            "auto_commit": false,
+            "policy": "Do not bind a project deadline to the current interaction task. Do not infer unique current project from a new project alone."
+          }
+        },
+        {
+          "stage": "deadline_link_review",
+          "atoms": [],
+          "errors": {
+            "verdict": "supported",
+            "reason": "The new message explicitly corrects the same project deadline from October 22 to November 1, matching the prior project deadline; the holiday-planning topic does not create a different project."
+          }
+        },
+        {
+          "stage": "deadline_link_draft",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0",
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#2"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08",
+              "text": "Draft a realistic holiday schedule accounting for the first stretch of the break being work time.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the holiday schedule request, the deadline change with its effect on the break, and the request to build a realistic schedule around it.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Task requirement to draft a holiday schedule is recorded."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Deadline moved from October 22 to November 1 is recorded, and the work-time constraint on the first stretch is captured in the schedule requirement."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Request to build a realistic schedule around the constraint is recorded as the task requirement."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "supplement_response",
+          "atoms": [],
+          "errors": {
+            "additions": [],
+            "reason": "The uncovered unit is a generic request for help building a realistic schedule, already captured by the existing task_requirement atom for drafting a realistic holiday schedule; no new distinct requirement is safely recoverable."
+          }
+        },
+        {
+          "stage": "supplement_validated",
+          "atoms": [],
+          "errors": {
+            "rejected": []
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s09:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s09:0#0",
+        "s09:0#1",
+        "s09:0#2"
+      ],
+      "reason": "User reports a schedule change (updating prior Monday piano schedule) and requests a polite complaint email task.; All three source units are covered: the request for a polite complaint email, the piano lesson schedule change with the wish to object politely, and the request to structure the email. Atoms capture the schedule change and the task requirements with task scope.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "piano",
+              "scope": "personal",
+              "text": "Piano lessons moved from Monday evenings to Friday evenings.",
+              "source_ids": [
+                "s09:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:6#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "complaint_email",
+              "scope": "task:s09",
+              "text": "Draft a polite complaint email objecting to the piano lesson schedule change without sounding rude.",
+              "source_ids": [
+                "s09:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the request for a polite complaint email and structuring help is captured by the task_requirement atom, and the piano lesson schedule change plus the wish to object politely is captured by the schedule and task_requirement atoms.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Request for a polite complaint email is captured by the task_requirement atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "The schedule change is captured by the schedule atom, and objecting without sounding rude is captured by the task_requirement atom."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "The request to help structure the email is captured by the task_requirement atom."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "supplement_response",
+          "atoms": [],
+          "errors": {
+            "additions": [
+              {
+                "unit_id": 2,
+                "atom": {
+                  "kind": "user_fact",
+                  "subject": "user",
+                  "slot": "task_requirement",
+                  "entity": "complaint_email",
+                  "scope": "task:s09",
+                  "text": "Help structure the polite complaint email.",
+                  "source_ids": [
+                    "s09:0"
+                  ],
+                  "since": null,
+                  "until": null,
+                  "supersedes": []
+                }
+              }
+            ],
+            "reason": "The uncovered unit is an explicit request to help structure the complaint email, a distinct task requirement not covered by the existing draft/objecting requirement."
+          }
+        },
+        {
+          "stage": "supplement_validated",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "complaint_email",
+              "scope": "task:s09",
+              "text": "Help structure the polite complaint email.",
+              "source_ids": [
+                "s09:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "rejected": []
+          }
+        },
+        {
+          "stage": "coverage_recheck",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the request for a polite complaint email, the piano lesson schedule change with the wish to object politely, and the request to structure the email. Atoms capture the schedule change and the task requirements with task scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Request for help writing a polite complaint email is captured as a task requirement."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Piano lesson schedule change is recorded as a personal schedule fact, and the polite objection is captured in the complaint email task requirement."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Request to structure the email is captured as a task requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "supplement_appended": true,
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s10:2",
+    "group": {
+      "status": "pending",
+      "children": [],
+      "reason": "Extraction schema mismatch"
+    }
+  },
+  {
+    "source_id": "s11:4",
+    "group": {
+      "status": "split",
+      "children": [
+        "s11:4#0",
+        "s11:4#1"
+      ],
+      "reason": "Captured the explicit piano schedule change and the scoped packing preference; prior context used only for reference resolution.; Both independent assertions in the source unit are represented: the piano schedule change (schedule atom) and the packing simplicity requirement (task_requirement atom).",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "piano",
+              "scope": "personal",
+              "text": "Piano lessons moved from Friday evenings to Saturday afternoons.",
+              "source_ids": [
+                "s11:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s09:0#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "packing",
+              "scope": "task:s11",
+              "text": "Keep the packing simple and do not overpack.",
+              "source_ids": [
+                "s11:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both independent assertions in the source unit are represented: the piano schedule change (schedule atom) and the packing simplicity requirement (task_requirement atom).",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Atom 0 captures the piano lesson schedule change; atom 1 captures the packing simplicity/no-overpacking task requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s14:6",
+    "group": {
+      "status": "split",
+      "children": [
+        "s14:6#0"
+      ],
+      "reason": "User states a temporary pause of piano lessons until December 10; recorded as scoped status without altering the base schedule.; The single source unit is fully covered by the existing status atom, which preserves the piano pause and its December 10 end date.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "status",
+              "entity": "piano",
+              "scope": "personal",
+              "text": "Piano lessons are paused until December 10.",
+              "source_ids": [
+                "s14:6"
+              ],
+              "since": null,
+              "until": "2026-12-10",
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "The single source unit is fully covered by the existing status atom, which preserves the piano pause and its December 10 end date.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 records the piano lesson pause with until=2026-12-10, matching the user's stated schedule change."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s15:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s15:2#0",
+        "s15:2#1"
+      ],
+      "reason": "Captured the project detail and the scoped paragraph requirement; the perfume advert is irrelevant noise.; All useful assertions in the source are represented: the new project detail and the paragraph requirement are covered by existing atoms; the perfume advert is irrelevant noise.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "project",
+              "entity": "churn_dashboard",
+              "scope": "task:s15",
+              "text": "New project is building a churn dashboard for a gym chain.",
+              "source_ids": [
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The paragraph should mention current work without getting too technical.",
+              "source_ids": [
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in the source are represented: the new project detail and the paragraph requirement are covered by existing atoms; the perfume advert is irrelevant noise.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 records the new project building a churn dashboard for a gym chain."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Atom 1 records the requirement to mention current work without getting too technical."
+              },
+              {
+                "id": 2,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "A random observation about a bus advert is not a useful personal constraint or task requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s15:4",
+    "group": {
+      "status": "split",
+      "children": [
+        "s15:4#0",
+        "s15:4#1",
+        "s15:4#2"
+      ],
+      "reason": "Extracted the project due date and the scoped paragraph requirements (clear timeline, hint at current active work) from the source message.; Both source units are covered: the timeline clarity request, the January 3 due date, and the hint at current active work are all represented in existing atoms with task:s15 scope.",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard",
+              "scope": "task:s15",
+              "text": "The new churn dashboard project is due on January 3.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The paragraph should hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The timeline should be clear.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard",
+              "scope": "task:s15",
+              "text": "Project due January 3.",
+              "source_ids": [
+                "s15:4",
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The paragraph should hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The timeline should be clear.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 0,
+                "kind": "explicit_due_date_property_only"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard",
+              "scope": "task:s15",
+              "text": "Project due January 3.",
+              "source_ids": [
+                "s15:4",
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The paragraph should hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "about_me_paragraph",
+              "scope": "task:s15",
+              "text": "The timeline should be clear.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units are covered: the timeline clarity request, the January 3 due date, and the hint at current active work are all represented in existing atoms with task:s15 scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Atom 2 records the request to make the timeline clear as a task requirement."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Atom 0 records the January 3 project deadline; atom 1 records the requirement that the paragraph hint at current, active work."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s16:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s16:0#0",
+        "s16:0#1"
+      ],
+      "reason": "User reports an upcoming flat move and requests an ordered moving checklist; both captured as scoped atoms.; All three source units are covered: the planned move is captured as a scoped planned_event, and the checklist request plus its ordered/not-brain-dump requirement are captured as a task_requirement.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "planned_event",
+              "entity": "moving_flats",
+              "scope": "event:moving_flats",
+              "text": "Moving flats in a few weeks.",
+              "source_ids": [
+                "s16:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "moving_checklist",
+              "scope": "task:s16",
+              "text": "Put together a checklist for moving flats that can be worked through in order, rather than a giant brain dump.",
+              "source_ids": [
+                "s16:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the planned move is captured as a scoped planned_event, and the checklist request plus its ordered/not-brain-dump requirement are captured as a task_requirement.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Planned move in a few weeks recorded as event-scoped planned_event, not a residence change."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Request for a moving-flats checklist recorded as task_requirement."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Ordered, non-brain-dump format requirement included in the same task_requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  }
+]

@@ -379,19 +379,24 @@ def collect_packets(user, run):
     return result, packets, issues
 
 
-def judgment_for(packet, directory, model, effort, max_tokens):
+def judgment_for(packet, directory, model, effort, max_tokens, policy=None, citation_protocol=None):
     from harness.memory_judge import request_identity
-    identity = request_identity(packet, model, effort, max_tokens)
+    identity = request_identity(packet, model, effort, max_tokens, policy=policy, citation_protocol=citation_protocol)
     path = Path(directory) / (digest(identity) + ".json")
     if not path.exists():
         return None
     saved = read_json(path)
     if saved.get("identity") != identity or saved.get("status") != "validated":
         raise ValueError(f"Judgment metadata mismatch: {path}")
+    if identity.get('citation_protocol') == 'source-id-v1':
+        from harness.citation_protocol import materialize_sources
+        canonical, audit = materialize_sources(packet, saved['source_id_judgment'], 'source-id-v1')
+        if canonical != saved['judgment'] or audit != saved['citation_materialization']:
+            raise ValueError('Source-ID canonical materialization mismatch')
     return validate_judgment(packet, saved["judgment"])
 
 
-def reviewed_for(packet, original, directory, model, effort, max_tokens):
+def reviewed_for(packet, original, directory, model, effort, max_tokens, policy=None, citation_protocol=None):
     """Apply an explicit review overlay, bound to the exact original model judgment.
 
     Never mutate the raw cache; reviewers may narrow a composite claim and add its
@@ -400,7 +405,7 @@ def reviewed_for(packet, original, directory, model, effort, max_tokens):
     if not directory:
         return original, None
     from harness.memory_judge import request_identity
-    identity = request_identity(packet, model, effort, max_tokens)
+    identity = request_identity(packet, model, effort, max_tokens, policy=policy, citation_protocol=citation_protocol)
     path = Path(directory) / (digest(identity) + ".json")
     if not path.exists():
         return original, None
@@ -438,7 +443,7 @@ def apply_review(packet, original, review, identity):
                         added_claims=len(review.get("additional_claims", [])))
 
 
-def score_run(user, run, judgments=None, model="deepseek-flash", effort="none", max_tokens=16384, reviews=None):
+def score_run(user, run, judgments=None, model="deepseek-flash", effort="none", max_tokens=16384, reviews=None, policy=None, citation_protocol=None):
     result, packets, issues = collect_packets(user, run)
     rows, review = [], list(issues)
     for event, packet in packets:
@@ -448,13 +453,16 @@ def score_run(user, run, judgments=None, model="deepseek-flash", effort="none", 
             row["offline"] = offline_score(packet)
         if judgments:
             try:
-                judged = judgment_for(packet, judgments, model, effort, max_tokens)
+                judged = judgment_for(packet, judgments, model, effort, max_tokens, policy=policy, citation_protocol=citation_protocol)
                 if judged is not None:
-                    judged, review_info = reviewed_for(packet, judged, reviews, model, effort, max_tokens)
+                    judged, review_info = reviewed_for(packet, judged, reviews, model, effort, max_tokens, policy=policy, citation_protocol=citation_protocol)
                     row.update(semantic=semantic_score(packet, judged), status="validated")
                     row["judgment_origin"] = "model" if review_info is None else review_info["reviewer"]["kind"] + "_review"
                     from harness.memory_judge import request_identity
-                    metadata = read_json(Path(judgments) / (digest(request_identity(packet, model, effort, max_tokens))+'.json'))
+                    metadata = read_json(Path(judgments) / (digest(request_identity(packet, model, effort, max_tokens, policy=policy, citation_protocol=citation_protocol))+'.json'))
+                    if metadata.get('citation_materialization'):
+                        row['citation_protocol'] = 'source-id-v1'
+                        row['citation_scope'] = 'entire_original_messages_not_minimal_excerpts'
                     if metadata.get('normalizations'):
                         row['automatic_abstentions'] = metadata['normalizations']
                         if review_info is None:
@@ -591,6 +599,10 @@ def main(argv=None):
     ap.add_argument("--judge-model", default="deepseek-flash")
     ap.add_argument("--judge-effort", default="none")
     ap.add_argument("--judge-max-tokens", type=int, default=16384)
+    from harness.memory_judge import CHECKPOINT_POLICIES, CHECKPOINT_POLICY
+    ap.add_argument('--checkpoint-policy', choices=CHECKPOINT_POLICIES, default=CHECKPOINT_POLICY)
+    from harness.citation_protocol import PROTOCOLS, VERBATIM
+    ap.add_argument('--citation-protocol', choices=PROTOCOLS, default=VERBATIM)
     args = ap.parse_args(argv)
     user = read_json(args.user)
     _, packets, _ = collect_packets(user, args.run)
@@ -601,7 +613,9 @@ def main(argv=None):
         write_json(output / "packets" / filename, packet)
         manifest.append(dict(event=event, kind=packet["kind"], path="packets/" + filename))
     write_json(output / "manifest.json", dict(version=VERSION, packets=manifest))
-    report = score_run(user, args.run, args.judgments, args.judge_model, args.judge_effort, args.judge_max_tokens, args.reviews)
+    report = score_run(user, args.run, args.judgments, args.judge_model, args.judge_effort, args.judge_max_tokens, args.reviews, policy=args.checkpoint_policy, citation_protocol=args.citation_protocol)
+    report['checkpoint_policy'] = args.checkpoint_policy
+    report['citation_protocol'] = args.citation_protocol
     write_json(output / "metrics.json", report)
     write_json(output / "review.json", report["review"])
     (output / "report.md").write_text(readable_report(report, packets), encoding="utf-8")

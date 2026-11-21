@@ -1,0 +1,65 @@
+{
+  "status": "interrupted_program_error",
+  "schema": "atomic-memory-v2.2",
+  "usage": {
+    "calls": 76,
+    "failed_calls": 0,
+    "input": 132105,
+    "output": 9622,
+    "cache_read": 47104,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.051177899999999985,
+    "cache_adjusted_estimate_usd": 0.03732932399999999,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "selected_sources": 20,
+  "completed_sources": 16,
+  "interrupted_source": "s14:2",
+  "not_started_sources": [
+    "s14:6",
+    "s17:0",
+    "s17:4"
+  ],
+  "items": {
+    "committed": 38,
+    "pending": 2,
+    "new": 1
+  },
+  "error": {
+    "error_type": "PermissionError",
+    "message": "[WinError 5] 拒绝访问。: 'D:\\\\pythonProject\\\\COMP7607A_NLP\\\\7607NLP\\\\runs\\\\t15\\\\atomic_v22_diagnostic_d3\\\\live\\\\workspace\\\\memory\\\\MEMORY.tmp' -> 'D:\\\\pythonProject\\\\COMP7607A_NLP\\\\7607NLP\\\\runs\\\\t15\\\\atomic_v22_diagnostic_d3\\\\live\\\\workspace\\\\memory\\\\MEMORY.md'",
+    "processed": 16
+  },
+  "phase_counts": {
+    "extract": 17,
+    "coverage": 17,
+    "review": 38,
+    "repair": 4
+  },
+  "audit_counts": {
+    "supported_at_commit": 37,
+    "incorrect_slot": 1
+  },
+  "coverage_gaps": [
+    {
+      "source_id": "s13:6",
+      "reason": "Request about handling irregular expenses omitted; coverage reviewer incorrectly certified completeness."
+    }
+  ],
+  "target_results": {
+    "Tai_Po_residence": "passed",
+    "project_email_scope": "passed",
+    "diet_allergy": "passed",
+    "employer_manager_tool": "passed",
+    "piano_Monday_Friday_Saturday": "passed",
+    "pause_resume_date_snapshots": "not_executed",
+    "all_committed_semantics": "failed_incorrect_role_slot"
+  },
+  "diagnostic_pass": false,
+  "formal_acceptance": false,
+  "full_regression": false,
+  "hashes_unchanged": true,
+  "no_additional_batch": true,
+  "note": "Journal saved before Markdown publication failed. Preserve original journal and partial Markdown; no in-place recovery or API resume."
+}

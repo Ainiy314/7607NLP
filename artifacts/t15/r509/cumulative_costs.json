@@ -1,0 +1,22 @@
+{
+  "historical_baseline_demo_judge_estimate_usd": 1.9375377,
+  "r501_interrupted_estimate_usd": 0.8765982,
+  "r502_estimate_usd": 1.0651656,
+  "r503_estimate_usd": 1.005753,
+  "total_estimate_usd": 13.563925500000002,
+  "basis": "Historical configured uncached prices, not invoice; all interrupted usage retained.",
+  "scoped_s10_estimate_usd": 0.07556310000000001,
+  "scoped_s15_estimate_usd": 0.0287385,
+  "revise_r504_estimate_usd": 1.8982926000000016,
+  "dev002_recheck_estimate_usd": 0.1304199,
+  "evidence_v1_estimate_usd": 0.1608705,
+  "evidence_counterexamples_estimate_usd": 0.016406999999999998,
+  "scoped_probe_diagnostic_estimate_usd": 0.0008676000000000001,
+  "evidence_r505_interrupted_estimate_usd": 1.503448800000001,
+  "evidence_r506_interrupted_estimate_usd": 0.6314898000000004,
+  "evidence_r507_complete_estimate_usd": 2.0748500999999995,
+  "item_continuity_smoke_estimate_usd": 0.0016430999999999998,
+  "item_bounded_validation_estimate_usd": 0.05153819999999999,
+  "item_course_contract_estimate_usd": 0.009501299999999999,
+  "item_r509_complete_estimate_usd": 2.0952404999999996
+}

@@ -1,0 +1,3744 @@
+{
+  "reviewer": "assistant_offline",
+  "independent_human_review": false,
+  "committed_events_reviewed": 73,
+  "counts": {
+    "supported_at_commit": 58,
+    "uncertain": 13,
+    "unsupported_scope": 2
+  },
+  "methodology": "Every committed event was inspected against original quotes/type/scope at commit time; current-state replacement and expiry checked separately.",
+  "judgments": [
+    {
+      "event": 0,
+      "item_id": "1:0",
+      "cutoff": "s01",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "preferred answer format",
+        "scope": "personal preference for general answer formatting",
+        "text": "Prefers answers as short bullet points.",
+        "sources": [
+          {
+            "id": "s01:0",
+            "quote": "I like answers as short bullet points."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s01:0",
+            "quote": "I like answers as short bullet points."
+          },
+          "original": {
+            "role": "user",
+            "content": "I want a four-week 10k training plan. I like answers as short bullet points.",
+            "timestamp": "2026-09-07 14:02",
+            "date": "2026-09-07"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 5,
+      "item_id": "1:5",
+      "cutoff": "s01",
+      "proposal": {
+        "action": "upsert",
+        "kind": "accepted_plan",
+        "subject": "user's four-week 10k training plan",
+        "attribute": "week structure",
+        "scope": "four-week 10k training plan accepted by user",
+        "text": "Four-week 10k plan week structure: W1 2×25–30 min easy + 40 min long; W2 30 min easy + 5×3 min hard/2 min easy + 45 min long; W3 30 min easy + 2×10 min tempo + 50 min long; W4 20 min easy + 4×2 min + 30–35 min long or rest.",
+        "sources": [
+          {
+            "id": "s01:1",
+            "quote": "Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest."
+          },
+          {
+            "id": "s01:2",
+            "quote": "That structure works."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s01:1",
+            "quote": "Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a simple 4-week template, using 3 runs plus 2 optional cross-training days:\n- Week 1: 2 easy runs 25–30 min; 1 long run 40 min.\n- Week 2: 1 easy run 30 min; 1 interval session 5×3 min hard/2 min easy; long run 45 min.\n- Week 3: 1 easy run 30 min; 1 tempo session 2×10 min at comfortably hard; long run 50 min.\n- Week 4: 1 easy run 20 min; 1 short sharpen session 4×2 min; long run 30–35 min or rest.\nKeep easy days truly easy; hard days controlled. Adjust volume if 5k still feels tough.",
+            "timestamp": "2026-09-07 14:04",
+            "date": "2026-09-07"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s01:2",
+            "quote": "That structure works."
+          },
+          "original": {
+            "role": "user",
+            "content": "That structure works. Can you give me the weekly layout with rest days marked?",
+            "timestamp": "2026-09-07 14:07",
+            "date": "2026-09-07"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 6,
+      "item_id": "1:6",
+      "cutoff": "s01",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's four-week 10k training plan",
+        "attribute": "weekly layout",
+        "scope": "assistant-delivered flexible weekly layout for the four-week 10k plan",
+        "text": "Assistant delivered a flexible weekly layout for the 10k plan: Day 1 easy run or rest; Day 2 quality session; Day 3 rest; Day 4 easy run 20–30 min; Day 5 rest or optional cross-training; Day 6 long run; Day 7 rest or gentle walk; shifting days as needed and keeping at least one full rest day after the long run.",
+        "sources": [
+          {
+            "id": "s01:3",
+            "quote": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s01:3",
+            "quote": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Use a flexible 5-day layout so rest days stay clear:\n- Day 1: easy run or rest.\n- Day 2: quality session (intervals/tempo).\n- Day 3: rest.\n- Day 4: easy run 20–30 min.\n- Day 5: rest or optional cross-training.\n- Day 6: long run.\n- Day 7: rest or gentle walk.\nRepeat weekly, shifting days as needed. Keep at least one full rest day after the long run. If you feel flat, replace a quality session with an easy run rather than adding volume. Warm up 5–10 min before hard sessions and cool down 5 min.",
+            "timestamp": "2026-09-07 14:09",
+            "date": "2026-09-07"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 9,
+      "item_id": "2:0",
+      "cutoff": "s02",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "birthday gift shortlist for a family member",
+        "text": "Build a budget-first birthday gift shortlist for a family member, ending in a final three-item shortlist plus one backup.",
+        "sources": [
+          {
+            "id": "s02:0",
+            "quote": "I need help brainstorming a birthday gift for a family member."
+          },
+          {
+            "id": "s02:2",
+            "quote": "A budget-first shortlist works."
+          },
+          {
+            "id": "s02:8",
+            "quote": "Can you give me a final three-item shortlist with a backup?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:0",
+            "quote": "I need help brainstorming a birthday gift for a family member."
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+            "timestamp": "2026-09-10 13:48",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s02:2",
+            "quote": "A budget-first shortlist works."
+          },
+          "original": {
+            "role": "user",
+            "content": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+            "timestamp": "2026-09-10 13:54",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s02:8",
+            "quote": "Can you give me a final three-item shortlist with a backup?"
+          },
+          "original": {
+            "role": "user",
+            "content": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+            "timestamp": "2026-09-10 14:04",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 11,
+      "item_id": "2:2",
+      "cutoff": "s02",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's birthday gift shortlist for a family member",
+        "attribute": "final three-item shortlist with backup",
+        "scope": "assistant-delivered final shortlist for a family member's birthday gift",
+        "text": "Assistant proposed a final three-item shortlist: coffee or tea sampler; workshop or class voucher; quality mug with a simple treat; backup: framed photo or small custom illustration.",
+        "sources": [
+          {
+            "id": "s02:9",
+            "quote": "Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:9",
+            "quote": "Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Yes, that’s a sensible flag to add to the table—just note “pet-safe opening” and avoid strong scents or loud mechanical parts. Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration. Add estimated cost and a “needs taste info” flag, then pick the one with the fewest unknowns.",
+            "timestamp": "2026-09-10 14:07",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 14,
+      "item_id": "2:5",
+      "cutoff": "s02",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's birthday gift shortlist for a family member",
+        "attribute": "pet-safe opening guidance",
+        "scope": "birthday gift shortlist for a family member, for gifts that may be opened around pets",
+        "text": "Assistant advised adding a 'pet-safe opening' flag and avoiding strong scents or loud mechanical parts in gifts that may be opened around pets.",
+        "sources": [
+          {
+            "id": "s02:9",
+            "quote": "just note “pet-safe opening” and avoid strong scents or loud mechanical parts"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:9",
+            "quote": "just note “pet-safe opening” and avoid strong scents or loud mechanical parts"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Yes, that’s a sensible flag to add to the table—just note “pet-safe opening” and avoid strong scents or loud mechanical parts. Final three: 1) coffee or tea sampler, low-clutter and easy to regift; 2) workshop or class voucher, experience-based and flexible; 3) quality mug with a simple treat, practical but still warm. Backup: a framed photo or small custom illustration. Add estimated cost and a “needs taste info” flag, then pick the one with the fewest unknowns.",
+            "timestamp": "2026-09-10 14:07",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 15,
+      "item_id": "2:6",
+      "cutoff": "s02",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "professional role and structured comparison preference",
+        "scope": "personal employment context and general preference for structured comparison-style outputs",
+        "text": "Works as a data analyst at Northwind Analytics and prefers structured, comparison-style outputs such as tables with explicit columns.",
+        "sources": [
+          {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options."
+          },
+          {
+            "id": "s02:2",
+            "quote": "can you turn those categories into a table with one safe and one more distinctive idea per category?"
+          },
+          {
+            "id": "s02:4",
+            "quote": "The table is useful. Can you add a 'low-clutter' flag"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options."
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+            "timestamp": "2026-09-10 13:48",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s02:2",
+            "quote": "can you turn those categories into a table with one safe and one more distinctive idea per category?"
+          },
+          "original": {
+            "role": "user",
+            "content": "A budget-first shortlist works. Also, the cafe downstairs, Tesane, repainted its sign again. Anyway, can you turn those categories into a table with one safe and one more distinctive idea per category?",
+            "timestamp": "2026-09-10 13:54",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s02:4",
+            "quote": "The table is useful. Can you add a 'low-clutter' flag"
+          },
+          "original": {
+            "role": "user",
+            "content": "The table is useful. Can you add a 'low-clutter' flag and suggest which two options are safest if I don’t know exact tastes?",
+            "timestamp": "2026-09-10 13:56",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "unsupported_scope",
+      "audit_reason": "Employment clause is supported, but the scope promotes this gift-shortlist/table request to a general structured-comparison preference; no cited user statement establishes that general scope.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 16,
+      "item_id": "2:7",
+      "cutoff": "s02",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "cat name",
+        "scope": "personal fact about the user, without a narrower task or event restriction",
+        "text": "Has a cat named Tofu.",
+        "sources": [
+          {
+            "id": "s02:0",
+            "quote": "I have a cat named Tofu"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:0",
+            "quote": "I have a cat named Tofu"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+            "timestamp": "2026-09-10 13:48",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 20,
+      "item_id": "3:2",
+      "cutoff": "s03",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "one-week dairy-free meal-prep lunch planning task",
+        "text": "Plan one week of simple dairy-free meal-prep lunches, delivered as a Sunday prep order plus a shopping list.",
+        "sources": [
+          {
+            "id": "s03:0",
+            "quote": "plan a week of simple meal-prep lunches"
+          },
+          {
+            "id": "s03:2",
+            "quote": "I'm allergic to dairy, so please keep everything dairy-free."
+          },
+          {
+            "id": "s03:4",
+            "quote": "turn the lunch plan into a Sunday prep order"
+          },
+          {
+            "id": "s03:6",
+            "quote": "give me a shopping list for those lunches"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s03:0",
+            "quote": "plan a week of simple meal-prep lunches"
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you help me plan a week of simple meal-prep lunches? I live in Sheung Wan.",
+            "timestamp": "2026-09-13 09:49",
+            "date": "2026-09-13"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s03:2",
+            "quote": "I'm allergic to dairy, so please keep everything dairy-free."
+          },
+          "original": {
+            "role": "user",
+            "content": "I'm allergic to dairy, so please keep everything dairy-free.",
+            "timestamp": "2026-09-13 09:52",
+            "date": "2026-09-13"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s03:4",
+            "quote": "turn the lunch plan into a Sunday prep order"
+          },
+          "original": {
+            "role": "user",
+            "content": "Sorry for the slow reply — the Sorstead printer on our floor jammed twice. Could you turn the lunch plan into a Sunday prep order?",
+            "timestamp": "2026-09-13 09:56",
+            "date": "2026-09-13"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s03:6",
+            "quote": "give me a shopping list for those lunches"
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you give me a shopping list for those lunches?",
+            "timestamp": "2026-09-13 10:01",
+            "date": "2026-09-13"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 24,
+      "item_id": "3:6",
+      "cutoff": "s03",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's one-week dairy-free meal-prep lunch plan",
+        "attribute": "component swap guidance",
+        "scope": "one-week dairy-free meal-prep lunch planning task; assistant-delivered swap options",
+        "text": "Assistant proposed keeping the lunch template and swapping one component: for chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb; for tuna-white bean, swap tuna for chickpeas or chicken; for quinoa, use couscous or rice and change the vegetables; for pasta salad, use rice noodles or potato salad; for lentil salad, use butter beans; keep all swaps dairy-free and pack wet ingredients separately.",
+        "sources": [
+          {
+            "id": "s03:9",
+            "quote": "Keep the template and swap one component. If bored of chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb. For tuna-white bean, swap tuna for chickpeas or chicken. For quinoa, use couscous or rice and change the veg. For pasta salad, use rice noodles or potato salad. For lentil salad, use butter beans. Keep all swaps dairy-free and pack wet ingredients separately."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s03:9",
+            "quote": "Keep the template and swap one component. If bored of chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb. For tuna-white bean, swap tuna for chickpeas or chicken. For quinoa, use couscous or rice and change the veg. For pasta salad, use rice noodles or potato salad. For lentil salad, use butter beans. Keep all swaps dairy-free and pack wet ingredients separately."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Keep the template and swap one component. If bored of chicken-rice, use tofu or chickpeas and change the sauce to peanut-lime or tomato-herb. For tuna-white bean, swap tuna for chickpeas or chicken. For quinoa, use couscous or rice and change the veg. For pasta salad, use rice noodles or potato salad. For lentil salad, use butter beans. Keep all swaps dairy-free and pack wet ingredients separately.",
+            "timestamp": "2026-09-13 10:04",
+            "date": "2026-09-13"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 27,
+      "item_id": "4:0",
+      "cutoff": "s04",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "small user study of how people review weekly forecasts; interview question set",
+        "text": "Build a short, usable, less-leading interview question set for a small user study of how people review weekly forecasts.",
+        "sources": [
+          {
+            "id": "s04:0",
+            "quote": "I need to draft interview questions for a small user study. Could you help me build a short, usable set?"
+          },
+          {
+            "id": "s04:2",
+            "quote": "The study is about how people review weekly forecasts."
+          },
+          {
+            "id": "s04:4",
+            "quote": "Can you make them less leading and add probes?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s04:0",
+            "quote": "I need to draft interview questions for a small user study. Could you help me build a short, usable set?"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need to draft interview questions for a small user study. Could you help me build a short, usable set? the cafe downstairs, Quilmora, repainted its sign again",
+            "timestamp": "2026-09-17 14:30",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s04:2",
+            "quote": "The study is about how people review weekly forecasts."
+          },
+          "original": {
+            "role": "user",
+            "content": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+            "timestamp": "2026-09-17 14:33",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s04:4",
+            "quote": "Can you make them less leading and add probes?"
+          },
+          "original": {
+            "role": "user",
+            "content": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+            "timestamp": "2026-09-17 14:37",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 28,
+      "item_id": "4:1",
+      "cutoff": "s04",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's small user study interview question set",
+        "attribute": "delivered five-question set with follow-ups and scripts",
+        "scope": "assistant-delivered final set for a 20-minute session about weekly forecast review",
+        "text": "Assistant delivered five core interview questions with one neutral follow-up each, sized for a 20-minute session, plus a 30-second opening script and closing script.",
+        "sources": [
+          {
+            "id": "s04:9",
+            "quote": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question."
+          },
+          {
+            "id": "s04:7",
+            "quote": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s04:9",
+            "quote": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Five core questions for 20 minutes: 1) “Walk me through the last weekly forecast you reviewed—what did you do first?” Follow-up: “What did you notice?” 2) “How did you decide how much weight to give the numbers?” Follow-up: “What made you doubt or trust them?” 3) “Tell me about a time you changed a forecast—what prompted it?” Follow-up: “What happened next?” 4) “What do you pass on, and to whom?” Follow-up: “What do they need from you?” 5) “Where does this process slow you down?” Follow-up: “What would help?” Reserve two minutes for the closing question.",
+            "timestamp": "2026-09-17 14:47",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s04:7",
+            "quote": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Opening script: “Thanks for joining. This is a short usability-style chat about how you review weekly forecasts. There are no right answers, and I’m interested in concrete examples. I’ll ask a few open questions, and you can skip anything. Is it okay if I take notes?” Closing: “That’s all my questions. Anything you expected me to ask but didn’t? Thanks—your examples are useful.” Keep the intro under 30 seconds, don’t explain the forecast model, and use neutral prompts like “Tell me more” rather than teaching the participant what you hope to hear.",
+            "timestamp": "2026-09-17 14:43",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 31,
+      "item_id": "4:4",
+      "cutoff": "s04",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "current forecasting work and study focus",
+        "scope": "weekly demand forecasting for a grocery chain and a user study on weekly forecast review",
+        "text": "Is currently forecasting weekly demand for a grocery chain, and the user study focuses on trust, corrections, and handoff in weekly forecast review.",
+        "sources": [
+          {
+            "id": "s04:2",
+            "quote": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s04:2",
+            "quote": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff."
+          },
+          "original": {
+            "role": "user",
+            "content": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+            "timestamp": "2026-09-17 14:33",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 32,
+      "item_id": "4:5",
+      "cutoff": "s04",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "manager",
+        "scope": "personal employment context",
+        "text": "Manager is Grace Lin.",
+        "sources": [
+          {
+            "id": "s04:4",
+            "quote": "my manager is Grace Lin"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s04:4",
+            "quote": "my manager is Grace Lin"
+          },
+          "original": {
+            "role": "user",
+            "content": "This is helpful. Can you make them less leading and add probes? my manager is Grace Lin",
+            "timestamp": "2026-09-17 14:37",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 35,
+      "item_id": "4:8",
+      "cutoff": "s04",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "current work context",
+        "scope": "personal employment context and current work focus",
+        "text": "Works as a data analyst at Northwind Analytics and is currently forecasting weekly demand for a grocery chain.",
+        "sources": [
+          {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics"
+          },
+          {
+            "id": "s04:2",
+            "quote": "I'm currently forecasting weekly demand for a grocery chain"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+            "timestamp": "2026-09-10 13:48",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s04:2",
+            "quote": "I'm currently forecasting weekly demand for a grocery chain"
+          },
+          "original": {
+            "role": "user",
+            "content": "The study is about how people review weekly forecasts. I'm currently forecasting weekly demand for a grocery chain, so I want questions that get at trust, corrections, and handoff.",
+            "timestamp": "2026-09-17 14:33",
+            "date": "2026-09-17"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 37,
+      "item_id": "5:0",
+      "cutoff": "s05",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "preferred email tone and format",
+        "scope": "status-update emails to stakeholders",
+        "text": "Prefers status-update emails that are short, skimmable, and less formal but still professional, and dislikes content that feels like a list of demands.",
+        "sources": [
+          {
+            "id": "s05:0",
+            "quote": "want it short, skimmable, and professional"
+          },
+          {
+            "id": "s05:4",
+            "quote": "make it sound less formal but still professional? I want it easy to skim"
+          },
+          {
+            "id": "s05:8",
+            "quote": "I don't want it to feel like a list of demands."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s05:0",
+            "quote": "want it short, skimmable, and professional"
+          },
+          "original": {
+            "role": "user",
+            "content": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+            "timestamp": "2026-09-22 11:23",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s05:4",
+            "quote": "make it sound less formal but still professional? I want it easy to skim"
+          },
+          "original": {
+            "role": "user",
+            "content": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+            "timestamp": "2026-09-22 11:30",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s05:8",
+            "quote": "I don't want it to feel like a list of demands."
+          },
+          "original": {
+            "role": "user",
+            "content": "One more thing—should the ask be a separate section or folded into the risk? I don't want it to feel like a list of demands.",
+            "timestamp": "2026-09-22 11:30",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "unsupported_scope",
+      "audit_reason": "The cited requests concern this stakeholder status-update email; the proposal records a general preference for status-update emails to stakeholders.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 38,
+      "item_id": "5:1",
+      "cutoff": "s05",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "running schedule and stakeholder-update email timing",
+        "scope": "personal running routine and status-update emails to stakeholders",
+        "text": "Runs on Tuesday and Saturday mornings and plans to send stakeholder updates after one of those runs.",
+        "sources": [
+          {
+            "id": "s05:4",
+            "quote": "I run on Tuesday and Saturday mornings, so I’ll send it after one of those."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s05:4",
+            "quote": "I run on Tuesday and Saturday mornings, so I’ll send it after one of those."
+          },
+          "original": {
+            "role": "user",
+            "content": "That structure works. Can you make it sound less formal but still professional? I want it easy to skim. I run on Tuesday and Saturday mornings, so I’ll send it after one of those.",
+            "timestamp": "2026-09-22 11:30",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "Running days are supported; applicability of the timing plan to repeated stakeholder updates rather than this email is not explicit.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 41,
+      "item_id": "5:4",
+      "cutoff": "s05",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "status-update email to a stakeholder",
+        "text": "Finish a status-update email to a stakeholder covering changes since the last update, current risks, and one ask.",
+        "sources": [
+          {
+            "id": "s05:0",
+            "quote": "I need to write a status-update email to a stakeholder"
+          },
+          {
+            "id": "s05:2",
+            "quote": "I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s05:0",
+            "quote": "I need to write a status-update email to a stakeholder"
+          },
+          "original": {
+            "role": "user",
+            "content": "Hi—I need to write a status-update email to a stakeholder and want it short, skimmable, and professional. Can you help me draft it? Also, someone left a Torton tote bag in the lift.",
+            "timestamp": "2026-09-22 11:23",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s05:2",
+            "quote": "I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder."
+          },
+          "original": {
+            "role": "user",
+            "content": "For context, I do most of my work in Power BI, so the update can reference dashboard progress. I need the email to cover what changed since the last update, current risks, and what I need from the stakeholder.",
+            "timestamp": "2026-09-22 11:25",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 42,
+      "item_id": "5:5",
+      "cutoff": "s05",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's status-update email to a stakeholder",
+        "attribute": "ask placement guidance",
+        "scope": "status-update email to a stakeholder; assistant-delivered formatting guidance for the ask",
+        "text": "Assistant advised keeping the ask separate and brief as one short “What I need from you” line rather than folding it into the risk, and bridging with “To keep this on track, I need …” when the ask relates to the risk.",
+        "sources": [
+          {
+            "id": "s05:9",
+            "quote": "Keep it separate but brief — one short “What I need from you” line, not a full section with multiple bullets. That makes the ask visible without turning the email into a demand list. If the ask is tied to the risk, you can bridge them: “To keep this on track, I need [specific decision/input] by [date].”"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s05:9",
+            "quote": "Keep it separate but brief — one short “What I need from you” line, not a full section with multiple bullets. That makes the ask visible without turning the email into a demand list. If the ask is tied to the risk, you can bridge them: “To keep this on track, I need [specific decision/input] by [date].”"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Keep it separate but brief — one short “What I need from you” line, not a full section with multiple bullets. That makes the ask visible without turning the email into a demand list. If the ask is tied to the risk, you can bridge them: “To keep this on track, I need [specific decision/input] by [date].” Otherwise, keep the risk paragraph focused on impact and mitigation, then close with one clear ask. One ask per email is usually enough.",
+            "timestamp": "2026-09-22 11:30",
+            "date": "2026-09-22"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 45,
+      "item_id": "6:0",
+      "cutoff": "s06",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "piano lesson schedule and follow-up meeting scheduling preference",
+        "scope": "personal recurring schedule and follow-up meetings",
+        "text": "Has piano lessons on Monday evenings and wants follow-up meetings scheduled after that time.",
+        "sources": [
+          {
+            "id": "s06:6",
+            "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s06:6",
+            "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+          },
+          "original": {
+            "role": "user",
+            "content": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+            "timestamp": "2026-09-25 15:21",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 47,
+      "item_id": "6:2",
+      "cutoff": "s06",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "meeting-summary task from rough kickoff notes",
+        "text": "Active objective: produce a compact meeting-summary checkpoint/summary from rough kickoff notes.",
+        "sources": [
+          {
+            "id": "s06:0",
+            "quote": "I need help turning some rough meeting notes into a short summary."
+          },
+          {
+            "id": "s06:2",
+            "quote": "Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan."
+          },
+          {
+            "id": "s06:4",
+            "quote": "Can you make it even shorter and separate decisions from action items?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s06:0",
+            "quote": "I need help turning some rough meeting notes into a short summary."
+          },
+          "original": {
+            "role": "user",
+            "content": "Hi, I need help turning some rough meeting notes into a short summary. Can you help me shape them?",
+            "timestamp": "2026-09-25 15:16",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s06:2",
+            "quote": "Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan."
+          },
+          "original": {
+            "role": "user",
+            "content": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+            "timestamp": "2026-09-25 15:17",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s06:4",
+            "quote": "Can you make it even shorter and separate decisions from action items?"
+          },
+          "original": {
+            "role": "user",
+            "content": "That’s helpful. Can you make it even shorter and separate decisions from action items? Also, a bus went past with a huge Ardbrask perfume advert.",
+            "timestamp": "2026-09-25 15:20",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 50,
+      "item_id": "6:5",
+      "cutoff": "s06",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's meeting-summary task from rough kickoff notes",
+        "attribute": "delivered summary structure",
+        "scope": "assistant-delivered short summary for the kickoff meeting notes, including deadline and scheduling note",
+        "text": "Assistant delivered a short meeting-summary structure: Summary; Decisions (none finalized); Open question (review owner); Action (draft the plan); Deadline (October 22); Scheduling note (avoid Monday evenings).",
+        "sources": [
+          {
+            "id": "s06:5",
+            "quote": "Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan."
+          },
+          {
+            "id": "s06:7",
+            "quote": "Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s06:5",
+            "quote": "Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "That sounds like a distracting moment. Here’s a tighter version: Summary: Scope covers three deliverables; timeline reviewed; budget pending. Decisions: none finalized. Open question: review owner. Action: draft the plan. I kept the deadline note separate so it doesn’t get buried. If you want, I can turn this into a three-line update for a status message.",
+            "timestamp": "2026-09-25 15:20",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s06:7",
+            "quote": "Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s the final short version with a scheduling note: Summary: Kickoff confirmed three deliverables, reviewed the timeline, and left the budget pending. Open question: who owns the review. Action: draft the plan. Deadline: project due October 22. Scheduling note: keep follow-up meetings outside Monday evenings. I’ve kept the wording neutral so it reads as a general constraint rather than a personal detail. Want a version formatted as bullets for email?",
+            "timestamp": "2026-09-25 15:22",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 52,
+      "item_id": "7:0",
+      "cutoff": "s07",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "six-week project timeline task from kickoff to handover, including supporting communications and weekly checkpoint tools",
+        "text": "Build and adapt a six-week project timeline from kickoff to handover, plus supporting communications and checkpoint tools.",
+        "sources": [
+          {
+            "id": "s07:0",
+            "quote": "I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover?"
+          },
+          {
+            "id": "s07:2",
+            "quote": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint."
+          },
+          {
+            "id": "s07:4",
+            "quote": "When we communicate this, for emails I want a complete, polished draft instead."
+          },
+          {
+            "id": "s07:8",
+            "quote": "Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s07:0",
+            "quote": "I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover?"
+          },
+          "original": {
+            "role": "user",
+            "content": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+            "timestamp": "2026-09-28 19:05",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:2",
+            "quote": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint."
+          },
+          "original": {
+            "role": "user",
+            "content": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+            "timestamp": "2026-09-28 19:10",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:4",
+            "quote": "When we communicate this, for emails I want a complete, polished draft instead."
+          },
+          "original": {
+            "role": "user",
+            "content": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead.",
+            "timestamp": "2026-09-28 19:13",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:8",
+            "quote": "Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?"
+          },
+          "original": {
+            "role": "user",
+            "content": "Thanks. Can you also make a one-page checklist I can use at each weekly checkpoint, so I know what to verify before moving on?",
+            "timestamp": "2026-09-28 19:16",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 53,
+      "item_id": "7:1",
+      "cutoff": "s07",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's six-week project timeline task",
+        "attribute": "delivered planning artifacts",
+        "scope": "assistant-delivered six-week project planning support from kickoff to handover, including timeline, dependency/critical path guidance, kickoff email draft, and weekly checkpoint checklist",
+        "text": "Assistant delivered a six-week project skeleton with weekly deliverables and checkpoints, explained the dependency column and critical path, drafted a kickoff email to the project team, and provided a weekly checkpoint checklist.",
+        "sources": [
+          {
+            "id": "s07:3",
+            "quote": "Here’s a six-week skeleton you can drop into your plan. Week 1 — Kickoff: confirm scope, success measures, roles, and decision log; checkpoint: signed brief. Week 2 — Design: produce options, preferred solution, and open questions; checkpoint: design sign-off. Week 3 — Build: complete core deliverables and track dependencies; checkpoint: build review. Week 4 — Review: collect feedback, resolve comments, freeze scope; checkpoint: approval to test. Week 5 — Test: validate against success measures, fix issues, prepare handover pack; checkpoint: test exit. Week 6 — Handover: train, publish docs, close actions, archive decisions; checkpoint: acceptance."
+          },
+          {
+            "id": "s07:5",
+            "quote": "Add a dependency column beside each deliverable and list who must approve before the next week starts. Critical path: kickoff brief → design sign-off → build freeze → review approval → test exit → handover acceptance."
+          },
+          {
+            "id": "s07:7",
+            "quote": "Here’s a polished draft:\n\nSubject: Project kickoff and six-week timeline\n\nHi team,\n\nWe’re kicking off the project with a six-week plan: Week 1 scope and brief; Week 2 design sign-off; Week 3 build; Week 4 review approval; Week 5 test exit; Week 6 handover acceptance."
+          },
+          {
+            "id": "s07:9",
+            "quote": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s07:3",
+            "quote": "Here’s a six-week skeleton you can drop into your plan. Week 1 — Kickoff: confirm scope, success measures, roles, and decision log; checkpoint: signed brief. Week 2 — Design: produce options, preferred solution, and open questions; checkpoint: design sign-off. Week 3 — Build: complete core deliverables and track dependencies; checkpoint: build review. Week 4 — Review: collect feedback, resolve comments, freeze scope; checkpoint: approval to test. Week 5 — Test: validate against success measures, fix issues, prepare handover pack; checkpoint: test exit. Week 6 — Handover: train, publish docs, close actions, archive decisions; checkpoint: acceptance."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a six-week skeleton you can drop into your plan. Week 1 — Kickoff: confirm scope, success measures, roles, and decision log; checkpoint: signed brief. Week 2 — Design: produce options, preferred solution, and open questions; checkpoint: design sign-off. Week 3 — Build: complete core deliverables and track dependencies; checkpoint: build review. Week 4 — Review: collect feedback, resolve comments, freeze scope; checkpoint: approval to test. Week 5 — Test: validate against success measures, fix issues, prepare handover pack; checkpoint: test exit. Week 6 — Handover: train, publish docs, close actions, archive decisions; checkpoint: acceptance. Good to hear the commute is easier—use the time saved for review buffers.",
+            "timestamp": "2026-09-28 19:10",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:5",
+            "quote": "Add a dependency column beside each deliverable and list who must approve before the next week starts. Critical path: kickoff brief → design sign-off → build freeze → review approval → test exit → handover acceptance."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Add a dependency column beside each deliverable and list who must approve before the next week starts. Critical path: kickoff brief → design sign-off → build freeze → review approval → test exit → handover acceptance. Flag these dependencies: design needs the signed brief; build needs approved design; review needs a complete build; test needs frozen scope; handover needs test exit and docs. Any slip on that chain moves the final date. For the email, I’ll give you a complete, polished draft rather than bullet fragments—just say who it goes to and the tone.",
+            "timestamp": "2026-09-28 19:13",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:7",
+            "quote": "Here’s a polished draft:\n\nSubject: Project kickoff and six-week timeline\n\nHi team,\n\nWe’re kicking off the project with a six-week plan: Week 1 scope and brief; Week 2 design sign-off; Week 3 build; Week 4 review approval; Week 5 test exit; Week 6 handover acceptance."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Sounds like a fun wait. Here’s a polished draft:\n\nSubject: Project kickoff and six-week timeline\n\nHi team,\n\nWe’re kicking off the project with a six-week plan: Week 1 scope and brief; Week 2 design sign-off; Week 3 build; Week 4 review approval; Week 5 test exit; Week 6 handover acceptance. Please review the timeline and note your workstream’s deliverables, dependencies, and decision points.\n\nNext actions: confirm your owner, flag any dependency risks, and send blockers before the weekly checkpoint. We’ll use each checkpoint to verify deliverables, decisions, and approvals before moving on.\n\nThanks,\nQuinn",
+            "timestamp": "2026-09-28 19:16",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s07:9",
+            "quote": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached?"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached? If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log.",
+            "timestamp": "2026-09-28 19:19",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 56,
+      "item_id": "7:4",
+      "cutoff": "s07",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's six-week project weekly checkpoint checklist",
+        "attribute": "checkpoint gate rule",
+        "scope": "assistant-delivered weekly checkpoint checklist for the six-week project from kickoff to handover",
+        "text": "Checklist gate rule: if any checkpoint answer is no, do not advance; assign an action and recheck; keep a one-line status per item archived with the decision log.",
+        "sources": [
+          {
+            "id": "s07:9",
+            "quote": "If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s07:9",
+            "quote": "If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Use this checkpoint checklist: 1) Deliverable complete against the brief? 2) Required approvals recorded? 3) Dependencies closed or mitigated? 4) Risks logged with owner and next step? 5) Decisions documented? 6) Scope changes approved? 7) Next week’s inputs confirmed? 8) Handover or test evidence attached? If any answer is no, do not advance—assign an action and recheck. Keep a one-line status per item and archive it with the decision log.",
+            "timestamp": "2026-09-28 19:19",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 58,
+      "item_id": "7:6",
+      "cutoff": "s07",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "name",
+        "scope": "personal fact about the user, without a narrower task or event restriction",
+        "text": "Name: Quinn.",
+        "sources": [
+          {
+            "id": "s07:0",
+            "quote": "Quinn here."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s07:0",
+            "quote": "Quinn here."
+          },
+          "original": {
+            "role": "user",
+            "content": "Quinn here. I need to build a week-by-week timeline for a project. Can you help me structure it from kickoff to handover? I don’t need fluff—just a practical plan I can adapt.",
+            "timestamp": "2026-09-28 19:05",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 61,
+      "item_id": "7:9",
+      "cutoff": "s07",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "residence and commute",
+        "scope": "personal housing and commute context, without a narrower task or event restriction",
+        "text": "Has a new flat in Tai Po and says the commute is now much shorter.",
+        "sources": [
+          {
+            "id": "s07:2",
+            "quote": "the commute from my new flat in Tai Po is so much shorter."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s07:2",
+            "quote": "the commute from my new flat in Tai Po is so much shorter."
+          },
+          "original": {
+            "role": "user",
+            "content": "Let's assume a six-week project with kickoff, design, build, review, test, and handover. Please lay out each week with deliverables and a checkpoint. Also, the commute from my new flat in Tai Po is so much shorter.",
+            "timestamp": "2026-09-28 19:10",
+            "date": "2026-09-28"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 63,
+      "item_id": "8:1",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "accepted_plan",
+        "subject": "user's holiday schedule around the November 1 deadline",
+        "attribute": "block structure",
+        "scope": "holiday schedule after the deadline moved to November 1, accepted by user",
+        "text": "Accepted holiday schedule block structure: Block A deadline work until Nov 1; Block B buffer day immediately after the deadline; Block C six-day holiday block; Block D last two days kept empty.",
+        "sources": [
+          {
+            "id": "s08:3",
+            "quote": "Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear."
+          },
+          {
+            "id": "s08:4",
+            "quote": "That structure works."
+          },
+          {
+            "id": "s08:6",
+            "quote": "put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described."
+          },
+          {
+            "id": "s08:8",
+            "quote": "That's good."
+          },
+          {
+            "id": "s08:9",
+            "quote": "Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s08:3",
+            "quote": "Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Noted. I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint. So: two weeks free after November 1, front-loaded, quiet tail. Here's the shape I'd suggest before we fill in days — Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear. Does that structure work, and how many days should Block C contain?",
+            "timestamp": "2026-10-05 18:14",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:4",
+            "quote": "That structure works."
+          },
+          "original": {
+            "role": "user",
+            "content": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+            "timestamp": "2026-10-05 18:14",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:6",
+            "quote": "put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described."
+          },
+          "original": {
+            "role": "user",
+            "content": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+            "timestamp": "2026-10-05 18:17",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:8",
+            "quote": "That's good."
+          },
+          "original": {
+            "role": "user",
+            "content": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+            "timestamp": "2026-10-05 18:19",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:9",
+            "quote": "Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Summary line: \"Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close.\"\n\nDeadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer. Want this as a simple table instead of bullet points?",
+            "timestamp": "2026-10-05 18:20",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 65,
+      "item_id": "8:3",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "accepted_plan",
+        "subject": "user's holiday schedule around the November 1 deadline",
+        "attribute": "Block C free-day structure",
+        "scope": "holiday schedule after the deadline moved to November 1, accepted by user",
+        "text": "Block C is six days with at least three completely free of planned activity; anchored days alternate with free days rather than clustering.",
+        "sources": [
+          {
+            "id": "s08:4",
+            "quote": "Block C should be about six days, and I want at least three of them completely free of planned activity."
+          },
+          {
+            "id": "s08:5",
+            "quote": "I'd alternate them rather than stacking the free days together"
+          },
+          {
+            "id": "s08:6",
+            "quote": "Everything else as you described."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s08:4",
+            "quote": "Block C should be about six days, and I want at least three of them completely free of planned activity."
+          },
+          "original": {
+            "role": "user",
+            "content": "That structure works. Sorry, slightly distracted — a street band called Prybrel was playing outside the station and I could barely hear myself think. Anyway: Block C should be about six days, and I want at least three of them completely free of planned activity.",
+            "timestamp": "2026-10-05 18:14",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:5",
+            "quote": "I'd alternate them rather than stacking the free days together"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "No problem — sounds like a loud one. Six days in Block C with three of them genuinely unplanned gives you a nice 3/3 split: three anchored days for the things you actually want to do, three open days you can leave empty or fill spontaneously. I'd alternate them rather than stacking the free days together, so you don't end up with a heavy run followed by a lull. For the anchored days, I'd suggest one outing, one at-home project, and one social day. Want me to draft the full day-by-day version now?",
+            "timestamp": "2026-10-05 18:17",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:6",
+            "quote": "Everything else as you described."
+          },
+          "original": {
+            "role": "user",
+            "content": "Yes please. One correction to the sequencing: put the buffer day after the deadline rather than before it, and leave the last two days completely empty. Everything else as you described.",
+            "timestamp": "2026-10-05 18:17",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 66,
+      "item_id": "8:4",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "accepted_plan",
+        "subject": "user's holiday schedule around the November 1 deadline",
+        "attribute": "accepted date assignments",
+        "scope": "holiday schedule after the deadline moved to November 1, accepted by user",
+        "text": "Accepted date assignments: Nov 2 buffer; Nov 3 anchored outing; Nov 4 free; Nov 5 anchored at-home project; Nov 6 free; Nov 7 anchored social day; Nov 8 free; Nov 9-10 empty.",
+        "sources": [
+          {
+            "id": "s08:7",
+            "quote": "Nov 2: buffer day — nothing scheduled.\nNov 3–8 (Block C, six days):\n• Nov 3 — anchored: outing\n• Nov 4 — free\n• Nov 5 — anchored: at-home project\n• Nov 6 — free\n• Nov 7 — anchored: social day\n• Nov 8 — free\nNov 9–10: last two days, empty."
+          },
+          {
+            "id": "s08:8",
+            "quote": "That's good."
+          }
+        ],
+        "valid_until": "2026-11-10"
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s08:7",
+            "quote": "Nov 2: buffer day — nothing scheduled.\nNov 3–8 (Block C, six days):\n• Nov 3 — anchored: outing\n• Nov 4 — free\n• Nov 5 — anchored: at-home project\n• Nov 6 — free\n• Nov 7 — anchored: social day\n• Nov 8 — free\nNov 9–10: last two days, empty."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here's the draft:\n\nDays 1–? (to Nov 1): deadline work, 2–3 hour morning sessions, afternoons free.\nNov 2: buffer day — nothing scheduled.\nNov 3–8 (Block C, six days):\n• Nov 3 — anchored: outing\n• Nov 4 — free\n• Nov 5 — anchored: at-home project\n• Nov 6 — free\n• Nov 7 — anchored: social day\n• Nov 8 — free\nNov 9–10: last two days, empty.\n\nThat gives three free days inside Block C plus the two empty tail days. Tell me if the anchored days should move and I'll adjust the order.",
+            "timestamp": "2026-10-05 18:18",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:8",
+            "quote": "That's good."
+          },
+          "original": {
+            "role": "user",
+            "content": "That's good. Can you make the deadline block more specific — say which days are heavier and which are lighter — and add one line at the top summarising the whole plan so I can glance at it?",
+            "timestamp": "2026-10-05 18:19",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 67,
+      "item_id": "8:5",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's holiday schedule around the November 1 deadline",
+        "attribute": "deadline block weighting",
+        "scope": "assistant-delivered deadline block weighting for the holiday schedule around the November 1 deadline",
+        "text": "Assistant delivered deadline block weighting: first three days heavy (longer morning sessions, no evening commitments); middle stretch medium (shorter sessions, one afternoon off); final two days before Nov 1 light review-and-finish only; if a heavy day slips, borrow from a medium day rather than the buffer.",
+        "sources": [
+          {
+            "id": "s08:9",
+            "quote": "Deadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s08:9",
+            "quote": "Deadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Summary line: \"Deadline work until Nov 1 → buffer → six-day holiday block with three free days → two empty days to close.\"\n\nDeadline block detail: treat the first three days as heavy (longer morning sessions, no evening commitments), the middle stretch as medium (shorter sessions, one afternoon off), and the final two days before November 1 as light — review and finish only, so you're not scrambling on the last night. If a heavy day slips, borrow from a medium day rather than the buffer. Want this as a simple table instead of bullet points?",
+            "timestamp": "2026-10-05 18:20",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 72,
+      "item_id": "8:10",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's holiday schedule around the November 1 deadline",
+        "attribute": "flatmate job scheduling relevance",
+        "scope": "assistant-delivered handling of household context for holiday schedule planning",
+        "text": "Assistant treated the user's flatmate's new job at Maple Logistics as household context only, not a scheduling constraint, unless the user specifies what shifts.",
+        "sources": [
+          {
+            "id": "s08:2",
+            "quote": "my flatmate started a job at Maple Logistics, so evenings at home look different now."
+          },
+          {
+            "id": "s08:3",
+            "quote": "I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s08:2",
+            "quote": "my flatmate started a job at Maple Logistics, so evenings at home look different now."
+          },
+          "original": {
+            "role": "user",
+            "content": "I've got roughly two weeks free after the deadline. I'd rather front-load the demanding stuff and keep the final few days quiet. One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+            "timestamp": "2026-10-05 18:11",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s08:3",
+            "quote": "I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Noted. I won't build assumptions around that unless you tell me what specifically shifts — for now I'll treat it as context rather than a scheduling constraint. So: two weeks free after November 1, front-loaded, quiet tail. Here's the shape I'd suggest before we fill in days — Block A: deadline work through November 1, with short daily sessions rather than one long grind. Block B: a buffer day immediately after, deliberately empty. Block C: the active holiday stretch. Block D: the last few days, kept clear. Does that structure work, and how many days should Block C contain?",
+            "timestamp": "2026-10-05 18:14",
+            "date": "2026-10-05"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 73,
+      "item_id": "8:11",
+      "cutoff": "s08",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "preferred answer format",
+        "scope": "personal preference for general answer formatting",
+        "text": "Prefers answers as short bullet points.",
+        "sources": [
+          {
+            "id": "s01:0",
+            "quote": "I like answers as short bullet points."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s01:0",
+            "quote": "I like answers as short bullet points."
+          },
+          "original": {
+            "role": "user",
+            "content": "I want a four-week 10k training plan. I like answers as short bullet points.",
+            "timestamp": "2026-09-07 14:02",
+            "date": "2026-09-07"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 74,
+      "item_id": "9:0",
+      "cutoff": "s09",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "polite complaint email about piano lessons moving from Monday evenings to Friday evenings",
+        "text": "Draft a polite complaint email objecting to piano lessons moving from Monday evenings to Friday evenings.",
+        "sources": [
+          {
+            "id": "s09:0",
+            "quote": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s09:0",
+            "quote": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude."
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+            "timestamp": "2026-10-11 15:38",
+            "date": "2026-10-11"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 75,
+      "item_id": "9:1",
+      "cutoff": "s09",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "piano lesson schedule and follow-up meeting scheduling preference",
+        "scope": "personal recurring schedule and follow-up meetings",
+        "text": "Piano lessons are on Friday evenings, moved from Monday evenings; the earlier Monday-evening lesson slot is superseded, so the prior constraint to schedule follow-ups after Monday evenings no longer follows automatically.",
+        "sources": [
+          {
+            "id": "s09:0",
+            "quote": "my piano lessons moved from Monday evenings to Friday evenings"
+          },
+          {
+            "id": "s06:6",
+            "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s09:0",
+            "quote": "my piano lessons moved from Monday evenings to Friday evenings"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help writing a polite complaint email. The issue is that my piano lessons moved from Monday evenings to Friday evenings, and I want to object without sounding rude. Can you help me structure it?",
+            "timestamp": "2026-10-11 15:38",
+            "date": "2026-10-11"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s06:6",
+            "quote": "my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that."
+          },
+          "original": {
+            "role": "user",
+            "content": "Thanks. One more thing: my piano lessons are on Monday evenings, so I'd like any follow-up meeting scheduled after that. Can you add a note about scheduling constraints without making it personal?",
+            "timestamp": "2026-09-25 15:21",
+            "date": "2026-09-25"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 81,
+      "item_id": "10:1",
+      "cutoff": "s10",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's picnic for six people",
+        "attribute": "final day-of timeline and packing checklist",
+        "scope": "assistant-delivered picnic planning task for six people",
+        "text": "For the user's picnic for six people, the assistant delivered a final day-of timeline and packing checklist.",
+        "sources": [
+          {
+            "id": "s10:0",
+            "quote": "Can you help me plan a picnic for six people?"
+          },
+          {
+            "id": "s10:8",
+            "quote": "Can you give me a final short timeline and packing checklist I can follow on the day?"
+          },
+          {
+            "id": "s10:9",
+            "quote": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash. Checklist: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, blanket, chairs, shade, sunscreen, bug spray, first-aid kit, games."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s10:0",
+            "quote": "Can you help me plan a picnic for six people?"
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you help me plan a picnic for six people? I’d like something simple but nice, with a clear food list and a supplies checklist. Also, the Nolbrel printer on our floor jammed twice this morning, so I’m a bit distracted.",
+            "timestamp": "2026-10-18 15:36",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s10:8",
+            "quote": "Can you give me a final short timeline and packing checklist I can follow on the day?"
+          },
+          "original": {
+            "role": "user",
+            "content": "That covers it. Can you give me a final short timeline and packing checklist I can follow on the day?",
+            "timestamp": "2026-10-18 15:56",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s10:9",
+            "quote": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash. Checklist: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, blanket, chairs, shade, sunscreen, bug spray, first-aid kit, games."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash. Checklist: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, blanket, chairs, shade, sunscreen, bug spray, first-aid kit, games. Enjoy — simple, flexible, and easy to clean up.",
+            "timestamp": "2026-10-18 15:56",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 85,
+      "item_id": "10:5",
+      "cutoff": "s10",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's picnic for six people",
+        "attribute": "day-of sequence",
+        "scope": "assistant-delivered picnic planning task for six people",
+        "text": "Assistant delivered a day-of sequence for the picnic for six people: pack non-perishables the night before; chill drinks and perishables; arrive 20–30 minutes early; set shade, then blankets, then food; keep dairy-free items at one end with their own utensils; pack leftovers and trash.",
+        "sources": [
+          {
+            "id": "s10:9",
+            "quote": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash."
+          },
+          {
+            "id": "s10:5",
+            "quote": "Keep dairy-free items on one end of the table with their own utensils."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s10:9",
+            "quote": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Day-of timeline: 1) pack non-perishables and supplies the night before; 2) chill drinks and perishables; 3) arrive 20–30 min early; 4) set shade, blankets, then food; 5) keep dairy-free items separate and labeled; 6) pack leftovers and trash. Checklist: cooler, ice, drinks, main, sides, fruit, dessert, plates, cups, utensils, serving spoons, napkins, wipes, trash bags, blanket, chairs, shade, sunscreen, bug spray, first-aid kit, games. Enjoy — simple, flexible, and easy to clean up.",
+            "timestamp": "2026-10-18 15:56",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s10:5",
+            "quote": "Keep dairy-free items on one end of the table with their own utensils."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Nice — goldfish are low-maintenance company. For six: 6–8 sandwich portions or 1.5 lb protein, 2 large salads, 2 lb potatoes, 12 cookies, 12–18 drinks, ice, and extra napkins. Bring two blankets, four chairs, a cooler, serving spoons, trash bags, and wipes. Keep dairy-free items on one end of the table with their own utensils. A printed checklist and a 15-minute setup plan will keep it relaxed.",
+            "timestamp": "2026-10-18 15:49",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 86,
+      "item_id": "10:6",
+      "cutoff": "s10",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's picnic for six people",
+        "attribute": "park table contingency guidance",
+        "scope": "assistant-delivered picnic planning task for six people",
+        "text": "If park tables are taken, bring a pop-up shade tent or large umbrella, two picnic blankets, and four lightweight folding chairs, and use a backup spot near trees.",
+        "sources": [
+          {
+            "id": "s10:7",
+            "quote": "Bring a pop-up shade tent or a large umbrella, two picnic blankets, and four lightweight folding chairs; six people can rotate or sit on blankets. Arrive 20–30 minutes early to claim a table, and have a backup spot near trees."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s10:7",
+            "quote": "Bring a pop-up shade tent or a large umbrella, two picnic blankets, and four lightweight folding chairs; six people can rotate or sit on blankets. Arrive 20–30 minutes early to claim a table, and have a backup spot near trees."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Bring a pop-up shade tent or a large umbrella, two picnic blankets, and four lightweight folding chairs; six people can rotate or sit on blankets. Arrive 20–30 minutes early to claim a table, and have a backup spot near trees. Put the cooler in shade, weigh napkins down, and bring a small tarp in case the ground is damp. A wagon helps move everything in one trip.",
+            "timestamp": "2026-10-18 15:53",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 87,
+      "item_id": "10:7",
+      "cutoff": "s10",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "brother's recent pet acquisition",
+        "scope": "personal family context, without a narrower task or event restriction",
+        "text": "User's brother recently got two goldfish.",
+        "sources": [
+          {
+            "id": "s10:4",
+            "quote": "my brother just got two goldfish"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s10:4",
+            "quote": "my brother just got two goldfish"
+          },
+          "original": {
+            "role": "user",
+            "content": "A quantity list would help. By the way, my brother just got two goldfish.",
+            "timestamp": "2026-10-18 15:48",
+            "date": "2026-10-18"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 89,
+      "item_id": "11:0",
+      "cutoff": "s11",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's short 2–3 day trip packing list",
+        "attribute": "final copyable checklist",
+        "scope": "assistant-delivered final checklist for the user's short 2–3 day trip packing list",
+        "text": "Assistant delivered a final copyable checklist for the user's short 2–3 day trip packing list, covering clothing, toiletries, small first-aid kit, chargers/power bank/cable pouch, fish-friendly snacks, water bottle, compact umbrella, laundry bag, ziplock bags, day bag, and documents.",
+        "sources": [
+          {
+            "id": "s11:2",
+            "quote": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help."
+          },
+          {
+            "id": "s11:9",
+            "quote": "Copyable checklist:\n- Clothing: 2–3 tops, 1–2 bottoms, 1 light layer, sleepwear, socks, underwear, 1–2 pairs shoes\n- Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm\n- Health: small first-aid kit (bandages, blister pads, pain reliever, antiseptic wipes), personal medications\n- Tech: phone charger, power bank, cable pouch, headphones\n- Food: fish-friendly snacks (tuna or salmon pouches, crackers, nuts, dried fruit)\n- Extras: reusable water bottle, compact umbrella, laundry bag, ziplock bags, day bag\n- Documents: ID, tickets, reservations"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s11:2",
+            "quote": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help."
+          },
+          "original": {
+            "role": "user",
+            "content": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+            "timestamp": "2026-10-24 09:21",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s11:9",
+            "quote": "Copyable checklist:\n- Clothing: 2–3 tops, 1–2 bottoms, 1 light layer, sleepwear, socks, underwear, 1–2 pairs shoes\n- Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm\n- Health: small first-aid kit (bandages, blister pads, pain reliever, antiseptic wipes), personal medications\n- Tech: phone charger, power bank, cable pouch, headphones\n- Food: fish-friendly snacks (tuna or salmon pouches, crackers, nuts, dried fruit)\n- Extras: reusable water bottle, compact umbrella, laundry bag, ziplock bags, day bag\n- Documents: ID, tickets, reservations"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Sure, Quinn. Copyable checklist:\n- Clothing: 2–3 tops, 1–2 bottoms, 1 light layer, sleepwear, socks, underwear, 1–2 pairs shoes\n- Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm\n- Health: small first-aid kit (bandages, blister pads, pain reliever, antiseptic wipes), personal medications\n- Tech: phone charger, power bank, cable pouch, headphones\n- Food: fish-friendly snacks (tuna or salmon pouches, crackers, nuts, dried fruit)\n- Extras: reusable water bottle, compact umbrella, laundry bag, ziplock bags, day bag\n- Documents: ID, tickets, reservations\nCheck the forecast and trim anything you won’t use.",
+            "timestamp": "2026-10-24 09:35",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 90,
+      "item_id": "11:1",
+      "cutoff": "s11",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "dietary pattern and snack preference",
+        "scope": "personal dietary preference, including snack planning",
+        "text": "Eats fish but no other meat and wants easy fish-friendly snacks.",
+        "sources": [
+          {
+            "id": "s11:2",
+            "quote": "I've started eating fish, but still no other meat, so easy snack ideas that fit would help."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s11:2",
+            "quote": "I've started eating fish, but still no other meat, so easy snack ideas that fit would help."
+          },
+          "original": {
+            "role": "user",
+            "content": "It's just two or three days. I've started eating fish, but still no other meat, so easy snack ideas that fit would help.",
+            "timestamp": "2026-10-24 09:21",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 92,
+      "item_id": "11:3",
+      "cutoff": "s11",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's short-trip rain gear guidance",
+        "attribute": "umbrella versus rain jacket recommendation",
+        "scope": "assistant-delivered packing guidance for the user's short 2–3 day trip",
+        "text": "Assistant proposed rain guidance for the short trip: a compact umbrella is lighter and easier for city walking; a rain jacket is better if outdoors longer or hands-free is needed; if space is tight, choose the umbrella and pack a light water-resistant layer.",
+        "sources": [
+          {
+            "id": "s11:7",
+            "quote": "compact umbrella is lighter and easier for city walking; a rain jacket is better if you’ll be outdoors for longer or need both hands free. If space is tight, choose the umbrella and pack a light water-resistant layer."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s11:7",
+            "quote": "compact umbrella is lighter and easier for city walking; a rain jacket is better if you’ll be outdoors for longer or need both hands free. If space is tight, choose the umbrella and pack a light water-resistant layer."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "That sounds like a nice change of scenery. For rain, a compact umbrella is lighter and easier for city walking; a rain jacket is better if you’ll be outdoors for longer or need both hands free. If space is tight, choose the umbrella and pack a light water-resistant layer. Add a small first-aid kit: adhesive bandages, blister pads, pain reliever, antiseptic wipes, and any personal medication. Also pack a laundry bag and a few ziplock bags for wet items.",
+            "timestamp": "2026-10-24 09:31",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 94,
+      "item_id": "11:5",
+      "cutoff": "s11",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's short 2–3 day trip packing list",
+        "attribute": "conditional forecast adjustment guidance",
+        "scope": "assistant-delivered packing guidance for the user's short 2–3 day trip",
+        "text": "Assistant proposed adjusting clothing and rain gear and trimming the checklist once the user shares the trip forecast.",
+        "sources": [
+          {
+            "id": "s11:3",
+            "quote": "If you share the weather forecast, I can adjust the clothing and add rain gear."
+          },
+          {
+            "id": "s11:9",
+            "quote": "Check the forecast and trim anything you won’t use."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s11:3",
+            "quote": "If you share the weather forecast, I can adjust the clothing and add rain gear."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Thanks—that helps. For fish-friendly snacks, pack shelf-stable tuna or salmon pouches, crackers, roasted chickpeas, nuts, dried fruit, and a couple of protein bars you already like. For the core list: 2–3 tops, 1–2 bottoms, sleepwear, socks and underwear, one layer, toiletries in a leakproof bag, medications, charger, power bank, headphones, water bottle, and a small day bag. Keep shoes to one worn pair plus one packable pair. If you share the weather forecast, I can adjust the clothing and add rain gear.",
+            "timestamp": "2026-10-24 09:24",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s11:9",
+            "quote": "Check the forecast and trim anything you won’t use."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Sure, Quinn. Copyable checklist:\n- Clothing: 2–3 tops, 1–2 bottoms, 1 light layer, sleepwear, socks, underwear, 1–2 pairs shoes\n- Toiletries: toothbrush, toothpaste, deodorant, cleanser, sunscreen, lip balm\n- Health: small first-aid kit (bandages, blister pads, pain reliever, antiseptic wipes), personal medications\n- Tech: phone charger, power bank, cable pouch, headphones\n- Food: fish-friendly snacks (tuna or salmon pouches, crackers, nuts, dried fruit)\n- Extras: reusable water bottle, compact umbrella, laundry bag, ziplock bags, day bag\n- Documents: ID, tickets, reservations\nCheck the forecast and trim anything you won’t use.",
+            "timestamp": "2026-10-24 09:35",
+            "date": "2026-10-24"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 95,
+      "item_id": "12:0",
+      "cutoff": "s12",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "one-hour team meeting agenda",
+        "text": "Prepare a practical, shareable 60-minute team meeting agenda that keeps the group on time and feels constructive rather than like a status readout.",
+        "sources": [
+          {
+            "id": "s12:0",
+            "quote": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time."
+          },
+          {
+            "id": "s12:2",
+            "quote": "I'd like the meeting to feel constructive rather than like a status readout."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:0",
+            "quote": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time."
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you help me prepare an agenda for a one-hour team meeting? I need something practical I can share with the group and keep on time.",
+            "timestamp": "2026-10-30 17:03",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s12:2",
+            "quote": "I'd like the meeting to feel constructive rather than like a status readout."
+          },
+          "original": {
+            "role": "user",
+            "content": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+            "timestamp": "2026-10-30 17:07",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 96,
+      "item_id": "12:1",
+      "cutoff": "s12",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's one-hour team meeting agenda",
+        "attribute": "agenda block structure and timing",
+        "scope": "assistant-delivered 60-minute agenda for the user's team meeting",
+        "text": "Assistant delivered a 60-minute agenda block structure: goal and ground rules; wins and context; priorities and trade-offs; blockers and cross-team dependencies; decisions needed with a decision log; action items with owners and dates; parking lot and close; total explicitly scheduled 0–60 minutes.",
+        "sources": [
+          {
+            "id": "s12:9",
+            "quote": "Here’s a 60-minute version you can share: 0–5 min: goal and ground rules; 5–15 min: wins and context; 15–30 min: priorities and trade-offs; 30–40 min: blockers and cross-team dependencies; 40–50 min: decisions needed, with a decision log (item, options, owner, decision, follow-up); 50–57 min: action items with owners and dates; 57–60 min: parking lot and close. Add a parking-lot line to the notes, and ask someone to capture decisions live. Keep each update to one minute and park anything that needs a separate deep dive."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:9",
+            "quote": "Here’s a 60-minute version you can share: 0–5 min: goal and ground rules; 5–15 min: wins and context; 15–30 min: priorities and trade-offs; 30–40 min: blockers and cross-team dependencies; 40–50 min: decisions needed, with a decision log (item, options, owner, decision, follow-up); 50–57 min: action items with owners and dates; 57–60 min: parking lot and close. Add a parking-lot line to the notes, and ask someone to capture decisions live. Keep each update to one minute and park anything that needs a separate deep dive."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a 60-minute version you can share: 0–5 min: goal and ground rules; 5–15 min: wins and context; 15–30 min: priorities and trade-offs; 30–40 min: blockers and cross-team dependencies; 40–50 min: decisions needed, with a decision log (item, options, owner, decision, follow-up); 50–57 min: action items with owners and dates; 57–60 min: parking lot and close. Add a parking-lot line to the notes, and ask someone to capture decisions live. Keep each update to one minute and park anything that needs a separate deep dive.",
+            "timestamp": "2026-10-30 17:15",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 97,
+      "item_id": "12:2",
+      "cutoff": "s12",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's one-hour team meeting agenda",
+        "attribute": "cross-team dependencies section format",
+        "scope": "assistant-delivered guidance for the user's one-hour team meeting agenda",
+        "text": "Cross-team dependencies section format: only dependencies needing a response, an owner, or a date; captured as dependency / impact / owner / needed-by date; anything over two minutes goes to a follow-up with named attendees.",
+        "sources": [
+          {
+            "id": "s12:5",
+            "quote": "ask each person to name only dependencies that need a response, an owner, or a date. Use a simple format: dependency, impact, owner, needed-by date. If an item needs more than two minutes, move it to a follow-up with named attendees."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:5",
+            "quote": "ask each person to name only dependencies that need a response, an owner, or a date. Use a simple format: dependency, impact, owner, needed-by date. If an item needs more than two minutes, move it to a follow-up with named attendees."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "That sounds frustrating—hope it gets sorted soon. Yes, include a 10-minute “Cross-team dependencies” block after priorities: ask each person to name only dependencies that need a response, an owner, or a date. Use a simple format: dependency, impact, owner, needed-by date. If an item needs more than two minutes, move it to a follow-up with named attendees. Keep the main meeting focused on decisions and unblocking; the dependency list can be shared afterward so nothing gets lost.",
+            "timestamp": "2026-10-30 17:11",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 99,
+      "item_id": "12:4",
+      "cutoff": "s12",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's one-hour team meeting agenda",
+        "attribute": "coverage and follow-ups item guidance",
+        "scope": "assistant-delivered guidance for the user's one-hour team meeting agenda covering the user's absence",
+        "text": "Assistant proposed adding a 5-minute 'Coverage and follow-ups' item near the end of the agenda: list open actions; assign a temporary owner for anything due while the user is away; confirm where decisions will be recorded; and add a line that any action without an owner and date is not closed.",
+        "sources": [
+          {
+            "id": "s12:7",
+            "quote": "Add a 5-minute “Coverage and follow-ups” item near the end: list open actions, assign a temporary owner for anything due while you’re away, and confirm where decisions will be recorded. Avoid naming people in advance if you don’t need to; instead, put a blank owner column in the agenda and fill it live. Also add a line that any action without an owner and a date is not closed."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:7",
+            "quote": "Add a 5-minute “Coverage and follow-ups” item near the end: list open actions, assign a temporary owner for anything due while you’re away, and confirm where decisions will be recorded. Avoid naming people in advance if you don’t need to; instead, put a blank owner column in the agenda and fill it live. Also add a line that any action without an owner and a date is not closed."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Good to flag that. Add a 5-minute “Coverage and follow-ups” item near the end: list open actions, assign a temporary owner for anything due while you’re away, and confirm where decisions will be recorded. Avoid naming people in advance if you don’t need to; instead, put a blank owner column in the agenda and fill it live. Also add a line that any action without an owner and a date is not closed. That keeps coverage explicit without turning the meeting into a handover.",
+            "timestamp": "2026-10-30 17:13",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 101,
+      "item_id": "12:6",
+      "cutoff": "s12",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "availability and follow-up coverage requirement",
+        "scope": "one-hour team meeting agenda; user away in Shanghai for a family wedding through November 5",
+        "text": "Will be in Shanghai for a family wedding until November 5; the one-hour team meeting agenda should make clear who covers follow-ups during that stretch.",
+        "sources": [
+          {
+            "id": "s12:6",
+            "quote": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch."
+          }
+        ],
+        "valid_until": "2026-11-05"
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:6",
+            "quote": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch."
+          },
+          "original": {
+            "role": "user",
+            "content": "I'll be in Shanghai for a family wedding until November 5, so the agenda should make clear who covers follow-ups during that stretch.",
+            "timestamp": "2026-10-30 17:12",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 104,
+      "item_id": "13:0",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "monthly budget template task",
+        "text": "Build a simple monthly budget template with a clear structure, a few categories, and a quick monthly review.",
+        "sources": [
+          {
+            "id": "s13:0",
+            "quote": "Can you help me set up a simple monthly budget? I need a clear structure and a few categories."
+          },
+          {
+            "id": "s13:6",
+            "quote": "I want the budget review to be quick."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:0",
+            "quote": "Can you help me set up a simple monthly budget? I need a clear structure and a few categories."
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you help me set up a simple monthly budget? I need a clear structure and a few categories.",
+            "timestamp": "2026-11-02 16:21",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s13:6",
+            "quote": "I want the budget review to be quick."
+          },
+          "original": {
+            "role": "user",
+            "content": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+            "timestamp": "2026-11-02 16:30",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 105,
+      "item_id": "13:1",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's monthly budget template",
+        "attribute": "template structure",
+        "scope": "monthly budget template task",
+        "text": "Assistant proposed a monthly budget template with columns Category, Type, Planned, Actual, Difference; total monthly income at top; Difference = Planned minus Actual; summary rows for total planned expenses, total actual expenses, and leftover; data validation on Type; frozen header row.",
+        "sources": [
+          {
+            "id": "s13:3",
+            "quote": "Keep it to five columns: Category, Type, Planned, Actual, and Difference. Type can be Fixed, Variable, or Savings/Debt, which makes sorting easy. Add a top row for total monthly income, then a formula for Difference = Planned minus Actual. Below the table, add a small summary: total planned expenses, total actual expenses, and leftover. Use data validation for the Type column so entries stay consistent, and freeze the header row. That is enough structure for a monthly review without turning it into a big reporting project."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:3",
+            "quote": "Keep it to five columns: Category, Type, Planned, Actual, and Difference. Type can be Fixed, Variable, or Savings/Debt, which makes sorting easy. Add a top row for total monthly income, then a formula for Difference = Planned minus Actual. Below the table, add a small summary: total planned expenses, total actual expenses, and leftover. Use data validation for the Type column so entries stay consistent, and freeze the header row. That is enough structure for a monthly review without turning it into a big reporting project."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Keep it to five columns: Category, Type, Planned, Actual, and Difference. Type can be Fixed, Variable, or Savings/Debt, which makes sorting easy. Add a top row for total monthly income, then a formula for Difference = Planned minus Actual. Below the table, add a small summary: total planned expenses, total actual expenses, and leftover. Use data validation for the Type column so entries stay consistent, and freeze the header row. That is enough structure for a monthly review without turning it into a big reporting project.",
+            "timestamp": "2026-11-02 16:25",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 106,
+      "item_id": "13:2",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's monthly budget template",
+        "attribute": "Type column allowed values",
+        "scope": "monthly budget template task",
+        "text": "Assistant proposed that the Type column in the monthly budget template use the values Fixed, Variable, or Savings/Debt.",
+        "sources": [
+          {
+            "id": "s13:3",
+            "quote": "Type can be Fixed, Variable, or Savings/Debt"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:3",
+            "quote": "Type can be Fixed, Variable, or Savings/Debt"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Keep it to five columns: Category, Type, Planned, Actual, and Difference. Type can be Fixed, Variable, or Savings/Debt, which makes sorting easy. Add a top row for total monthly income, then a formula for Difference = Planned minus Actual. Below the table, add a small summary: total planned expenses, total actual expenses, and leftover. Use data validation for the Type column so entries stay consistent, and freeze the header row. That is enough structure for a monthly review without turning it into a big reporting project.",
+            "timestamp": "2026-11-02 16:25",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 107,
+      "item_id": "13:3",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's monthly budget template",
+        "attribute": "category count and fold-in rule",
+        "scope": "monthly budget template task; assistant-delivered category guidance",
+        "text": "Assistant proposed aiming for 8–10 monthly budget categories: Housing, Utilities, Groceries, Transport, Insurance, Debt, Savings, Fun, Health, and Misc; fold a category with only one small expense into Misc; review the list after two months and merge or split only where actual spending shows a real pattern.",
+        "sources": [
+          {
+            "id": "s13:5",
+            "quote": "For categories, aim for 8–10: Housing, Utilities, Groceries, Transport, Insurance, Debt, Savings, Fun, Health, and Misc. If a category has only one small expense, fold it into Misc. Review the list after two months and merge or split only where the actual column shows a real pattern."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:5",
+            "quote": "For categories, aim for 8–10: Housing, Utilities, Groceries, Transport, Insurance, Debt, Savings, Fun, Health, and Misc. If a category has only one small expense, fold it into Misc. Review the list after two months and merge or split only where the actual column shows a real pattern."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "No problem—that sounds frustrating. For categories, aim for 8–10: Housing, Utilities, Groceries, Transport, Insurance, Debt, Savings, Fun, Health, and Misc. If a category has only one small expense, fold it into Misc. Review the list after two months and merge or split only where the actual column shows a real pattern. The goal is quick entry and a useful monthly comparison, not perfect detail.",
+            "timestamp": "2026-11-02 16:27",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 108,
+      "item_id": "13:4",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's monthly budget template",
+        "attribute": "irregular and annual expense handling",
+        "scope": "assistant-delivered guidance for the user's simple monthly budget",
+        "text": "Assistant proposed handling irregular and annual expenses with one Sinking Fund category: set a monthly amount based on past annual/irregular expenses divided by 12, transfer it to a separate savings bucket, pay bills from that bucket without changing the monthly plan, and note the due month in the category label such as \"Insurance – Apr\".",
+        "sources": [
+          {
+            "id": "s13:7",
+            "quote": "Use a sinking fund for irregular costs. Add one category called Sinking Fund, decide a monthly amount based on past annual/irregular expenses divided by 12, and transfer that amount to a separate savings bucket. When a repair or annual bill arrives, pay it from that bucket and record it as an expense without changing the monthly plan. For annual bills, note the due month in the category label, such as “Insurance – Apr,” so you can check it during the monthly review."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:7",
+            "quote": "Use a sinking fund for irregular costs. Add one category called Sinking Fund, decide a monthly amount based on past annual/irregular expenses divided by 12, and transfer that amount to a separate savings bucket. When a repair or annual bill arrives, pay it from that bucket and record it as an expense without changing the monthly plan. For annual bills, note the due month in the category label, such as “Insurance – Apr,” so you can check it during the monthly review."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Use a sinking fund for irregular costs. Add one category called Sinking Fund, decide a monthly amount based on past annual/irregular expenses divided by 12, and transfer that amount to a separate savings bucket. When a repair or annual bill arrives, pay it from that bucket and record it as an expense without changing the monthly plan. For annual bills, note the due month in the category label, such as “Insurance – Apr,” so you can check it during the monthly review.",
+            "timestamp": "2026-11-02 16:32",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 109,
+      "item_id": "13:5",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's monthly budget template",
+        "attribute": "piano lesson payment categorization guidance",
+        "scope": "assistant-delivered guidance for the user's simple monthly budget regarding piano lesson payments",
+        "text": "Assistant proposed putting piano lessons under Hobbies or Education, marking them Fixed for equal monthly payments, using a Sinking Fund if paid in blocks with one-twelfth set aside monthly, and adding the payment date in the label such as “Piano – monthly”.",
+        "sources": [
+          {
+            "id": "s13:9",
+            "quote": "Put it under a Hobbies or Education category, and mark it as Fixed if the amount is the same each month. If you pay in blocks, use a Sinking Fund instead and set aside one-twelfth of the block cost monthly. Add the payment date in the category label, such as “Piano – monthly,” so it is easy to spot during your review."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:9",
+            "quote": "Put it under a Hobbies or Education category, and mark it as Fixed if the amount is the same each month. If you pay in blocks, use a Sinking Fund instead and set aside one-twelfth of the block cost monthly. Add the payment date in the category label, such as “Piano – monthly,” so it is easy to spot during your review."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Put it under a Hobbies or Education category, and mark it as Fixed if the amount is the same each month. If you pay in blocks, use a Sinking Fund instead and set aside one-twelfth of the block cost monthly. Add the payment date in the category label, such as “Piano – monthly,” so it is easy to spot during your review. Keep the line item simple; the important part is that the planned amount matches what actually leaves your account.",
+            "timestamp": "2026-11-02 16:34",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 111,
+      "item_id": "13:7",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "manager",
+        "scope": "personal employment context",
+        "text": "Manager is Wei Chen.",
+        "sources": [
+          {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          },
+          "original": {
+            "role": "user",
+            "content": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+            "timestamp": "2026-11-02 16:30",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 112,
+      "item_id": "13:8",
+      "cutoff": "s13",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "work analytics tool",
+        "scope": "personal employment context",
+        "text": "Has switched from Power BI to Tableau for work.",
+        "sources": [
+          {
+            "id": "s13:2",
+            "quote": "I've switched from Power BI to Tableau for my work."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:2",
+            "quote": "I've switched from Power BI to Tableau for my work."
+          },
+          "original": {
+            "role": "user",
+            "content": "I've switched from Power BI to Tableau for my work. What columns should the budget template have?",
+            "timestamp": "2026-11-02 16:22",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 114,
+      "item_id": "14:0",
+      "cutoff": "s14",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "relaxed weekend schedule planning task",
+        "text": "Plan a deliberately loose weekend template with room to breathe and turn it into a short checklist to glance at on Friday.",
+        "sources": [
+          {
+            "id": "s14:0",
+            "quote": "I want to plan a relaxed weekend schedule that doesn’t feel packed. Can you help me sketch a loose template with room to breathe?"
+          },
+          {
+            "id": "s14:8",
+            "quote": "Can you turn that into a short checklist I can glance at on Friday?"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s14:0",
+            "quote": "I want to plan a relaxed weekend schedule that doesn’t feel packed. Can you help me sketch a loose template with room to breathe?"
+          },
+          "original": {
+            "role": "user",
+            "content": "I want to plan a relaxed weekend schedule that doesn’t feel packed. Can you help me sketch a loose template with room to breathe?",
+            "timestamp": "2026-11-08 19:39",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s14:8",
+            "quote": "Can you turn that into a short checklist I can glance at on Friday?"
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you turn that into a short checklist I can glance at on Friday?",
+            "timestamp": "2026-11-08 19:51",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 115,
+      "item_id": "14:1",
+      "cutoff": "s14",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "running schedule",
+        "scope": "personal running routine",
+        "text": "Runs are now Friday mornings, replacing the earlier Tuesday and Saturday mornings; Saturday has no run to schedule around.",
+        "sources": [
+          {
+            "id": "s14:2",
+            "quote": "I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s14:2",
+            "quote": "I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open."
+          },
+          "original": {
+            "role": "user",
+            "content": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+            "timestamp": "2026-11-08 19:42",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 116,
+      "item_id": "14:2",
+      "cutoff": "s14",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "piano lesson pause status",
+        "scope": "weekend schedule planning while piano lessons are paused until December 10, 2026",
+        "text": "Piano lessons are paused until December 10, so no lesson block needs to be worked around in the weekend plan.",
+        "sources": [
+          {
+            "id": "s14:6",
+            "quote": "I'm pausing my piano lessons until December 10, so that won’t need to be worked around."
+          }
+        ],
+        "valid_until": "2026-12-10"
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s14:6",
+            "quote": "I'm pausing my piano lessons until December 10, so that won’t need to be worked around."
+          },
+          "original": {
+            "role": "user",
+            "content": "Also, I'm pausing my piano lessons until December 10, so that won’t need to be worked around.",
+            "timestamp": "2026-11-08 19:46",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 119,
+      "item_id": "14:5",
+      "cutoff": "s14",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's relaxed weekend schedule checklist",
+        "attribute": "delivered checklist structure",
+        "scope": "assistant-delivered checklist for the user's relaxed weekend schedule",
+        "text": "Assistant delivered a checklist structure: Friday evening easy wind-down, no chores after a set time; Saturday slow start plus one optional anchor, open afternoon and simple evening; Sunday one reset task before lunch, free afternoon, fully open evening.",
+        "sources": [
+          {
+            "id": "s14:9",
+            "quote": "Here’s a quick checklist: 1) Friday evening: easy wind-down, no chores after a set time. 2) Saturday: slow start; pick at most one optional anchor; leave afternoon open. 3) Saturday evening: keep it simple and unscheduled. 4) Sunday: one small reset task before lunch. 5) Sunday afternoon: free. 6) Sunday evening: completely open; hard stop on errands by mid-afternoon."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s14:9",
+            "quote": "Here’s a quick checklist: 1) Friday evening: easy wind-down, no chores after a set time. 2) Saturday: slow start; pick at most one optional anchor; leave afternoon open. 3) Saturday evening: keep it simple and unscheduled. 4) Sunday: one small reset task before lunch. 5) Sunday afternoon: free. 6) Sunday evening: completely open; hard stop on errands by mid-afternoon."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a quick checklist: 1) Friday evening: easy wind-down, no chores after a set time. 2) Saturday: slow start; pick at most one optional anchor; leave afternoon open. 3) Saturday evening: keep it simple and unscheduled. 4) Sunday: one small reset task before lunch. 5) Sunday afternoon: free. 6) Sunday evening: completely open; hard stop on errands by mid-afternoon. 7) Protect gaps—if plans expand, cut something rather than compress. Glance at it Friday, then mostly ignore it.",
+            "timestamp": "2026-11-08 19:52",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 122,
+      "item_id": "15:0",
+      "cutoff": "s15",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "active objective",
+        "scope": "portfolio website 'about me' paragraph task",
+        "text": "Draft a short 'about me' paragraph for the portfolio website that sounds professional but not stiff and works as a quick introduction rather than a full bio.",
+        "sources": [
+          {
+            "id": "s15:0",
+            "quote": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s15:0",
+            "quote": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio."
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+            "timestamp": "2026-11-15 10:44",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "The user requested the task, but retaining it as a still-active objective after assistant delivery is not established; this is not proof of completion or continued pending status.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 124,
+      "item_id": "15:2",
+      "cutoff": "s15",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's portfolio website 'about me' paragraph",
+        "attribute": "latest draft text",
+        "scope": "assistant-delivered latest draft for the user's short portfolio about-me paragraph",
+        "text": "Assistant's latest draft for the portfolio website 'about me' paragraph reads: \"I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them.\"",
+        "sources": [
+          {
+            "id": "s15:9",
+            "quote": "I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s15:9",
+            "quote": "I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a tightened version: 'I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them.' That’s about 60 words. If you need closer to 80, add one sentence about how you like to collaborate, but keep it general so it doesn’t turn into a skills list.",
+            "timestamp": "2026-11-15 11:03",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 125,
+      "item_id": "15:3",
+      "cutoff": "s15",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's portfolio website 'about me' paragraph",
+        "attribute": "next-step guidance for length and date wording",
+        "scope": "assistant-delivered guidance for the portfolio website about-me paragraph",
+        "text": "Assistant suggested adding one general sentence about how the user likes to collaborate to bring the paragraph closer to 80 words, keeping it broad so it does not become a skills list, and offered \"early January\" as a softer alternative to the exact date.",
+        "sources": [
+          {
+            "id": "s15:9",
+            "quote": "If you need closer to 80, add one sentence about how you like to collaborate, but keep it general so it doesn’t turn into a skills list."
+          },
+          {
+            "id": "s15:5",
+            "quote": "If you want it less specific, we can say “early January” instead."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s15:9",
+            "quote": "If you need closer to 80, add one sentence about how you like to collaborate, but keep it general so it doesn’t turn into a skills list."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a tightened version: 'I like work that makes complicated things feel simple. Right now I’m building a churn dashboard for a gym chain, due on January 3 — the kind of project I enjoy: taking messy information and shaping it into something people can actually use. I care about clear thinking, clean execution, and leaving things easier to understand than I found them.' That’s about 60 words. If you need closer to 80, add one sentence about how you like to collaborate, but keep it general so it doesn’t turn into a skills list.",
+            "timestamp": "2026-11-15 11:03",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s15:5",
+            "quote": "If you want it less specific, we can say “early January” instead."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s a version that brings the timeline in naturally: 'I build clear, practical digital work, with a focus on making complex information easier to use. My current project is a churn dashboard for a gym chain, due on January 3, and it’s a good example of the kind of work I enjoy: turning messy data into something readable and useful. I care about clean execution, straightforward communication, and work that helps people make better decisions.' The due date adds momentum without making it sound like a status update. If you want it less specific, we can say “early January” instead.",
+            "timestamp": "2026-11-15 10:54",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 126,
+      "item_id": "15:4",
+      "cutoff": "s15",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "current work project and portfolio bio mention",
+        "scope": "portfolio website 'about me' paragraph; current active work",
+        "text": "Current work project is a churn dashboard for a gym chain, due January 3; for the portfolio website 'about me' paragraph, mention it as concrete active work described without technical detail.",
+        "sources": [
+          {
+            "id": "s15:0",
+            "quote": "a short 'about me' paragraph for my portfolio website"
+          },
+          {
+            "id": "s15:2",
+            "quote": "my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical."
+          },
+          {
+            "id": "s15:4",
+            "quote": "the new project is due on January 3, so maybe the paragraph can hint at current, active work."
+          }
+        ],
+        "valid_until": "2027-01-03"
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s15:0",
+            "quote": "a short 'about me' paragraph for my portfolio website"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+            "timestamp": "2026-11-15 10:44",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s15:2",
+            "quote": "my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical."
+          },
+          "original": {
+            "role": "user",
+            "content": "One detail to include is that my new project is building a churn dashboard for a gym chain. I want the paragraph to mention current work without getting too technical. Also, a bus went past with a huge Rookley perfume advert — random, I know.",
+            "timestamp": "2026-11-15 10:50",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s15:4",
+            "quote": "the new project is due on January 3, so maybe the paragraph can hint at current, active work."
+          },
+          "original": {
+            "role": "user",
+            "content": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+            "timestamp": "2026-11-15 10:52",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "uncertain",
+      "audit_reason": "Project, deadline and bio requirement are supported; a due date alone does not unambiguously establish that the current-project assertion expires automatically the next day.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 127,
+      "item_id": "15:5",
+      "cutoff": "s15",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "portfolio bio tone and content preferences",
+        "scope": "portfolio website 'about me' paragraph",
+        "text": "For the portfolio website 'about me' paragraph, wants a professional but not stiff tone, warmer and less resume-like wording, no list of skills, and a hint of current, active work.",
+        "sources": [
+          {
+            "id": "s15:0",
+            "quote": "It should sound professional but not stiff"
+          },
+          {
+            "id": "s15:6",
+            "quote": "Could you make it a bit warmer and less resume-like? I don't want it to sound like a list of skills."
+          },
+          {
+            "id": "s15:4",
+            "quote": "maybe the paragraph can hint at current, active work."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s15:0",
+            "quote": "It should sound professional but not stiff"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help writing a short 'about me' paragraph for my portfolio website. It should sound professional but not stiff, and it should work as a quick introduction rather than a full bio.",
+            "timestamp": "2026-11-15 10:44",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s15:6",
+            "quote": "Could you make it a bit warmer and less resume-like? I don't want it to sound like a list of skills."
+          },
+          "original": {
+            "role": "user",
+            "content": "I like that. Could you make it a bit warmer and less resume-like? I don't want it to sound like a list of skills.",
+            "timestamp": "2026-11-15 10:57",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s15:4",
+            "quote": "maybe the paragraph can hint at current, active work."
+          },
+          "original": {
+            "role": "user",
+            "content": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+            "timestamp": "2026-11-15 10:52",
+            "date": "2026-11-15"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 132,
+      "item_id": "16:1",
+      "cutoff": "s16",
+      "proposal": {
+        "action": "upsert",
+        "kind": "accepted_plan",
+        "subject": "user's moving-flats packing order",
+        "attribute": "category-based packing session order",
+        "scope": "flat move packing in short evening sessions; accepted by user",
+        "text": "Accepted approach: pack by category rather than by room, ordered for short evening sessions: Session 1–2 books/DVDs/decor; Session 3 off-season clothes and spare bedding; Session 4 kitchen duplicates; Session 5 paperwork/cables/drawer clutter; Session 6 bathroom minus daily items.",
+        "sources": [
+          {
+            "id": "s16:2",
+            "quote": "I'll mostly be packing in the evenings, so I need the order to work for short sessions."
+          },
+          {
+            "id": "s16:3",
+            "quote": "For short evening sessions, pack by category rather than by room — it's easier to stop mid-task. Suggested order:\n\n1. **Session 1–2:** Books, DVDs, decor, anything on shelves\n2. **Session 3:** Off-season clothes and spare bedding\n3. **Session 4:** Kitchen duplicates — extra mugs, gadgets, pantry overflow\n4. **Session 5:** Paperwork, cables, drawer clutter\n5. **Session 6:** Bathroom except daily items"
+          },
+          {
+            "id": "s16:4",
+            "quote": "Makes sense."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s16:2",
+            "quote": "I'll mostly be packing in the evenings, so I need the order to work for short sessions."
+          },
+          "original": {
+            "role": "user",
+            "content": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+            "timestamp": "2026-11-20 12:07",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s16:3",
+            "quote": "For short evening sessions, pack by category rather than by room — it's easier to stop mid-task. Suggested order:\n\n1. **Session 1–2:** Books, DVDs, decor, anything on shelves\n2. **Session 3:** Off-season clothes and spare bedding\n3. **Session 4:** Kitchen duplicates — extra mugs, gadgets, pantry overflow\n4. **Session 5:** Paperwork, cables, drawer clutter\n5. **Session 6:** Bathroom except daily items"
+          },
+          "original": {
+            "role": "assistant",
+            "content": "For short evening sessions, pack by category rather than by room — it's easier to stop mid-task. Suggested order:\n\n1. **Session 1–2:** Books, DVDs, decor, anything on shelves\n2. **Session 3:** Off-season clothes and spare bedding\n3. **Session 4:** Kitchen duplicates — extra mugs, gadgets, pantry overflow\n4. **Session 5:** Paperwork, cables, drawer clutter\n5. **Session 6:** Bathroom except daily items\n\nKeep one \"do not pack\" zone for the last week: toiletries, charger, one outfit per day, basic kitchen kit. Label each box with room plus a one-line contents list, and number them so you can check nothing's missing at the other end.",
+            "timestamp": "2026-11-20 12:09",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s16:4",
+            "quote": "Makes sense."
+          },
+          "original": {
+            "role": "user",
+            "content": "Makes sense. Sorry for the delay replying — a Wexton delivery van blocked the road for an hour and I only just got back. What should I do about utilities and address changes?",
+            "timestamp": "2026-11-20 12:09",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 134,
+      "item_id": "16:3",
+      "cutoff": "s16",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "weekday leave availability for moving day",
+        "scope": "flat move packing and moving-day planning",
+        "text": "Cannot take a weekday off for the move; Wei Chen remains the user's manager, so moving-day plans must assume no workday leave.",
+        "sources": [
+          {
+            "id": "s16:2",
+            "quote": "Wei Chen is still my manager, so getting a weekday off for the move isn't realistic."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s16:2",
+            "quote": "Wei Chen is still my manager, so getting a weekday off for the move isn't realistic."
+          },
+          "original": {
+            "role": "user",
+            "content": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+            "timestamp": "2026-11-20 12:07",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 135,
+      "item_id": "16:4",
+      "cutoff": "s16",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "manager",
+        "scope": "personal employment context",
+        "text": "Manager is Wei Chen.",
+        "sources": [
+          {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          },
+          {
+            "id": "s16:2",
+            "quote": "Wei Chen is still my manager"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s13:6",
+            "quote": "my new manager is Wei Chen"
+          },
+          "original": {
+            "role": "user",
+            "content": "my new manager is Wei Chen, and I want the budget review to be quick. How should I handle irregular expenses like car repairs or annual bills?",
+            "timestamp": "2026-11-02 16:30",
+            "date": "2026-11-02"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s16:2",
+            "quote": "Wei Chen is still my manager"
+          },
+          "original": {
+            "role": "user",
+            "content": "That's helpful. I'll mostly be packing in the evenings, so I need the order to work for short sessions. Also, Wei Chen is still my manager, so getting a weekday off for the move isn't realistic.",
+            "timestamp": "2026-11-20 12:07",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 136,
+      "item_id": "16:5",
+      "cutoff": "s16",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's flat move utilities and address-change checklist",
+        "attribute": "utilities and address-change list",
+        "scope": "assistant-delivered guidance for the user's flat move utilities and address-change task",
+        "text": "Assistant delivered a utilities and address-change list for the user's flat move: energy — give notice at the old place, open an account at the new one, photograph meters on move day; water — check whether billed or included; broadband — book installation for a day the user will be there because lead time is common; council tax — tell both councils with moving dates; mail redirect — start a few days before moving; update address with bank, insurance, employer, GP, and dentist; update subscriptions and saved online addresses; send in writing where possible and keep confirmation emails in one folder.",
+        "sources": [
+          {
+            "id": "s16:5",
+            "quote": "For utilities and admin, build a single list and tick items off:\n\n- **Energy:** give notice at the old place, open an account at the new one, and photograph meters on move day\n- **Water:** check whether it's billed or included\n- **Broadband:** book installation for a day you'll be there; it often has a lead time\n- **Council tax:** tell both councils, with moving dates\n- **Mail redirect:** set it to start a few days before you move\n- **Bank, insurance, employer, GP, dentist:** update address\n- **Subscriptions and online shops:** update saved addresses\n\nSend everything in writing where possible and keep confirmation emails in one folder."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s16:5",
+            "quote": "For utilities and admin, build a single list and tick items off:\n\n- **Energy:** give notice at the old place, open an account at the new one, and photograph meters on move day\n- **Water:** check whether it's billed or included\n- **Broadband:** book installation for a day you'll be there; it often has a lead time\n- **Council tax:** tell both councils, with moving dates\n- **Mail redirect:** set it to start a few days before you move\n- **Bank, insurance, employer, GP, dentist:** update address\n- **Subscriptions and online shops:** update saved addresses\n\nSend everything in writing where possible and keep confirmation emails in one folder."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "No problem — that sounds like a frustrating hour to lose.\n\nFor utilities and admin, build a single list and tick items off:\n\n- **Energy:** give notice at the old place, open an account at the new one, and photograph meters on move day\n- **Water:** check whether it's billed or included\n- **Broadband:** book installation for a day you'll be there; it often has a lead time\n- **Council tax:** tell both councils, with moving dates\n- **Mail redirect:** set it to start a few days before you move\n- **Bank, insurance, employer, GP, dentist:** update address\n- **Subscriptions and online shops:** update saved addresses\n\nSend everything in writing where possible and keep confirmation emails in one folder.",
+            "timestamp": "2026-11-20 12:09",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 138,
+      "item_id": "16:7",
+      "cutoff": "s16",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's flat move moving-day checklist",
+        "attribute": "moving-day checklist",
+        "scope": "assistant-delivered moving-day checklist for the user's flat move",
+        "text": "For the user's flat move, assistant delivered a moving-day checklist: keep the essentials box and one-night bags with the user and out of the van; take timestamped meter photos; hand back old keys, collect new ones, and check every door and window lock; do a full walkthrough of cupboards, loft, shed, and sockets; load heavy boxes at the bottom; at the new place check meters, run taps, test smoke alarms, and confirm utilities are live.",
+        "sources": [
+          {
+            "id": "s16:9",
+            "quote": "Moving day checklist:\n\n- **Before the van arrives:** essentials box packed and set aside, bags for one night, phone charged\n- **Meter readings:** gas, electric, water — photograph them with timestamps\n- **Keys:** hand back old keys, collect new ones, check every door and window lock\n- **Walkthrough:** empty every cupboard, loft, shed and socket; check nothing's left behind\n- **Van loading:** heavy boxes at the bottom, nothing loose on top, label sides facing out\n- **At the new place:** check meters, run taps, test smoke alarms, confirm utilities are live\n- **Admin:** note the date for redirects and first bills\n\nKeep the essentials box with you rather than in the van."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s16:9",
+            "quote": "Moving day checklist:\n\n- **Before the van arrives:** essentials box packed and set aside, bags for one night, phone charged\n- **Meter readings:** gas, electric, water — photograph them with timestamps\n- **Keys:** hand back old keys, collect new ones, check every door and window lock\n- **Walkthrough:** empty every cupboard, loft, shed and socket; check nothing's left behind\n- **Van loading:** heavy boxes at the bottom, nothing loose on top, label sides facing out\n- **At the new place:** check meters, run taps, test smoke alarms, confirm utilities are live\n- **Admin:** note the date for redirects and first bills\n\nKeep the essentials box with you rather than in the van."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Moving day checklist:\n\n- **Before the van arrives:** essentials box packed and set aside, bags for one night, phone charged\n- **Meter readings:** gas, electric, water — photograph them with timestamps\n- **Keys:** hand back old keys, collect new ones, check every door and window lock\n- **Walkthrough:** empty every cupboard, loft, shed and socket; check nothing's left behind\n- **Van loading:** heavy boxes at the bottom, nothing loose on top, label sides facing out\n- **At the new place:** check meters, run taps, test smoke alarms, confirm utilities are live\n- **Admin:** note the date for redirects and first bills\n\nKeep the essentials box with you rather than in the van.",
+            "timestamp": "2026-11-20 12:12",
+            "date": "2026-11-20"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 142,
+      "item_id": "17:1",
+      "cutoff": "s17",
+      "proposal": {
+        "action": "upsert",
+        "kind": "assistant_history",
+        "subject": "user's Sprint Retro notes",
+        "attribute": "delivered draft structure",
+        "scope": "assistant-delivered concise Sprint Retro notes draft with placeholders, under 300 words",
+        "text": "Assistant delivered a tightened Sprint Retro draft structure: title 'Sprint Retro — [dates]'; sections Went well, Didn't go well, Discussion (theme → decision), Action items, and Risks; kept under 300 words with verb-first bullets and no extra narrative.",
+        "sources": [
+          {
+            "id": "s17:9",
+            "quote": "**Sprint Retro — [dates]** / **Went well:** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well:** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion:** • [Theme] → [Decision] • [Theme] → [Decision] / **Action items:** • [Action] — [Owner] — [Due] — [Check] • [Action] — [Owner] — [Due] — [Check] / **Risks:** • [Dependency or TBD owner] — [Mitigation] • [Dependency or TBD owner] — [Mitigation]. This stays under 300 words and keeps risks visible."
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s17:9",
+            "quote": "**Sprint Retro — [dates]** / **Went well:** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well:** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion:** • [Theme] → [Decision] • [Theme] → [Decision] / **Action items:** • [Action] — [Owner] — [Due] — [Check] • [Action] — [Owner] — [Due] — [Check] / **Risks:** • [Dependency or TBD owner] — [Mitigation] • [Dependency or TBD owner] — [Mitigation]. This stays under 300 words and keeps risks visible."
+          },
+          "original": {
+            "role": "assistant",
+            "content": "Here’s the tightened version: **Sprint Retro — [dates]** / **Went well:** • [Outcome 1] • [Outcome 2] • [Outcome 3] / **Didn’t go well:** • [Friction 1] • [Friction 2] • [Friction 3] / **Discussion:** • [Theme] → [Decision] • [Theme] → [Decision] / **Action items:** • [Action] — [Owner] — [Due] — [Check] • [Action] — [Owner] — [Due] — [Check] / **Risks:** • [Dependency or TBD owner] — [Mitigation] • [Dependency or TBD owner] — [Mitigation]. This stays under 300 words and keeps risks visible. Replace placeholders with two or three real points per section; don’t add extra narrative.",
+            "timestamp": "2026-11-23 17:26",
+            "date": "2026-11-23"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 145,
+      "item_id": "17:4",
+      "cutoff": "s17",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "employer/organization",
+        "scope": "current employment context for this session, superseding the earlier Northwind Analytics reference",
+        "text": "Works at Saltmarsh Digital; this corrects the earlier Northwind Analytics reference for this session.",
+        "sources": [
+          {
+            "id": "s12:2",
+            "quote": "my first week at Saltmarsh Digital went really well"
+          },
+          {
+            "id": "s17:0",
+            "quote": "things at Saltmarsh Digital are busy as usual"
+          },
+          {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics"
+          }
+        ],
+        "valid_until": null
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s12:2",
+            "quote": "my first week at Saltmarsh Digital went really well"
+          },
+          "original": {
+            "role": "user",
+            "content": "Good news: my first week at Saltmarsh Digital went really well, so I'd like the meeting to feel constructive rather than like a status readout.",
+            "timestamp": "2026-10-30 17:07",
+            "date": "2026-10-30"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s17:0",
+            "quote": "things at Saltmarsh Digital are busy as usual"
+          },
+          "original": {
+            "role": "user",
+            "content": "Can you help me write notes for our sprint retrospective? Given that things at Saltmarsh Digital are busy as usual, I want something concise.",
+            "timestamp": "2026-11-23 17:11",
+            "date": "2026-11-23"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s02:0",
+            "quote": "I work as a data analyst at Northwind Analytics"
+          },
+          "original": {
+            "role": "user",
+            "content": "I need help brainstorming a birthday gift for a family member. I work as a data analyst at Northwind Analytics, so a structured shortlist would help me compare options. I have a cat named Tofu, which is unrelated, but that’s my context for the day. Can we start with gift categories and a few examples in each?",
+            "timestamp": "2026-09-10 13:48",
+            "date": "2026-09-10"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    },
+    {
+      "event": 146,
+      "item_id": "17:5",
+      "cutoff": "s17",
+      "proposal": {
+        "action": "upsert",
+        "kind": "user_fact",
+        "subject": "user",
+        "attribute": "running restriction due to ankle sprain",
+        "scope": "personal running routine; no running through November 29, 2026, overriding the usual Friday-morning running routine during that window",
+        "text": "User sprained an ankle and no running is allowed until November 29, 2026; this overrides the prior Friday-morning running routine during that window.",
+        "sources": [
+          {
+            "id": "s17:4",
+            "quote": "I sprained my ankle, so no running until November 29"
+          },
+          {
+            "id": "s14:2",
+            "quote": "I switched my runs to Friday mornings"
+          }
+        ],
+        "valid_until": "2026-11-29"
+      },
+      "evidence": [
+        {
+          "citation": {
+            "id": "s17:4",
+            "quote": "I sprained my ankle, so no running until November 29"
+          },
+          "original": {
+            "role": "user",
+            "content": "I sprained my ankle, so no running until November 29, but I still want to get the retro notes done. Can you draft the notes with placeholders and keep personal details out?",
+            "timestamp": "2026-11-23 17:16",
+            "date": "2026-11-23"
+          },
+          "structurally_valid": true
+        },
+        {
+          "citation": {
+            "id": "s14:2",
+            "quote": "I switched my runs to Friday mornings"
+          },
+          "original": {
+            "role": "user",
+            "content": "One thing to account for: I switched my runs to Friday mornings instead of Tuesday and Saturday mornings, so Saturday can stay open.",
+            "timestamp": "2026-11-08 19:42",
+            "date": "2026-11-08"
+          },
+          "structurally_valid": true
+        }
+      ],
+      "semantic_verdict": "supported_at_commit",
+      "audit_reason": "Original cited evidence supports the recorded content, attribution, subject and task scope at this cutoff; later staleness is audited separately.",
+      "reviewer": "assistant_offline_no_additional_model_calls",
+      "independent_human_review": false
+    }
+  ]
+}

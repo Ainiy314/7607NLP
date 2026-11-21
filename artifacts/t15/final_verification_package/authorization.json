@@ -1,0 +1,15 @@
+{
+  "status": "explicitly_authorized",
+  "client_date": "2026-11-21",
+  "user_answer": "授权整个执行包：总额仍$5／总响应上限1800",
+  "new_phase_budget_usd": 3.90,
+  "new_phase_max_responses": 780,
+  "combined_allocated_max_usd": 4.884642,
+  "combined_allocated_max_responses": 1786,
+  "total_cap_usd": 5,
+  "total_cap_responses": 1800,
+  "allowed_phases": ["diagnostic1", "one corrected diagnostic2 if needed", "one full replay after audit pass"],
+  "no_midphase_changes": true,
+  "no_automatic_extra_batches": true,
+  "human_acceptance_not_waived": true
+}

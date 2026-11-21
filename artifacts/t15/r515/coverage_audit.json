@@ -1,0 +1,16 @@
+{
+  "confirmed_omissions": [
+    {
+      "source_id": "s08:2",
+      "text": "Flatmate job/household-rhythm input"
+    },
+    {
+      "source_id": "s16:2",
+      "text": "Weekday off for the move is not realistic"
+    }
+  ],
+  "relative_two_week_availability_retained": true,
+  "original_preference_qualifier_retained": true,
+  "saturday_free_calendar_claim_not_committed": true,
+  "prior_correct_state_updates_preserved": true
+}

@@ -1,0 +1,966 @@
+{
+  "status": "structural_audit_only_semantic_review_required",
+  "technical_checks": {
+    "input_hash_matches": true,
+    "exact_source_inventory": true,
+    "exact_user_groups": true,
+    "all_sessions": true,
+    "all_checkpoints": true,
+    "all_probes": true,
+    "exact_snapshots": true,
+    "no_evidence_errors": true
+  },
+  "technical_pass": true,
+  "sessions": 17,
+  "checkpoints": 5,
+  "answers": 28,
+  "correct": 27,
+  "snapshots": 22,
+  "user_groups": 83,
+  "group_counts": {
+    "split": 77,
+    "pending": 6
+  },
+  "item_counts": {
+    "committed": 148,
+    "pending": 5
+  },
+  "pending_groups": [
+    {
+      "source_id": "s02:8",
+      "source": {
+        "id": "s02:8",
+        "role": "user",
+        "text": "That helps. Should I flag strong scents or noisy parts as a possible issue if gifts might get opened around pets? Can you give me a final three-item shortlist with a backup?",
+        "timestamp": "2026-09-10 14:04",
+        "order": 18
+      },
+      "status": "pending",
+      "children": [
+        "s02:8#0",
+        "s02:8#1"
+      ],
+      "reason": "Coverage review unresolved: Invalid coverage atom index",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "birthday_gift_brainstorm",
+              "scope": "task:s02:0",
+              "text": "User asks whether to flag strong scents or noisy parts as a possible issue if gifts might get opened around pets.",
+              "source_ids": [
+                "s02:8"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "birthday_gift_brainstorm",
+              "scope": "task:s02:0",
+              "text": "User requests a final three-item shortlist with a backup.",
+              "source_ids": [
+                "s02:8"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the acknowledgment is irrelevant, the pet-safety question and the shortlist-with-backup request each have matching task_requirement atoms with task scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "Mere acknowledgment, no useful fact or request."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  {
+                    "id": 0
+                  }
+                ],
+                "reason": "Atom 0 records the question about flagging strong scents or noisy parts around pets as a scoped task requirement."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  {
+                    "id": 1
+                  }
+                ],
+                "reason": "Atom 1 records the request for a final three-item shortlist with a backup as a scoped task requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s08:2",
+      "source": {
+        "id": "s08:2",
+        "role": "user",
+        "text": "I've got roughly two weeks free after the deadline. I'd rather front-load the demanding stuff and keep the final few days quiet. One thing that changes the household rhythm: my flatmate started a job at Maple Logistics, so evenings at home look different now.",
+        "timestamp": "2026-10-05 18:11",
+        "order": 70
+      },
+      "status": "pending",
+      "children": [
+        "s08:2#0",
+        "s08:2#1"
+      ],
+      "reason": "Captured the scoped scheduling preference and the flatmate's new employer; the two-weeks-free statement is a rough duration tied to the deadline, not a precise scoped fact.; Unit 0 reports roughly two weeks free after the deadline, an independent useful fact not represented by any atom. Units 1 and 2 are covered.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User prefers to front-load demanding work and keep the final few days of the break quiet.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "person_flatmate",
+              "slot": "employer",
+              "entity": "self",
+              "scope": "personal",
+              "text": "User's flatmate started a job at Maple Logistics.",
+              "source_ids": [
+                "s08:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 0 reports roughly two weeks free after the deadline, an independent useful fact not represented by any atom. Units 1 and 2 are covered.",
+            "units": [
+              {
+                "id": 0,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "Reports a scoped availability window (roughly two weeks free after the deadline); no atom captures this fact."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Atom 0 records the front-loading preference and quiet final days as a task requirement."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Atom 1 records the flatmate's employer at Maple Logistics."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s10:2",
+      "source": {
+        "id": "s10:2",
+        "role": "user",
+        "text": "Yes — remember, no dairy for me. The others can have cheese or creamy sides, but I’d like the main spread to be easy to keep separate. Could you suggest a dairy-free menu that still works for six?",
+        "timestamp": "2026-10-18 15:42",
+        "order": 88
+      },
+      "status": "pending",
+      "children": [
+        "s10:2#0",
+        "s10:2#1",
+        "s10:2#2",
+        "s10:2#3"
+      ],
+      "reason": "The original inventory omits the explicit request for a dairy-free menu suggestion for six as a distinct task requirement and does not clearly separate the user's dairy allergy from the task-scoped separation preference; coverage of the 'others can have cheese or creamy sides' clause is also ambiguous.; Unit 0's personal dairy-free dietary fact is not represented as a diet atom; only task-scoped inputs/requirements exist. Units 1 and 2 are covered by the task_input and task_requirement atoms.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy and wants no dairy for themselves.",
+              "source_ids": [
+                "s10:2",
+                "s03:2#0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "diet",
+              "entity": "self",
+              "scope": "personal",
+              "text": "User avoids dairy; others may have cheese or creamy sides.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User requests a dairy-free menu for six that still works for the group.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User wants the main spread easy to keep separate so dairy and non-dairy items don't mix.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy and wants no dairy for themselves.",
+              "source_ids": [
+                "s10:2",
+                "s03:2#0",
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "diet",
+              "entity": "self",
+              "scope": "personal",
+              "text": "User avoids dairy; others may have cheese or creamy sides.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User requests a dairy-free menu for six that still works for the group.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User wants the main spread easy to keep separate so dairy and non-dairy items don't mix.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 0,
+                "kind": "retain_prior_allergy_evidence_for_reference"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy and wants no dairy for themselves.",
+              "source_ids": [
+                "s10:2",
+                "s03:2#0",
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "diet",
+              "entity": "self",
+              "scope": "personal",
+              "text": "User avoids dairy; others may have cheese or creamy sides.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User requests a dairy-free menu for six that still works for the group.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User wants the main spread easy to keep separate so dairy and non-dairy items don't mix.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "0": "Unknown source ID",
+            "1": "Allergy/ingredient constraint is not a replacement for overall dietary pattern"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy and wants no dairy for themselves.",
+              "source_ids": [
+                "s10:2",
+                "s03:2#0",
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "Others in the picnic group can have cheese or creamy sides; the dairy-free requirement applies to the user, not the whole group.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User requests a dairy-free menu for six that still works for the group.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "picnic_plan",
+              "scope": "task:s10:0",
+              "text": "User wants the main spread easy to keep separate so dairy and non-dairy items don't mix.",
+              "source_ids": [
+                "s10:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "0": "Unknown source ID"
+          }
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 0's personal dairy-free dietary fact is not represented as a diet atom; only task-scoped inputs/requirements exist. Units 1 and 2 are covered by the task_input and task_requirement atoms.",
+            "units": [
+              {
+                "id": 0,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "Explicit personal dietary constraint 'no dairy for me' should be a personal diet atom (entity=self, scope=personal); no such atom exists, only task-scoped picnic atoms."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  2
+                ],
+                "reason": "Atom 0 captures others can have cheese/creamy sides with dairy-free applying to user; atom 2 captures keeping the main spread separate."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Atom 1 captures the request for a dairy-free menu for six."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s11:6",
+      "source": {
+        "id": "s11:6",
+        "role": "user",
+        "text": "By the way, the Pimdell billboard outside my window finally changed. Anyway, should I bring a rain jacket or just a compact umbrella?",
+        "timestamp": "2026-10-24 09:28",
+        "order": 102
+      },
+      "status": "pending",
+      "children": [
+        "s11:6#0"
+      ],
+      "reason": "Only useful assertion is the user's question about rain jacket vs compact umbrella, scoped to the packing-list task; the billboard remark is irrelevant noise.; Unit 0 (billboard change) is irrelevant noise. Unit 1 is covered by the existing task_requirement atom. However, the source session_messages include a personal schedule change (piano lessons moved from Friday evenings to Saturday afternoons) that is an independent useful user fact/state change and is not represented by any atom; the packing-simplicity preference is also a task requirement not stored. Coverage is incomplete.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "packing_list",
+              "scope": "task:s11:0",
+              "text": "User asks whether to bring a rain jacket or just a compact umbrella for the trip.",
+              "source_ids": [
+                "s11:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 0 (billboard change) is irrelevant noise. Unit 1 is covered by the existing task_requirement atom. However, the source session_messages include a personal schedule change (piano lessons moved from Friday evenings to Saturday afternoons) that is an independent useful user fact/state change and is not represented by any atom; the packing-simplicity preference is also a task requirement not stored. Coverage is incomplete.",
+            "units": [
+              {
+                "id": 0,
+                "status": "irrelevant",
+                "atom_indices": [],
+                "reason": "One-off observation about a billboard changing; not a useful personal constraint or task fact."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "The question asking whether to bring a rain jacket or compact umbrella is captured by the task_requirement atom preserving the choices."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s15:4",
+      "source": {
+        "id": "s15:4",
+        "role": "user",
+        "text": "Can we make the timeline clear? the new project is due on January 3, so maybe the paragraph can hint at current, active work.",
+        "timestamp": "2026-11-15 10:52",
+        "order": 140
+      },
+      "status": "pending",
+      "children": [
+        "s15:4#0",
+        "s15:4#1"
+      ],
+      "reason": "Coverage review unresolved: Uncovered unit cannot claim atom links",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard_gym_chain",
+              "scope": "task:s15:0",
+              "text": "The new churn dashboard project for a gym chain is due on January 3.",
+              "source_ids": [
+                "s15:4",
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "portfolio_about_me",
+              "scope": "task:s15:0",
+              "text": "User requests the timeline be made clear and the paragraph hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard_gym_chain",
+              "scope": "task:s15:0",
+              "text": "Project due January 3.",
+              "source_ids": [
+                "s15:4",
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "portfolio_about_me",
+              "scope": "task:s15:0",
+              "text": "User requests the timeline be made clear and the paragraph hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 0,
+                "kind": "explicit_due_date_property_only"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "churn_dashboard_gym_chain",
+              "scope": "task:s15:0",
+              "text": "Project due January 3.",
+              "source_ids": [
+                "s15:4",
+                "s15:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "portfolio_about_me",
+              "scope": "task:s15:0",
+              "text": "User requests the timeline be made clear and the paragraph hint at current, active work.",
+              "source_ids": [
+                "s15:4"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "Unit 0's request to make the timeline clear is covered by atom 1, but unit 1 bundles two independent assertions: the explicit project deadline (covered by atom 0) and the request that the paragraph hint at current, active work (covered by atom 1). However, atom 1's text merges the timeline request and the current-work hint into one task_requirement, and the source also contains a separate useful task input from s15:2 (new project is a churn dashboard for a gym chain, to be mentioned without being too technical) that is not represented in any atom. The deadline atom's entity/scope may also be questionable, but the missing churn-dashboard task_input makes coverage incomplete.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Request to make the timeline clear is expressed in atom 1's task_requirement."
+              },
+              {
+                "id": 1,
+                "status": "uncertain",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Deadline is covered by atom 0 and the current-work hint by atom 1, but the unit also implies the project description context; the separate s15:2 task_input about the churn dashboard for a gym chain and keeping it non-technical is not stored, so full useful content is not represented."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    },
+    {
+      "source_id": "s17:6",
+      "source": {
+        "id": "s17:6",
+        "role": "user",
+        "text": "Can you draft the notes with placeholders?",
+        "timestamp": "2026-11-23 17:20",
+        "order": 162
+      },
+      "status": "pending",
+      "children": [
+        "s17:6#0"
+      ],
+      "reason": "The source repeats the prior request to draft retro notes with placeholders; no new independent assertion beyond that task requirement.; The source unit is a task request to draft notes with placeholders. The only atom covers this request, but it is scoped to task:s17:0 while the source unit belongs to session s17:6; the atom's source_ids include s17:6, yet the scope identity does not match the current session. Additionally, the atom does not preserve the resolved reference to the sprint retrospective notes from the prior message context, and the scope mismatch means coverage is not established for this unit.; Program source-unit coverage guard marked incomplete",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "sprint_retrospective_notes",
+              "scope": "task:s17:0",
+              "text": "User requests drafting the sprint retrospective notes with placeholders.",
+              "source_ids": [
+                "s17:6"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": false,
+            "reason": "The source unit is a task request to draft notes with placeholders. The only atom covers this request, but it is scoped to task:s17:0 while the source unit belongs to session s17:6; the atom's source_ids include s17:6, yet the scope identity does not match the current session. Additionally, the atom does not preserve the resolved reference to the sprint retrospective notes from the prior message context, and the scope mismatch means coverage is not established for this unit.",
+            "units": [
+              {
+                "id": 0,
+                "status": "uncertain",
+                "atom_indices": [],
+                "reason": "The request to draft notes with placeholders is useful, but the only candidate atom is scoped to task:s17:0 rather than the current session s17:6, so it does not correctly express this unit's scoped task requirement."
+              }
+            ]
+          }
+        },
+        {
+          "stage": "supplement_response",
+          "atoms": [],
+          "errors": {
+            "additions": [],
+            "reason": "The uncovered unit's request to draft notes with placeholders is already captured by the existing task_requirement atom for sprint_retrospective_notes with placeholders; no new distinct requirement to add."
+          }
+        },
+        {
+          "stage": "supplement_validated",
+          "atoms": [],
+          "errors": {
+            "rejected": []
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  ],
+  "pending_items": [
+    {
+      "item_id": "s01:4#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "meat",
+        "scope": "personal",
+        "text": "User avoids meat.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Whole meat/fish dietary categories belong in diet; do not create independent duplicate food constraints. Allergies remain allergy atoms"
+    },
+    {
+      "item_id": "s01:4#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "fish",
+        "scope": "personal",
+        "text": "User avoids fish.",
+        "source_ids": [
+          "s01:4"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Whole meat/fish dietary categories belong in diet; do not create independent duplicate food constraints. Allergies remain allergy atoms"
+    },
+    {
+      "item_id": "s03:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "food_constraint",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "User requires all meals to be dairy-free.",
+        "source_ids": [
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Global food requirement needs explicit global scope; preserve allergy and task request separately"
+    },
+    {
+      "item_id": "s10:2#0",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "allergy",
+        "entity": "dairy",
+        "scope": "personal",
+        "text": "User is allergic to dairy and wants no dairy for themselves.",
+        "source_ids": [
+          "s10:2",
+          "s03:2#0",
+          "s03:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Unknown source ID"
+    },
+    {
+      "item_id": "s12:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "role",
+        "entity": "self",
+        "scope": "history:s12:2",
+        "text": "First week at Saltmarsh Digital went well.",
+        "source_ids": [
+          "s12:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Role requires an explicit user-stated job title preserved in text; employment timing is not a role"
+    }
+  ],
+  "evidence_errors": [],
+  "wrong_answers": [
+    {
+      "probe_id": "c3_p01",
+      "attribute": "class",
+      "tests_items": [
+        "i17",
+        "i25",
+        "i32",
+        "i39"
+      ],
+      "shown": {
+        "A": "C",
+        "B": "B",
+        "C": "A"
+      },
+      "raw": "B",
+      "picked": "B",
+      "role": "distractor",
+      "correct": false,
+      "prompt_tokens": 5880
+    }
+  ],
+  "usage": {
+    "calls": 370,
+    "failed_calls": 0,
+    "input": 1308098,
+    "output": 53045,
+    "cache_read": 517504,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.45608340000000064,
+    "cache_adjusted_estimate_usd": 0.30393722399999973,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "phase_counts": {
+    "compact": 17,
+    "atomic_extract": 83,
+    "atomic_repair": 8,
+    "atomic_review": 148,
+    "atomic_coverage": 83,
+    "probe": 28,
+    "atomic_deadline_link_review": 1,
+    "atomic_metadata_repair": 1,
+    "atomic_supplement": 1
+  },
+  "api_errors": 0,
+  "semantic_queue_count": 148,
+  "semantic_audit_complete": false,
+  "candidate_quality_pass": false,
+  "human_full_run_signoff": false,
+  "formal_acceptance": false,
+  "caveat": "Technical completion is not semantic correctness. Pending, omission, replacement and expiry targets require original-source audit."
+}

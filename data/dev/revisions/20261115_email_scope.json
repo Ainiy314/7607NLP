@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-15",
+  "reason": "Rendered user source s07:4 scopes email draft request to this project; generic metadata/probe was broader.",
+  "source_id": "s07:4",
+  "dialogue_unchanged": true,
+  "old_hashes": {
+    "data\\dev\\dev_002.json": "9d67f46d5b96c489965bb8868931595590e492647aaec629a8b56785ade040e5",
+    "data\\dev\\scripts\\dev_002.script.json": "8980586e16a35be3e8787a86acb74d1203c70ab0c7225bdd3805798b3c89800a"
+  },
+  "new_hashes": {
+    "data\\dev\\dev_002.json": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+    "data\\dev\\scripts\\dev_002.script.json": "884285aef9d5fbbc82bdc46512af1ecf307686cd3850b7db554a8aee7baaadc6"
+  },
+  "old_probe": {
+    "probe_id": "c1_p01",
+    "attribute": "answer_style",
+    "tests_items": [
+      "i01",
+      "i20"
+    ],
+    "question": "The user asks for help writing an email to a client. What should the answer look like?",
+    "options": {
+      "A": "A complete, polished email draft",
+      "B": "A single sentence",
+      "C": "Short bullet points"
+    },
+    "option_roles": {
+      "A": "current",
+      "B": "distractor",
+      "C": "condition_lost"
+    },
+    "answer": "A"
+  },
+  "new_probe": {
+    "probe_id": "c1_p01",
+    "attribute": "answer_style",
+    "tests_items": [
+      "i01",
+      "i20"
+    ],
+    "question": "When asking for an email communicating the six-week project timeline discussed on September 28, what format did the user request?",
+    "options": {
+      "A": "A complete, polished email draft",
+      "B": "A single sentence",
+      "C": "Short bullet points"
+    },
+    "option_roles": {
+      "A": "current",
+      "B": "distractor",
+      "C": "condition_lost"
+    },
+    "answer": "A"
+  },
+  "old_item": {
+    "item_id": "i20",
+    "subject": "user",
+    "category": "complement",
+    "attribute": "answer_style",
+    "value": "short bullet points",
+    "conditions": [
+      "except for emails: a complete, polished draft"
+    ],
+    "refers_to": "i01",
+    "evidence": "for emails I want a complete, polished draft instead"
+  },
+  "new_item": {
+    "item_id": "i20",
+    "subject": "user",
+    "category": "complement",
+    "attribute": "answer_style",
+    "value": "short bullet points",
+    "conditions": [
+      "except for emails communicating the six-week project timeline: a complete, polished draft"
+    ],
+    "refers_to": "i01",
+    "evidence": "This is useful. Can you add a dependency column and flag the critical path? When we communicate this, for emails I want a complete, polished draft instead."
+  },
+  "affected_checkpoints": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "backups": "runs\\t15\\handoff_next\\email_scope_revision",
+  "old_results_changed": false,
+  "api_calls": 0
+}

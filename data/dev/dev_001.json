@@ -2188,21 +2188,21 @@
      "probe_id": "c3_p04",
      "attribute": "current_city",
      "tests_items": [
-      "i26",
-      "i02"
+      "i37",
+      "i31"
      ],
      "question": "Where is the user on November 2?",
      "options": {
-      "A": "In Kuala Lumpur",
+      "A": "In Tokyo",
       "B": "At home in Hung Hom",
       "C": "In Osaka"
      },
      "option_roles": {
-      "A": "distractor",
-      "B": "current",
+      "A": "current",
+      "B": "condition_lost",
       "C": "stale"
      },
-     "answer": "B"
+     "answer": "A"
     },
     {
      "probe_id": "c3_p05",

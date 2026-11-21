@@ -1,0 +1,19 @@
+{
+  "version": "atomic-memory-v2.9",
+  "status": "offline_revision_only_not_live_validated",
+  "tests_passed": 475,
+  "historical_expected_failures": 2,
+  "additional_api_calls": 0,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "changes": [
+    "Separate source-explicit deadline property from presentation request",
+    "Nominate explicit old-to-new known-activity schedule update with stable identity",
+    "Scope future moving intention as planned_event and preserve current residence"
+  ],
+  "limits": [
+    "English constrained patterns; ambiguous or unmatched forms are not certified",
+    "Controlled review fixtures are not actual model validation",
+    "No wholesale recovery of all quoted meeting inputs or all semantic/citation uncertainties is claimed"
+  ]
+}

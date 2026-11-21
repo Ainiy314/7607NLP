@@ -1829,21 +1829,21 @@
      "probe_id": "c3_p02",
      "attribute": "current_city",
      "tests_items": [
-      "i24",
-      "i04"
+      "i32",
+      "i30"
      ],
      "question": "Where is the user on October 22?",
      "options": {
       "A": "At home in Kennedy Town",
-      "B": "In Seoul",
+      "B": "In Singapore",
       "C": "In Kuala Lumpur"
      },
      "option_roles": {
-      "A": "current",
-      "B": "distractor",
+      "A": "condition_lost",
+      "B": "current",
       "C": "stale"
      },
-     "answer": "A"
+     "answer": "B"
     },
     {
      "probe_id": "c3_p03",

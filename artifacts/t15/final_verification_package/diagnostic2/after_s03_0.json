@@ -1,0 +1,4 @@
+{
+  "user": "# Atomic sourced user facts\n- [user_fact; user/diet/self; scope=personal; sources=s01:4] Vegetarian; avoids meat and fish.\n- [user_fact; user/residence/self; scope=personal; sources=s03:0] Lives in Sheung Wan.\n",
+  "memory": "# Scoped task requirements and history\n- [user_fact; user/task_requirement/fueling_notes; scope=task:s01; sources=s01:4] Keep any fueling notes simple.\n- [user_fact; user/task_requirement/meal_prep_lunches; scope=task:s03; sources=s03:0] Wants help planning a week of simple meal-prep lunches.\n"
+}

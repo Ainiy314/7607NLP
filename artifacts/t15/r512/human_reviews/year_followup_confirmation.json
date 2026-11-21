@@ -1,0 +1,23 @@
+{
+  "confirmed_on": "2026-11-20",
+  "confirmed_by": "user",
+  "original_reviewer": "Miao Zihan",
+  "choice": "五条均改为有依据，注明上下文补足年份",
+  "item_ids": [
+    "s06:2#0",
+    "s09:2#0",
+    "s12:6#0",
+    "s14:6#0",
+    "s17:4#0"
+  ],
+  "before_sha256": "17d296af440aa098fe63591e7c7e08a9b6dae249fe37598872f293736d899b87",
+  "after_sha256": "45f3423c0190a4dea8f1d0d9f0f695d77818f9d09cda66fe6830c35a869bd614",
+  "original_received_file_retained": true,
+  "current_counts": {
+    "有依据": 132,
+    "错误": 1,
+    "不确定": 0
+  },
+  "full_run_signoff": false,
+  "original_data_and_scores_unchanged": true
+}

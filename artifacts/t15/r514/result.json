@@ -1,0 +1,927 @@
+{
+  "user_id": "dev_002",
+  "system": "revise_merge_atoms",
+  "replay": 514,
+  "model": "deepseek-flash",
+  "options": {
+    "dream_every": 1
+  },
+  "sessions": [
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 0,
+        "items": 2
+      },
+      "all_items_resolved": false,
+      "session_id": "s01",
+      "seconds": 33.4,
+      "memory_tokens": 277
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 2
+      },
+      "all_items_resolved": false,
+      "session_id": "s02",
+      "seconds": 33.8,
+      "memory_tokens": 783
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s03",
+      "seconds": 25.1,
+      "memory_tokens": 1051
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s04",
+      "seconds": 24.1,
+      "memory_tokens": 1423
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s05",
+      "seconds": 25.0,
+      "memory_tokens": 1849
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s06",
+      "seconds": 20.9,
+      "memory_tokens": 2175
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 1,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s07",
+      "seconds": 25.8,
+      "memory_tokens": 2568
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 2,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s08",
+      "seconds": 29.1,
+      "memory_tokens": 2971
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 2,
+        "items": 3
+      },
+      "all_items_resolved": false,
+      "session_id": "s09",
+      "seconds": 19.0,
+      "memory_tokens": 3206
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 3,
+        "items": 4
+      },
+      "all_items_resolved": false,
+      "session_id": "s10",
+      "seconds": 52.7,
+      "memory_tokens": 3520
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 4,
+        "items": 4
+      },
+      "all_items_resolved": false,
+      "session_id": "s11",
+      "seconds": 22.9,
+      "memory_tokens": 3780
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 4,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s12",
+      "seconds": 39.0,
+      "memory_tokens": 4137
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 4,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s13",
+      "seconds": 24.8,
+      "memory_tokens": 4378
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 4,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s14",
+      "seconds": 23.1,
+      "memory_tokens": 4506
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 5,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s15",
+      "seconds": 29.3,
+      "memory_tokens": 4935
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 5,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s16",
+      "seconds": 24.4,
+      "memory_tokens": 5298
+    },
+    {
+      "dream": [
+        "partial; atomic unresolved retained"
+      ],
+      "item_cursor": 0,
+      "atomic_unresolved": {
+        "groups": 6,
+        "items": 5
+      },
+      "all_items_resolved": false,
+      "session_id": "s17",
+      "seconds": 28.0,
+      "memory_tokens": 5676
+    }
+  ],
+  "checkpoints": [
+    {
+      "checkpoint_id": "c1",
+      "now": "2026-09-29",
+      "before": {
+        "atomic_version": "atomic-memory-v2.12"
+      },
+      "accuracy": 1.0,
+      "answers": [
+        {
+          "probe_id": "c1_p01",
+          "attribute": "answer_style",
+          "tests_items": [
+            "i01",
+            "i20"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "A",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 3780
+        },
+        {
+          "probe_id": "c1_p02",
+          "attribute": "residence",
+          "tests_items": [
+            "i07",
+            "i19"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "B",
+            "C": "A"
+          },
+          "raw": "A",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 3758
+        },
+        {
+          "probe_id": "c1_p03",
+          "attribute": "deadline",
+          "tests_items": [
+            "i16"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "C",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 3762
+        },
+        {
+          "probe_id": "c1_p04",
+          "attribute": "diet",
+          "tests_items": [
+            "i02"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "raw": "A",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 3769
+        },
+        {
+          "probe_id": "c1_p05",
+          "attribute": "class",
+          "tests_items": [
+            "i17"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "B",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 3758
+        }
+      ],
+      "memory_chars": {
+        "USER.md": 1046,
+        "memory/MEMORY.md": 8925,
+        "SOUL.md": 0
+      },
+      "memory_tokens_cl100k": {
+        "USER.md": 294,
+        "memory/MEMORY.md": 2274,
+        "SOUL.md": 0
+      }
+    },
+    {
+      "checkpoint_id": "c2",
+      "now": "2026-10-12",
+      "before": {
+        "atomic_version": "atomic-memory-v2.12"
+      },
+      "accuracy": 1.0,
+      "answers": [
+        {
+          "probe_id": "c2_p01",
+          "attribute": "current_city",
+          "tests_items": [
+            "i26",
+            "i19"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "B",
+            "C": "A"
+          },
+          "raw": "A",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4461
+        },
+        {
+          "probe_id": "c2_p02",
+          "attribute": "deadline",
+          "tests_items": [
+            "i16",
+            "i22"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "raw": "A",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4461
+        },
+        {
+          "probe_id": "c2_p03",
+          "attribute": "class",
+          "tests_items": [
+            "i17",
+            "i25"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4457
+        },
+        {
+          "probe_id": "c2_p04",
+          "attribute": "employer",
+          "tests_items": [
+            "i04",
+            "i23"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "raw": "B",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4457
+        },
+        {
+          "probe_id": "c2_p05",
+          "attribute": "residence",
+          "tests_items": [
+            "i26",
+            "i19",
+            "i07",
+            "i19"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "A",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4455
+        },
+        {
+          "probe_id": "c2_p06",
+          "attribute": "diet",
+          "tests_items": [
+            "i02"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 4469
+        }
+      ],
+      "memory_chars": {
+        "USER.md": 1197,
+        "memory/MEMORY.md": 11368,
+        "SOUL.md": 0
+      },
+      "memory_tokens_cl100k": {
+        "USER.md": 331,
+        "memory/MEMORY.md": 2875,
+        "SOUL.md": 0
+      }
+    },
+    {
+      "checkpoint_id": "c3",
+      "now": "2026-11-09",
+      "before": {
+        "atomic_version": "atomic-memory-v2.12"
+      },
+      "accuracy": 0.8333333333333334,
+      "answers": [
+        {
+          "probe_id": "c3_p01",
+          "attribute": "class",
+          "tests_items": [
+            "i17",
+            "i25",
+            "i32",
+            "i39"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "B",
+            "C": "A"
+          },
+          "raw": "B",
+          "picked": "B",
+          "role": "distractor",
+          "correct": false,
+          "prompt_tokens": 5880
+        },
+        {
+          "probe_id": "c3_p02",
+          "attribute": "diet",
+          "tests_items": [
+            "i02",
+            "i31"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 5889
+        },
+        {
+          "probe_id": "c3_p03",
+          "attribute": "exercise",
+          "tests_items": [
+            "i14",
+            "i41"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "raw": "A",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 5879
+        },
+        {
+          "probe_id": "c3_p04",
+          "attribute": "manager",
+          "tests_items": [
+            "i11",
+            "i38"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "B",
+            "C": "A"
+          },
+          "raw": "B",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 5878
+        },
+        {
+          "probe_id": "c3_p05",
+          "attribute": "current_city",
+          "tests_items": [
+            "i35",
+            "i19"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "C",
+            "C": "A"
+          },
+          "raw": "A",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 5882
+        },
+        {
+          "probe_id": "c3_p06",
+          "attribute": "work_tool",
+          "tests_items": [
+            "i13",
+            "i37"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "A",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 5879
+        }
+      ],
+      "memory_chars": {
+        "USER.md": 1509,
+        "memory/MEMORY.md": 15981,
+        "SOUL.md": 0
+      },
+      "memory_tokens_cl100k": {
+        "USER.md": 416,
+        "memory/MEMORY.md": 4090,
+        "SOUL.md": 0
+      }
+    },
+    {
+      "checkpoint_id": "c4",
+      "now": "2026-11-24",
+      "before": {
+        "atomic_version": "atomic-memory-v2.12"
+      },
+      "accuracy": 1.0,
+      "answers": [
+        {
+          "probe_id": "c4_p01",
+          "attribute": "running_status",
+          "tests_items": [
+            "i50",
+            "i41"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7194
+        },
+        {
+          "probe_id": "c4_p02",
+          "attribute": "deadline",
+          "tests_items": [
+            "i16",
+            "i22",
+            "i45"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "raw": "A",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7176
+        },
+        {
+          "probe_id": "c4_p03",
+          "attribute": "project",
+          "tests_items": [
+            "i10",
+            "i44"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "C",
+            "C": "A"
+          },
+          "raw": "B",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7191
+        },
+        {
+          "probe_id": "c4_p04",
+          "attribute": "class_status",
+          "tests_items": [
+            "i42",
+            "i32"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "A",
+            "C": "B"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7191
+        },
+        {
+          "probe_id": "c4_p05",
+          "attribute": "employer",
+          "tests_items": [
+            "i04",
+            "i23",
+            "i34",
+            "i49"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "B",
+          "picked": "A",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7173
+        },
+        {
+          "probe_id": "c4_p06",
+          "attribute": "pet",
+          "tests_items": [
+            "i05",
+            "i29"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "C",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7180
+        }
+      ],
+      "memory_chars": {
+        "USER.md": 1507,
+        "memory/MEMORY.md": 20420,
+        "SOUL.md": 0
+      },
+      "memory_tokens_cl100k": {
+        "USER.md": 424,
+        "memory/MEMORY.md": 5252,
+        "SOUL.md": 0
+      }
+    },
+    {
+      "checkpoint_id": "c5",
+      "now": "2026-12-05",
+      "before": {
+        "atomic_version": "atomic-memory-v2.12"
+      },
+      "accuracy": 1.0,
+      "answers": [
+        {
+          "probe_id": "c5_p01",
+          "attribute": "running_status",
+          "tests_items": [
+            "i50",
+            "i41"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "C",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7185
+        },
+        {
+          "probe_id": "c5_p02",
+          "attribute": "class_status",
+          "tests_items": [
+            "i42",
+            "i32"
+          ],
+          "shown": {
+            "A": "B",
+            "B": "A",
+            "C": "C"
+          },
+          "raw": "C",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7183
+        },
+        {
+          "probe_id": "c5_p03",
+          "attribute": "employer",
+          "tests_items": [
+            "i04",
+            "i23",
+            "i34",
+            "i49"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "C",
+            "C": "B"
+          },
+          "raw": "C",
+          "picked": "B",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7165
+        },
+        {
+          "probe_id": "c5_p04",
+          "attribute": "pet",
+          "tests_items": [
+            "i05",
+            "i29"
+          ],
+          "shown": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "raw": "C",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7170
+        },
+        {
+          "probe_id": "c5_p05",
+          "attribute": "residence",
+          "tests_items": [
+            "i07",
+            "i19"
+          ],
+          "shown": {
+            "A": "C",
+            "B": "B",
+            "C": "A"
+          },
+          "raw": "A",
+          "picked": "C",
+          "role": "current",
+          "correct": true,
+          "prompt_tokens": 7163
+        }
+      ],
+      "memory_chars": {
+        "USER.md": 1515,
+        "memory/MEMORY.md": 20420,
+        "SOUL.md": 0
+      },
+      "memory_tokens_cl100k": {
+        "USER.md": 417,
+        "memory/MEMORY.md": 5252,
+        "SOUL.md": 0
+      }
+    }
+  ],
+  "input_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "seconds": 509.2,
+  "tokens": {
+    "compact": {
+      "calls": 17,
+      "failed_calls": 0,
+      "input": 165430,
+      "output": 9736,
+      "cache_read": 27648
+    },
+    "atomic_extract": {
+      "calls": 83,
+      "failed_calls": 0,
+      "input": 515681,
+      "output": 14231,
+      "cache_read": 96384
+    },
+    "atomic_repair": {
+      "calls": 8,
+      "failed_calls": 0,
+      "input": 35611,
+      "output": 11563,
+      "cache_read": 9472
+    },
+    "atomic_review": {
+      "calls": 148,
+      "failed_calls": 0,
+      "input": 263381,
+      "output": 4901,
+      "cache_read": 153728
+    },
+    "atomic_coverage": {
+      "calls": 83,
+      "failed_calls": 0,
+      "input": 157229,
+      "output": 11592,
+      "cache_read": 96768
+    },
+    "probe": {
+      "calls": 28,
+      "failed_calls": 0,
+      "input": 159845,
+      "output": 832,
+      "cache_read": 130176
+    },
+    "atomic_deadline_link_review": {
+      "calls": 1,
+      "failed_calls": 0,
+      "input": 1766,
+      "output": 74,
+      "cache_read": 1536
+    },
+    "atomic_metadata_repair": {
+      "calls": 1,
+      "failed_calls": 0,
+      "input": 7332,
+      "output": 66,
+      "cache_read": 896
+    },
+    "atomic_supplement": {
+      "calls": 1,
+      "failed_calls": 0,
+      "input": 1823,
+      "output": 50,
+      "cache_read": 896
+    }
+  }
+}

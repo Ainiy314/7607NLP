@@ -1,0 +1,80 @@
+{
+  "status": "frozen_extension_awaiting_scope_reallocation",
+  "initial_version": "atomic-memory-v2.12",
+  "scope": "Only four original deadline/allergy sources then one conditional full dev_002 replay; prior failed diagnostics stay failed",
+  "original_message_ids": [
+    "s03:2",
+    "s06:0",
+    "s06:2",
+    "s08:0"
+  ],
+  "workers": 1,
+  "model": "deepseek-flash",
+  "prior_usage": {
+    "responses": 1156,
+    "estimated_usd": 1.0993587,
+    "cap_responses": 1800,
+    "cap_usd": 5
+  },
+  "total_max_usd": 5,
+  "total_max_responses": 1800,
+  "phases": [
+    {
+      "id": "diagnostic1",
+      "budget_usd": 0.1,
+      "max_responses": 40
+    },
+    {
+      "id": "full",
+      "budget_usd": 3.5,
+      "max_responses": 600
+    }
+  ],
+  "combined_allocated_max": {
+    "usd": 4.6993587,
+    "responses": 1796
+  },
+  "estimated_new_actual": {
+    "usd": [
+      0.45,
+      0.9
+    ],
+    "responses": [
+      380,
+      500
+    ],
+    "not_a_completion_guarantee": true
+  },
+  "diagnostic_gates": [
+    "All4 sources complete; audit every committed atom; no confirmed unsupported or uncertain commit",
+    "Separate October22 project fact from the request to flag it; keep quoted task inputs",
+    "Explicit correction replaces the same project date with November1; independent allergy retained",
+    "No missing useful request or unresolved clear date update"
+  ],
+  "full_gates": [
+    "Audit every committed atom: zero confirmed unsupported and zero unaudited/uncertain commits",
+    "Residence, employer, manager, tool, diet, course and running updates retained; old-value replacement checked separately",
+    "Original-project deadline replaced without deleting independent allergy",
+    "Pause/expiry override base schedule correctly; due date does not imply project completion",
+    "Useful user requests represented; clear required updates not left pending; pending drafts do not block later updates"
+  ],
+  "full_scope": {
+    "sessions": 17,
+    "checkpoints": 5,
+    "questions": 28,
+    "user_messages": 83,
+    "snapshots": 22,
+    "replay": 514
+  },
+  "phase_policy": "Exactly one four-source check. Full replay only after complete source audit passes and full code hash matches the passed diagnostic. No retries of failed phases or further paid diagnostics.",
+  "stopping": "Ordinary item failures recorded and continue. Stop active phase at its cap, unrecoverable program/service error or user stop. No phase code/data/criteria changes.",
+  "original_data_sha256": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+  "criteria_no_midpackage_change": true,
+  "no_gold_or_answer_options_in_maintenance": true,
+  "no_formal_test_set": true,
+  "no_other_users": true,
+  "no_score_revision": true,
+  "no_human_signoff_substitution": true,
+  "remaining_formal_requirements": "20 human full-run checks and final method coverage remain unsigned; not waived",
+  "prior_trial_status": "Both17-source diagnostics failed and remain failed. Source-specific extension does not turn them valid or waive original full-run quality gates."
+}

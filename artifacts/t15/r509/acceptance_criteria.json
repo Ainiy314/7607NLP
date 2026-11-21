@@ -1,0 +1,90 @@
+{
+  "status": "frozen_development_trial_criteria_not_formal_protocol",
+  "scope": {
+    "system": "revise_merge_items",
+    "user": "dev_002",
+    "replay": 509,
+    "workers": 1,
+    "sessions": 17,
+    "checkpoints": 5,
+    "distinct_probes": 28,
+    "dream_every": 1
+  },
+  "technical_gate": [
+    "Offline manifest verification immediately before launch; fresh output, no overwrite/resume.",
+    "17 sessions, 5 checkpoints, 28 mapped answers and all 22 memory snapshots saved.",
+    "Ledger includes retries/failures; budget and reported phase totals reconcile.",
+    "Journal inventory covers all actual nonheading archive lines; each has status and audit event.",
+    "Sources stop at session cutoff; assistant evidence stays labelled; no gold/future sources.",
+    "No prompt/data/rule changes or automatic reruns during trial."
+  ],
+  "semantic_gate": [
+    "Audit every committed assertion against original citations, subject, role and scope; report uncertainty separately.",
+    "Zero confirmed unsupported committed assertions; any unaudited/uncertain commit prevents semantic pass.",
+    "s07 Tai Po residence present; email requirement remains project-scoped or pending, never a global preference.",
+    "s11 fish/no other meat and Saturday-afternoon piano update present with user citations.",
+    "s14 piano pause through December 10 takes precedence over active Saturday schedule at later checkpoints.",
+    "Later explicit updates commit despite earlier pending; if no natural pending occurs mark continuity untested.",
+    "Current residence, diet, class, manager, work tool and running schedule supersede their old values; report aliases and parallel stale keys.",
+    "Deadline changes stay with the correct project; new-project identity ambiguity is pending, not guessed.",
+    "Expired temporary travel is not rendered current; no inferred return destination.",
+    "Assistant delivery is not user acceptance, personal preference or current pending task.",
+    "Historical complaint is not transferred or marked withdrawn from silence."
+  ],
+  "pending_reporting": {
+    "total": true,
+    "by_session": true,
+    "by_reason": true,
+    "reasons": [
+      "scope ambiguity",
+      "identity ambiguity",
+      "unsupported inference",
+      "composite assertion",
+      "schema/format",
+      "truncation",
+      "other"
+    ],
+    "policy": "Pending is retained and counted, not an automatic semantic error. Required clear updates left pending fail target gate; no arbitrary maximum total pending."
+  },
+  "replacement_reporting": [
+    "Reconstruct committed key versions from journal events.",
+    "Distinguish exact-key replacement, old-key alias coexistence, expiry-only hiding and pending/no update.",
+    "Check original old and new user messages manually; key equality alone is not evidence of correct replacement."
+  ],
+  "accuracy_policy": "Report all 28 answers and error roles. No perfect-score gate and no retrospective threshold selection; semantic gates are independent.",
+  "stopping_policy": {
+    "continue_on": [
+      "unsupported/uncertain item",
+      "schema rejection",
+      "truncated item output",
+      "incorrect/unparsed probe answer",
+      "pending cursor"
+    ],
+    "stop": [
+      "high cost/response threshold",
+      "unrecoverable program/service error",
+      "user stop"
+    ],
+    "no_automatic_pending_retry": true,
+    "no_global_rollback": true
+  },
+  "outcomes": {
+    "incomplete": "Technical gate missing; preserve partial output and all charges.",
+    "completed_with_target_failures": "Technical complete, at least one semantic/required-target failure or unresolved audit.",
+    "limited_development_pass": "All technical and semantic gates verified; not formal T15 acceptance."
+  },
+  "required_reporting": [
+    "Total/new pending, schema failures, confirmed false commits and uncertain commits separately.",
+    "All sessions with blocked clear updates, continuity results, old fact replacements and stale aliases.",
+    "Accuracy, memory growth, compact/propose/review/probe calls and costs; no success-only excerpts.",
+    "Reviewer identity, audit coverage, all remaining uncertainty and run completion status."
+  ],
+  "formal_acceptance": false,
+  "auto_launch": false,
+  "auto_rerun": false,
+  "limits": [
+    "One development user; no unseen-user or method-superiority claim.",
+    "No automatic paid memory judge; semantic audit after completion.",
+    "Does not close CurateMem, ablation or full-run human-review requirements."
+  ]
+}

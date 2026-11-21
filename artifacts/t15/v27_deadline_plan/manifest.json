@@ -1,0 +1,11 @@
+{
+  "status": "prepared_awaiting_scope_reallocation_authorization",
+  "api_calls": 0,
+  "total_including_prior_max_usd": 0.6708493,
+  "total_including_prior_max_responses": 664,
+  "original_caps_unchanged": true,
+  "files": {
+    "frozen_sources.zip": "45bb70fac04e56924a188bd11d9ac9ca7b19a1558a87f8b4930ad40a6b56811e",
+    "plan.json": "e7d7c9583e1444c3f00ef38f0f5fc0169695388aff8ff69d8f1f1058c6872b0c"
+  }
+}

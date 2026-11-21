@@ -1,0 +1,5 @@
+{
+  "blocked_after_candidate_pass": true,
+  "reason": "Candidate already passed; stop paid work and complete human review",
+  "api_calls": 0
+}

@@ -1,0 +1,62 @@
+{
+  "status": "complete_run_failed_required_source_coverage",
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "correct": 27,
+  "answers": 28,
+  "failed_source": "s08:2",
+  "failure": "Extraction JSON Extra data; useful original constraints absent",
+  "semantic_audit_complete": false,
+  "aggregate": {
+    "responses": 2427,
+    "estimated_usd": 2.6239119000000004,
+    "trial_receipts": [
+      {
+        "replay": 515,
+        "usage": {
+          "calls": 376,
+          "failed_calls": 0,
+          "input": 1353360,
+          "output": 53948,
+          "cache_read": 551552,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.4707455999999995,
+          "cache_adjusted_estimate_usd": 0.3085893119999998,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      },
+      {
+        "replay": 516,
+        "usage": {
+          "calls": 142,
+          "failed_calls": 0,
+          "input": 368759,
+          "output": 19711,
+          "cache_read": 169984,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.13428090000000006,
+          "cache_adjusted_estimate_usd": 0.08430560399999999,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      },
+      {
+        "replay": 517,
+        "usage": {
+          "calls": 363,
+          "failed_calls": 0,
+          "input": 1292630,
+          "output": 50664,
+          "cache_read": 580086,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.44858579999999987,
+          "cache_adjusted_estimate_usd": 0.27804051599999985,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  }
+}

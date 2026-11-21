@@ -1,0 +1,10 @@
+{
+  "technical_pass": true,
+  "candidate_quality_pass": false,
+  "formal_acceptance": false,
+  "status": "complete_noise_and_schedule_fixed_scope_uncertainty_remains",
+  "confirmed_issue": "s08:6#0 attaches whole-holiday buffer/tail requirements to Block C; not independently supported",
+  "old_deadline_both_slots_replaced": true,
+  "api_score": "28/28",
+  "human_labels_unchanged": true
+}

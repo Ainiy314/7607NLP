@@ -1,0 +1,136 @@
+{
+  "status": "assistant_audited_diagnostic",
+  "api_calls_for_export": 0,
+  "files": [
+    {
+      "path": "after_s01_4.json",
+      "sha256": "431d541d4db28dc3aca1898cc59078518ae0e226f17b3d03d7c47c82d73cb6e1"
+    },
+    {
+      "path": "after_s03_0.json",
+      "sha256": "76fd2a6a4e9e6028026344abcc361639ff5069cc30ec0e34a828213f63c13123"
+    },
+    {
+      "path": "after_s03_2.json",
+      "sha256": "86de8dc51c9793114e0e6b38f9b313765a3330519b8b2ace7edd08022187539e"
+    },
+    {
+      "path": "after_s05_0.json",
+      "sha256": "9a0c1c97d7d90310e91bf8f09503ab797ba42368228f473b77d14c2a6c772921"
+    },
+    {
+      "path": "after_s05_2.json",
+      "sha256": "dfb2050104a1d8ebb55d5b3f1a2a0b3ce530e36dae68183c13e0c3fc3d1ed93a"
+    },
+    {
+      "path": "after_s06_0.json",
+      "sha256": "c4bb4357ab0bae419155c9f3e4dc74abf6b005cb5885f25f1faacb36c649f998"
+    },
+    {
+      "path": "after_s06_2.json",
+      "sha256": "c2ad33b60ac586b2687a747664323c3c82b37274a616c2c8c3cfeff243e3f1e0"
+    },
+    {
+      "path": "after_s06_6.json",
+      "sha256": "86c9259b8703dfc8867c32473bdd8eadf987fed3e253801c84234fbfce1fb33d"
+    },
+    {
+      "path": "after_s07_2.json",
+      "sha256": "28d49d40f1081257a39e5238b934e981e5f8d4026d9610fa808eec3c15d5b582"
+    },
+    {
+      "path": "after_s08_0.json",
+      "sha256": "c41f13f793a0b17cf3f9c0e3cce02e5cd80130fece32172e31864428aab099c3"
+    },
+    {
+      "path": "after_s09_0.json",
+      "sha256": "9919fabf7d52033bdb8f6f324d3d25b7e55fdd375aaba350cbd79ae255e0798c"
+    },
+    {
+      "path": "after_s10_2.json",
+      "sha256": "9919fabf7d52033bdb8f6f324d3d25b7e55fdd375aaba350cbd79ae255e0798c"
+    },
+    {
+      "path": "after_s11_4.json",
+      "sha256": "8c6bd01bd65d8a205b799d3ce8712ca657422cf205c602aa0c7d7d1707849b89"
+    },
+    {
+      "path": "after_s14_6.json",
+      "sha256": "bca9ca62f0988ae4f7aed1f038f4ec6b85b1646f7eff6c2d1825c0b917b3f9ff"
+    },
+    {
+      "path": "after_s15_2.json",
+      "sha256": "2507213b72f2d97e8b812ca863898ac019c8208cfda8a007536a17b5d23c79d9"
+    },
+    {
+      "path": "after_s15_4.json",
+      "sha256": "52db5bd62e9f662c881df5ee79ab160ce71f242ea75f9ffcfd93e5c03a8a6691"
+    },
+    {
+      "path": "after_s16_0.json",
+      "sha256": "19a510d21ef19ac8141e7d929493a6a1f90a621baf50ef0591861288918ab4ed"
+    },
+    {
+      "path": "atomic_journal.json",
+      "sha256": "968309b5404e469db0898f1338a73c9293d9b5761b468e7620675ba68fcfc6b1"
+    },
+    {
+      "path": "audit.json",
+      "sha256": "045b3e76c8e1d9871b091172601a3357ca687a911104826282e30a9fe03811eb"
+    },
+    {
+      "path": "budget_status.json",
+      "sha256": "5ba27fa75526b99e539afe8f6317d79dda43fa1d517f5e5004a91241b810437a"
+    },
+    {
+      "path": "date_2026-12-10.json",
+      "sha256": "19a510d21ef19ac8141e7d929493a6a1f90a621baf50ef0591861288918ab4ed"
+    },
+    {
+      "path": "date_2026-12-11.json",
+      "sha256": "b139858b6c163ce614ca053b638a72591606c1aca5f683386de27bf04234bd16"
+    },
+    {
+      "path": "finished.json",
+      "sha256": "b1608191cf2027854dcb2066550773a3388c91f1fdecbf2a6211f793d051adab"
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "3d3554a4748827b77ad135d6cb4efb3848e0f6860a5eae038c8febd329b0b7a3"
+    },
+    {
+      "path": "frozen_sources.zip",
+      "sha256": "9b28991aff1bf87cc1e1a55c12d412576085d17af3aef9f04202f719236aab83"
+    },
+    {
+      "path": "judgments.jsonl",
+      "sha256": "49381c30940346c68c440746c5478b3c8fe9268b6e14b49c7db2686a617f6648"
+    },
+    {
+      "path": "ledger.jsonl",
+      "sha256": "9828f196b1b36f6369de389d6424e1ce39ca13942b08fd4e7504fdf91453444f"
+    },
+    {
+      "path": "progress.json",
+      "sha256": "78d76d0e9773ecc461573683e76afdbd9759e68877e11f02d1b656ee397a93b6"
+    },
+    {
+      "path": "result.json",
+      "sha256": "b419c88968ecf4145165b6eba64992c159011698a72df379f1492fbecccaa784"
+    },
+    {
+      "path": "started.json",
+      "sha256": "dbca9a30a375585f91905285f57269653b1e14599a2ec01c5620dd58b6c0a65f"
+    },
+    {
+      "path": "usage.json",
+      "sha256": "a1b1214af5554de027a1fb2b584541af082a6cd6a39eee9dfda540a5273d463b"
+    }
+  ],
+  "excluded": [
+    "private configuration",
+    "request payloads",
+    "session databases"
+  ],
+  "formal_acceptance": false
+}

@@ -1,0 +1,250 @@
+{
+  "status": "selected_source_processing_complete_audit_pending",
+  "selected_sources": 20,
+  "trace": [
+    {
+      "source_id": "s01:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:0#0",
+          "s01:0#1"
+        ],
+        "reason": "Two independent assertions: a generic answer-style preference and a task-scoped request for a four-week 10k training plan.; Both the personal answer-style preference and the scoped four-week 10k training plan requirement are captured with correct subjects, scopes, and provenance."
+      },
+      "facts": 1
+    },
+    {
+      "source_id": "s01:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s01:4#0",
+          "s01:4#1"
+        ],
+        "reason": "Extracted vegetarian dietary pattern and meat/fish constraint from source message only.; Source's vegetarian diet and no meat/fish constraint are both captured with personal scope and no unsupported dates."
+      },
+      "facts": 3
+    },
+    {
+      "source_id": "s02:0",
+      "group": {
+        "status": "pending",
+        "children": [
+          "s02:0#0",
+          "s02:0#1",
+          "s02:0#2",
+          "s02:0#3"
+        ],
+        "reason": "Extracted employer, pet, and task-scoped gift brainstorming requirements from the source message.; Employer atom conflates employer and role; employer-dependent role should use slot=role with employer-qualified text and event/history scope, not an unqualified personal employer fact."
+      },
+      "facts": 7
+    },
+    {
+      "source_id": "s03:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:0#0",
+          "s03:0#1"
+        ],
+        "reason": "Extracted residence and the meal-prep lunch planning request; prior context not re-extracted.; Both the residence fact and the meal-prep task requirement are captured with correct scope and provenance."
+      },
+      "facts": 9
+    },
+    {
+      "source_id": "s03:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s03:2#0"
+        ],
+        "reason": "Source states a dairy allergy and dairy-free requirement; prior context only used for reference.; Source allergy and dairy-free constraint captured as personal allergy atom."
+      },
+      "facts": 10
+    },
+    {
+      "source_id": "s06:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s06:6#0",
+          "s06:6#1"
+        ],
+        "reason": "Extracted the piano lesson schedule and the task-scoped scheduling constraint from the source message; prior session messages were only context.; Both useful assertions from the source are represented: the personal piano schedule and the task-scoped scheduling constraint/note request, with correct scope and no unsupported dates."
+      },
+      "facts": 12
+    },
+    {
+      "source_id": "s07:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:2#0",
+          "s07:2#1"
+        ],
+        "reason": "Extracted the task-scoped timeline requirement and the new temporary location fact; prior session messages used only for context.; Both useful assertions from the source are represented: the six-week project timeline requirement with task scope, and the new flat in Tai Po as a temporary_location with event scope."
+      },
+      "facts": 13
+    },
+    {
+      "source_id": "s07:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s07:4#0",
+          "s07:4#1"
+        ],
+        "reason": "Two independent task-scoped requirements from the source message; prior context used only for reference resolution.; Both independent user requirements from the source are captured with task scope; no other useful user fact or constraint is present."
+      },
+      "facts": 15
+    },
+    {
+      "source_id": "s09:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s09:0#0",
+          "s09:0#1"
+        ],
+        "reason": "Captured the schedule change and the scoped task request; no other useful assertions.; Both the piano schedule change and the scoped task requirement are captured with correct subject, scope, and provenance."
+      },
+      "facts": 16
+    },
+    {
+      "source_id": "s09:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s09:2#0"
+        ],
+        "reason": "Only the Osaka training-course stay is a useful assertion; the street band is incidental noise and prior messages are context only.; The user's temporary Osaka location for a training course until October 17 is captured with event scope and end date; the street band mention is irrelevant noise."
+      },
+      "facts": 17
+    },
+    {
+      "source_id": "s11:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:2#0",
+          "s11:2#1",
+          "s11:2#2",
+          "s11:2#3",
+          "s11:2#4"
+        ],
+        "reason": "Captured updated diet, food constraint, trip duration, and task-scoped packing and snack requests from the source message.; All useful user facts and task requirements from the source are represented with correct scope, including diet, food constraint, trip duration, and packing/snack requests."
+      },
+      "facts": 17
+    },
+    {
+      "source_id": "s11:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s11:4#0",
+          "s11:4#1"
+        ],
+        "reason": "Captured the piano schedule change and the packing preference; prior context only used for reference.; Both independent user assertions in the source—piano schedule change and simple-packing preference—are represented with correct scope and provenance."
+      },
+      "facts": 18
+    },
+    {
+      "source_id": "s12:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:2#0",
+          "s12:2#1"
+        ],
+        "reason": "Extracted employer change and task-scoped meeting preference; prior context used only for reference.; Both useful assertions from the source are represented: the employer fact (Saltmarsh Digital, first week) and the task requirement for a constructive rather than status-readout agenda, with correct scope and provenance."
+      },
+      "facts": 19
+    },
+    {
+      "source_id": "s12:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s12:6#0",
+          "s12:6#1"
+        ],
+        "reason": "Extracted the temporary Shanghai trip with end date and the task-scoped agenda requirement about follow-up coverage; prior session messages were context only.; Both useful assertions from the source are represented: the temporary Shanghai location with event scope and end date, and the task requirement about follow-up coverage during that period."
+      },
+      "facts": 21
+    },
+    {
+      "source_id": "s13:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s13:2#0",
+          "s13:2#1"
+        ],
+        "reason": "Extracted the work tool switch and the scoped budget template column request; prior session messages used only for context.; Both useful assertions from the source are represented: the work tool switch to Tableau and the task requirement for budget template columns, with correct scope and provenance."
+      },
+      "facts": 23
+    },
+    {
+      "source_id": "s13:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s13:6#0",
+          "s13:6#1"
+        ],
+        "reason": "Extracted new manager fact and task-scoped preference for quick budget review; question about irregular expenses is a request, not a completed task.; Both independent user facts from the source—new manager Wei Chen and the quick budget review preference—are represented with correct subject, scope, and provenance."
+      },
+      "facts": 25
+    },
+    {
+      "source_id": "s14:2",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:2#0"
+        ],
+        "reason": "User reports a schedule change for runs; captured as a personal schedule fact with the new Friday morning slot and Saturday freed.; Source's run schedule change is captured with correct subject, scope, and negation of prior days."
+      },
+      "facts": 26
+    },
+    {
+      "source_id": "s14:6",
+      "group": {
+        "status": "split",
+        "children": [
+          "s14:6#0"
+        ],
+        "reason": "Source states a temporary pause of piano lessons until December 10; base schedule retained separately.; Source assertion about pausing piano lessons until December 10 is represented with correct subject, scope, and until date."
+      },
+      "facts": 27
+    },
+    {
+      "source_id": "s17:0",
+      "group": {
+        "status": "split",
+        "children": [
+          "s17:0#0"
+        ],
+        "reason": "Only a task-scoped request for concise retrospective notes; employer mention supplies no new employer fact.; Concise retrospective notes request captured as task requirement; employer busyness is contextual, not a stable fact."
+      },
+      "facts": 28
+    },
+    {
+      "source_id": "s17:4",
+      "group": {
+        "status": "split",
+        "children": [
+          "s17:4#0",
+          "s17:4#1",
+          "s17:4#2"
+        ],
+        "reason": "Extracted ankle-related running pause and two scoped retro-notes requirements; prior session messages treated as context only.; All useful user facts and task requirements from the source are represented with correct scope and dates; printer noise and assistant advice are appropriately excluded."
+      },
+      "facts": 31
+    }
+  ],
+  "formal_acceptance": false,
+  "no_full_run": true,
+  "note": "Unselected original user groups are registered evidence, not processed cases; exclude them from selected-source completion counts."
+}

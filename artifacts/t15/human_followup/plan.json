@@ -1,0 +1,81 @@
+{
+  "status": "authorized_human_quality_followup_existing_ceiling",
+  "initial_version": "atomic-memory-v2.20",
+  "user": "dev_002",
+  "system": "revise_merge_atoms",
+  "workers": 1,
+  "initial_replay": 523,
+  "scope": "Same dev_002 and original dataset. Genuine human-reported noise defect reopens development quality work; not a rerun merely for absent signatures. No other user or formal set.",
+  "total_max_usd": 6,
+  "total_max_responses": 5000,
+  "prior_usage": {
+    "responses": 4015,
+    "estimated_usd": 5.271113999999999,
+    "trial_receipts": [
+      {
+        "replay": 522,
+        "usage": {
+          "calls": 250,
+          "failed_calls": 0,
+          "input": 982459,
+          "output": 40387,
+          "cache_read": 631552,
+          "tier": "peak",
+          "missing_prices": [],
+          "uncached_estimate_usd": 0.3432021000000001,
+          "cache_adjusted_estimate_usd": 0.1575258120000001,
+          "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+        }
+      }
+    ]
+  },
+  "fixed_inputs": {
+    "data/dev/dev_002.json": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+    "config/prices.json": "5e69cd17409f275ffeacae2a54f51320050b578312baf808186a1c06215b56e8"
+  },
+  "quality_gates": [
+    "Audit every committed atom: zero confirmed unsupported and zero unaudited/uncertain commits",
+    "Residence, employer, manager, tool, diet, course and running updates retained; old-value replacement checked separately",
+    "Original-project deadline replaced without deleting independent allergy",
+    "Pause/expiry override base schedule correctly; due date does not imply project completion",
+    "Useful user requests represented; clear required updates not left pending; pending drafts do not block later updates",
+    "Irrelevant standalone incidental utterances excluded from working memory; full original evidence preserved separately",
+    "Mixed useful/noise clauses conservatively retained; no benchmark markers or gold labels in runtime selection",
+    "Paused base schedule explicitly labelled NOT active, preserved and restored after inclusive expiry"
+  ],
+  "technical_gates": [
+    "All17 sessions,5 checkpoints,28 answers,22 snapshots,83 user-source groups accounted for",
+    "Exact original input and frozen code hashes; full ledger reconciliation; no future/gold evidence"
+  ],
+  "initial_fix": "Split-repair children validate independently; invalid role/null siblings cannot veto valid employer. History coverage accepts exact requests without inventing active obligations.",
+  "initial_full_scope": {
+    "sessions": 17,
+    "user_sources": 83,
+    "checkpoints": 5,
+    "questions": 28,
+    "snapshots": 22
+  },
+  "expected_first_full": {
+    "responses": [
+      240,
+      330
+    ],
+    "uncached_estimate_usd": [
+      0.28,
+      0.4
+    ],
+    "not_guaranteed": true
+  },
+  "stop": "Stop paid work at candidate technical+quality pass, combined USD6/5000, unrecoverable error or user stop. Ordinary item errors continue; no in-run changes.",
+  "iteration": "After a failed complete audit, offline repair and a new frozen candidate may be run within the SAME envelope without another version-specific approval, only if user explicitly authorizes this continuation.",
+  "no_midrun_changes": true,
+  "no_data_or_gold_revision": true,
+  "no_official_test_set": true,
+  "no_other_users": true,
+  "no_human_signoff_substitution": true,
+  "human_full_run_reviews_remain": 20,
+  "formal_acceptance": "Technical pass does not waive20 human full-run reviews or final protocol coverage. No more paid iterations just because human signatures are missing.",
+  "previous_plan_sha256": "d235d60e076db6c95398237c8fb3cc6aae86f0e81c632b930ff87e71ceca9fe2",
+  "authorization_reason": "Prior USD5 envelope has only about USD0.072 left, insufficient for one complete replay; this proposal adds USD1 to the combined ceiling, not an already granted budget.",
+  "human_review_sha256": "6f282b8077d016bf2499778b9224a5e6f9db5f0fa040dc2bf23784c1a134c19a"
+}

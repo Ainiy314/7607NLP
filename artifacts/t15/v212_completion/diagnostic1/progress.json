@@ -1,0 +1,681 @@
+[
+  {
+    "source_id": "s03:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s03:2#0",
+        "s03:2#1"
+      ],
+      "reason": "Recorded the dairy allergy as a personal fact and the dairy-free constraint as a scoped task requirement for the meal-prep planning task.; The single source unit contains two useful assertions: a dairy allergy (personal user_fact) and a dairy-free constraint for the meal-prep task (task_requirement). Both are represented by existing atoms with correct subject, scope, and no unsupported dates.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "task_requirement",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03:0",
+              "text": "All meal-prep lunches must be kept dairy-free.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "1": "Unknown kind or canonical slot"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "allergy",
+              "entity": "dairy",
+              "scope": "personal",
+              "text": "User is allergic to dairy.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meal_prep_lunches",
+              "scope": "task:s03:0",
+              "text": "Keep all meal-prep lunches dairy-free.",
+              "source_ids": [
+                "s03:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "The single source unit contains two useful assertions: a dairy allergy (personal user_fact) and a dairy-free constraint for the meal-prep task (task_requirement). Both are represented by existing atoms with correct subject, scope, and no unsupported dates.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Atom 0 captures the dairy allergy as a personal user_fact; atom 1 captures the dairy-free requirement scoped to the meal-prep task. Both clauses are preserved."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s06:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s06:0#0"
+      ],
+      "reason": "Single request for help shaping rough meeting notes into a short summary; recorded as a scoped task requirement.; Both source units express the same single request to turn rough meeting notes into a short summary and shape them; the existing task_requirement atom covers it with task scope.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User needs help turning rough meeting notes into a short summary and shaping them.",
+              "source_ids": [
+                "s06:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "Both source units express the same single request to turn rough meeting notes into a short summary and shape them; the existing task_requirement atom covers it with task scope.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Request to turn rough meeting notes into a short summary is captured by the task_requirement atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0
+                ],
+                "reason": "Request to help shape the notes is the same task requirement already captured."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s06:2",
+    "group": {
+      "status": "split",
+      "children": [
+        "s06:2#0",
+        "s06:2#1",
+        "s06:2#2"
+      ],
+      "reason": "Extracted the explicit project deadline, the supplied meeting notes as task input, and the task requirement to flag the deadline in the summary.; All useful assertions in the source are represented: the quoted meeting notes are stored as task_input, the explicit project deadline as a scoped user_fact, and the request to flag the deadline as a separate task_requirement.",
+      "extraction_attempts": [
+        {
+          "stage": "source_proposals_raw",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "User's project is due on October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "source_proposals",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "notes": [
+              {
+                "index": 0,
+                "kind": "explicit_due_date_property_only"
+              }
+            ]
+          }
+        },
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project due October 22.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_input",
+              "entity": "meeting_notes",
+              "scope": "task:s06:0",
+              "text": "Notes: Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "meeting_notes_summary",
+              "scope": "task:s06:0",
+              "text": "User wants the summary to flag the project deadline.",
+              "source_ids": [
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All useful assertions in the source are represented: the quoted meeting notes are stored as task_input, the explicit project deadline as a scoped user_fact, and the request to flag the deadline as a separate task_requirement.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Quoted kickoff note with scope of three deliverables is captured in the meeting_notes task_input atom."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "'timeline discussed' is part of the quoted notes stored in the task_input atom."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "'budget not finalized' is preserved in the task_input atom."
+              },
+              {
+                "id": 3,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Open question about review ownership is preserved in the task_input atom."
+              },
+              {
+                "id": 4,
+                "status": "covered",
+                "atom_indices": [
+                  1
+                ],
+                "reason": "Next step 'draft plan' is preserved in the task_input atom."
+              },
+              {
+                "id": 5,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  2
+                ],
+                "reason": "The explicit project due date October 22 is a scoped user_fact deadline, and the request to flag it in the summary is a separate task_requirement."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  },
+  {
+    "source_id": "s08:0",
+    "group": {
+      "status": "split",
+      "children": [
+        "s08:0#0",
+        "s08:0#1",
+        "s08:0#2"
+      ],
+      "reason": "Captured the deadline change, the schedule change for the break, and the task request; prior deadline superseded.; All three source units are covered: the holiday schedule request, the moved deadline with its effect on the break, and the request to build a realistic schedule around it.",
+      "extraction_attempts": [
+        {
+          "stage": "initial",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0",
+                "s06:2#0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "0": "Unknown source ID"
+          }
+        },
+        {
+          "stage": "repair",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "deadline_link_input",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {
+            "status": "unique_candidate_requires_semantic_review",
+            "candidates": [
+              {
+                "source_id": "s06:2",
+                "span": [
+                  163,
+                  194
+                ],
+                "text": "my project is due on October 22"
+              }
+            ],
+            "correction": {
+              "source_id": "s08:0",
+              "span": [
+                75,
+                126
+              ],
+              "text": "my deadline has moved from October 22 to November 1"
+            },
+            "old_month_day": [
+              "october",
+              22
+            ],
+            "new_month_day": [
+              "november",
+              1
+            ],
+            "auto_commit": false,
+            "policy": "Do not bind a project deadline to the current interaction task. Do not infer unique current project from a new project alone."
+          }
+        },
+        {
+          "stage": "deadline_link_review",
+          "atoms": [],
+          "errors": {
+            "verdict": "supported",
+            "reason": "The prior source explicitly states the user's project is due October 22, and the current message explicitly corrects that same deadline from October 22 to November 1. The holiday-planning context is a new interaction topic, not a different project, so the correction updates the prior project deadline."
+          }
+        },
+        {
+          "stage": "deadline_link_draft",
+          "atoms": [
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "deadline",
+              "entity": "project",
+              "scope": "task:s06:0",
+              "text": "Project deadline moved from October 22 to November 1.",
+              "source_ids": [
+                "s08:0",
+                "s06:2"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": [
+                "s06:2#0"
+              ]
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "schedule",
+              "entity": "holiday_break",
+              "scope": "event:holiday_break",
+              "text": "First stretch of the holiday break is now work time rather than free time due to the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            },
+            {
+              "kind": "user_fact",
+              "subject": "user",
+              "slot": "task_requirement",
+              "entity": "holiday_schedule",
+              "scope": "task:s08:0",
+              "text": "User needs help drafting a realistic holiday schedule around the moved deadline.",
+              "source_ids": [
+                "s08:0"
+              ],
+              "since": null,
+              "until": null,
+              "supersedes": []
+            }
+          ],
+          "errors": {}
+        },
+        {
+          "stage": "coverage",
+          "atoms": [],
+          "errors": {
+            "complete": true,
+            "reason": "All three source units are covered: the holiday schedule request, the moved deadline with its effect on the break, and the request to build a realistic schedule around it.",
+            "units": [
+              {
+                "id": 0,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Task requirement to draft a holiday schedule is captured."
+              },
+              {
+                "id": 1,
+                "status": "covered",
+                "atom_indices": [
+                  0,
+                  1
+                ],
+                "reason": "Deadline moved from October 22 to November 1 and the first stretch of break becoming work time are both captured."
+              },
+              {
+                "id": 2,
+                "status": "covered",
+                "atom_indices": [
+                  2
+                ],
+                "reason": "Request to build a realistic schedule around the moved deadline is captured."
+              }
+            ]
+          }
+        }
+      ],
+      "coverage_finalized": true
+    }
+  }
+]

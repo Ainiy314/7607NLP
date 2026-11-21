@@ -1,0 +1,140 @@
+{
+  "status": "completed_with_target_failures",
+  "schema": "atomic-memory-v2.1",
+  "selected_sources": 20,
+  "usage": {
+    "calls": 76,
+    "failed_calls": 0,
+    "input": 117597,
+    "output": 5297,
+    "cache_read": 40576,
+    "tier": "peak",
+    "missing_prices": [],
+    "uncached_estimate_usd": 0.04163549999999999,
+    "cache_adjusted_estimate_usd": 0.029706156,
+    "note": "Historical configured prices, not an account bill. Separate evaluation overhead, not system upkeep."
+  },
+  "items": {
+    "committed": 36,
+    "pending": 5
+  },
+  "pending": [
+    {
+      "id": "s01:0#1",
+      "atom": {
+        "kind": "task_requirement",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "10k_training_plan",
+        "scope": "task:s01",
+        "text": "Wants a four-week 10k training plan.",
+        "source_ids": [
+          "s01:0"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Unknown kind or canonical slot"
+    },
+    {
+      "id": "s07:2#1",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s07",
+        "text": "Has a new flat in Tai Po; commute from there is much shorter.",
+        "source_ids": [
+          "s07:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Trip expiry must be explicit; otherwise retain uncertainty"
+    },
+    {
+      "id": "s11:2#2",
+      "atom": {
+        "kind": "user_fact",
+        "subject": "user",
+        "slot": "temporary_location",
+        "entity": "self",
+        "scope": "event:s11:0",
+        "text": "Taking a short trip of two or three days.",
+        "source_ids": [
+          "s11:0",
+          "s11:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Trip expiry must be explicit; otherwise retain uncertainty"
+    },
+    {
+      "id": "s11:2#3",
+      "atom": {
+        "kind": "task_requirement",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "self",
+        "scope": "task:s11",
+        "text": "Wants a packing list for a short two- or three-day trip.",
+        "source_ids": [
+          "s11:0",
+          "s11:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Unknown kind or canonical slot"
+    },
+    {
+      "id": "s11:2#4",
+      "atom": {
+        "kind": "task_requirement",
+        "subject": "user",
+        "slot": "task_requirement",
+        "entity": "self",
+        "scope": "task:s11",
+        "text": "Wants easy snack ideas that fit eating fish but no other meat.",
+        "source_ids": [
+          "s11:2"
+        ],
+        "since": null,
+        "until": null,
+        "supersedes": []
+      },
+      "status": "pending",
+      "reason": "Unknown kind or canonical slot"
+    }
+  ],
+  "audit_counts": {
+    "supported_at_commit": 33,
+    "uncertain": 3
+  },
+  "target_results": {
+    "short_reply_default": "passed",
+    "project_email_scope": "passed",
+    "vegetarian_and_allergy_coexist": "passed",
+    "fish_update": "passed",
+    "Tai_Po_residence": "failed_misclassified_as_temporary_location",
+    "new_employer_no_invented_new_role": "passed_with_old_role_retention_limit",
+    "piano_saturday_pause_resume": "passed",
+    "running_pause_expiry": "passed_with_no_old_running_base_in_selected_input",
+    "travel_expiry": "passed",
+    "all_committed_semantics": "not_passed_uncertainty_remains"
+  },
+  "formal_acceptance": false,
+  "full_regression": false,
+  "no_additional_batch": true,
+  "hashes_unchanged": true
+}

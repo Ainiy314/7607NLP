@@ -1,0 +1,194 @@
+{
+  "original_copy_receipts": [
+    {
+      "path": "acceptance_criteria.json",
+      "sha256": "8cc56ce23f190890695260dfd26ddda32e558a5b7cd34251ff0d0adafd15a1a4",
+      "bytes": 4604
+    },
+    {
+      "path": "acceptance_result.json",
+      "sha256": "beed15b62c0bfc3122499c1bfe32d242e05dd02298bed5b74cc42a64fd18b7db",
+      "bytes": 7121
+    },
+    {
+      "path": "delivery.json",
+      "sha256": "beed15b62c0bfc3122499c1bfe32d242e05dd02298bed5b74cc42a64fd18b7db",
+      "bytes": 7121
+    },
+    {
+      "path": "mechanical_summary.json",
+      "sha256": "adce90dcfe9de13ac77a4ab8947c3c4056b00479db70fca975f0b309305e1380",
+      "bytes": 10648
+    },
+    {
+      "path": "cost_estimate.json",
+      "sha256": "b8433a4b08bf344dba500b1282ebd5d13cfb9cf30cec6393046141667ed31243",
+      "bytes": 12618
+    },
+    {
+      "path": "semantic_audit_completed.json",
+      "sha256": "24588aacd3f3a06c8f0c1a410b5b6b1e4310dab09bd3979b0a7d5e4bc1717f1c",
+      "bytes": 200133
+    },
+    {
+      "path": "pending_items.json",
+      "sha256": "b2dd76dec7d52bb54836d7ba7ebb942b48a4b7e1797a101d64a8bbbd7330e8aa",
+      "bytes": 24277
+    },
+    {
+      "path": "run/result.json",
+      "sha256": "049db80655d1b709df554bb64017d8ada8420f34442e91df0557959040a835b5",
+      "bytes": 20134
+    },
+    {
+      "path": "run/ledger.jsonl",
+      "sha256": "501e0668ead0a46926ed636fc51f89d06b2cca9bf44993a1e8ad7c4a4ce49ccc",
+      "bytes": 76514
+    },
+    {
+      "path": "run/budget_status.json",
+      "sha256": "8843112d74d7f1d38f3ef1585e091be8a84660abe316777abba784cb8958a915",
+      "bytes": 353
+    },
+    {
+      "path": "run/memory_after_s01.json",
+      "sha256": "f5e8b0152a9dc5e78135f65e1d13db3d6a3744beb88d5b3c5a9afdfceff91d18",
+      "bytes": 1019
+    },
+    {
+      "path": "run/memory_after_s02.json",
+      "sha256": "f3c1b832c57e2507a7f36842bfa27f5aa10c9d3b87865a0dde3f66f5d27c16dd",
+      "bytes": 2221
+    },
+    {
+      "path": "run/memory_after_s03.json",
+      "sha256": "1adf6b0774289f8a186e63d6dd8e445aaf756490c4eec92e83b3157e75cf04cb",
+      "bytes": 3000
+    },
+    {
+      "path": "run/memory_after_s04.json",
+      "sha256": "c0c2389f33588a064a8410038b553544e1c690d782aa0505af154fd386a36461",
+      "bytes": 4120
+    },
+    {
+      "path": "run/memory_after_s05.json",
+      "sha256": "8a98eb90e6927748410f626555c79af30e44458c88e4df15760ed68d0dcdd304",
+      "bytes": 5122
+    },
+    {
+      "path": "run/memory_after_s06.json",
+      "sha256": "ded492bceaed2d0a9d72796480f1886a7afadf2d5d63eb22562f0bfea81115c6",
+      "bytes": 5864
+    },
+    {
+      "path": "run/memory_after_s07.json",
+      "sha256": "b8dc144afd41f2f1c1d8bc7f84d02efcec452c98f0adcf83f5453cdd9899b616",
+      "bytes": 7268
+    },
+    {
+      "path": "run/memory_after_s08.json",
+      "sha256": "e021eb2d44817c8ff96235274989b505099effa2e69d027eb453eb42e4120f61",
+      "bytes": 8941
+    },
+    {
+      "path": "run/memory_after_s09.json",
+      "sha256": "6c22f7acfe387c901977af0005ce7469a86e7a69e8f7aec48efa0c455ba63597",
+      "bytes": 9310
+    },
+    {
+      "path": "run/memory_after_s10.json",
+      "sha256": "868aafe12ad3ef41c3e80fbd1ab743b6245f6020192bc795c1fb379931ac33be",
+      "bytes": 10344
+    },
+    {
+      "path": "run/memory_after_s11.json",
+      "sha256": "cc2d6362cb5e0ffba64dec6ce13ac47b507b18550a85c386cc6c26b00d239cd0",
+      "bytes": 11545
+    },
+    {
+      "path": "run/memory_after_s12.json",
+      "sha256": "bebcce8129064d553717291c21acfac5d7cb22e99e74d3cb5ef109397e84fd49",
+      "bytes": 13264
+    },
+    {
+      "path": "run/memory_after_s13.json",
+      "sha256": "64df21636dabda4c4f2d0bf8dfc9ab7cbbb97d66da7c29b696688a3a69eb9a63",
+      "bytes": 15404
+    },
+    {
+      "path": "run/memory_after_s14.json",
+      "sha256": "870cb1410eafbda0ff36312b98ff12c969ef7cdb8a27667c8eca3dfa02cd743c",
+      "bytes": 16111
+    },
+    {
+      "path": "run/memory_after_s15.json",
+      "sha256": "606c4272526a609ee7ba2ed2295ae9fe53d9eb494b41b645b3ae30c386c1f02f",
+      "bytes": 17573
+    },
+    {
+      "path": "run/memory_after_s16.json",
+      "sha256": "1508b612dbde4bd4c79d60c88f3b3bb2463d9b9e472381010101dd612fe1acc7",
+      "bytes": 19486
+    },
+    {
+      "path": "run/memory_after_s17.json",
+      "sha256": "d44722f74384c275a18f78f844ab78fa4bd64e4b9593d124250ef286618c9d3a",
+      "bytes": 20479
+    },
+    {
+      "path": "run/memory_c1.json",
+      "sha256": "b8dc144afd41f2f1c1d8bc7f84d02efcec452c98f0adcf83f5453cdd9899b616",
+      "bytes": 7268
+    },
+    {
+      "path": "run/memory_c2.json",
+      "sha256": "6c22f7acfe387c901977af0005ce7469a86e7a69e8f7aec48efa0c455ba63597",
+      "bytes": 9310
+    },
+    {
+      "path": "run/memory_c3.json",
+      "sha256": "870cb1410eafbda0ff36312b98ff12c969ef7cdb8a27667c8eca3dfa02cd743c",
+      "bytes": 16111
+    },
+    {
+      "path": "run/memory_c4.json",
+      "sha256": "d44722f74384c275a18f78f844ab78fa4bd64e4b9593d124250ef286618c9d3a",
+      "bytes": 20479
+    },
+    {
+      "path": "run/memory_c5.json",
+      "sha256": "47cceafc817497fac5d933470f8b4e91e75a683db4d819a2682de3699efe2ba3",
+      "bytes": 20130
+    },
+    {
+      "path": "run/history.jsonl",
+      "sha256": "457d17d7b9ebe7aec8dff37c8c3b200e8add6d20f49cf1e03f191ebffb40e2d7",
+      "bytes": 25997
+    },
+    {
+      "path": "run/item_journal.json",
+      "sha256": "e4c9910755b403d171a446a0e382bf1ca1a94899603f6df10898109f785a8dd9",
+      "bytes": 384813
+    },
+    {
+      "path": "cumulative_costs.json",
+      "sha256": "5cbcdc0dc0e7e97196a0718a92ad77e7a48c731af624f18bf5ce7ecfcba9182a",
+      "bytes": 1125
+    }
+  ],
+  "scope": "Synthetic development data and allowlisted trial evidence; not an independently reviewed benchmark.",
+  "omitted": [
+    "private config and hash",
+    "API requests",
+    "session databases",
+    "provider credentials",
+    "local process paths"
+  ],
+  "source_snapshot": {
+    "path": "candidate_sources.zip",
+    "sha256": "169bd27aed9218afc025503b941ca1dc9088aa2442b7d2a67f0c5774a8e5fb3a",
+    "note": "Exact frozen public source bytes plus upstream license; private config excluded."
+  },
+  "api_calls": 0,
+  "export_date": "2026-11-17"
+}

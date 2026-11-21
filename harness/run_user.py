@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import json
 import random
 import re
@@ -64,6 +65,11 @@ async def run(args: argparse.Namespace) -> Path:
     from harness.systems import RunContext, make_system, snapshot_memory
 
     user = json.loads(Path(args.user).read_text(encoding="utf-8"))
+    # Validate thresholds before touching an output directory or opening a provider.
+    from harness.budget import UsageBudget
+    budget_usd, max_calls = getattr(args, 'budget_usd', None), getattr(args, 'max_calls', None)
+    prices = json.loads(Path(getattr(args, 'prices', ROOT / 'config/prices.json')).read_text(encoding='utf-8'))
+    UsageBudget(prices, budget_usd, max_calls)
     out = Path(args.out) if args.out else ROOT / "runs" / run_dir_name(args.system) / user["user_id"] / f"r{args.replay}"
     if out.exists():
         if not args.overwrite:
@@ -78,6 +84,7 @@ async def run(args: argparse.Namespace) -> Path:
 
     runtime.install_clock()
     runtime.install_ledger(out / "ledger.jsonl")
+    runtime.install_budget(prices, budget_usd, max_calls, out / 'budget_status.json')
     bot = Nanobot.from_config(cfg, workspace=ws)
     bot.runtime.add_context_provider(runtime.clock_context_provider)
 
@@ -94,7 +101,12 @@ async def run(args: argparse.Namespace) -> Path:
         "user_id": user["user_id"], "system": args.system, "replay": args.replay,
         "model": bot._loop.model, "options": {"dream_every": args.dream_every},
         "sessions": [], "checkpoints": [],
+        "input_sha256": hashlib.sha256(Path(args.user).read_bytes()).hexdigest(),
     }
+    def save_progress():
+        (out / 'progress.json').write_text(json.dumps(dict(result, status='incomplete',
+            tokens=runtime.summarize_ledger()), ensure_ascii=False, indent=2), encoding='utf-8')
+    save_progress()
     t_start = time.monotonic()
     await system.setup(ctx)
     runtime.raise_if_unavailable()
@@ -113,6 +125,7 @@ async def run(args: argparse.Namespace) -> Path:
         log.update(session_id=s["session_id"], seconds=round(time.monotonic() - t0, 1),
                    memory_tokens=sum(count_tokens(v) for v in mem_now.values()))
         result["sessions"].append(log)
+        save_progress()
         print(f"[{args.system}|{user['user_id']}|r{args.replay}] {s['session_id']}: {log}", flush=True)
 
         for cp in checkpoints.get(s["session_id"], []):
@@ -149,6 +162,7 @@ async def run(args: argparse.Namespace) -> Path:
                 "memory_chars": {k: len(v) for k, v in mem.items()},
                 "memory_tokens_cl100k": {k: count_tokens(v) for k, v in mem.items()},
             })
+            save_progress()
             print(f"[{args.system}|{user['user_id']}|r{args.replay}] {cp['checkpoint_id']}: "
                   f"accuracy={acc:.2f} " + " ".join(f"{a['probe_id']}={a['role']}" for a in answers),
                   flush=True)
@@ -158,6 +172,7 @@ async def run(args: argparse.Namespace) -> Path:
     (out / "ledger.jsonl").write_text(
         "".join(json.dumps(r) + "\n" for r in LEDGER), encoding="utf-8")
     (out / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    (out / 'progress.json').write_text(json.dumps(dict(result, status='complete'), ensure_ascii=False, indent=2), encoding='utf-8')
     print(f"[{args.system}|{user['user_id']}|r{args.replay}] done in {result['seconds']}s; "
           f"tokens={json.dumps(result['tokens'])}", flush=True)
     return out
@@ -172,6 +187,9 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--config", default=str(DEFAULT_CONFIG))
     ap.add_argument("--dream-every", type=int, default=1)
     ap.add_argument("--overwrite", action="store_true")
+    ap.add_argument('--budget-usd', type=float, help='observed uncached peak cost stop threshold; one response may cross it')
+    ap.add_argument('--max-calls', type=int, help='maximum observed provider responses, including retries')
+    ap.add_argument('--prices', default=str(ROOT / 'config/prices.json'))
     args = ap.parse_args(argv)
     logger.remove()
     logger.add(sys.stderr, level="WARNING")

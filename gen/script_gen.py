@@ -23,7 +23,7 @@ from datetime import date, timedelta
 from gen import catalogue as C
 
 MAX_CONTENT_PER_SESSION = 3
-GENERATOR_VERSION = "0.1"
+GENERATOR_VERSION = "0.2"
 
 
 def label_date(d: date) -> str:
@@ -36,6 +36,25 @@ def date_markers(d: date) -> list[str]:
 
 def cap(s: str) -> str:
     return s[:1].upper() + s[1:]
+
+
+def temporaries_at(temporaries: list[dict], session: int, now: date) -> list[dict]:
+    """One effective temporary per attribute, with the same inclusive dates as gold_at.
+
+    An active event takes precedence over expired events. When none is active,
+    only the most recently ended event can supply an expiry question.
+    Future sessions and not-yet-started events cannot override known facts.
+    """
+    active, expired = {}, {}
+    for t in temporaries:
+        if t['session'] > session or date.fromisoformat(t['item']['valid_from']) > now:
+            continue
+        attr = t['item']['attribute']
+        if now <= t['until']:
+            active[attr] = t  # later known active event wins, as in gold_at
+        elif attr not in expired or t['until'] >= expired[attr]['until']:
+            expired[attr] = t
+    return list(active.values()) + [t for attr, t in expired.items() if attr not in active]
 
 
 @dataclass
@@ -467,7 +486,7 @@ class Builder:
                 [(base, "current"), (cond, "overcorrected"), (other, "distractor")])
 
         # Temporaries: during (and the home question while away), and once right after expiry.
-        for t in self.temps:
+        for t in temporaries_at(self.temps, s, now):
             it, ts, until = t["item"], t["session"], t["until"]
             if ts > s:
                 continue

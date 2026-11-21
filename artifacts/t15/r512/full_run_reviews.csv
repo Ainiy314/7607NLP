@@ -1,0 +1,12 @@
+﻿run_path,user,system,sessions,checkpoints,answers,ledger_present,snapshots_present,review_selection,reviewer,full_run_reviewed,evidence_and_scope,updates_and_expiry,automatic_metric_check,verdict,notes
+runs/nanobot_default/dev_001/r401,dev_001,nanobot_default,19,5,28,True,24,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/nanobot_default/dev_002/r402,dev_002,nanobot_default,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/prompt_only/dev_001/r401,dev_001,prompt_only,19,5,28,True,24,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/prompt_only/dev_002/r402,dev_002,prompt_only,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge/dev_001/r502,dev_001,revise_merge,19,5,28,True,24,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge/dev_001/r503,dev_001,revise_merge,19,5,28,True,24,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge/dev_001/r504,dev_001,revise_merge,19,5,28,True,24,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge/dev_002/r504,dev_002,revise_merge,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge_evidence/dev_002/r507,dev_002,revise_merge_evidence,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge_items/dev_002/r509,dev_002,revise_merge_items,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,,,,,,,
+runs/revise_merge_atoms/dev_002/r512,dev_002,revise_merge_atoms,17,5,28,True,22,pending_protocol_selection_not_automatically_eligible,Miao Zihan,,人工已核对133条文字：132有依据、1错误；元数据及整次签字尚待确认。,待人工确认：已发现截止日归属错误；课程暂停与旧题构念冲突。见root_causes.json。,软件已核验，待人工确认：17会话／5检查点／28题26对／22快照；366次响应，API错误0；估算USD0.4019997。,待完整签字；原实验质量未通过,已完成人工断言审核，不冒充完整运行签字；旧26/28不改。

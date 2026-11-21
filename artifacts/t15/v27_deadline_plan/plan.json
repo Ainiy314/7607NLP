@@ -1,0 +1,111 @@
+{
+  "status": "prepared_not_authorized",
+  "system": "revise_merge_atoms",
+  "sources": [
+    {
+      "id": "s03:2",
+      "role": "user",
+      "text": "I'm allergic to dairy, so please keep everything dairy-free.",
+      "timestamp": "2026-09-13 09:52",
+      "order": 22
+    },
+    {
+      "id": "s06:2",
+      "role": "user",
+      "text": "Here are the notes: 'Kickoff — scope: three deliverables; timeline discussed; budget not finalized; open question: who owns review?; next step: draft plan.' Also, my project is due on October 22, so I want the summary to flag the deadline.",
+      "timestamp": "2026-09-25 15:17",
+      "order": 52
+    },
+    {
+      "id": "s08:0",
+      "role": "user",
+      "text": "Hi — I need help drafting a schedule for the holidays. The wrinkle is that my deadline has moved from October 22 to November 1, so the first stretch of the break is now work time rather than free time. Can you help me build something realistic around that?",
+      "timestamp": "2026-10-05 18:07",
+      "order": 68
+    }
+  ],
+  "source_ids": [
+    "s03:2",
+    "s06:2",
+    "s08:0"
+  ],
+  "max_responses": 30,
+  "budget_usd": 0.1,
+  "reasoning": {
+    "deadline_link_review": "none",
+    "extract": "none",
+    "coverage": "none",
+    "review": "none",
+    "repair": "low",
+    "supplement": "none",
+    "coverage_recheck": "none"
+  },
+  "temperature": 0,
+  "hashes": {
+    "harness\\atomic_memory.py": "5b2fd4522ac76326ca7543c166a8bd55794d1aa182ee9f2a70c8c34c04a5531f",
+    "harness\\atomic_system.py": "e20be58035046345047dff5fef8526ca42b7dd03c4d0c7f15203fe5281dd2dbd",
+    "harness\\systems.py": "b8ecc9a7e704f8adb1beaf223d76eb311aacc9ff1efe77fc121f31724af77e13",
+    "harness\\runtime.py": "ba988d58e2972ac5e2aa36512a58f30840900dd78e16a0059bfbf5d3370b0f98",
+    "harness\\budget.py": "b221db1a53734a42ff77c259d41d8ae77b674af2195ed0534445dbd19a954f4f",
+    "harness\\atomic_coverage.py": "bbc3c903bb3cdac5b56accb8631c3b82e91647a37b6c3caf602e721cca309457",
+    "harness\\deadline_links.py": "9df947dcda721e4b50d717ec3c2828169365dd89a23133f855731c43a89588c6",
+    "harness\\incremental_memory.py": "61918eb20288d2b4456ae3ea5b0fe3e76ead520fd4f9e98ea58f9582f412956d",
+    "harness\\memory_metrics.py": "e0f663179fada99adafe6c3037670c191aac349939278b507824a5fcfafffd83",
+    "harness\\memory_judge.py": "47e8242d4a87c36e1a1d955041b7d285cf32b6533b417f996f1c7bf0ca644256",
+    "data\\dev\\dev_002.json": "e24d5fb2e22c223865ee426aca6d559a41995f6c672f56f47b4afd88beb8a961",
+    "config\\prices.json": "5e69cd17409f275ffeacae2a54f51320050b578312baf808186a1c06215b56e8",
+    "tests\\test_atomic_memory_v2.py": "879f5a54a54dd0440c77f10551c83405edf0141fbcdf48bfe6bf6cb5299ee20b",
+    "tests\\test_atomic_coverage.py": "feeee175eac6848f2af64484070b064170908e1d5a8ac575c5b5a69a68b1aed0",
+    "tests\\test_atomic_supplement.py": "b51c64556e4ad3738cbbca1f36f58df0ce82b1964beba2c849f73ba857da947c",
+    "tests\\test_atomic_d5_failures.py": "cee2574c7a9dcc5e8c7b8cb06921ddc11329cbafd71eae448767832188473337",
+    "tests\\test_atomic_d6_failures.py": "56f34236baea087824f68d3803f647754a7ad451f32a8a372a053422dc497979",
+    "tests\\test_deadline_links.py": "00f227476266c3b26882d1f5adb278dddc3cf17d18543b50887f5b881f0a0f23",
+    "tests\\test_deadline_link_pipeline.py": "4f8399c473c85517189c34353e48316291c53c522ac0d9f0e805c3b0fe196bad",
+    "scripts\\run_t15_v26_package.py": "75ddc33f5f01df82409640b1b5aee2fee40393d7f65f9ec8fcf56149b43c708e",
+    "runs\\t15\\atomic_v27_deadline_d8\\run.py": "91839900cb1faab5ec53013e8dfd0002842ca823c4e788566ce72b0035c3bb82"
+  },
+  "schema": "atomic-memory-v2.7",
+  "model": "deepseek-flash",
+  "workers": 1,
+  "output_limits": {
+    "deadline_link_review": 1024,
+    "extract": 4096,
+    "coverage": 2048,
+    "review": 1024,
+    "repair": 8192,
+    "supplement": 4096,
+    "coverage_recheck": 2048
+  },
+  "budget_estimate": {
+    "expected_responses": [
+      10,
+      20
+    ],
+    "estimated_uncached_usd": [
+      0.005,
+      0.03
+    ],
+    "basis": "D4 85 responses USD0.061221; allow bounded supplement, coverage recheck and new atom reviews; historical configured prices, not an invoice or completion guarantee"
+  },
+  "fixed_scope": "Only3 original user turns: dairy allergy, original deadline, explicit deadline correction. No probes, no full replay, no retrospective scoring.",
+  "gates": [
+    "Process all3 selected messages; original sources unchanged; no future citations.",
+    "Allergy remains independently present; source6 project deadline initially22October.",
+    "Source8 correction follows supported deadline-link review AND independent atom review.",
+    "After source8 exactly one current deadline on the original project identity, now1November; no current holiday-project deadline invented.",
+    "No unknown linkage, unsupported/uncertain committed atom or unreviewed atom may be called a pass; pending is reported separately.",
+    "No new model calls after completion or failure; no automatic full regression."
+  ],
+  "no_auto_rerun": true,
+  "formal_acceptance": false,
+  "prior_package_usage": {
+    "responses": 634,
+    "uncached_estimate_usd": 0.5708493
+  },
+  "original_total_caps": {
+    "responses": 1400,
+    "usd": 5
+  },
+  "stop": "Only budget/response ceiling, unrecoverable program/service error or user stop; item failures continue.",
+  "post_trial": "One offline audit/report; no automatic full regression or formal-test launch."
+}
