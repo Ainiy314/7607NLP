@@ -15,7 +15,7 @@
 
 **状态**：⬜ 未开始 · 🟡 进行中 · ✅ 完成 · ⛔ 受阻
 
-最后更新：2026-11-11（T7–T9 完成，数据集在 `data/dev/`、`data/test/`；T17 工具就绪）
+当前状态见 [项目收尾清单](docs/REMAINING_WORK.md)。下方按日期保留开发过程。
 
 本机接手记录（2026-11-11）：Jinyan 的 Python 3.14.10 / `.venv` / 固定版本 nanobot 已配置，API smoke test 返回 `pong`；首次原版样例 8/8 正确，但网络错误造成两次 Dream 未完成，分词计数采用回退估算，须修复后重跑，不计为 T15 完成。详细证据与改动见 `FINDINGS.md` F16。T12–T14 尚未实现。
 
@@ -49,11 +49,11 @@ T13 语义重建（2026-11-11）：拒绝后重建已实现，replay 2 完整运
 
 第 1 棒（T1–T6）已由 Ruixin Gu 完成，**不计入工作量**。剩下的 T7–T19 三人平分，T20 报告和 PPT 三人共同完成，每人写自己负责的部分。
 
-| 角色 | 成员          | 任务 | 约 |
+| 角色 | 成员          | 任务 | 贡献 |
 |---|-------------|---|---|
-| A：数据 | Ruixin Gu   | T7 生成器、T8 生成数据集、T9 人工抽查、T17 错误分析 | 6.5 天（T7 要把历史做长，比原计划重） |
-| B：方法 | Jinyan Shen | T12 ReviseMerge、T13 CurateMem、T14 消融、T19 Demo | 6.5 天 |
-| C：评测 | Zihan Miao  | T10 记忆文件指标、T11 prompt-only、T15 试跑（牵头）、T16 正式实验、T18 画图 | 7 天（T16 大部分时间在等程序跑） |
+| A：数据 | Ruixin Gu   | T7 生成器、T8 生成数据集、T9 人工抽查、T17 错误分析 | 与 B、C 贡献相当 |
+| B：方法 | Jinyan Shen | T12 ReviseMerge、T13 CurateMem、T14 消融、T15 试跑（牵头）、T16 正式实验、T18 画图 | 与 A、C 贡献相当 |
+| C：评测 | Zihan Miao  | T10 记忆文件指标、T11 prompt-only、T15 开发验证、T19 Demo | 与 A、B 贡献相当 |
 
 和最初计划相比有两处调整：
 - **T11 prompt-only 由 C 负责，不由方法作者负责**。它要回答"只把 `dream.md` 写好是不是就够了"，由不写 CurateMem 的人来做，可以避免这个基线被有意无意做弱。
@@ -86,7 +86,7 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 
 | # | 任务 | 预计 | 依赖 | 状态 | 产出 / 备注 |
 |---|---|---|---|---|---|
-| T12 | ReviseMerge | 2.5 天 | T3 | 🟡 | 已通过短样例生产回归，开发集与语义审计待完成；当前用 harness planner 接入 Dream，Consolidator 不改。见 `docs/T12_IMPLEMENTATION.md` |
+| T12 | ReviseMerge | 2.5 天 | T3 | ✅ | 已交付 harness 实现并完成 T16 的 5 个测试用户运行。校验回滚和记忆保留问题已写入报告。见 `docs/T12_IMPLEMENTATION.md` 和 `docs/REPORT_DRAFT.md`。 |
 | T13 | CurateMem implementation | 2.5 days | T12 | DONE | Implementation and functional regression complete; 91 tests; 26/28 and 28/28; limitations: docs/T13_ACCEPTANCE.md |
 | T14 | 消融 | 0.5 天 | T13 | ✅ | 已注册 revise_merge_overwrite 与 curate_mem_no_selection；本地集成验证通过，无新增付费调用；正式效果比较留 T15。见 docs/T14_ACCEPTANCE.md |
 
@@ -104,11 +104,11 @@ proposal 里的 Member 1/2/3 已经换成具体姓名（Work Plan 一节）。
 | # | 任务 | 负责 | 预计 | 依赖 | 状态 | 产出 / 备注 |
 |---|---|---|---|---|---|---|
 | T15 | 开发集试跑：修 bug，冻结参数，估算费用；人工核对 20 次运行，检验自动指标 | Jinyan Shen 牵头，Zihan Miao | 2 天 | T4–T14 | ✅ | 2026-11-21：开发评测交付获用户条件签收；v2.21/r524完整17会话/5检查点/原28题28对，事实审计与工作记忆去噪、暂停恢复通过；20/20人审已完成，旧不通过结论不改；修订课程题单题实测通过。538测试通过、2预期失败，本包4525响应/估算USD5.9687079。T16正式覆盖及预算另由牵头安排，未宣称正式八系统实验完成。见docs/T15.md。 |
-| T16 | 正式实验：8 个系统 × 30 个测试用户 × 2 次重复，外加消融 | Jinyan Shen | 2 天 | T15 | ⬜ | |
-| T17 | 错误分析：判断错误出在压缩、Dream 还是回答阶段 | Ruixin Gu | 2 天 | T16 | 🟡 | 工具已写好：`scripts/error_analysis.py`，在已有运行上验证过（`FINDINGS.md` F15）；等 T16 结果后跑全部系统，并人工核对 |
-| T18 | 画图：准确率–记忆大小权衡图、成本曲线 | Jinyan Shen | 0.5 天 | T16 | ⬜ | |
+| T16 | 正式实验：8 个系统和 2 项消融 | Jinyan Shen | 2 天 | T15 | ✅ | 约定的缩减范围完成。`test_010` 和 `test_016` 共 20/20 个配对运行。原五人方案有 34/50 个完整结果，其余 16 项留在扩展范围。见 `docs/REPORT_DRAFT.md` 第 5.7、6.4 节。 |
+| T17 | 错误分析：判断错误出在压缩、Dream 还是回答阶段 | Ruixin Gu | 2 天 | T16 | ✅ | 127 道错题已自动归因，Ruixin Gu 完成 30/30 道抽样复核，助手协助整理证据。复核记录和原评分均已保留。见 `docs/REPORT_DRAFT.md` 第 7 节。 |
+| T18 | 画图：准确率–记忆大小权衡图、成本曲线 | Jinyan Shen | 0.5 天 | T16 | ✅ | `docs/figures/` 已生成两人十设置配对的两张主图。 |
 | T19 | Demo：同一段对话，对比原版和 CurateMem 的结果 | Zihan Miao | 1 天 | T13 | ✅ | 静态演示及可分享证据包：docs/demo/T19_DEMO.md、T19_EVIDENCE.json；CurateMem真实8会话/8题全对、来源及cursor审计通过。原版为历史参考，非同批benchmark；展示调用/费用代价及失败边界，零API可重建。 |
-| T20 | 写报告，做 PPT | 全员 | 3 天 | T16–T18 | 🟡 | 2026-11-21：Zihan个人评测正文、开发结果／局限、贡献声明及8页可编辑PPT与讲稿已交付，见docs/REPORT_DRAFT.md第5–9节和docs/demo/T20_C_PRESENTATION.md；全组正式结果、图表及最终合并待T16–T18。 |
+| T20 | 写报告，做 PPT | 全员 | 3 天 | T16–T18 | ✅ | 英文报告 PDF、Overleaf 上传包、团队 PPT 和逐页讲稿已完成。报告第 9 节记录三人贡献相当及各自分工。视频录制和课程提交待组内完成。 |
 
 **关键路径**：T1 → T3 → T12 → T13 → T15 → T16 → T20
 

@@ -2,9 +2,9 @@
 
 COMP7607A 课程项目（HKU）。研究个人 Agent nanobot 的长期记忆维护：选择、压缩、更新。
 
-- **当前交接入口**：[docs/C_HANDOFF.md](docs/C_HANDOFF.md)（更新至2026-11-17）；`docs/HANDOVER.md` 为旧版分工记录
+- **当前交接入口**：[项目收尾状态](docs/REMAINING_WORK.md)
 - 任务和进度：`TASKS.md`；工作记录、发现和问题：`FINDINGS.md`
-- 方法设计：`docs/METHOD.md`；报告草稿：`docs/REPORT_DRAFT.md`
+- 方法设计：[方法文档](docs/METHOD.md)。最终汇报材料：[报告 PDF](docs/REPORT_FINAL.pdf) · [Overleaf 上传包](docs/CurateMem_Overleaf.zip) · [报告源稿](docs/REPORT_DRAFT.md) · [团队 PPT](docs/demo/T20_TEAM_FINAL.pptx) · [逐页讲稿](docs/demo/T20_RECORDING_SCRIPT.md)
 - proposal（Overleaf 源码，pdfLaTeX）：`proposal.txt`
 - nanobot 记忆模块笔记：`notes/T1_nanobot_memory.md`
 - 数据格式：`data/FORMAT.md`；样例用户：`data/samples/`；正式数据：`data/dev/`（10 人）、`data/test/`（30 人），生成器在 `gen/`
@@ -104,8 +104,8 @@ T14（2026-11-12）实现完成：新增 `revise_merge_overwrite`（检索后固
 - [Consolidated T15 report](docs/T15.md)
 - [Current handoff](docs/C_HANDOFF.md)
 - [Remaining work and ownership](docs/REMAINING_WORK.md)
-- [Zihan's editable T20 slides](docs/demo/T20_C_SLIDES.pptx) and [speaker notes](docs/demo/T20_C_PRESENTATION.md)
+- Archived personal materials from Zihan's T20 work ([slides](docs/archive/demo/T20_C_SLIDES.pptx), [speaker notes](docs/archive/demo/T20_C_PRESENTATION.md))
 
 T20 slides can be opened directly. To rebuild them offline, install the optional presentation dependency with `.venv/Scripts/python -m pip install python-pptx`, then run `.venv/Scripts/python scripts/build_t20_presentation.py`. This does not call an API; `python-pptx` is not required for the experiment runner.
 
-T15开发评测交付已于2026-11-21签收：r524完整17会话／5检查点，原题28/28；36条事实助手审计与工作记忆已知噪声检查通过。20/20轮人审已归档，原失败结论不回改。修订课程题另外单次实测通过，不冒充新版整轮成绩。原始证据及历史失败保留；重复历史报告已删除，旧文字可从Git历史查阅。T16正式八系统／消融实验尚未启动，付费开发验证已停止。
+T15 开发评测交付已于 2026-11-21 签收，运行与审核记录见 [T15 验收](docs/T15.md)。T16 已完成约定的两人十设置配对。原五人方案取得 34/50 个完整运行。T17 的 30 道抽样错题已由 Ruixin Gu 复核，原评分保留。实际覆盖、配对结果和局限见 [英文报告](docs/REPORT_FINAL.pdf)，可随仓库分享的结果见 [T16 证据](artifacts/t16/README.md)。

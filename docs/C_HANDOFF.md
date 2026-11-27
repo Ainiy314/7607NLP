@@ -33,4 +33,4 @@
 
 ## T20个人写作与汇报交付
 
-Zihan的英文正文见[REPORT_DRAFT第5节](REPORT_DRAFT.md#5-experimental-setup-and-evaluation)（评测、基线、人审、费用、Demo），第6–7节（开发结果与限制）及第9节（贡献声明）。[8页可编辑PPT](demo/T20_C_SLIDES.pptx)含中文逐页备注，[讲稿](demo/T20_C_PRESENTATION.md)含组内合并位置、问答和未完成项。正式结果与图表尚未测得，后续由T16–T18提供后整合；不覆盖队友的方法贡献，不把开发结果写成正式测试结论。
+Zihan的英文正文见[REPORT_DRAFT第5节](REPORT_DRAFT.md#5-experimental-setup-and-evaluation)（评测、基线、人审、费用、Demo），第6–7节（开发结果与限制）及第9节（贡献声明）。[8页可编辑PPT](archive/demo/T20_C_SLIDES.pptx)含中文逐页备注，[讲稿](archive/demo/T20_C_PRESENTATION.md)含组内合并位置、问答和未完成项。正式结果与图表尚未测得，后续由T16–T18提供后整合；不覆盖队友的方法贡献，不把开发结果写成正式测试结论。

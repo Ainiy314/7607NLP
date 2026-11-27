@@ -56,8 +56,8 @@
 ## T20：个人部分已交付
 
 - [英文报告](REPORT_DRAFT.md)：第5节写明评测指标、判读规则、prompt_only、人工审核、费用和Demo；第6–7节包含开发结果与局限；第9节为Zihan个人贡献声明。
-- [8页汇报PPT](demo/T20_C_SLIDES.pptx)：可编辑英文内容，中文讲稿放在每页备注；供全组PPT合并。
-- [逐页讲稿与对接说明](demo/T20_C_PRESENTATION.md)：解释每页讲什么、数据从哪里来、可能被问什么，以及哪些正式结果还不能填写。
+- [8页汇报PPT](archive/demo/T20_C_SLIDES.pptx)：可编辑英文内容，中文讲稿放在每页备注；供全组PPT合并。
+- [逐页讲稿与对接说明](archive/demo/T20_C_PRESENTATION.md)：解释每页讲什么、数据从哪里来、可能被问什么，以及哪些正式结果还不能填写。
 
 这部分已经可以交给组员整合，不需要再开展T15付费验证。全组最终报告、正式结果图及最终PPT合并仍依赖T16–T18，不能把个人部分完成写成T20全员完成。
 
@@ -225,8 +225,8 @@ T15开发交付已于2026-11-21签收，不再安排无目的的整轮重跑。�
 | [docs/demo/T19_DEMO.md](../docs/demo/T19_DEMO.md) | 新增；后续可能含共同修改 |
 | [docs/demo/T19_EVIDENCE.json](../docs/demo/T19_EVIDENCE.json) | 新增；后续可能含共同修改 |
 | [docs/demo/T19_TALK_TRACK.md](../docs/demo/T19_TALK_TRACK.md) | 新增；后续可能含共同修改 |
-| [docs/demo/T20_C_PRESENTATION.md](../docs/demo/T20_C_PRESENTATION.md) | 本轮新增；个人逐页讲稿及问答 |
-| [docs/demo/T20_C_SLIDES.pptx](../docs/demo/T20_C_SLIDES.pptx) | 本轮新增；由构建脚本生成的可编辑个人PPT |
+| [docs/archive/demo/T20_C_PRESENTATION.md](../docs/archive/demo/T20_C_PRESENTATION.md) | 本轮新增；个人逐页讲稿及问答 |
+| [docs/archive/demo/T20_C_SLIDES.pptx](../docs/archive/demo/T20_C_SLIDES.pptx) | 本轮新增；由构建脚本生成的可编辑个人PPT |
 
 ### 开发数据与修订凭据（9个文件）
 

@@ -1,5 +1,6 @@
 import asyncio
 import json
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -42,6 +43,42 @@ def test_threshold_crossing_stops_next_call_and_retains_record(tmp_path):
         budget.before('test')
     saved = json.loads(path.read_text())
     assert saved['observed_responses'] == 1 and saved['stop_reason']
+
+
+def test_budget_status_replaces_the_file_without_opening_it_for_writing(tmp_path, monkeypatch):
+    path = tmp_path / 'budget.json'
+    budget = UsageBudget(PRICES, max_calls=5, path=path)
+    budget.save()
+    original_open = Path.open
+
+    def avoid_direct_overwrite(self, mode='r', *args, **kwargs):
+        if self == path and 'w' in mode:
+            raise OSError(22, 'Invalid argument')
+        return original_open(self, mode, *args, **kwargs)
+
+    monkeypatch.setattr(Path, 'open', avoid_direct_overwrite)
+    budget.observe(dict(model='test', input=200, output=10))
+    assert json.loads(path.read_text())['observed_responses'] == 1
+
+
+def test_budget_status_retries_a_transient_windows_replace_error(tmp_path, monkeypatch):
+    path = tmp_path / 'budget.json'
+    budget = UsageBudget(PRICES, max_calls=5, path=path)
+    original_replace = Path.replace
+    attempted = []
+
+    def replace_with_one_lock(self, target):
+        attempted.append(target)
+        if len(attempted) == 1:
+            error = PermissionError('simulated Windows file lock')
+            error.winerror = 5
+            raise error
+        return original_replace(self, target)
+
+    monkeypatch.setattr(Path, 'replace', replace_with_one_lock)
+    budget.save()
+    assert attempted == [path, path]
+    assert json.loads(path.read_text())['max_calls'] == 5
 
 
 def test_unknown_price_blocks_before_any_usage():

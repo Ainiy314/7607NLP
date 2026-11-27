@@ -1,2 +1,7 @@
 # Preserve exact-byte receipts for shared synthetic trial evidence and history.
 artifacts/t15/** -text -whitespace
+
+# T11 and T19 receipts record the SHA-256 of these CRLF files.
+data/samples/dev_sample_01.json text eol=crlf
+tests/fixtures/t11_smoke.json text eol=crlf
+docs/demo/T19_EVIDENCE.json text eol=crlf

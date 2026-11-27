@@ -4,7 +4,9 @@ One in-flight response may cross the threshold. This is not an invoice hard cap.
 """
 import math
 from pathlib import Path
-import json
+from time import sleep
+
+from harness.fact_index import atomic_json
 
 
 class BudgetStop(RuntimeError):
@@ -53,9 +55,16 @@ class UsageBudget:
 
     def save(self):
         if self.path:
-            self.path.parent.mkdir(parents=True, exist_ok=True)
-            self.path.write_text(json.dumps(dict(limit_usd=self.limit, max_calls=self.max_calls,
+            status = dict(limit_usd=self.limit, max_calls=self.max_calls,
                 observed_uncached_estimate_usd=self.spent, observed_responses=self.calls,
                 stop_reason=self.reason, price_tier='configured peak, no cache discount',
                 note='Stop threshold, not invoice hard cap. One in-flight response can cross it; '
-                     'unreported provider usage cannot be reconstructed.'), indent=2), encoding='utf-8')
+                     'unreported provider usage cannot be reconstructed.')
+            for attempt in range(6):
+                try:
+                    atomic_json(self.path, status)
+                    return
+                except PermissionError as exc:
+                    if getattr(exc, 'winerror', None) not in {5, 32, 33} or attempt == 5:
+                        raise
+                    sleep(0.02 * 2 ** attempt)

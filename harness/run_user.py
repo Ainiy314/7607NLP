@@ -83,7 +83,9 @@ async def run(args: argparse.Namespace) -> Path:
     ws = out / "workspace"
 
     runtime.install_clock()
-    runtime.install_ledger(out / "ledger.jsonl")
+    ledger_path = out / "ledger.jsonl"
+    ledger_path.touch(exist_ok=False)
+    runtime.install_ledger(ledger_path)
     runtime.install_budget(prices, budget_usd, max_calls, out / 'budget_status.json')
     bot = Nanobot.from_config(cfg, workspace=ws)
     bot.runtime.add_context_provider(runtime.clock_context_provider)
@@ -169,8 +171,8 @@ async def run(args: argparse.Namespace) -> Path:
 
     result["seconds"] = round(time.monotonic() - t_start, 1)
     result["tokens"] = runtime.summarize_ledger()
-    (out / "ledger.jsonl").write_text(
-        "".join(json.dumps(r) + "\n" for r in LEDGER), encoding="utf-8")
+    # The runtime persists every response as it is observed. Reopening the ledger
+    # here to replace it would risk losing the saved responses on a write failure.
     (out / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     (out / 'progress.json').write_text(json.dumps(dict(result, status='complete'), ensure_ascii=False, indent=2), encoding='utf-8')
     print(f"[{args.system}|{user['user_id']}|r{args.replay}] done in {result['seconds']}s; "
